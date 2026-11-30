@@ -4,9 +4,9 @@
 - Changed files：`app.js`、`styles.css`、`scripts/check-top3-cues.mjs`、`docs/homepage-edition-preflight.md`、`docs/optimization-decision-index.md`、`docs/optimization-log.md`。
 - 网站可见变化：当首页出现媒体来源的 TOP3 时，读者会在评分详情之前先看到“媒体原文必读”和一个 44px 可点按的“打开完整事实原文”入口；完整采访、数字、图表与上下文仍清楚归回原文，卡片不增加第二组外链。
 - Source boundary：只改善已有 `originalDependency: must-read` 的呈现，不改变媒体报道的事实状态、来源角色、原文 URL、新闻摘要、排序、`claimBoundary` 或下一步核验；本站仍只作中文简报，不能替代媒体原文。
-- Verification：待本轮代码与静态页面校验完成后补记。
+- Verification：`node --check app.js`、`node --check scripts/check-top3-cues.mjs`、`node --check scripts/validate-site.mjs`、`node scripts/check-top3-cues.mjs`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍输出既有的首页首屏顺序、跨页导航文案、homepage feed metadata 三项基线提示；本轮未改动或掩盖它们。
 - Sync：编辑前普通 `git pull --ff-only origin main` 因 DNS 无法解析失败；授权网络重试成功，`main` 与 `origin/main` 同步后开始编辑。
-- Commit：待本日志收尾提交。
+- Commit：`4ce5bca`（【VisionHub网站风格优化】突出媒体原文依赖边界）。本日志收尾提交与推送状态见 Git 历史。
 - Next：Day 10，改进无 TOP3 状态，说明数据条件而不伪装成已发布简报。
 
 ## 2026-11-27 10:57 JST（20:00 scheduled content optimization，提前执行）
@@ -32,6 +32,16 @@
 - Validation：done - `node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs` 通过；`node scripts/validate-site.mjs` 仍报告既有首页首屏顺序、跨页导航文案与 homepage feed metadata 断言。
 - Publication readiness：ready - 无数据发布，保留现有 current/history 镜像与派生数据；本轮未改页面实现或掩盖既有 site-validator 基线。
 - Commit note：【新闻更新】发布08点AI新闻：0条当前窗口无新增信号。
+
+## 2026-11-30 09:40 JST｜17点新闻情报更新（提前执行）
+
+- Focus：按恢复政策跳过漏跑批次，只审查本次运行时可见的当前窗口。没有新增条目同时通过登记来源、可证明发布时间、非重复与站内事件简报的证据门槛，因此不发布新条目。
+- Sources & boundary：编辑前执行 `git pull --ff-only origin main`，但当前网络无法解析 `github.com`，未能确认远端同步。依据 `data/sources.json` 与 `docs/source-policy.md` 复核 OpenAI、Anthropic、Google DeepMind/Google AI、AWS、NVIDIA 与 Hugging Face 的登记公开入口，并检索这些官方来源的最新公开索引。没有获得可独立核对为当前窗口新发布的高价值 AI 事件；此前已暂缓的 Hugging Face Trainium3/LTX-2.5 运行文章仍仅是厂商/合作方性能叙述。未使用付费/登录墙正文、随机抓取页、社区讨论、传闻、旧闻或营销材料补数；检索范围仅说明已查登记入口的结果，不代表全网没有新闻。
+- Candidate intake / archive mirror：`hold-no-safe-batch`；没有充分来源的新事实，`data/news.json`、`data/news-history.json` 与派生数据保持不变，避免把窗口外或单方性能叙述写入当前版和归档版。
+- Changed files：`docs/optimization-log.md`。
+- 网站可见变化：无；首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页和详情页继续显示 11 月 26 日已发布的生产验证与 Agent 授权信号。
+- Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、6 份相关 JSON 解析、6 个静态 HTML 壳解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍报告既有首页阅读路径、跨页导航文案与 feed metadata 三项断言；本轮未改页面或掩盖这些基线问题。
+- Commit note：【新闻更新】发布17点AI新闻：0条当前窗口无新增信号。
 
 ## 2026-11-30 09:39 JST｜17点新闻情报更新（提前执行）
 

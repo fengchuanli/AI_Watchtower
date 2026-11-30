@@ -5446,9 +5446,21 @@ h3 {
 }
 
 /* Required originals remain reachable on the card face, before score details. */
+.top-source-required {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  column-gap: 10px;
+  align-items: center;
+}
+.top-source-required-label {
+  color: var(--fg-primary);
+  font-weight: 800;
+  white-space: nowrap;
+}
 .top-source-required a {
-  display: inline-block;
-  padding-block: 8px;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   text-decoration: underline;
   text-underline-offset: 3px;
   overflow-wrap: anywhere;
@@ -5458,6 +5470,7 @@ h3 {
   outline-offset: 3px;
 }
 .top-source-required small {
+  grid-column: 1 / -1;
   display: block;
   color: var(--fg-secondary);
   font-weight: 400;

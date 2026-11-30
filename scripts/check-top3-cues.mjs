@@ -51,7 +51,8 @@ export function checkTop3Cues(appJs) {
     assert.match(output, /事实状态<\/strong>/);
   }
   const media = render({ ...base, sourceType: "reliable_media", sourceRole: "媒体背景", claimStatus: "reported", originalDependency: "must-read" });
-  assert.match(media, /href="https:\/\/example.com\/source"[^>]*>完整事实请读原文/);
+  assert.match(media, /top-source-required-label">媒体原文必读/);
+  assert.match(media, /href="https:\/\/example.com\/source"[^>]*>打开完整事实原文/);
   assert.match(media, /完整事实、采访、图表与上下文请以原文为准/);
   const missing = render({ ...base, claimBoundary: "" });
   assert.match(missing, /证据边界未标注，请先核对原文/);

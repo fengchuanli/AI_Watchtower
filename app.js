@@ -588,9 +588,9 @@ function renderTopSourceDependency(item) {
   }
   const url = item.originalUrl || item.sourceUrl;
   const sourceLink = isValidSourceUrl(url)
-    ? `<a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(`${getSourceName(item)}：完整事实请读原文（在新窗口打开）`)}">完整事实请读原文 ↗</a>`
+    ? `<a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(`${getSourceName(item)}：打开完整事实原文（在新窗口打开）`)}">打开完整事实原文 ↗</a>`
     : "完整事实请读原文";
-  return `<span class="top-source-dependency top-source-required">${sourceLink}<small>本站仅作简报；完整事实、采访、图表与上下文请以原文为准。</small></span>`;
+  return `<span class="top-source-dependency top-source-required"><strong class="top-source-required-label">媒体原文必读</strong>${sourceLink}<small>本站仅作简报；完整事实、采访、图表与上下文请以原文为准。</small></span>`;
 }
 
 function getThreeLineSummary(item) {
