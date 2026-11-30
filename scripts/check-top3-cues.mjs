@@ -57,6 +57,13 @@ export function checkTop3Cues(appJs) {
   const missing = render({ ...base, claimBoundary: "" });
   assert.match(missing, /证据边界未标注，请先核对原文/);
 
+  context.updateTopStories([]);
+  assert.equal(shortEditionNodes["#top3Heading"].textContent, "本期重点暂未形成");
+  assert.match(shortEditionNodes["#top3Summary"].textContent, /没有条目达到首页重点排序条件/);
+  assert.match(target.innerHTML, /当前没有条目达到首页重点排序条件/);
+  assert.match(target.innerHTML, /不代表没有新闻、没有变化，或网站停止更新/);
+  assert.doesNotMatch(target.innerHTML, /今日 TOP3/);
+
   context.updateTopStories([base]);
   assert.equal(shortEditionNodes["#top3Heading"].textContent, "本期重点");
   assert.match(shortEditionNodes["#top3Summary"].textContent, /仅 1 条信号达到首页解读门槛/);

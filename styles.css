@@ -687,6 +687,38 @@ h3 {
   max-width: min(100%, 780px);
 }
 
+.top-stories.is-empty-edition {
+  grid-template-columns: minmax(0, 780px);
+}
+
+.top-empty-state {
+  display: grid;
+  gap: 10px;
+  padding: 24px;
+  color: var(--fg-primary);
+  background: var(--bg-inset);
+  border: 1px dashed var(--border-strong);
+  border-inline-start: 4px solid var(--accent);
+  border-radius: 8px;
+}
+
+.top-empty-state span {
+  color: var(--accent);
+  font-size: var(--text-sm);
+  font-weight: 800;
+}
+
+.top-empty-state h3,
+.top-empty-state p {
+  margin: 0;
+}
+
+.top-empty-state p {
+  max-width: 62ch;
+  color: var(--fg-secondary);
+  line-height: 1.65;
+}
+
 .top3-followup {
   display: flex;
   align-items: center;

@@ -359,29 +359,35 @@ function updateTodayKey(briefing, edition, topItemCount = 3) {
 
 function updateTopBriefingPresentation(topItemCount) {
   const isShortEdition = topItemCount > 0 && topItemCount < 3;
+  const isEmptyEdition = topItemCount === 0;
 
   if (top3Heading) {
-    top3Heading.textContent = isShortEdition ? "本期重点" : "今日 TOP3";
+    top3Heading.textContent = isEmptyEdition ? "本期重点暂未形成" : isShortEdition ? "本期重点" : "今日 TOP3";
   }
 
   if (top3Summary) {
-    top3Summary.textContent = isShortEdition
-      ? `本期仅 ${topItemCount} 条信号达到首页解读门槛；先看已入选重点，再按需浏览更多新闻。`
-      : "先看新闻本身，再按需展开编辑判断，帮助你快速知道今天最值得关注的三条。";
+    top3Summary.textContent = isEmptyEdition
+      ? "当前已发布数据中没有条目达到首页重点排序条件；这不等于没有新闻或停止更新。"
+      : isShortEdition
+        ? `本期仅 ${topItemCount} 条信号达到首页解读门槛；先看已入选重点，再按需浏览更多新闻。`
+        : "先看新闻本身，再按需展开编辑判断，帮助你快速知道今天最值得关注的三条。";
   }
 
   if (top3FollowupTitle) {
-    top3FollowupTitle.textContent = isShortEdition ? "还想补充背景？" : "想继续看更多？";
+    top3FollowupTitle.textContent = isEmptyEdition ? "想先看已发布信号？" : isShortEdition ? "还想补充背景？" : "想继续看更多？";
   }
 
   if (top3FollowupCopy) {
-    top3FollowupCopy.textContent = isShortEdition
-      ? "本期重点已读完；可进入全部 AI 新闻，只看标题快速补齐背景。"
-      : "看完今天最重要的 3 条后，可以直接进入全部 AI 新闻，只看标题快速扫一遍。";
+    top3FollowupCopy.textContent = isEmptyEdition
+      ? "可浏览本期更多新闻或归档背景；未形成排序时，不把任何条目临时补作重点。"
+      : isShortEdition
+        ? "本期重点已读完；可进入全部 AI 新闻，只看标题快速补齐背景。"
+        : "看完今天最重要的 3 条后，可以直接进入全部 AI 新闻，只看标题快速扫一遍。";
   }
 
   if (topStories) {
     topStories.classList.toggle("is-short-edition", isShortEdition);
+    topStories.classList.toggle("is-empty-edition", isEmptyEdition);
     topStories.style.setProperty("--top-story-count", String(Math.max(1, topItemCount)));
   }
 }
@@ -610,7 +616,14 @@ function updateTopStories(items) {
 
   if (!topItems.length) {
     updateTopBriefingPresentation(0);
-    topStories.innerHTML = '<p class="feed-state">暂无 TOP3，新闻数据加载后会自动生成。</p>';
+    topStories.innerHTML = `
+      <article class="top-empty-state" aria-label="本期重点暂未形成的说明">
+        <span>重点排序状态</span>
+        <h3>当前没有条目达到首页重点排序条件</h3>
+        <p>这只说明本期没有形成可比较的重点排序，不代表没有新闻、没有变化，或网站停止更新。</p>
+        <p>请从下方更多新闻流查看已发布条目；需要较早背景时再进入归档。</p>
+      </article>
+    `;
     return;
   }
 

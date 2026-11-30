@@ -552,6 +552,10 @@ if (
   !/id="top3Heading"/.test(html) ||
   !/id="top3Summary"/.test(html) ||
   !/\.top-stories\.is-short-edition/.test(styles) ||
+  !/\.top-stories\.is-empty-edition/.test(styles) ||
+  !/本期重点暂未形成/.test(appJs) ||
+  !/当前没有条目达到首页重点排序条件/.test(appJs) ||
+  !/Day 10 No-Top3 State Rule/.test(homepageEditionPreflight) ||
   !/\.today-key-link\s*\{[\s\S]*display: inline-flex;[\s\S]*min-height: 44px;[\s\S]*align-items: center;/.test(styles)
 ) {
   errors.push("Homepage first-screen order must keep a VisionHub-style reader path: hero, today briefing, TOP3, purpose navigation, deep briefing, then compact non-TOP3 feed.");
