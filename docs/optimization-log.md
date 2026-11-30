@@ -1,3 +1,13 @@
+## 2026-11-30 23:00 JST｜08点新闻情报更新（延迟执行）
+
+- Focus：尝试在编辑前执行 `git pull --ff-only origin main`，但当前网络无法解析 `github.com`，未能确认远端同步；本地工作区干净。按恢复政策跳过漏跑批次，只审查上一轮完成审查（11月30日 09:41 JST）之后至本次运行时刻的当前窗口。没有新增条目同时通过登记来源、可证明发布时间、非重复与站内事件简报的证据门槛，因此不发布新条目。
+- Sources & boundary：依据 `data/sources.json` 与 `docs/source-policy.md` 复核公开官方入口及可检索索引：OpenAI、Anthropic、Google AI/DeepMind 与 Hugging Face。最新可见官方材料均早于本窗口；Hugging Face 的11月27日 Trainium3/LTX-2.5文章仍只支持合作方/厂商描述的运行与性能叙述，缺少独立基准、可比成本口径或客户侧部署证据，继续暂缓。未使用付费/登录墙正文、随机抓取页、社区讨论、传闻、旧闻或营销材料补数；检索结果仅描述已核对入口，并不代表全网没有新闻。
+- Candidate intake / archive mirror：`hold-no-safe-batch`；没有充分来源的新事实，`data/news.json`、`data/news-history.json` 与派生数据保持不变，避免把窗口外或单方性能叙述写入当前版和归档版。
+- Changed files：`docs/optimization-log.md`。
+- 网站可见变化：本次无新增首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页或详情页内容；读者继续看到11月26日已发布的生产验证与 Agent 授权信号。
+- Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、6 份相关 JSON 解析、6 个静态 HTML 壳解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告既有首页阅读路径、跨页导航文案与 feed metadata 断言；本轮未改页面实现或掩盖这些基线问题。
+- Commit note：【新闻更新】发布08点AI新闻：0条当前窗口无新增信号。
+
 ## 2026-11-30 09:40 JST（20:00 scheduled content optimization，提前执行）
 
 - Focus：完成当前 30 天计划 Day 9。审读历史归档中的媒体 TOP3 形态后，将现有 `must-read` 原文依赖整理为卡片评分详情之前的一组紧凑阅读边界：`媒体原文必读`、唯一的“打开完整事实原文”动作，以及保留的原文上下文提醒。当前版没有媒体 TOP3，因此不改写当天两条官方信号或归档新闻事实。
