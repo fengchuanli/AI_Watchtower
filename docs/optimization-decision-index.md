@@ -7,8 +7,15 @@ This index is a short companion to `docs/optimization-log.md`. It helps daily op
 - Plan: `docs/optimization-plan.md`
 - Window: 2026-11-17 through 2026-12-16
 - Current phase: Phase 2, Strengthen TOP3 Comparison
-- Last indexed run: 2026-11-30 09:40 JST
+- Last indexed run: 2026-11-30 11:00 JST
 - Network status: authorized-network `git pull --ff-only origin main` succeeded before this run; the baseline matched `origin/main`.
+
+## Current Cycle Day 10 Completion
+
+- Complete: When no current item meets the homepage ranking condition, the TOP3 surface now becomes `本期重点暂未形成` instead of a generic loading-style notice. It names the condition without pretending there were no news, no changes, or no updates, and directs readers to the current news flow before older archive background.
+- Boundary: This is a renderer-only empty branch. It does not infer why the rank is empty, publish a filler item, alter any data, or turn archive material into a current briefing.
+- Guard: `scripts/check-top3-cues.mjs` runs the real empty-render branch and requires the condition plus its no-news/no-update boundary; the Day 10 preflight rule keeps the normal `今日 TOP3` wording out of this branch.
+- Next useful task: Day 11 — add or refine the smallest rendering guard for the TOP3 comparison cue changed this phase.
 
 ## Current Cycle Day 9 Completion
 

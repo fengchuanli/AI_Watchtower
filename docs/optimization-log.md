@@ -33,6 +33,16 @@
 - Publication readiness：ready - 无数据发布，保留现有 current/history 镜像与派生数据；本轮未改页面实现或掩盖既有 site-validator 基线。
 - Commit note：【新闻更新】发布08点AI新闻：0条当前窗口无新增信号。
 
+## 2026-11-30 11:00 JST｜内容优化
+
+- Focus：完成当前 30 天计划 Day 10。首页在没有条目进入重点排序时，原先只显示类似加载状态的“暂无 TOP3”。现改为明确的 `本期重点暂未形成`：说明当前已发布数据中没有条目达到首页重点排序条件，同时清楚说明这不等于没有新闻、没有变化或停止更新。读者可先继续阅读本期更多新闻流，需要较早背景时再进入归档。
+- Boundary：仅变更无 TOP3 的渲染分支与其可读性样式；不推断空缺原因，不用任意条目补位，不新增或修改新闻、排名、来源、来源边界、证据结论或归档事实。
+- Changed files：`app.js`、`styles.css`、`scripts/check-top3-cues.mjs`、`scripts/validate-site.mjs`、`docs/homepage-edition-preflight.md`、`docs/optimization-decision-index.md`、`docs/optimization-log.md`。
+- 网站可见变化：首页“今日 TOP3”在本期没有任何条目达到重点排序条件时，会显示“本期重点暂未形成”、其数据含义与继续阅读本期新闻流的方向；不再把空状态误读为正在加载或已发布的简报。
+- Verification：`node --check app.js`、`node --check scripts/check-top3-cues.mjs`、`node --check scripts/validate-site.mjs`、`node scripts/check-top3-cues.mjs`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍报告既有首页阅读路径、跨页导航文案、feed metadata 三项基线断言；本轮新增的空 TOP3 分支守卫已通过，未修改或掩盖这些基线问题。未做浏览器视觉验收。
+- Sync：编辑前普通 `git pull --ff-only origin main` 因 DNS 失败；授权网络重试后成功，基线与 `origin/main` 一致。
+- Commit：`46c0287`（【VisionHub网站风格优化】明确无重点排行状态）。
+
 ## 2026-11-30 09:40 JST｜17点新闻情报更新（提前执行）
 
 - Focus：按恢复政策跳过漏跑批次，只审查本次运行时可见的当前窗口。没有新增条目同时通过登记来源、可证明发布时间、非重复与站内事件简报的证据门槛，因此不发布新条目。
