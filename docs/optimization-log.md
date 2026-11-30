@@ -11818,3 +11818,17 @@ Use this file to record every automated or manual optimization. New entries go a
 - Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、6 份相关 JSON 解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告既有首页阅读路径、跨页导航文案及 feed metadata 三项断言；本轮未改页面或掩盖这些基线问题。
 - Commit note：【新闻更新】发布08点AI新闻：0条当前窗口无新增信号。
 
+# 2026-12-01 17:00 JST｜17点新闻情报更新
+
+- Focus：编辑前已在授权网络下同步 `origin/main`。按当天 08:00 后至 17:00 JST 的当前窗口，优先核对登记 RSS 与 Google 官方原文；发布 2 条可核验、非重复的 Google 信号：Search Services History 的模型训练退出控制，以及 Antigravity 负责人对自主 Agent、Gemini 4 与软件工程工作流的公开表述。
+- Sources & boundary：Google Keyword AI RSS 与两篇官方原文可核对发布日期、原始 URL、设置范围和负责人表述；两条均为同一官方来源，分别不证明所有账户/地区/训练管线已覆盖，也不证明自主 Agent 已普遍改善软件交付质量或安全。Hugging Face 同窗候选以平台托管的厂商自述为主，未用作补数；未使用付费墙、登录墙正文、随机页面、社区讨论、传闻或旧闻。
+- Candidate intake / duplicate / partial batch：`node scripts/report-duplicate-candidates.mjs data/.candidates-2026-12-01-1700.json` 对两条候选均为 `manual-clear`，无 URL 或近似标题命中。Partial batch：`publish-partial-batch` — 本期发布2条安全非重复信号，少于10条是质量门槛结果；未用旧闻、社区讨论或弱证据补数。
+- Changed files：`data/news.json`、`data/news-history.json`、`data/news-index.json`、`data/news-today.json`、`data/trends.json`、`docs/optimization-log.md`。
+- 网站可见变化：首页 TOP3 与更多新闻流、全部 AI 新闻列表、12月1日归档页和两条站内详情页现在展示中文事实、影响、证据边界与下一步核验；首页明确提示本期单一官方来源集中。
+- Archive diff：skipped-one-edition — 12月1日仅有本期已发布归档版，无法进行同日早晚版比较。
+- Archive mirror：done - `data/news.json` ↔ `data/news-history.json`; edition ID、reader/source framing、item count 与 item order match。
+- Derived data：done - `data/news-index.json`、`data/news-today.json`、`data/trends.json` rebuilt；`node scripts/build-derived-data.mjs --check` passed。
+- Validation：partial - `node scripts/validate-data.mjs` passed；`node --check app.js` passed；`node scripts/validate-pages.mjs` passed；JSON 解析与 `git diff --check` passed。`node scripts/validate-site.mjs` 仍报告既有的首页阅读路径、跨页导航文案和首页 feed metadata 断言，本次未改页面或掩盖这些基线问题。
+- Publication readiness：ready - current/history mirror、derived data 与数据校验均通过；站点守卫的 3 项为既有非数据基线断言。
+- Commit note：【新闻更新】发布17点AI新闻：2条Agent治理与训练数据控制信号。
+

@@ -1,293 +1,295 @@
 {
   "version": 1,
   "generatedFrom": "data/news-history.json",
-  "updatedAt": "2026-11-26",
-  "date": "2026-11-26",
-  "editionCount": 147,
-  "totalItems": 1335,
+  "updatedAt": "2026-12-01",
+  "date": "2026-12-01",
+  "editionCount": 148,
+  "totalItems": 1337,
   "editions": [
     {
-      "id": "news-1700-2026-11-26",
-      "date": "2026-11-26",
+      "id": "news-1700-2026-12-01",
+      "date": "2026-12-01",
       "timezone": "Asia/Tokyo",
       "archiveStatus": "published",
-      "archiveLabel": "11月26日｜17点情报版",
+      "archiveLabel": "12月1日｜17点情报版",
       "itemCount": 2,
-      "note": "新增两条生产 API 验证与 Agent 授权信号。",
-      "operationalStatus": "已同步 origin/main；已检查 Anthropic Engineering 与 AWS Security Blog 的官方日期、原始 URL、来源角色和历史去重。",
-      "editorialInterpretation": "本期发布2条安全非重复信号，少于10条是质量门槛结果；未用旧闻、重复或弱证据补数。",
+      "note": "新增自主 Agent 工程治理与训练数据控制两条信号。",
+      "operationalStatus": "已同步 origin/main；已核对 Google Keyword AI RSS、官方原文日期、原始 URL、来源角色与历史去重。",
+      "editorialInterpretation": "本期发布2条安全非重复信号，少于10条是质量门槛结果；未用旧闻、社区讨论或弱证据补数。",
       "readerFrame": {
-        "headline": "Agent 接入生产系统前，先验证改写与授权链。",
-        "whyItMatters": "Anthropic 的 API 迁移与 AWS 的 MCP 授权材料都把上线焦点放在可核对的验证、权限与审计；两者均为发布方原文，不证明跨环境性能或安全成效。",
+        "headline": "用工程责任与数据选择权审视 AI 产品。",
+        "whyItMatters": "Google 的两条官方更新分别触及自主 Agent 的工程工作流与训练数据控制；它们证明的是发布方的表述和设置推进，不是通用工程成效或隐私保证。",
         "useThisIssueFor": [
-          "平台团队核对回放、影子流量、差异阈值与回滚。",
-          "安全团队核对 IdP、IAM、短期令牌、拒绝测试与审计日志。"
+          "研发团队核对自主 Agent 的测试、审批、权限与回滚。",
+          "数据团队核对训练用途、服务留存、地区范围与撤回时点。"
         ],
         "notProvenYet": [
-          "尚未独立证明 API 性能改善可泛化到其他模型服务或客户环境。",
-          "尚未证明 EMA 接入能自动阻止所有 Agent 越权、提示注入或配置错误。"
+          "尚未独立证明自主 Agent 已普遍改善软件交付质量或安全。",
+          "尚未证明训练控制已覆盖所有账户、地区、历史数据或模型训练流程。"
         ],
         "mobile": {
-          "headline": "验证授权再上线",
-          "summary": "2条官方工程/安全信号，覆盖 API 迁移与 MCP 权限链。",
+          "headline": "先管责任与数据",
+          "summary": "2条 Google 官方信号，覆盖 Agent 工程治理与训练数据控制。",
           "primaryUses": [
-            "平台团队查影子流量与回滚",
-            "安全团队查 IAM 与审计"
+            "研发团队查测试审批回滚",
+            "隐私团队查训练用途撤回"
           ],
-          "proofBoundary": "尚未证明跨环境性能或所有 Agent 接入安全。"
+          "proofBoundary": "不证明通用工程成效或所有账户的隐私覆盖。"
         }
       },
       "changeSummary": {
-        "headline": "11月26日17点新增2条生产验证与授权信号",
+        "headline": "12月1日17点新增2条 Google 产品与治理信号",
         "freshFacts": [
-          "本期新增：Anthropic 发布 Messages API 从 Python 迁至 Rust 的工程报告，并披露影子比对与内部指标。",
-          "本期新增：AWS 发布 EMA/ID-JAG 接入 AWS MCP Server 的企业授权与 IAM 审计路径。"
+          "本期新增：Google 发布 Antigravity 负责人对自主 Agent、Gemini 4 与软件工程的官方表述。",
+          "本期新增：Google 正推出 Search Services History 的模型训练退出控制。"
         ],
         "repeatedContext": [
-          "延续边界：官方内部指标不是独立可靠性、成本或安全认证。",
-          "延续边界：配置能力不等于企业实际最小权限或 Agent 接入安全已获验证。"
+          "延续边界：官方访谈不等于客户生产成效或通用工程结论。",
+          "延续边界：设置公告不等于已验证的全地区、全账户数据流覆盖。"
         ]
       },
       "coverageMix": [
         {
-          "label": "核对生产迁移的验证环",
+          "label": "核对自主 Agent 的工程责任",
           "count": 1,
-          "meaning": "用来检查基准实现、回放/影子流量、差异分类、人工审批和回滚。"
+          "meaning": "用来检查任务范围、测试、人工审批、权限和回滚。"
         },
         {
-          "label": "核对 Agent 访问的授权链",
+          "label": "核对训练数据的选择权",
           "count": 1,
-          "meaning": "用来检查企业 IdP、IAM、短期令牌、拒绝测试与审计日志。"
+          "meaning": "用来检查训练用途、服务留存、地区覆盖和撤回生效。"
         }
       ],
       "sourceFamilies": [
         {
           "family": "official",
-          "label": "官方工程与安全原文",
+          "label": "Google 官方产品与负责人原文",
           "count": 2,
-          "role": "用于核对发布方的系统变更、配置路径和内部指标；通用效果仍需独立证据。"
+          "role": "用于核对发布方的设置推进与公开表述；实际成效仍需账户、客户或独立证据。"
         }
       ],
       "sourceRisk": {
-        "label": "官方来源集中",
-        "note": "官方来源集中：2/2为不同发布方官方材料，不是外部认证。",
-        "nextCheck": "复核独立基准、客户侧服务指标、配置审计、CloudTrail 日志、事故记录与渗透测试。"
+        "label": "单一官方来源集中",
+        "note": "2/2集中于 Google 官方材料：可核对发布事实，并非外部认证。",
+        "nextCheck": "复核账户实测、正式帮助文档、客户工程指标与监管材料。"
       },
       "overreadBoundary": {
-        "label": "不要把本期读成通用上线保证",
-        "body": "本期是生产系统迁移与 Agent 授权控制的核验雷达，不是 Rust、MCP 或 Agent 的通用性能与安全排行榜。",
-        "doNotConclude": "不能由本期推出所有 Python 服务迁至 Rust 都会节省70% CPU，或所有接入 EMA 的 Agent 都不会越权。",
-        "useInstead": "应该用独立基准、客户侧指标、IdP/IAM 配置审计、CloudTrail 日志、拒绝测试和回滚演练更新判断。"
+        "label": "不要把本期读成全面成效或隐私结论",
+        "body": "本期是自主 Agent 治理与训练数据控制的核验雷达，不是代码 Agent 能力排行榜或隐私合规认证。",
+        "doNotConclude": "不能由本期推出所有自主 Agent 都提高交付质量，或所有 Google 用户、历史数据和模型训练均已受新设置覆盖。",
+        "useInstead": "应该用产品控制文档、账户可用性、审计记录、客户侧工程指标、独立评测和监管材料更新判断。"
       },
       "topicGroups": [
         {
-          "id": "infrastructure",
-          "label": "核对生产迁移的验证环",
+          "id": "developer-tooling",
+          "label": "核对自主 Agent 的工程责任",
           "count": 1,
           "itemIds": [
-            "anthropic-messages-api-rust-2026-11-25"
+            "google-antigravity-engineering-agents-2026-11-30"
           ],
-          "meaning": "用来检查模型 API 改写时的回放、影子流量、人工审阅和回滚证据。"
+          "meaning": "用来检查自主执行的任务范围、测试、审批、权限和回滚。"
         },
         {
-          "id": "developer-tooling",
-          "label": "核对 Agent 访问的授权链",
+          "id": "policy",
+          "label": "核对训练数据的选择权",
           "count": 1,
           "itemIds": [
-            "aws-enterprise-managed-authorization-mcp-2026-11-25"
+            "google-search-training-control-2026-11-30"
           ],
-          "meaning": "用来检查 MCP 接入时的企业 IdP、IAM、短期令牌和审计证据。"
+          "meaning": "用来检查训练用途、保留用途、地区覆盖和撤回时点。"
         }
       ],
       "trendNotes": [
         {
-          "topic": "模型基础设施",
-          "label": "Agent 编码的瓶颈转向验证与放行",
-          "note": "归档中的 Agent 工程线索持续提示：生成代码的速度提升后，生产迁移更依赖等价性验证、观测、人工审批和回滚。",
-          "boundary": "这不证明 Agent 生成的迁移已经普遍可靠；仍需独立运行日志、事故复盘与跨环境复现。"
+          "topic": "代码 Agent",
+          "label": "工程上线重心转向责任链",
+          "note": "跨期看，官方产品表述持续把自主 Agent 带入软件工程流程，读者应把核对重点放在可测试、可审阅、可撤回的变更责任。",
+          "boundary": "这不证明自主 Agent 已在广泛生产环境改善质量或安全；仍需客户指标、事故记录与独立评测。"
         },
         {
-          "topic": "Agent 安全",
-          "label": "授权链成为工具接入边界",
-          "note": "跨期看，归档持续把 Agent 的权限、身份和人类复核视为上线前提；本期新增企业 IdP 到 IAM 的官方配置路径。",
-          "boundary": "这不证明配置已在真实企业阻止越权；仍需配置审计、CloudTrail 日志与独立渗透测试。"
+          "topic": "AI 治理",
+          "label": "训练用途与服务留存持续拆分",
+          "note": "跨期看，产品控制信号持续显示训练用途的选择权正被拆成独立于服务历史保留的配置问题。",
+          "boundary": "这不证明设置已覆盖所有地区、账户、历史数据或既有模型；仍需正式条款、账户验证和审计材料。"
         }
       ],
       "topicContinuity": [
         {
-          "topic": "infrastructure",
-          "label": "生产系统验证链",
+          "topic": "developer-tooling",
+          "label": "代码 Agent 的责任链",
           "status": "stronger",
-          "previousPattern": "此前归档持续关注 Agent 的权限、证明与人类复核。",
-          "currentSignal": "本期新增 Anthropic 官方工程原文，披露以影子流量、差异指纹和人工审阅验证生产 API 迁移。",
-          "signalDirection": "可审阅的验证方法材料增强，跨环境效果证据仍未增强。",
-          "stillUnproven": "仍需独立基准、客户侧指标、事故记录和回滚演练报告确认。"
+          "previousPattern": "此前归档持续把代码 Agent 的生成、评测、权限与人工审核视为同一治理链。",
+          "currentSignal": "本期新增 Google 对 Antigravity、自主 Agent 与 Gemini 4 进入软件工程工作流的官方表述。",
+          "signalDirection": "产品方向材料增强，客户生产成效证据仍未增强。",
+          "stillUnproven": "仍需产品控制文档、客户工程指标、事故记录与独立评测确认。"
         },
         {
-          "topic": "developer-tooling",
-          "label": "代码 Agent 的授权责任",
+          "topic": "policy",
+          "label": "训练数据的可选控制",
           "status": "stronger",
-          "previousPattern": "此前归档将代码 Agent 的生成、评测与人工审核视为同一治理链。",
-          "currentSignal": "本期 AWS 原文把企业 IdP、短期断言、IAM 角色和 CloudTrail 检查纳入 MCP 接入路径。",
-          "signalDirection": "官方授权配置材料增强，独立上线安全证据仍未增强。",
-          "stillUnproven": "仍需 IdP/IAM 配置审计、CloudTrail 日志、拒绝测试和独立渗透报告。"
+          "previousPattern": "此前归档持续关注模型训练、产品数据和用户控制之间的可核验边界。",
+          "currentSignal": "本期新增 Google 正推出 Search Services History 模型训练退出控制的官方公告。",
+          "signalDirection": "账户控制的官方材料增强，实际覆盖与执行证据仍未增强。",
+          "stillUnproven": "仍需账户实测、正式条款、数据流审计与监管材料确认。"
         }
       ],
       "companyContinuity": [
         {
-          "company": "Anthropic",
-          "label": "Agent 工程验证披露增强",
-          "lastMention": "此前归档关注 Anthropic 的 Agent 标准、评估与治理材料。",
-          "whatChanged": "本期新增其官方工程报告，描述 Messages API 的 Rust 迁移及分层验证、人工审阅路径。",
-          "stillUnproven": "仍不证明性能、可靠性或安全收益可迁移到其他团队；需独立基准、客户指标与事故日志。"
+          "company": "Google Antigravity",
+          "label": "自主工程表述新增",
+          "lastMention": "此前归档持续关注 Google 在模型、开发者工具与企业 AI 产品中的控制和部署路径。",
+          "whatChanged": "本期新增其负责人对自主 Agent 与 Gemini 4 进入软件工程工作流的表述。",
+          "stillUnproven": "仍不证明客户工程成效；需产品控制文件、客户指标、事故日志与第三方评测。"
         },
         {
-          "company": "Amazon Web Services",
-          "label": "MCP 授权控制路径新增",
-          "lastMention": "此前归档持续关注云平台为 Agent 提供权限、隔离与审计控制的材料。",
-          "whatChanged": "本期新增 AWS 对 EMA/ID-JAG、IAM 和 CloudTrail 授权/核对路径的官方说明。",
-          "stillUnproven": "仍不证明实际接入已最小权限；需 IdP/IAM 配置审计、CloudTrail 日志与独立渗透测试。"
+          "company": "Google Search",
+          "label": "训练控制推进",
+          "lastMention": "此前归档持续关注 Google 产品的数据使用与用户控制路径。",
+          "whatChanged": "本期新增 Search Services History 模型训练退出控制的官方公告。",
+          "stillUnproven": "仍不证明全量数据覆盖；需帮助文件、账户验证、数据流审计与监管材料。"
         }
       ],
       "sourceConcentration": {
-        "sourceId": "mixed-official",
-        "sourceName": "Anthropic Engineering 与 AWS Security Blog",
+        "sourceId": "google-keyword-ai",
+        "sourceName": "Google Keyword AI",
         "count": 2,
         "share": "2/2",
-        "note": "本期2条来自不同发布方的官方工程/安全材料；发布事实已核对，通用工程与安全成效仍待独立验证。",
-        "nextCheck": "优先补查独立性能测试、客户侧服务指标、配置审计、CloudTrail 日志和渗透测试。"
+        "note": "本期2条来自同一 Google 官方来源；可核对发布事实，但不构成独立的工程或隐私验证。",
+        "nextCheck": "优先补查账户实测、Google 正式帮助/隐私文档、客户侧工程指标、独立评测和监管材料。"
       },
       "items": [
         {
-          "id": "anthropic-messages-api-rust-2026-11-25",
           "category": "tool",
           "label": "工具",
-          "title": "Anthropic 将 Messages API 迁至 Rust：发布方称需用生产影子流量验证 Agent 改写",
-          "body": "Anthropic 于11月25日发布工程报告，称其已将服务 Claude、Claude Code 与 Cowork 的 Messages API 从 Python 迁至 Rust，并以生产影子比对、分层验证与人工评审控制迁移风险。",
-          "summary": "Anthropic 把高流量模型 API 的 Rust 迁移作为一个“先验证、后放量”的工程案例公开；官方披露的性能改善不能替代独立可用性、成本或安全评测。",
-          "detailBody": "来源事实：Anthropic 于11月25日发布工程报告，称其将 Messages API 从 Python 迁至 Rust。该接口被 Claude、Claude Code 与 Cowork 使用；原文称 API 流量从2024年初到2026年秋季约增长1,800倍。\n\n为核对新旧实现，团队让同一模型输出被重放到 Rust 路径，并按请求处理阶段记录差异；修复先在沙箱中验证，再由人工审阅后在影子生产流量中观察。原文称迁移后每请求 CPU 约降70%，中位首 token 时间约降20%。\n\n这些数字是 Anthropic 对自身环境、流量和指标口径的披露，不能直接推出其他团队、其他模型 API 或客户侧体验会取得同等改善。",
-          "trend": "当 Agent 降低重写代码的生成成本后，生产系统迁移的关键约束转向等价性验证、隐私保护的观测与人工放行，而不是单次生成速度。",
-          "detailTrend": "这份工程报告的可迁移部分不是“把服务改用 Rust 就会提速”，而是把验证分成可快速失败的本地检查、影子流量上的外层验证和人类审阅。对采用代码 Agent 的团队，这提示上线门槛应包含回放/对照、差异分类、回滚能力、隐私边界和批准责任。供应商的内部性能叙述仍需用自身服务等级、错误率、成本和事故记录核对。",
-          "whyItMatters": "它把 Agent 编程的重点从“能否写出迁移代码”移到“能否证明新旧行为等价并安全放量”，对运行高流量模型服务的团队尤其直接。",
-          "whyRanked": "官方工程原文提供了发布日期、系统范围、验证路径及量化结果，是检查 Agent 参与生产迁移如何设置验证环的较完整一手案例。",
-          "detailWhyRanked": "报告披露了旧实现作为比较基准、请求只计费一次的限制、差异指纹、沙箱到影子流量的分层过程，以及人工审阅拒绝不适合上线的修复案例。它可支持“Anthropic 如此描述其迁移方法与结果”，但不构成独立可靠性认证；读者仍须查看自身的延迟分位数、错误率、隐私和回滚演练记录。",
-          "topReason": "先核对新旧路径的回放覆盖、差异阈值、人工批准和回滚演练，再评价 Agent 改写是否可扩大到关键服务。",
-          "whoShouldCare": "负责模型 API、推理网关、开发者平台或代码 Agent 上线治理的工程负责人和 SRE/安全团队。",
-          "impact": "团队可把“生产系统改写”拆成可审计门槛：基准实现、影子流量、隐私最小化差异记录、人工审批、分批放量和回滚。",
-          "readerUse": "平台工程团队可用本条复查迁移项目是否有独立于 Agent 生成结果的等价性验证、生产观测和人工放行责任。",
-          "nextCheck": "检查 Anthropic 后续服务可用性/事故记录及独立基准；在自身环境以固定流量回放、错误率、p95/p99 延迟、成本和回滚演练验证是否成立。",
-          "followUpQuestions": [
-            "影子比对的请求回放记录、功能覆盖清单、差异阈值与人工审批记录是否可供审计？",
-            "客户侧的错误率、尾延迟、账单与事故记录是否支持发布方所述性能改善？"
-          ],
-          "evidenceThreshold": "需要可复核的版本化性能口径、客户或独立运行记录、错误/事故数据及第三方复现实验，才能升级为已验证的通用工程成效。",
-          "claimBoundary": "Anthropic 的工程报告只能证明其发布了该迁移方法与内部结果；不证明 Rust 迁移或 Agent 编码会在其他服务中带来同等性能、可靠性、成本或安全收益。",
-          "counterEvidence": "若独立基准、客户侧 p95/p99 延迟与错误率记录、事故复盘或回滚演练结果显示未改善，或关键回放与隐私控制无法复核，应下调该工程方法的外推价值。",
-          "source": "Anthropic Engineering",
-          "sourceName": "Anthropic Engineering",
-          "sourceId": "anthropic-engineering",
-          "sourceUrl": "https://www.anthropic.com/research/migrating-api-to-rust",
-          "originalUrl": "https://www.anthropic.com/research/migrating-api-to-rust",
-          "sourceRole": "厂商主张",
-          "provenance": "Anthropic Engineering 官方工程原文可核对发布日期、Messages API 迁移、其描述的验证流程与内部指标；性能、可靠性与客户体验仍需独立或客户侧证据。",
-          "trustLevel": "来源层级：官方工程原文，高可信",
-          "verificationStatus": "已核验",
+          "source": "Google Keyword AI",
+          "sourceName": "Google Keyword AI",
+          "sourceId": "google-keyword-ai",
           "sourceType": "official",
           "sourceReliability": "high",
+          "trustLevel": "来源层级：官方原文，高可信",
+          "verificationStatus": "已核验",
           "claimStatus": "confirmed",
           "originalDependency": "recommended",
+          "sourceRole": "官方核对",
+          "id": "google-antigravity-engineering-agents-2026-11-30",
+          "title": "Google Antigravity 负责人谈自主 Agent 软件工程：先核对工作流与责任边界",
+          "body": "Google 于11月30日发布对 Antigravity 负责人 Varun Mohan 的官方访谈，讨论自主 Agent 与 Gemini 4 如何被用于日常软件工程；页面是负责人观点与产品方向说明，不是独立生产成效报告。",
+          "summary": "Google 把自主 Agent 放进软件工程叙事，但这篇官方访谈可核对的是其负责人的产品与工作流表述，不能据此认定 Agent 已普遍提升交付质量或替代工程师。",
+          "detailBody": "来源事实：Google 于11月30日发布 Antigravity 负责人 Varun Mohan 的官方访谈，主题是自主 Agent、Gemini 4 与软件工程工作流。\n\n站内应把它读作产品团队对工作方式变化的说明：自主执行会让工程团队更需要定义任务范围、代码审查、测试门槛、权限与发布责任。\n\n原文没有提供可独立复核的跨客户交付指标、缺陷率或安全审计；不能把访谈中的方向判断升级为行业成效事实。",
+          "trend": "Agent 工程的竞争点正从单次代码生成转向可复核的任务分解、测试、审阅与责任分配。",
+          "detailTrend": "即便自主 Agent 增加，生产软件工程仍需由团队设定可撤销的权限、测试覆盖、代码审查和发布门槛。对采购与平台团队而言，真正的比较对象是自身的变更失败率、审阅负载、恢复时间和安全事件，而不是厂商访谈中的愿景。",
+          "whyItMatters": "它提醒研发负责人：采用自主 Agent 的评估单位应是完整变更流程，而不是模型单次写代码的速度。",
+          "whyRanked": "官方页面明确给出发布日期、负责人身份与讨论范围，可作为 Google 产品方向与工程治理议题的当前一手信号。",
+          "detailWhyRanked": "除发布日期、负责人身份和访谈主题外，Google 原文没有给出客户名单、版本化交付指标、缺陷率或独立审计。它适合更新产品方向与治理问题，而不适合证明生产结果。页面的访谈体裁也意味着产品主张和真实部署结果必须分别核对；采购或试点决策还应回到团队自己的变更失败率、审阅负载与回滚记录。",
+          "topReason": "为代码 Agent 先设定任务范围、测试、人工审批和回滚责任，再比较吞吐量。",
+          "whoShouldCare": "研发负责人、平台工程、应用安全团队，以及评估代码 Agent 采购与上线的企业买方。",
+          "impact": "团队可把 Agent 试点从“能否生成代码”改为对变更失败率、测试覆盖、审阅队列、权限与回滚的联合核对。",
+          "readerUse": "研发负责人和平台工程团队可用本条更新代码 Agent 上线清单：明确允许自主执行的范围、必经测试、人工放行点与撤回路径。",
+          "nextCheck": "查看 Google 后续产品文档、版本说明与可复核的客户侧工程指标；在自身仓库记录 PR 通过率、缺陷逃逸率、回滚次数和安全审计结果。",
+          "followUpQuestions": [
+            "Antigravity 对自主执行的权限、审阅与回滚有哪些可配置控制文档？",
+            "采用团队的变更失败率、审阅时长和安全事件是否有可复核的前后对照指标？"
+          ],
+          "evidenceThreshold": "需要公开产品控制文档、客户侧版本化工程指标或独立评测，才能将方向性访谈升级为普遍生产成效。",
+          "claimBoundary": "该官方访谈证明 Google 发布了负责人对自主 Agent 与 Gemini 4 的工作流表述；不证明任何客户已获得可泛化的效率、质量或安全提升。",
+          "counterEvidence": "若后续产品文档缺少可审计控制，或客户/独立记录显示缺陷、回滚或安全事件上升，应下调其作为生产工程方法的外推价值。",
+          "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+          "originalUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+          "provenance": "Google Keyword AI 官方访谈可核对发布日期、负责人身份及其对自主 Agent 和 Gemini 4 的表述；客户成效和通用工程结论仍需独立证据。",
           "companies": [
-            "Anthropic"
+            "Google",
+            "Google Antigravity"
           ],
           "tags": [
-            "模型基础设施",
             "代码 Agent",
-            "工程验证",
-            "API"
+            "软件工程",
+            "Gemini",
+            "工程治理"
           ],
-          "publishedAt": "2026-11-25T00:00:00-08:00",
-          "time": "11/25",
+          "publishedAt": "2026-11-30T17:00:00+00:00",
+          "time": "12/01 02:00 JST",
           "selectionScore": {
             "impact": 4,
-            "novelty": 4,
-            "narrativeStrength": 4,
+            "novelty": 3,
+            "narrativeStrength": 3,
             "evidenceQuality": 4,
-            "readerUtility": 5,
-            "total": 21,
-            "note": "官方工程原文披露了验证路径与内部指标；跨环境成效仍待独立核对。"
+            "readerUtility": 4,
+            "total": 18,
+            "note": "官方负责人访谈可核对产品方向；生产成效仍待客户侧或独立证据。"
           },
           "editorScore": {
             "impact": 4,
-            "novelty": 4,
+            "novelty": 3,
             "evidenceQuality": 4,
-            "readerUtility": 5,
-            "total": 17
+            "readerUtility": 4,
+            "total": 15
           }
         },
         {
-          "id": "aws-enterprise-managed-authorization-mcp-2026-11-25",
-          "category": "tool",
-          "label": "工具",
-          "title": "AWS 为 MCP Server 增加企业托管授权：Agent 权限仍要由 IAM 与审计日志验证",
-          "body": "AWS 于11月25日发布安全博客，介绍 Enterprise-Managed Authorization（EMA）与 ID-JAG 如何让企业 IdP 为访问 AWS MCP Server 的 AI Agent 签发短期授权，并由 IAM 角色限制具体操作。",
-          "summary": "AWS 把 Agent 访问云资源的授权从逐个用户同意转向企业 IdP 策略、短期令牌与 IAM；这是官方配置路径，不等于已证明所有 Agent 集成安全。",
-          "detailBody": "来源事实：AWS 于11月25日发布安全博客，介绍 AWS Sign-In 对 Enterprise-Managed Authorization（EMA）及 Identity Assertion JWT Authorization Grant（ID-JAG）的支持。\n\n原文以 Claude 和 Okta 为示例：企业 IdP 可在策略判断后签发短期断言，再由 AWS Sign-In 换取与 IAM 角色关联的 OAuth 访问令牌。\n\n原文强调，登录 AI 应用并不会自动取得 AWS 资源权限；实际操作仍由 IAM 角色和条件控制。它建议用 CloudTrail 检查令牌签发，并测试允许与拒绝访问路径。\n\n这是 AWS 对其产品集成和建议控制面的官方说明，不能替代真实配置审计、第三方安全测试或对具体 Agent/MCP 工具调用的权限评估。",
-          "trend": "MCP 将 Agent 接到企业资源后，身份、授权与可审计令牌链会成为比“能否连上工具”更重要的上线条件。",
-          "detailTrend": "MCP 将 Agent 接到企业资源后，身份、授权与可审计令牌链会成为比“能否连上工具”更重要的上线条件。EMA 将跨应用的授权决策拉回企业已有 IdP 和 IAM 控制面，同时要求把 Agent 权限、资源标识、令牌时效、角色条件与审计记录逐项绑定。对安全团队，关键是以允许/拒绝测试和日志复核权限边界，而不是把产品支持当成安全结果。",
-          "whyItMatters": "它给出了 AI Agent 访问云资源时可由企业集中治理的一条授权路径，并明确区分身份验证与资源授权。",
-          "whyRanked": "AWS 官方安全原文提供了发布日期、授权链、IAM 边界及可验证日志路径，适合转化为 MCP 接入的权限核对清单。",
-          "detailWhyRanked": "AWS 官方安全原文说明了从企业 IdP 到 ID-JAG、AWS Sign-In、OAuth 令牌、IAM 角色与 CloudTrail 检查的具体链路。该材料可以核对产品配置说明；企业是否实际达到最小权限、日志覆盖与抗越权能力，仍需配置审计和独立测试。",
-          "topReason": "先核对 IdP 策略、IAM 最小权限、短期令牌、CloudTrail 记录和拒绝测试，再让 Agent 接触生产资源。",
-          "whoShouldCare": "负责企业身份、云平台安全、MCP Server 或 Agent 工具接入的 IAM 与安全工程团队。",
-          "impact": "团队可将 Agent 接入纳入既有 IdP/IAM 审批，并把令牌签发、角色条件、允许/拒绝测试与审计日志设为上线证据。",
-          "readerUse": "云安全团队可用本条检查 Agent 是否被单独识别、授权是否短期且最小化，以及失败访问是否进入审计记录。",
-          "nextCheck": "检查 AWS 官方产品文档、企业 IdP 策略、IAM 角色/条件、CloudTrail 令牌事件与独立渗透测试，确认实际权限链和拒绝路径。",
-          "followUpQuestions": [
-            "企业 IdP 策略、IAM 角色条件和短期令牌配置是否能由配置快照与 CloudTrail 日志复核？",
-            "独立渗透测试报告是否覆盖提示注入、代理混淆、越权工具调用和被拒绝访问路径？"
-          ],
-          "evidenceThreshold": "需要可审计的 IdP/IAM 配置快照、CloudTrail 令牌与拒绝事件、独立渗透测试报告和定期权限复核，才能升级为已验证的 Agent 访问控制成效。",
-          "claimBoundary": "AWS 的配置说明不证明所有接入 EMA 的 Agent 或 MCP Server 都安全，也不证明企业现有 IdP/IAM 策略已实现最小权限。",
-          "counterEvidence": "若配置审计、CloudTrail 日志、拒绝测试或独立渗透报告发现越权令牌、角色条件缺失或工具调用可绕过策略，应下调该控制路径的安全信心。",
-          "source": "AWS Security Blog",
-          "sourceName": "AWS Security Blog",
-          "sourceId": "aws-security-blog",
-          "sourceUrl": "https://aws.amazon.com/blogs/security/secure-agentic-access-to-aws-with-enterprise-managed-authorization/",
-          "originalUrl": "https://aws.amazon.com/blogs/security/secure-agentic-access-to-aws-with-enterprise-managed-authorization/",
-          "sourceRole": "官方核对",
-          "provenance": "AWS Security Blog 官方原文说明：AWS Sign-In 支持 EMA 与 ID-JAG，企业 IdP 的短期断言可换取受 IAM 角色约束的 OAuth 令牌，以控制 Agent 对 AWS MCP Server 资源的权限；实际安全效果仍需配置审计与独立测试。",
-          "trustLevel": "来源层级：官方安全文档，高可信",
-          "verificationStatus": "已核验",
+          "category": "policy",
+          "label": "政策",
+          "source": "Google Keyword AI",
+          "sourceName": "Google Keyword AI",
+          "sourceId": "google-keyword-ai",
           "sourceType": "official",
           "sourceReliability": "high",
+          "trustLevel": "来源层级：官方原文，高可信",
+          "verificationStatus": "已核验",
           "claimStatus": "confirmed",
           "originalDependency": "recommended",
+          "sourceRole": "官方核对",
+          "id": "google-search-training-control-2026-11-30",
+          "title": "Google 为 Search Services History 增加模型训练退出控制：数据选择权成为产品配置项",
+          "body": "Google 于11月30日宣布正推出一项设置，让用户可选择不将 Search、Maps 与 Shopping 的 Search Services History 用于 AI 训练，同时保留这些服务历史；实际可用范围与生效节奏仍需以账户设置和后续政策文件核对。",
+          "summary": "Google 将部分历史数据是否可用于模型训练拆成单独控制项。该官方公告证明的是功能推出与其描述的作用，不证明所有地区、账户或后续模型训练流程均已覆盖。",
+          "detailBody": "来源事实：Google 于11月30日发布官方公告，称正推出新的模型训练控制项；用户可在保留 Search、Maps 与 Shopping 历史的同时，选择不将 Search Services History 用于 AI 训练。\n\n这把数据治理从“删除或保留历史”进一步细化为“保留产品历史但退出训练用途”的账户级决策。对使用消费者数据训练或提供个性化功能的平台，这意味着训练用途、留存用途与用户告知应被分别核对。\n\n公告未证明不同地区、账户类型或下游训练管线的实际覆盖率，也不能单凭设置文案判断数据已被删除、模型可逆转或整体隐私风险已消除。",
+          "trend": "面向用户的数据治理正在从总开关转向训练用途、服务留存与账户控制的拆分。",
+          "detailTrend": "这类控制把训练用途与服务留存拆开，显示数据治理正从总开关走向更细的用途管理。一个前端开关本身不说明训练数据治理已完备，也不能替代对数据流、地区规则和执行时延的持续审计。",
+          "whyItMatters": "它为数据产品和隐私团队提供了一个可操作的设计信号：训练用途的同意与服务功能留存不必绑成同一选择。",
+          "whyRanked": "Google 官方原文给出明确发布日期和设置范围，涉及消费者数据、模型训练与产品控制之间的直接关系。",
+          "detailWhyRanked": "Google 页面明确写明 Search、Maps 与 Shopping 的 Search Services History，并把保留历史和退出 AI 训练同时列为设置目标；但原文没有展示地区清单、账户实测或后端数据流审计。",
+          "topReason": "把训练用途、服务留存、地区覆盖与撤回生效时间拆开审计。",
+          "whoShouldCare": "负责消费者 AI 产品、隐私合规、数据治理、训练数据管线与账户设置设计的团队。",
+          "impact": "相关团队可复查自己的数据控制是否让用户在不牺牲必要服务历史的情况下表达训练用途偏好，并保留可审计的生效记录。",
+          "readerUse": "隐私、数据治理与消费者产品团队可用本条审视控制设计：训练用途是否独立、哪些服务数据在范围内、撤回何时生效、是否按地区和账户类型不同。",
+          "nextCheck": "核对用户账户内的实际可用性、Google 隐私政策/帮助文档的地区与账户范围，以及独立隐私评估或监管说明对训练数据流和撤回生效的验证。",
+          "followUpQuestions": [
+            "该控制项在哪些地区、账户和产品版本已可见，撤回何时影响训练数据流？",
+            "数据保留、已训练模型与未来训练批次分别适用什么删除、排除或审计机制？"
+          ],
+          "evidenceThreshold": "需要账户可用性证据、正式隐私/帮助文档、数据流审计或监管材料，才能确认实际覆盖范围与撤回执行效果。",
+          "claimBoundary": "Google 的公告只能证明其正在推出所述训练控制及其声明的范围；不证明所有用户已获得该设置，亦不证明历史数据、既有模型或所有训练流程均受同一规则影响。",
+          "counterEvidence": "若账户实测、正式条款或独立审计显示设置范围、撤回时点或数据流与公告描述不符，应收窄该控制项的覆盖结论。",
+          "sourceUrl": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "originalUrl": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "provenance": "Google Keyword AI 官方公告可核对发布日期、正在推出的训练控制及其描述的 Search、Maps、Shopping 历史范围；实际覆盖、执行和隐私效果仍待账户、条款或独立材料核验。",
           "companies": [
-            "Amazon Web Services"
+            "Google",
+            "Google Search"
           ],
           "tags": [
-            "MCP",
-            "Agent 安全",
-            "身份与访问管理",
-            "云安全"
+            "训练数据",
+            "隐私",
+            "数据治理",
+            "Google Search"
           ],
-          "publishedAt": "2026-11-25T00:00:00-08:00",
-          "time": "11/25",
+          "publishedAt": "2026-11-30T15:00:00+00:00",
+          "time": "12/01 00:00 JST",
           "selectionScore": {
             "impact": 4,
             "novelty": 4,
             "narrativeStrength": 4,
-            "evidenceQuality": 4,
+            "evidenceQuality": 5,
             "readerUtility": 5,
-            "total": 21,
-            "note": "官方安全原文可核对授权链与配置路径；实际权限控制仍需配置审计和独立测试。"
+            "total": 22,
+            "note": "官方产品公告直接涉及训练数据选择权；范围和执行效果仍需继续核对。"
           },
           "editorScore": {
             "impact": 4,
             "novelty": 4,
-            "evidenceQuality": 4,
+            "evidenceQuality": 5,
             "readerUtility": 5,
-            "total": 17
+            "total": 18
           }
         }
       ]
