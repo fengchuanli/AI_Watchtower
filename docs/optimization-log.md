@@ -1,3 +1,14 @@
+## 2026-11-30 09:40 JST（20:00 scheduled content optimization，提前执行）
+
+- Focus：完成当前 30 天计划 Day 9。审读历史归档中的媒体 TOP3 形态后，将现有 `must-read` 原文依赖整理为卡片评分详情之前的一组紧凑阅读边界：`媒体原文必读`、唯一的“打开完整事实原文”动作，以及保留的原文上下文提醒。当前版没有媒体 TOP3，因此不改写当天两条官方信号或归档新闻事实。
+- Changed files：`app.js`、`styles.css`、`scripts/check-top3-cues.mjs`、`docs/homepage-edition-preflight.md`、`docs/optimization-decision-index.md`、`docs/optimization-log.md`。
+- 网站可见变化：当首页出现媒体来源的 TOP3 时，读者会在评分详情之前先看到“媒体原文必读”和一个 44px 可点按的“打开完整事实原文”入口；完整采访、数字、图表与上下文仍清楚归回原文，卡片不增加第二组外链。
+- Source boundary：只改善已有 `originalDependency: must-read` 的呈现，不改变媒体报道的事实状态、来源角色、原文 URL、新闻摘要、排序、`claimBoundary` 或下一步核验；本站仍只作中文简报，不能替代媒体原文。
+- Verification：待本轮代码与静态页面校验完成后补记。
+- Sync：编辑前普通 `git pull --ff-only origin main` 因 DNS 无法解析失败；授权网络重试成功，`main` 与 `origin/main` 同步后开始编辑。
+- Commit：待本日志收尾提交。
+- Next：Day 10，改进无 TOP3 状态，说明数据条件而不伪装成已发布简报。
+
 ## 2026-11-27 10:57 JST（20:00 scheduled content optimization，提前执行）
 
 - Focus：完成当前 30 天计划 Day 8。审读首页本期重点中的 Anthropic 官方工程材料：它可核对发布方发布了迁移方法和内部结果，却不构成对 CPU、延迟、可靠性、成本或安全成效的独立证明。将既有 `sourceRole` 从宽泛的“官方核对”校正为“厂商主张”，不新增事实、不改排名、原文链接、声明状态、`claimBoundary` 或下一步核验。
@@ -11755,5 +11766,15 @@ Use this file to record every automated or manual optimization. New entries go a
 - Changed files：`docs/optimization-log.md`。
 - 网站可见变化：无；首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页和详情页继续显示 11 月 26 日已发布的生产验证与 Agent 授权信号。
 - Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、6 份相关 JSON 解析、6 个静态 HTML 壳解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告既有首页阅读路径、跨页导航文案与 feed metadata 三项断言；本轮未改页面或掩盖这些基线问题。
+- Commit note：【新闻更新】发布08点AI新闻：0条当前窗口无新增信号。
+
+## 2026-11-30 09:40 JST｜08点新闻情报更新（延迟执行）
+
+- Focus：编辑前已在授权网络下执行 `git pull --ff-only origin main` 并确认同步。按恢复政策跳过漏跑批次，只审查上一轮已完成审查（11月29日 03:51 JST）之后至本次运行时刻的当前窗口；没有新增条目同时通过登记来源、可证明发布时间、非重复和站内事件简报的证据门槛，因此不发布新条目。
+- Sources & boundary：依据 `data/sources.json` 与 `docs/source-policy.md` 检查登记公开 RSS：OpenAI Developers、Google AI、Hugging Face、Google Workspace、AWS Open Source、The Verge AI、Apple Newsroom 及 arXiv（cs.AI/cs.CL/cs.CV/cs.CR/cs.SE/cs.LG/cs.MA），并交叉核对 OpenAI、Anthropic 与 Google DeepMind 的官方公开页。RSS 中无晚于窗口且可发布的高影响 AI 事实；OpenAI、Anthropic、Google 的可见原始更新均为11月27日或更早，arXiv 11月29日各分类源为空。未使用付费/登录墙正文、随机抓取页、社区讨论、传闻、旧闻或厂商单方性能叙述补数；检索范围仅说明已查登记入口的结果，不代表全网没有新闻。
+- Candidate intake / archive mirror：`hold-no-safe-batch`；没有充分来源的新事实，`data/news.json`、`data/news-history.json` 与派生数据保持不变，避免把窗口外、预印本或弱证据写入当前版和归档版。
+- Changed files：`docs/optimization-log.md`。
+- 网站可见变化：本次无新增首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页或详情页内容；读者继续看到11月26日已发布的生产验证与 Agent 授权信号。
+- Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、6 份相关 JSON 解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告既有首页阅读路径、跨页导航文案及 feed metadata 三项断言；本轮未改页面或掩盖这些基线问题。
 - Commit note：【新闻更新】发布08点AI新闻：0条当前窗口无新增信号。
 
