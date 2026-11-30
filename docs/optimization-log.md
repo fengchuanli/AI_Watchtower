@@ -22,6 +22,16 @@
 - Publication readiness：ready - 无数据发布，保留现有 current/history 镜像与派生数据；本轮未改页面实现或掩盖既有 site-validator 基线。
 - Commit note：【新闻更新】发布08点AI新闻：0条当前窗口无新增信号。
 
+## 2026-11-30 09:39 JST｜17点新闻情报更新（提前执行）
+
+- Focus：按恢复政策跳过漏跑批次，只审查上一轮完成审查（11月29日 03:51 JST）之后至本次运行时刻的当前窗口。没有新增条目同时通过登记来源、可证明发布时间、非重复与站内事件简报的证据门槛，因此不发布新条目。
+- Sources & boundary：编辑前执行 `git pull --ff-only origin main`，但当前网络无法解析 `github.com`，未能确认远端同步；保留了工作区已有的未提交日志记录。依据 `data/sources.json` 与 `docs/source-policy.md` 复核 OpenAI、Anthropic、Google DeepMind/Google AI、AWS、NVIDIA 与 Hugging Face 的登记公开入口，并尝试检索这些官方来源的最新公开索引。可见材料没有可独立核对为本窗口新发布的高价值 AI 事件；11月27日 Hugging Face Trainium3/LTX-2.5 运行文章仍只有厂商/合作方性能叙述，继续按证据边界暂缓。没有用付费/登录墙正文、随机抓取页、社区讨论、传闻、旧闻或营销材料补数；检索范围仅说明已查登记入口的结果，不代表全网没有新闻。
+- Candidate intake / archive mirror：`hold-no-safe-batch`；没有充分来源的新事实，`data/news.json`、`data/news-history.json` 与派生数据保持不变，避免把窗口外或单方性能叙述写入当前版和归档版。
+- Changed files：`docs/optimization-log.md`。
+- 网站可见变化：无；首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页和详情页继续显示 11 月 26 日已发布的生产验证与 Agent 授权信号。
+- Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、相关 JSON 解析、静态 HTML 壳解析与 `git diff --check` 的本轮结果见下；`node scripts/validate-site.mjs` 如仍报告既有断言，将如实保留且不掩盖基线问题。
+- Commit note：【新闻更新】发布17点AI新闻：0条当前窗口无新增信号。
+
 ## 2026-11-26 17:00 JST｜AI 新闻情报更新
 
 - Focus：编辑前在授权网络下完成 `git pull --ff-only origin main`，以11月25日17点版为去重基线，检查登记的官方/可靠来源。发布 Anthropic Messages API 从 Python 迁至 Rust 的工程验证报告，以及 AWS 为 MCP Server 提供 EMA/ID-JAG、企业 IdP、IAM 与 CloudTrail 核对路径的两条当前信号。
@@ -11736,4 +11746,14 @@ Use this file to record every automated or manual optimization. New entries go a
 - 网站可见变化：本次无新增首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页或详情页内容；读者继续看到 11 月 26 日已发布的生产验证与 Agent 授权信号。
 - Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、6 份相关数据 JSON 解析、4 个现存静态 HTML 壳检查与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告既有首页阅读路径、跨页导航文案与 feed metadata 三项断言；本轮未改页面或掩盖基线问题。
 - Commit note：【新闻更新】发布17点AI新闻：0条当前窗口无新增信号。
+
+## 2026-11-29 03:51 JST｜08点新闻情报更新（延迟执行）
+
+- Focus：依恢复政策跳过漏跑批次，只审查上一轮已完成审查（11月28日 07:58 JST）之后至本次运行时刻的当前窗口。没有新增条目同时通过登记来源、可证明发布时间、非重复和站内事件简报的证据门槛，因此不发布新条目。
+- Sources & boundary：编辑前执行 `git pull --ff-only origin main`，但当前网络无法解析 `github.com`，未能确认远端同步；本地工作区干净。依据 `data/sources.json` 与 `docs/source-policy.md` 复核 OpenAI、Anthropic、Google DeepMind/Google AI、AWS、NVIDIA 与 Hugging Face 的登记公开入口。可见的 Anthropic、OpenAI、AWS 和 Google 材料均标注为 11 月 27 日或更早；Hugging Face 11 月 27 日的 Trainium3/LTX-2.5 运行文章已在前轮作为单方性能主张暂缓，未将其重复发布。没有用付费/登录墙正文、随机抓取页、社区讨论、传闻、旧闻或营销材料补数；检索范围仅说明已查登记入口的结果，不代表全网没有新闻。
+- Candidate intake / archive mirror：`hold-no-safe-batch`；没有充分来源的新事实，`data/news.json`、`data/news-history.json` 与派生数据保持不变，避免把窗口外或单方性能叙述写入当前版和归档版。
+- Changed files：`docs/optimization-log.md`。
+- 网站可见变化：无；首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页和详情页继续显示 11 月 26 日已发布的生产验证与 Agent 授权信号。
+- Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、6 份相关 JSON 解析、6 个静态 HTML 壳解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告既有首页阅读路径、跨页导航文案与 feed metadata 三项断言；本轮未改页面或掩盖这些基线问题。
+- Commit note：【新闻更新】发布08点AI新闻：0条当前窗口无新增信号。
 
