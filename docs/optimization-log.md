@@ -11839,5 +11839,5 @@ Use this file to record every automated or manual optimization. New entries go a
 - 网站可见变化：首页 TOP3（或短版本期重点）继续先呈现读者用途与证据比较线索、后按需展开评分；本次守卫防止这些已可见线索在后续改动中被移入折叠详情。
 - Verification：`node --check app.js`、`node --check scripts/check-top3-cues.mjs`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 已运行新的真实渲染顺序守卫，随后仍只报告既有首页阅读路径、跨页导航文案和首页 feed metadata 三项基线断言；本轮未改页面结构或掩盖这些问题。
 - Sync：编辑前普通 `git pull --ff-only origin main` 因 DNS 失败；授权网络重试成功，基线与 `origin/main` 一致。
-- Commit：待提交。
+- Commit：`dc2eb25`（【VisionHub网站风格优化】守住TOP3比较线索顺序）。
 
