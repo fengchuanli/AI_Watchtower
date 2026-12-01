@@ -6,9 +6,16 @@ This index is a short companion to `docs/optimization-log.md`. It helps daily op
 
 - Plan: `docs/optimization-plan.md`
 - Window: 2026-11-17 through 2026-12-16
-- Current phase: Phase 2, Strengthen TOP3 Comparison
-- Last indexed run: 2026-11-30 11:00 JST
+- Current phase: Phase 3, Detail Pages That Read Like Briefings
+- Last indexed run: 2026-12-01 11:00 JST
 - Network status: authorized-network `git pull --ff-only origin main` succeeded before this run; the baseline matched `origin/main`.
+
+## Current Cycle Day 11 Completion
+
+- Complete: The real TOP3 renderer now has an order guard for the reader-facing comparison path: audience, immediate use, why-now, the three source/evidence labels, unproven boundary, and next verification must all remain on the card face before expandable score details. A media fixture separately keeps its single original-source dependency unit before that disclosure.
+- Boundary: This changes no current article, score, rank, source URL, source role, status, or evidence conclusion. It only prevents the existing comparison cues from regressing into optional detail.
+- Guard: `node scripts/check-top3-cues.mjs` validates the order against the real renderer; the homepage preflight records the same order as an editorial rule.
+- Next useful task: Day 12 — audit one official-source detail page for opening rhythm: minimum fact before interpretation, without repeated claim labels.
 
 ## Current Cycle Day 10 Completion
 

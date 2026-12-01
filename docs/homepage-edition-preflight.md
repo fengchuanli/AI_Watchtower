@@ -109,6 +109,10 @@ At 390px and 768px, the five-second takeaway remains the one explicit action bef
 
 When no item reaches the homepage ranking condition, do not leave a generic loading-style message or imitate a published briefing. Change the visible heading to `本期重点暂未形成` and state the data condition plainly: no currently published item met the homepage ranking condition. Add the boundary that this is not a claim that there is no news, no change, or no update; do not invent an absence reason or promote a filler item. Offer the existing more-news flow first and archive only as older background. `scripts/check-top3-cues.mjs` renders this branch and keeps its wording separate from the normal `今日 TOP3` presentation.
 
+## Day 11 TOP3 Comparison-Order Guard
+
+The on-card comparison path must remain readable before optional editorial scoring: `适合谁先看` → `现在怎么用` → `为什么现在` → `来源角色` / `事实状态` / `结论证据` → `尚未证明` → `下一步核验` → `展开评分与原文依赖`. This is an order rule, not an invitation to add copy or infer new facts. For media `must-read` cards, the `媒体原文必读` label, its single original-source action, and the context reminder must also remain before the score disclosure. `scripts/check-top3-cues.mjs` renders both a vendor-style and a media-style fixture to prevent these comparison cues from being moved behind the fold or into the score details.
+
 ## Day 6 TOP3 Reader-Job Comparison Rule
 
 Before any expandable score detail, each TOP3 card must expose two distinct existing fields: `whoShouldCare` as `适合谁先看`, followed by `readerUse` as `现在怎么用`. This lets readers compare cards by their work context and immediate checklist before judging rank or editorial scoring. Keep these two lines together immediately after the minimum fact; do not derive audiences from category, source type, rank, or title, and do not use them to imply an outcome has been verified. The rank marker remains a reading order, while `展开评分与原文依赖` stays the optional editorial-detail layer. At narrow widths, both rows may stack their labels above the text, but neither may be hidden or converted into a color-only cue.

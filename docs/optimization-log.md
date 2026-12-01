@@ -11832,3 +11832,12 @@ Use this file to record every automated or manual optimization. New entries go a
 - Publication readiness：ready - current/history mirror、derived data 与数据校验均通过；站点守卫的 3 项为既有非数据基线断言。
 - Commit note：【新闻更新】发布17点AI新闻：2条Agent治理与训练数据控制信号。
 
+## 2026-12-01 11:00 JST｜内容优化
+
+- Focus：完成当前 30 天计划 Day 11，为首页 TOP3 的既有比较线索补上最小真实渲染守卫。卡片在可展开评分前，必须依次保留“适合谁先看”“现在怎么用”“为什么现在”、来源角色/事实状态/结论证据、“尚未证明”与“下一步核验”；媒体 `must-read` 卡还须将唯一原文依赖单元留在评分详情前。未新增新闻、评分、排名、来源、事实状态或证据结论。
+- Changed files：`scripts/check-top3-cues.mjs`、`docs/homepage-edition-preflight.md`、`docs/optimization-decision-index.md`、`docs/optimization-log.md`。
+- 网站可见变化：首页 TOP3（或短版本期重点）继续先呈现读者用途与证据比较线索、后按需展开评分；本次守卫防止这些已可见线索在后续改动中被移入折叠详情。
+- Verification：`node --check app.js`、`node --check scripts/check-top3-cues.mjs`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 已运行新的真实渲染顺序守卫，随后仍只报告既有首页阅读路径、跨页导航文案和首页 feed metadata 三项基线断言；本轮未改页面结构或掩盖这些问题。
+- Sync：编辑前普通 `git pull --ff-only origin main` 因 DNS 失败；授权网络重试成功，基线与 `origin/main` 一致。
+- Commit：待提交。
+
