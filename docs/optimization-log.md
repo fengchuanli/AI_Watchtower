@@ -11841,3 +11841,15 @@ Use this file to record every automated or manual optimization. New entries go a
 - Sync：编辑前普通 `git pull --ff-only origin main` 因 DNS 失败；授权网络重试成功，基线与 `origin/main` 一致。
 - Commit：`dc2eb25`（【VisionHub网站风格优化】守住TOP3比较线索顺序）。
 
+## 2026-12-02 08:00 JST｜08点新闻情报更新
+
+- Focus：编辑前已在授权网络下执行 `git pull --ff-only origin main` 并确认同步。按 12 月 1 日 17:00 JST 后至本次运行窗口，优先检查登记公开 RSS；发布 2 条可核验、非重复的研究/工程信号：Ai2 的 DR Tulu 2 与 DR-Anything 开放深度研究训练材料，以及 IBM Research 对 CUGA/VAKRA Agent harness 配置实验的说明。
+- Sources & boundary：两条均来自 `huggingface-blog` 的公开研究发布，可核对发布日期、原始 URL、作者发布、方法与实验范围。Ai2 的性能、成本和模拟迁移结论，以及 IBM Research 的配置收益，均是特定实验/作者主张，尚非独立复现或生产部署认证。未使用付费墙、登录墙正文、随机页面、社区讨论、传闻、旧闻或弱证据补数。
+- Candidate intake / duplicate / partial batch：`publish-partial-batch` — 同窗口只有两条候选同时通过来源、重复、核验边界和版权安全检查；未用旧闻、重复、社区讨论、单方营销或弱证据补数量。
+- Changed files：`data/news.json`、`data/news-history.json`、`data/news-index.json`、`data/news-today.json`、`data/trends.json`、`docs/optimization-log.md`。
+- 网站可见变化：首页 TOP3 与更多新闻流、全部 AI 新闻列表、12 月 2 日归档页和两条站内详情页，现展示中文事实、影响、证据边界和下一步核验；首页同时提示本期同一研究发布平台集中。
+- Archive mirror：done - `data/news.json` ↔ `data/news-history.json`; edition ID、reader/source framing、item count 与 item order match。
+- Derived data：done - `data/news-index.json`、`data/news-today.json`、`data/trends.json` rebuilt；`node scripts/build-derived-data.mjs --check` passed。
+- Verification：`node --check app.js`、`node scripts/validate-data.mjs`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-pages.mjs`、相关 JSON 解析与 `git diff --check` passed。`node scripts/validate-site.mjs` 仍报告既有首页阅读路径、跨页导航文案和首页 feed metadata 三项基线断言；本轮未改页面实现或掩盖这些问题。
+- Commit note：【新闻更新】发布08点AI新闻：2条Agent训练与编排信号。
+

@@ -1,8 +1,424 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01",
-  "totalItems": 1337,
+  "updatedAt": "2026-12-02",
+  "totalItems": 1339,
   "editions": [
+    {
+      "id": "news-0800-2026-12-02",
+      "date": "2026-12-02",
+      "timezone": "Asia/Tokyo",
+      "archiveStatus": "published",
+      "archiveLabel": "12月2日｜08点情报版",
+      "itemCount": 2,
+      "note": "新增开放深度研究训练与 Agent 编排配置两条信号。",
+      "operationalStatus": "已同步 origin/main；已核对 Hugging Face Blog RSS、公开原文日期、原始 URL、来源角色与历史去重。",
+      "editorialInterpretation": "本期发布2条安全非重复信号，少于10条是质量门槛结果；未用旧闻、社区讨论、单方营销或弱证据补数。",
+      "readerFrame": {
+        "headline": "先把 Agent 的训练环境与执行编排拆开验证。",
+        "whyItMatters": "Ai2 与 IBM Research 的两篇研究发布分别讨论模拟训练环境和 Agent harness 配置；它们证明的是发布与作者实验范围，不是跨场景生产成效。",
+        "useThisIssueFor": [
+          "研究团队核对模拟环境、真实任务与复现证据之间的差距。",
+          "平台团队核对工具筛选、逐步调用、输出校验与回归测试。"
+        ],
+        "notProvenYet": [
+          "尚未独立证明模拟训练能在不同领域和真实网页环境稳定迁移。",
+          "尚未证明特定 Agent 配置在企业系统中普遍改善可靠性、安全或成本。"
+        ],
+        "mobile": {
+          "headline": "先验训练与编排",
+          "summary": "2条研究原文，覆盖深度研究 Agent 训练与执行配置。",
+          "primaryUses": [
+            "研究团队查环境对照",
+            "平台团队查调用回归"
+          ],
+          "proofBoundary": "尚未获得独立复现，仍需真实任务与生产数据。"
+        }
+      },
+      "changeSummary": {
+        "headline": "12月2日08点新增2条 Agent 训练与编排信号",
+        "freshFacts": [
+          "本期新增：Ai2 发布 DR Tulu 2 与 DR-Anything 的开放深度研究 Agent/模拟训练材料。",
+          "本期新增：IBM Research 发布 CUGA 在 VAKRA 上的 Agent harness 配置实验说明。"
+        ],
+        "repeatedContext": [
+          "延续边界：作者基准与成本结果不等于独立复现或生产 SLA。",
+          "延续边界：开放代码或模型不等于真实企业工作流已验证。"
+        ]
+      },
+      "coverageMix": [
+        {
+          "label": "核对深度研究 Agent 的训练环境",
+          "count": 1,
+          "meaning": "研究团队用来核对模拟/真实环境、数据、检索与评测闭环。"
+        },
+        {
+          "label": "核对 Agent 的执行编排",
+          "count": 1,
+          "meaning": "平台团队用来检查工具筛选、逐步调用、输出校验与回归。"
+        }
+      ],
+      "sourceFamilies": [
+        {
+          "family": "official",
+          "label": "Hugging Face 公开研究原文",
+          "count": 2,
+          "role": "用于核对作者发布、方法与实验范围；性能和部署结论仍需独立复现。"
+        }
+      ],
+      "sourceRisk": {
+        "label": "单一研究发布平台集中",
+        "note": "2/2集中于 Hugging Face 这一来源主体托管的研究发布：可核对作者发布和实验范围，并非独立复现。",
+        "nextCheck": "复核第三方技术报告、独立复现实验、真实工作流指标与权限压力测试。"
+      },
+      "overreadBoundary": {
+        "label": "不要把本期读成生产能力认证",
+        "body": "本期是 Agent 训练环境与执行编排的研究雷达，不是通用模型排行榜或企业部署案例。",
+        "doNotConclude": "不能由本期推出模拟训练已普遍迁移到真实任务，或任一 Agent 配置已普遍提高生产可靠性。",
+        "useInstead": "应该用独立技术报告、第三方复现、真实任务指标、权限测试和事故记录更新判断。"
+      },
+      "topicGroups": [
+        {
+          "id": "agent",
+          "label": "核对深度研究 Agent 的训练环境",
+          "count": 1,
+          "itemIds": [
+            "ai2-dr-tulu2-simulated-research-agent-2026-12-02"
+          ],
+          "meaning": "研究团队用来检查模拟/真实环境、数据、检索与评测闭环。"
+        },
+        {
+          "id": "developer-tooling",
+          "label": "核对 Agent 的执行编排",
+          "count": 1,
+          "itemIds": [
+            "ibm-cuga-vakra-harness-configuration-2026-12-02"
+          ],
+          "meaning": "平台团队用来检查工具筛选、逐步调用、输出校验与回归。"
+        }
+      ],
+      "trendNotes": [
+        {
+          "topic": "深度研究 Agent",
+          "label": "训练环境成为工程变量",
+          "note": "跨期看，开放研究材料正把检索环境、任务生成和评分规则作为可控训练资产。",
+          "boundary": "这不证明模拟环境可替代真实网页、私有数据或持续变化的业务任务；仍需独立迁移验证。"
+        },
+        {
+          "topic": "Agent 工程",
+          "label": "编排与模型同等需要验收",
+          "note": "跨期看，工具选择、执行节奏与输出约束越来越是决定 Agent 表现的工程变量。",
+          "boundary": "这不证明某一 harness 配置对所有模型、工具或权限环境有效；仍需第三方复现数据、独立消融实验与生产测试记录。"
+        }
+      ],
+      "topicContinuity": [
+        {
+          "topic": "agent",
+          "label": "训练环境的可控性",
+          "status": "stronger",
+          "previousPattern": "此前归档持续关注研究 Agent 的检索、评测和可复现边界。",
+          "currentSignal": "本期 Ai2 发布以模拟搜索环境训练开放深度研究 Agent 的材料。",
+          "signalDirection": "可复现训练材料增强，跨环境迁移证据仍未增强。",
+          "stillUnproven": "仍需独立复现、数据审计与真实任务的成本/准确性对照。"
+        },
+        {
+          "topic": "developer-tooling",
+          "label": "Agent harness 的可测性",
+          "status": "stronger",
+          "previousPattern": "此前归档持续将工具使用、权限、测试和人工审核视为同一 Agent 上线链。",
+          "currentSignal": "本期 IBM Research 以同一模型下的 CUGA/VAKRA 配置实验强调工具筛选与逐步执行。",
+          "signalDirection": "基准层面的工程假设增强，生产成效证据仍未增强。",
+          "stillUnproven": "仍需独立消融、真实权限策略、故障记录及业务指标。"
+        }
+      ],
+      "companyContinuity": [
+        {
+          "company": "Ai2",
+          "label": "开放深度研究训练材料新增",
+          "lastMention": "此前归档持续关注开放研究 Agent 的检索、评测与复现边界。",
+          "whatChanged": "本期新增 DR Tulu 2 与 DR-Anything 的公开发布。",
+          "stillUnproven": "仍不证明模拟训练在其他领域或真实任务中可泛化；需独立复现与数据/成本审计。"
+        },
+        {
+          "company": "IBM Research",
+          "label": "Agent 编排实验新增",
+          "lastMention": "此前归档持续关注 Agent 工具调用、评测与上线控制。",
+          "whatChanged": "本期新增 CUGA 在 VAKRA 上的配置实验说明。",
+          "stillUnproven": "仍不证明基准收益能迁移至企业系统；需消融、权限测试和生产指标。"
+        }
+      ],
+      "sourceConcentration": {
+        "sourceId": "huggingface-blog",
+        "sourceName": "Hugging Face Blog",
+        "count": 2,
+        "share": "2/2",
+        "note": "本期2/2集中于同一来源主体 Hugging Face Blog 托管的研究发布：可核对作者发布、方法和实验范围，不构成独立复现。",
+        "nextCheck": "优先补查技术报告、代码/数据、第三方复现、真实工作流指标与安全测试。"
+      },
+      "items": [
+        {
+          "category": "research",
+          "label": "研究",
+          "source": "Hugging Face Blog",
+          "sourceName": "Hugging Face Blog",
+          "sourceId": "huggingface-blog",
+          "sourceType": "official",
+          "sourceReliability": "high",
+          "trustLevel": "来源层级：平台公开研究原文，高可信（实验结论待独立复现）",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceRole": "研究原文",
+          "id": "ai2-dr-tulu2-simulated-research-agent-2026-12-02",
+          "title": "Ai2 发布开放深度研究 Agent DR Tulu 2：模拟搜索环境成为训练变量",
+          "body": "Ai2 于12月1日在 Hugging Face 发布 DR Tulu 2 与 DR-Anything，称其以本地模拟搜索环境训练开放深度研究 Agent，并公开模型、数据、训练框架与方法材料。文中的基准、成本与迁移结果均为作者实验结论。",
+          "summary": "Ai2 把深度研究 Agent 的训练重点从调用实时搜索 API 转向可自建的模拟搜索环境。公开材料便于复现，但不能据此认定其结果已在真实业务研究或所有网页环境中成立。",
+          "detailBody": "来源事实：Ai2 于12月1日发布 DR Tulu 2 与 DR-Anything，说明可从文档集合和种子问题构建本地搜索、训练问题与评分环境，并公开相应模型、数据和代码入口。\n\n这使“训练环境”本身成为可配置对象：研究或企业团队可将领域文档、检索器、任务与评分标准纳入可控的训练闭环，而不把实时搜索 API 当作唯一依赖。\n\n文章同时报告模型与基准表现、训练成本和模拟到真实网页的迁移观察；这些是作者实验材料，并非独立复现、生产 SLA 或通用能力认证。",
+          "trend": "深度研究 Agent 的竞争正在延伸到训练环境、检索噪声与评分闭环，而不只是底座模型参数。",
+          "detailTrend": "若训练环境能被版本化，团队可分别审计语料、检索器、题目生成、评分规则和真实部署之间的偏差。对受成本、隐私或离线部署约束的团队，关键问题不再只是能否接入搜索，而是这些组件能否被复现、评测和持续更新。",
+          "whyItMatters": "它为构建领域研究 Agent 的团队提供了一个可复核方向：把环境、数据和评测一起纳入训练资产，而非只比较模型名称。",
+          "whyRanked": "研究发布同时提供了明确日期、模型/框架名称及公开复现入口，且直接关联 Agent 训练成本、环境控制和开放研究能力。",
+          "detailWhyRanked": "原文可核对发布内容、训练环境思路和作者报告的实验范围；其性能、成本及“模拟迁移”结论仍依赖作者的方法、基准选择和运行条件。该项适合作为训练架构信号，而不是采购成效证明。 页面同时列出可追溯的研究作者与公开材料入口，读者可据此回到方法和复现资产核验。",
+          "topReason": "把模拟环境与真实任务的偏差作为单独评测项，而不是把论文分数直接当成上线结论。",
+          "whoShouldCare": "构建检索增强/深度研究 Agent 的研发团队、研究机构、私有化部署团队与评测负责人。",
+          "impact": "团队可先将领域文档、检索策略、评分规则和外部搜索依赖分层记录，再测试模拟训练是否真的改善真实任务质量、成本和可控性。",
+          "readerUse": "研究与评测团队可将当前 Agent 评测拆成两组：版本化的离线/模拟环境与真实网页或真实业务环境；记录任务成功率、事实依据、检索成本、失败类型和环境漂移。",
+          "nextCheck": "核对 Ai2 技术报告、模型卡、训练数据许可和代码复现实验；优先寻找独立团队在不同领域、不同检索器和真实任务上的复现、成本口径与错误分析。",
+          "followUpQuestions": [
+            "DR-Anything 的题目、评分标准、语料和检索器的代码、数据和评测记录如何版本化，并如何避免训练与评测泄漏？",
+            "独立复现能否在企业私有文档、实时网页与不同成本约束下验证相近的任务质量和检索行为？"
+          ],
+          "evidenceThreshold": "需要独立复现实验、公开方法/数据审计及真实任务的成本、准确性和错误率对照，才能将作者实验结论升级为可泛化的部署证据。",
+          "claimBoundary": "该研究发布证明 Ai2 发布了 DR Tulu 2、DR-Anything 及其公开材料；不证明作者报告的基准、成本或模拟到真实环境的结果已由独立团队验证，也不证明生产部署效果。",
+          "counterEvidence": "若独立复现显示领域迁移失败、真实网页表现明显下滑、成本优势消失，或数据/评分存在泄漏，应下调其作为通用训练方案的外推价值。",
+          "sourceUrl": "https://huggingface.co/blog/allenai/dr-tulu2",
+          "originalUrl": "https://huggingface.co/blog/allenai/dr-tulu2",
+          "provenance": "Hugging Face Blog 的 Ai2 公开研究发布可核对日期、DR Tulu 2、DR-Anything 及其开放材料；性能、成本和迁移结论属于作者实验主张，需独立复现。",
+          "companies": [
+            "Ai2",
+            "Hugging Face"
+          ],
+          "tags": [
+            "深度研究 Agent",
+            "开放模型",
+            "模拟训练",
+            "检索评测"
+          ],
+          "publishedAt": "2026-12-01T15:56:55+00:00",
+          "time": "12/02 00:56 JST",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 4,
+            "narrativeStrength": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 5,
+            "total": 21,
+            "note": "研究原文与开放材料可核对；实验结果仍待独立复现。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 5,
+            "total": 17
+          }
+        },
+        {
+          "category": "tool",
+          "label": "工具",
+          "source": "Hugging Face Blog",
+          "sourceName": "Hugging Face Blog",
+          "sourceId": "huggingface-blog",
+          "sourceType": "official",
+          "sourceReliability": "high",
+          "trustLevel": "来源层级：平台公开研究原文，高可信（实验结论待独立复现）",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceRole": "研究原文",
+          "id": "ibm-cuga-vakra-harness-configuration-2026-12-02",
+          "title": "IBM Research 以 VAKRA 评测 CUGA：Agent 编排配置可改变同一模型的任务表现",
+          "body": "IBM Research 于12月1日在 Hugging Face 发布 CUGA 的 VAKRA 实验说明，称在不替换 GPT-OSS-120B 的前提下，通过函数调用、工具候选筛选与答案流水线等配置改进多步任务表现；数字属于作者在特定基准和设置下的结果。",
+          "summary": "IBM Research 的实验把注意力放在 Agent harness，而非换更大模型：同一模型的工具选择、逐步执行和答案约束会影响任务成绩。它不证明这些配置已在真实企业系统带来同等收益。",
+          "detailBody": "来源事实：IBM Research 于12月1日发布 CUGA 在 VAKRA 基准上的工程说明，比较同一 GPT-OSS-120B 模型下的 Agent 编排，并公开讨论函数调用、工具短名单与答案流水线等配置。\n\n对 Agent 落地而言，模型之外的 harness 决定可见工具、调用节奏、上下文传递和可评分输出；这提示团队将这些组件作为可配置、可回归测试的产品面。\n\n文中分数来自一个基准、一个模型和作者设定；原文也说明部分首轮结果为估算，不能将其直接外推为真实企业自动化的可靠性或投资回报。",
+          "trend": "Agent 质量的可操作杠杆正从单一模型能力扩展到工具检索、执行纪律、输出约束与回归测试。",
+          "detailTrend": "当同一模型在不同 harness 下差异显著时，企业应把“模型比较”改成“完整工作流比较”：工具目录规模、依赖步骤、权限策略、失败恢复和可观测性都需要进入验收。配置并不消除模型限制，反而要求团队更清楚地界定任务和证据。",
+          "whyItMatters": "它把 Agent 优化从更换模型的单点选择，转成可被工程团队测试、版本化和回滚的工作流配置问题。",
+          "whyRanked": "作者提供了明确的基准、对照模型和配置说明，并直接指出多工具、多跳任务的工程失败模式和边界。",
+          "detailWhyRanked": "研究原文能够支持 IBM Research 发布该实验、使用的模型和其报告的比较范围；不支持对其他模型、私有工具、企业权限体系或真实业务 KPI 的通用结论。其价值在于提供可检验的工程假设。 页面同时列出可追溯的研究作者与公开材料入口，读者可据此回到方法和复现资产核验。",
+          "topReason": "在换模型之前，先用同一任务集检验工具筛选、逐步调用、输出校验与回归门槛。",
+          "whoShouldCare": "企业自动化团队、Agent 平台工程、评测负责人，以及采用开放权重模型的研发组织。",
+          "impact": "团队可将工具选择正确率、逐步依赖任务成功率、受策略约束任务失败率与答案可追溯性设为独立指标，而不是只看最终回答。",
+          "readerUse": "平台工程与评测团队可为现有 Agent 建立同模型 A/B：固定任务、工具目录和权限，逐项切换工具短名单、逐步调用与输出校验，并记录成功率、越权/幻觉调用、延迟和人工接管。",
+          "nextCheck": "核对 CUGA、VAKRA 的代码、数据划分与评测脚本；优先寻找独立团队在不同模型、更多工具目录、真实权限策略和生产工作流中的复现及故障记录。",
+          "followUpQuestions": [
+            "VAKRA 的代码、任务分布、工具接口和评分方法与目标企业工作流有哪些偏差？",
+            "函数调用、短名单和答案流水线各自对结果贡献多少，是否能在不同模型与权限策略下复现？"
+          ],
+          "evidenceThreshold": "需要独立复现、消融实验、真实工作流的可靠性/成本/安全指标和权限压力测试，才能将单一基准的配置收益升级为部署建议。",
+          "claimBoundary": "该发布证明 IBM Research 进行了所述 CUGA/VAKRA 实验并公开其配置说明；不证明这些分数适用于其他模型、企业工具、权限环境或实际业务成果。",
+          "counterEvidence": "若公开消融记录或第三方复现实验显示收益无法复现，或生产遥测显示越权调用、延迟和人工接管成本上升，应下调配置方案的通用性。",
+          "sourceUrl": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+          "originalUrl": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+          "provenance": "Hugging Face Blog 托管的 IBM Research 研究发布可核对日期、CUGA、VAKRA、对照模型与作者实验描述；结果是发布方在特定基准/设置下的主张，需独立复现。",
+          "companies": [
+            "IBM Research",
+            "Hugging Face",
+            "CUGA"
+          ],
+          "tags": [
+            "Agent 编排",
+            "工具调用",
+            "评测",
+            "开放权重模型"
+          ],
+          "publishedAt": "2026-12-01T15:50:26+00:00",
+          "time": "12/02 00:50 JST",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 4,
+            "narrativeStrength": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 5,
+            "total": 21,
+            "note": "研究原文含对照与边界；真实企业收益仍待独立验证。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 5,
+            "total": 17
+          }
+        }
+      ],
+      "briefing": {
+        "label": "今日简报",
+        "headline": "Agent 的训练环境与执行编排，都要放进验证环",
+        "summary": "Ai2 的模拟训练材料与 IBM Research 的 harness 实验提示：环境、检索、工具调用和输出约束都能影响 Agent 表现；两者均非生产成效认证。",
+        "cta": "在新闻流查看 2 条 Agent 工程信号 →",
+        "watchPoints": [
+          {
+            "title": "训练环境",
+            "body": "查语料、检索器、题目、评分和真实任务的偏差。"
+          },
+          {
+            "title": "执行编排",
+            "body": "查工具短名单、逐步调用、输出校验和回归门槛。"
+          },
+          {
+            "title": "独立证据",
+            "body": "查第三方复现、消融、成本口径、权限测试和故障记录。"
+          }
+        ]
+      },
+      "deepBriefing": {
+        "kicker": "08点情报版｜Agent 训练与编排",
+        "title": "别只比较模型：环境与 harness 也要进入验收",
+        "subtitle": "两篇研究发布分别提供模拟训练与工具调用编排的核对起点；真实部署效果仍待独立证据。",
+        "dateLabel": "2026年12月2日 08:00 JST",
+        "status": "已发布｜2条研究/工程信号",
+        "overview": "本期把两份研究发布转为工程检查单：用真实任务验证模拟训练，用固定模型和任务集验证 Agent 编排配置。",
+        "timeline": [
+          {
+            "label": "1",
+            "title": "DR Tulu 2 发布",
+            "body": "Ai2 发布开放深度研究 Agent 与模拟环境构建框架。"
+          },
+          {
+            "label": "2",
+            "title": "训练环境成为变量",
+            "body": "发布材料主张本地搜索环境可支撑深度研究 Agent 训练。"
+          },
+          {
+            "label": "3",
+            "title": "CUGA 配置实验公开",
+            "body": "IBM Research 讨论函数调用、工具筛选与答案流水线对基准任务的影响。"
+          }
+        ],
+        "keyNumbers": [
+          {
+            "value": "2",
+            "label": "本期研究发布"
+          },
+          {
+            "value": "模拟",
+            "label": "Ai2 的训练环境路线"
+          },
+          {
+            "value": "Harness",
+            "label": "IBM Research 的工程焦点"
+          }
+        ],
+        "sections": [
+          {
+            "number": "01",
+            "label": "训练环境",
+            "title": "可控模拟环境不等于真实任务",
+            "body": "公开材料让语料、检索、题目和评分可版本化。",
+            "soWhat": "以真实网页或业务任务复测迁移、成本和错误。"
+          },
+          {
+            "number": "02",
+            "label": "执行编排",
+            "title": "同一模型也需比较工具调用方式",
+            "body": "配置可改变工具选择、多步执行与输出校验。",
+            "soWhat": "固定模型和任务集，对编排做 A/B 与回归。"
+          },
+          {
+            "number": "03",
+            "label": "证据边界",
+            "title": "研究分数不是生产 SLA",
+            "body": "两条均是作者发布与特定实验设置。",
+            "soWhat": "要求独立复现、消融、权限测试和真实指标。"
+          }
+        ],
+        "actions": [
+          {
+            "title": "研究/评测团队",
+            "body": "版本化环境并用真实任务检查迁移偏差。"
+          },
+          {
+            "title": "平台工程团队",
+            "body": "记录工具调用、失败恢复、输出校验与回归结果。"
+          }
+        ],
+        "coverageLimits": [
+          {
+            "label": "时间窗口",
+            "body": "本期聚焦12月2日08:00 JST 前 RSS 可核对的两篇研究发布。"
+          },
+          {
+            "label": "来源边界",
+            "body": "两条均为研究发布，不能作为独立性能或企业部署结论。"
+          }
+        ],
+        "sourceFrame": {
+          "sourceFacts": [
+            "Ai2 发布 DR Tulu 2 和 DR-Anything 的公开材料。",
+            "IBM Research 发布 CUGA 在 VAKRA 上的配置实验说明。"
+          ],
+          "editorialJudgment": [
+            "训练环境和 Agent harness 均应作为可测、可回滚的工程变量。",
+            "上线判断需回到真实任务、权限、成本和错误记录。"
+          ],
+          "unknowns": [
+            "模拟训练在不同领域和实时网页上的可迁移性。",
+            "配置收益在不同模型、工具和企业权限环境中的可复现性。"
+          ]
+        },
+        "references": [
+          {
+            "label": "Ai2 / Hugging Face 研究原文：DR Tulu 2 与 DR-Anything",
+            "url": "https://huggingface.co/blog/allenai/dr-tulu2"
+          },
+          {
+            "label": "Hugging Face 博客：IBM Research 发布 CUGA/VAKRA 实验",
+            "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
+          }
+        ]
+      },
+      "statusLabel": "已发布"
+    },
     {
       "id": "news-1700-2026-12-01",
       "date": "2026-12-01",

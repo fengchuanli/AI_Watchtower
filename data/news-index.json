@@ -1,9 +1,52 @@
 {
   "version": 1,
   "generatedFrom": "data/news-history.json",
-  "updatedAt": "2026-12-01",
-  "totalItems": 1337,
+  "updatedAt": "2026-12-02",
+  "totalItems": 1339,
   "editions": [
+    {
+      "id": "news-0800-2026-12-02",
+      "date": "2026-12-02",
+      "timezone": "Asia/Tokyo",
+      "archiveLabel": "12月2日｜08点情报版",
+      "archiveStatus": "published",
+      "itemCount": 2,
+      "statusLabel": "已发布",
+      "items": [
+        {
+          "id": "ai2-dr-tulu2-simulated-research-agent-2026-12-02",
+          "title": "Ai2 发布开放深度研究 Agent DR Tulu 2：模拟搜索环境成为训练变量",
+          "category": "research",
+          "label": "研究",
+          "time": "12/02 00:56 JST",
+          "publishedAt": "2026-12-01T15:56:55+00:00",
+          "body": "Ai2 于12月1日在 Hugging Face 发布 DR Tulu 2 与 DR-Anything，称其以本地模拟搜索环境训练开放深度研究 Agent，并公开模型、数据、训练框架与方法材料。文中的基准、成本与迁移结果均为作者实验结论。",
+          "impact": "团队可先将领域文档、检索策略、评分规则和外部搜索依赖分层记录，再测试模拟训练是否真的改善真实任务质量、成本和可控性。",
+          "source": "Hugging Face Blog",
+          "sourceId": "huggingface-blog",
+          "sourceUrl": "https://huggingface.co/blog/allenai/dr-tulu2",
+          "sourceRole": "研究原文",
+          "trustLevel": "来源层级：平台公开研究原文，高可信（实验结论待独立复现）",
+          "sourceCaveat": "该研究发布证明 Ai2 发布了 DR Tulu 2、DR-Anything 及其公开材料；不证明作者报告的基准、成本或模拟到真实环境的结果已由独立团队验证，也不证明生产部署效果。"
+        },
+        {
+          "id": "ibm-cuga-vakra-harness-configuration-2026-12-02",
+          "title": "IBM Research 以 VAKRA 评测 CUGA：Agent 编排配置可改变同一模型的任务表现",
+          "category": "tool",
+          "label": "工具",
+          "time": "12/02 00:50 JST",
+          "publishedAt": "2026-12-01T15:50:26+00:00",
+          "body": "IBM Research 于12月1日在 Hugging Face 发布 CUGA 的 VAKRA 实验说明，称在不替换 GPT-OSS-120B 的前提下，通过函数调用、工具候选筛选与答案流水线等配置改进多步任务表现；数字属于作者在特定基准和设置下的结果。",
+          "impact": "团队可将工具选择正确率、逐步依赖任务成功率、受策略约束任务失败率与答案可追溯性设为独立指标，而不是只看最终回答。",
+          "source": "Hugging Face Blog",
+          "sourceId": "huggingface-blog",
+          "sourceUrl": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+          "sourceRole": "研究原文",
+          "trustLevel": "来源层级：平台公开研究原文，高可信（实验结论待独立复现）",
+          "sourceCaveat": "该发布证明 IBM Research 进行了所述 CUGA/VAKRA 实验并公开其配置说明；不证明这些分数适用于其他模型、企业工具、权限环境或实际业务成果。"
+        }
+      ]
+    },
     {
       "id": "news-1700-2026-12-01",
       "date": "2026-12-01",
