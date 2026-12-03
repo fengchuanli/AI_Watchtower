@@ -1,8 +1,464 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02",
-  "totalItems": 1339,
+  "updatedAt": "2026-12-03",
+  "totalItems": 1342,
   "editions": [
+    {
+      "id": "news-0800-2026-12-03",
+      "date": "2026-12-03",
+      "timezone": "Asia/Tokyo",
+      "archiveStatus": "published",
+      "archiveLabel": "12月3日｜08点情报版",
+      "itemCount": 3,
+      "note": "新增持续型 Agent、开放网页 Agent 与多语言语音评测三条信号。",
+      "operationalStatus": "已同步 origin/main；已核对官方/研究原文、发布日期、原始 URL、来源角色与历史去重。",
+      "editorialInterpretation": "本期发布3条安全非重复信号；未用传闻、社区讨论或旧闻补数。",
+      "readerFrame": {
+        "headline": "持续执行、网页操作与多语言，都需要单独验收。",
+        "whyItMatters": "三条一手材料共同指向 Agent 从演示走向运行环境时的权限、拒绝和本地化边界。",
+        "useThisIssueFor": [
+          "安全团队核对连接器、审批与审计。",
+          "研发团队核对网页操作和多语言回归。"
+        ],
+        "notProvenYet": [
+          "厂商或作者材料不证明生产安全和效率。",
+          "英文或固定基准不代表真实地区与业务。"
+        ],
+        "mobile": {
+          "headline": "先验收 Agent 边界",
+          "summary": "3条一手信号，覆盖持续执行、网页操作和多语言评测。",
+          "primaryUses": [
+            "查权限与审批",
+            "查拒绝与分语种回归"
+          ],
+          "proofBoundary": "均需独立测试与真实任务数据。"
+        }
+      },
+      "changeSummary": {
+        "headline": "12月3日08点新增3条 Agent 治理与评测信号",
+        "freshFacts": [
+          "OpenAI 扩大 Dots 可用范围并描述审批与活动视图。",
+          "Ai2 发布 MolmoWeb 2 的开放网页 Agent 材料。",
+          "ServiceNow 发布九语言 EVA-Multilingual。"
+        ],
+        "repeatedContext": [
+          "厂商功能与作者基准均非独立部署证明。"
+        ]
+      },
+      "coverageMix": [
+        {
+          "label": "持续型 Agent 治理",
+          "count": 1,
+          "meaning": "核对连接器、审批、日志与停用。"
+        },
+        {
+          "label": "网页 Agent 安全",
+          "count": 1,
+          "meaning": "核对拒绝、权限和真实站点失败。"
+        },
+        {
+          "label": "多语言语音评测",
+          "count": 1,
+          "meaning": "核对逐语言质量与人工转接。"
+        }
+      ],
+      "sourceFamilies": [
+        {
+          "family": "official",
+          "label": "OpenAI 官方产品原文",
+          "count": 1,
+          "role": "核对可用范围与功能描述。"
+        },
+        {
+          "family": "research",
+          "label": "Hugging Face 公开研究原文",
+          "count": 2,
+          "role": "核对发布、方法和作者实验范围。"
+        }
+      ],
+      "sourceRisk": {
+        "label": "研究材料占多数",
+        "note": "2/3来自 Hugging Face 托管的研究原文，适合核对材料与实验边界。",
+        "nextCheck": "补查独立复现、客户侧指标与真实任务审计。"
+      },
+      "overreadBoundary": {
+        "label": "不要把发布或基准读成生产认证",
+        "body": "本期是 Agent 治理与评测雷达。",
+        "doNotConclude": "不能据此推出通用安全、效率或跨语种可靠性。",
+        "useInstead": "用独立测试、权限审计、真实任务和逐语言数据更新判断。"
+      },
+      "topicGroups": [
+        {
+          "id": "agent-governance",
+          "label": "持续型 Agent 治理",
+          "count": 1,
+          "itemIds": [
+            "openai-dots-plus-expansion-2026-12-03"
+          ],
+          "meaning": "核对权限与审批。"
+        },
+        {
+          "id": "agent-evaluation",
+          "label": "网页与多语言评测",
+          "count": 2,
+          "itemIds": [
+            "ai2-molmoweb2-open-web-agent-2026-12-03",
+            "servicenow-eva-multilingual-voice-benchmark-2026-12-03"
+          ],
+          "meaning": "核对拒绝和本地化错误。"
+        }
+      ],
+      "trendNotes": [
+        {
+          "topic": "Agent 上线",
+          "label": "能力之外的控制面",
+          "note": "连接器、拒绝与语言覆盖正成为验收变量。",
+          "boundary": "仍需真实环境证据。"
+        }
+      ],
+      "topicContinuity": [],
+      "companyContinuity": [],
+      "sourceConcentration": {
+        "sourceId": "huggingface-blog",
+        "sourceName": "Hugging Face Blog",
+        "count": 2,
+        "share": "2/3",
+        "note": "两条研究原文来自同一平台托管，非独立复现。",
+        "nextCheck": "补查技术报告、复现和真实部署数据。"
+      },
+      "statusLabel": "已发布",
+      "briefing": {
+        "label": "今日简报",
+        "headline": "Agent 进入运行环境，先验收控制面",
+        "summary": "持续执行、网页操作和多语言服务都需要权限、拒绝与分场景评测。",
+        "cta": "在新闻流查看 3 条 Agent 信号 →",
+        "watchPoints": [
+          {
+            "title": "权限",
+            "body": "查连接器、审批和审计。"
+          },
+          {
+            "title": "拒绝",
+            "body": "查越权与危险请求。"
+          },
+          {
+            "title": "语言",
+            "body": "查逐语种最低表现。"
+          }
+        ]
+      },
+      "deepBriefing": {
+        "kicker": "08点情报版｜Agent 治理与评测",
+        "title": "别只测成功率：Agent 的控制面也要验收",
+        "subtitle": "三条一手材料分别指向持续执行、网页操作和多语言服务的运行边界。",
+        "dateLabel": "2026年12月3日 08:00 JST",
+        "status": "已发布｜3条治理/评测信号",
+        "overview": "本期将产品和研究发布转为权限、拒绝与本地化检查清单。",
+        "timeline": [
+          {
+            "label": "1",
+            "title": "持续型助手扩展",
+            "body": "Dots 描述更多可用范围与活动视图。"
+          },
+          {
+            "label": "2",
+            "title": "开放网页 Agent 发布",
+            "body": "MolmoWeb 2 公开训练与评测材料。"
+          },
+          {
+            "label": "3",
+            "title": "多语言基准扩展",
+            "body": "EVA 覆盖九种语言。"
+          }
+        ],
+        "keyNumbers": [
+          {
+            "value": "3",
+            "label": "本期信号"
+          },
+          {
+            "value": "2/3",
+            "label": "研究原文"
+          },
+          {
+            "value": "9",
+            "label": "EVA 覆盖语言"
+          }
+        ],
+        "sections": [
+          {
+            "number": "01",
+            "label": "权限",
+            "title": "持续执行必须可见可停",
+            "body": "连接器与审批定义风险边界。",
+            "soWhat": "先做最小权限试运行。"
+          },
+          {
+            "number": "02",
+            "label": "拒绝",
+            "title": "网页 Agent 要测不该做什么",
+            "body": "拒绝和恢复与成功率同等重要。",
+            "soWhat": "用对抗任务压测。"
+          },
+          {
+            "number": "03",
+            "label": "语言",
+            "title": "英文分数不能替代本地化",
+            "body": "逐语言错误会改变上线风险。",
+            "soWhat": "按最弱语言设门槛。"
+          }
+        ],
+        "actions": [
+          {
+            "title": "安全/IT",
+            "body": "复核权限、日志与停用。"
+          },
+          {
+            "title": "研发/质控",
+            "body": "补真实网页和分语种回归。"
+          }
+        ],
+        "coverageLimits": [
+          {
+            "label": "时间窗口",
+            "body": "聚焦12月2日公开的一手材料。"
+          },
+          {
+            "label": "来源边界",
+            "body": "不把厂商或作者结果写成独立部署证据。"
+          }
+        ],
+        "sourceFrame": {
+          "sourceFacts": [
+            "OpenAI 发布 Dots 扩展说明。",
+            "Ai2 发布 MolmoWeb 2。",
+            "ServiceNow 发布 EVA-Multilingual。"
+          ],
+          "editorialJudgment": [
+            "控制面与评测切片应进入验收。"
+          ],
+          "unknowns": [
+            "真实部署的安全、成本和分语种表现。"
+          ]
+        },
+        "references": [
+          {
+            "label": "OpenAI News：OpenAI 扩大 Dots 可用范围：持续执行型助手进入 Plus 与企业工作区",
+            "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+          },
+          {
+            "label": "Hugging Face Blog：Ai2 发布 MolmoWeb 2：开放视觉网页 Agent 训练材料加入拒绝样本",
+            "url": "https://huggingface.co/blog/allenai/molmoweb2"
+          },
+          {
+            "label": "Hugging Face Blog：ServiceNow 扩展 EVA-Bench 至九种语言：英文语音 Agent 分数不能外推",
+            "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+          }
+        ]
+      },
+      "items": [
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "category": "product",
+          "label": "产品",
+          "source": "OpenAI News",
+          "sourceName": "OpenAI News",
+          "sourceId": "openai-news",
+          "sourceType": "official",
+          "trustLevel": "来源层级：官方产品发布，高可信（使用效果仍待独立证据）",
+          "sourceRole": "官方核对",
+          "id": "openai-dots-plus-expansion-2026-12-03",
+          "title": "OpenAI 扩大 Dots 可用范围：持续执行型助手进入 Plus 与企业工作区",
+          "body": "OpenAI 于12月2日宣布，Dots 向符合条件的 ChatGPT Plus 用户及企业工作区扩展，并描述了活动视图、跨应用连接与需用户批准的登录/购买流程。",
+          "summary": "持续执行的助手从单次对话走向跨应用、跨时段任务；部署重点随之转向连接范围、审批、凭据和可追溯性，而非只看回答质量。",
+          "detailBody": "OpenAI 的产品页说明 Dots 已向更多 ChatGPT 用户与企业工作区开放，并列出活动视图、任务进度、跨应用连接和经批准的登录/支付能力。\n\n这使评估重点更接近“持续运行的代理”治理：管理员需要明确哪些应用可连接、哪些动作必须停在审批点，以及如何回看任务轨迹。\n\n页面中的可靠性、客户案例和效率描述均为厂商材料；它不构成独立的安全、隐私或生产收益证明。",
+          "trend": "Agent 产品竞争正在从聊天界面扩展到长期任务、连接器和审批链路。",
+          "detailTrend": "当助手可在后台持续工作时，风险边界不再只是提示词，还包括凭据、外部系统写入、任务恢复和人类复核。",
+          "whyItMatters": "它为企业评估持续型 Agent 提供了具体检查面：可见性、权限、批准、连接器和审计。",
+          "whyRanked": "官方发布给出了产品可用范围和控制点，直接关联持续型 Agent 的上线治理。",
+          "detailWhyRanked": "该项可核对的是 OpenAI 的发布与功能描述；来源并不能独立证明具体客户的效率或安全结果。",
+          "topReason": "先把连接器与审批图画出来，再比较自动化覆盖率。",
+          "whoShouldCare": "部署 ChatGPT、自动化工作流或跨应用 Agent 的安全、IT 和业务负责人。",
+          "impact": "团队应为每个连接器设置最小权限、审批节点、日志保留与紧急停用路径。",
+          "readerUse": "用真实低风险任务试运行，记录后台动作、人工批准率、失败恢复和异常访问。",
+          "nextCheck": "查看适用地区、企业管理员控制、系统卡、隐私条款及独立安全测试或客户侧审计。",
+          "followUpQuestions": [
+            "哪些连接器和动作默认开启，管理员能否逐项收紧？",
+            "活动记录是否足以还原外部系统写入与审批责任？"
+          ],
+          "evidenceThreshold": "需要管理员控制文档、独立安全测试和客户侧审计，才能判断企业部署风险与成效。",
+          "claimBoundary": "该发布证明 OpenAI 宣布了 Dots 的扩展和所述控制功能；不证明其在所有地区、连接器或企业环境中安全可靠，也不证明效率收益。",
+          "counterEvidence": "若控制项无法覆盖高风险连接器、日志不可审计或独立测试发现越权行为，应下调部署成熟度判断。",
+          "sourceUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+          "provenance": "OpenAI 官方产品发布可核对日期、可用范围与功能描述；产品效果和安全表现仍需外部验证。",
+          "companies": [
+            "OpenAI"
+          ],
+          "tags": [
+            "持续型 Agent",
+            "权限治理",
+            "连接器",
+            "企业部署"
+          ],
+          "publishedAt": "2026-12-02T00:00:00+00:00",
+          "originalUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+          "time": "12/02 JST",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 4,
+            "narrativeStrength": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 20,
+            "note": "公开原文可核对发布范围；效果主张保留来源边界。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 16
+          }
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "category": "research",
+          "label": "研究",
+          "source": "Hugging Face Blog",
+          "sourceName": "Hugging Face Blog",
+          "sourceId": "huggingface-blog",
+          "sourceType": "official",
+          "trustLevel": "来源层级：公开研究原文，高可信（作者实验待独立复现）",
+          "sourceRole": "研究原文",
+          "id": "ai2-molmoweb2-open-web-agent-2026-12-03",
+          "title": "Ai2 发布 MolmoWeb 2：开放视觉网页 Agent 训练材料加入拒绝样本",
+          "body": "Ai2 于12月2日在 Hugging Face 发布 MolmoWeb 2，并提供模型、训练数据、代码和评测材料；原文称训练中加入多网站任务与有害请求拒绝样本。",
+          "summary": "开放网页 Agent 的竞争开始把“何时不操作”与浏览能力一并纳入训练资产；但基准分数仍不能替代真实网站、权限与对抗测试。",
+          "detailBody": "Ai2 发布 MolmoWeb 2 的模型权重、数据、代码和评测材料，并说明训练覆盖多网站浏览任务与拒绝有害请求的示例。\n\n对开发者而言，公开训练配方让网页 Agent 的数据、轨迹、评测和拒绝策略可以被单独审计，而不是只比较演示效果。\n\n原文报告的完成率、比较对象和安全分数均属于作者的实验设置；动态网页、登录状态和真实权限环境仍会改变结果。",
+          "trend": "网页 Agent 的评估正从“会不会点”扩展到跨站任务、拒绝行为与可复现实验链。",
+          "detailTrend": "上线前应把可操作范围、拒绝策略和失败恢复与成功率一起压测。",
+          "whyItMatters": "它提供了开放网页 Agent 的可审计材料，适合用作训练和安全评测的比较起点。",
+          "whyRanked": "同日公开了模型、数据、代码和评测入口，且明确涉及网页操作与拒绝训练。",
+          "detailWhyRanked": "来源可核对发布内容和作者实验范围；不应把其基准表现升级为生产环境结论。",
+          "topReason": "把拒绝率、越权尝试和恢复流程与任务成功率一起验收。",
+          "whoShouldCare": "构建浏览器自动化、网页 Agent 或安全评测流程的研发团队。",
+          "impact": "团队可复核训练数据与评测，并在自有站点加入登录、权限变更和异常页面测试。",
+          "readerUse": "将公开评测作为基线，再用自有任务集衡量成功、拒绝、误操作和人工接管。",
+          "nextCheck": "核对技术报告、数据许可、评测实现与独立复现；重点观察真实站点和权限场景的错误率。",
+          "followUpQuestions": [
+            "训练轨迹是否覆盖需要登录、付费或高风险写入的站点？",
+            "拒绝策略面对提示注入和页面内容攻击时是否稳定？"
+          ],
+          "evidenceThreshold": "需要独立复现、真实网页对抗测试及权限环境的失败记录，才能外推部署能力。",
+          "claimBoundary": "该发布证明 Ai2 提供了 MolmoWeb 2 及所述开放材料；不证明作者报告的性能或拒绝行为在真实环境中普遍成立。",
+          "counterEvidence": "若独立测试显示动态站点失败、拒绝失效或误操作率过高，应下调其部署参考价值。",
+          "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+          "provenance": "Hugging Face 托管的 Ai2 公开研究发布可核对模型、材料和作者实验说明；性能与安全结论待独立验证。",
+          "companies": [
+            "Ai2",
+            "Hugging Face"
+          ],
+          "tags": [
+            "网页 Agent",
+            "开放模型",
+            "强化学习",
+            "安全评测"
+          ],
+          "publishedAt": "2026-12-02T00:00:00+00:00",
+          "originalUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+          "time": "12/02 JST",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 4,
+            "narrativeStrength": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 20,
+            "note": "公开原文可核对发布范围；效果主张保留来源边界。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 16
+          }
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "category": "research",
+          "label": "研究",
+          "source": "Hugging Face Blog",
+          "sourceName": "Hugging Face Blog",
+          "sourceId": "huggingface-blog",
+          "sourceType": "official",
+          "trustLevel": "来源层级：公开基准原文，高可信（结果范围受评测设置限制）",
+          "sourceRole": "研究原文",
+          "id": "servicenow-eva-multilingual-voice-benchmark-2026-12-03",
+          "title": "ServiceNow 扩展 EVA-Bench 至九种语言：英文语音 Agent 分数不能外推",
+          "body": "ServiceNow 于12月2日发布 EVA-Multilingual，将 EVA-Bench 的213个企业语音场景扩展到九种语言，并报告六个系统在非英语场景的表现下降。",
+          "summary": "面向多语言客户的语音 Agent，英文基准不应被当作上线证据；本地化数据、语言特有错误和跨语种最低表现需要进入验收。",
+          "detailBody": "ServiceNow 的公开材料称 EVA-Multilingual 覆盖九种语言、213个企业场景，并用准确性与对话体验指标评测六个系统。\n\n这提醒采购和平台团队：平均英文得分可能掩盖专名、数字、性别语法和轮次管理等本地化失败。\n\n结果来自该基准的固定场景、裁判规则与选定系统，不能直接代表所有地区、口音、行业或电话基础设施。",
+          "trend": "Agent 评测正在从单语平均分转向跨语言、跨场景的最低表现与错误类型。",
+          "detailTrend": "多语言部署应把语言覆盖和本地错误分布写进采购与回归门槛。",
+          "whyItMatters": "它为多语言语音 Agent 增加了可复查的评测材料和清晰的外推边界。",
+          "whyRanked": "发布包含具体场景范围、语言覆盖和评测维度，直接影响跨境语音自动化的验收方法。",
+          "detailWhyRanked": "原文可核对基准扩展和作者报告的结果；跨供应商或真实呼叫中心的结论仍需独立测试。",
+          "topReason": "按语言分别设门槛，不能只看英文平均分。",
+          "whoShouldCare": "部署客服、IT 服务台或医疗/出行语音 Agent 的产品、质控和合规团队。",
+          "impact": "团队应补充真实语料、口音、专名和敏感流程的分语种回归测试。",
+          "readerUse": "要求供应商提供逐语言错误切片，并以最弱语言和高风险任务制定人工转接阈值。",
+          "nextCheck": "阅读论文与项目页，复现裁判设置，并以自有通话样本核验各语言的准确率、转接率和申诉率。",
+          "followUpQuestions": [
+            "九种语言之外的方言与混合语码如何表现？",
+            "自动评测与人工质检对高风险语音任务是否一致？"
+          ],
+          "evidenceThreshold": "需要开放评测复现、真实呼叫中心的逐语言质量数据和独立人工审计。",
+          "claimBoundary": "该发布证明 EVA-Multilingual 被发布并报告了所述基准结果；不证明任一系统在所有语言或行业中达到相同可靠性。",
+          "counterEvidence": "若真实呼叫数据未复现差异、或评测裁判与人工质检明显不一致，应重新评估其代表性。",
+          "sourceUrl": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+          "provenance": "Hugging Face 托管的 ServiceNow 公开基准说明可核对场景、语言和作者结果；外部部署结论需独立验证。",
+          "companies": [
+            "ServiceNow",
+            "Hugging Face"
+          ],
+          "tags": [
+            "语音 Agent",
+            "多语言评测",
+            "企业 AI",
+            "可靠性"
+          ],
+          "publishedAt": "2026-12-02T00:00:00+00:00",
+          "originalUrl": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+          "time": "12/02 JST",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 4,
+            "narrativeStrength": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 20,
+            "note": "公开原文可核对发布范围；效果主张保留来源边界。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 16
+          }
+        }
+      ]
+    },
     {
       "id": "news-0800-2026-12-02",
       "date": "2026-12-02",

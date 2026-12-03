@@ -1,426 +1,466 @@
 {
   "version": 1,
   "generatedFrom": "data/news-history.json",
-  "updatedAt": "2026-12-02",
-  "date": "2026-12-02",
-  "editionCount": 149,
-  "totalItems": 1339,
+  "updatedAt": "2026-12-03",
+  "date": "2026-12-03",
+  "editionCount": 150,
+  "totalItems": 1342,
   "editions": [
     {
-      "id": "news-0800-2026-12-02",
-      "date": "2026-12-02",
+      "id": "news-0800-2026-12-03",
+      "date": "2026-12-03",
       "timezone": "Asia/Tokyo",
       "archiveStatus": "published",
-      "archiveLabel": "12月2日｜08点情报版",
-      "itemCount": 2,
-      "note": "新增开放深度研究训练与 Agent 编排配置两条信号。",
-      "operationalStatus": "已同步 origin/main；已核对 Hugging Face Blog RSS、公开原文日期、原始 URL、来源角色与历史去重。",
-      "editorialInterpretation": "本期发布2条安全非重复信号，少于10条是质量门槛结果；未用旧闻、社区讨论、单方营销或弱证据补数。",
+      "archiveLabel": "12月3日｜08点情报版",
+      "itemCount": 3,
+      "note": "新增持续型 Agent、开放网页 Agent 与多语言语音评测三条信号。",
+      "operationalStatus": "已同步 origin/main；已核对官方/研究原文、发布日期、原始 URL、来源角色与历史去重。",
+      "editorialInterpretation": "本期发布3条安全非重复信号；未用传闻、社区讨论或旧闻补数。",
       "readerFrame": {
-        "headline": "先把 Agent 的训练环境与执行编排拆开验证。",
-        "whyItMatters": "Ai2 与 IBM Research 的两篇研究发布分别讨论模拟训练环境和 Agent harness 配置；它们证明的是发布与作者实验范围，不是跨场景生产成效。",
+        "headline": "持续执行、网页操作与多语言，都需要单独验收。",
+        "whyItMatters": "三条一手材料共同指向 Agent 从演示走向运行环境时的权限、拒绝和本地化边界。",
         "useThisIssueFor": [
-          "研究团队核对模拟环境、真实任务与复现证据之间的差距。",
-          "平台团队核对工具筛选、逐步调用、输出校验与回归测试。"
+          "安全团队核对连接器、审批与审计。",
+          "研发团队核对网页操作和多语言回归。"
         ],
         "notProvenYet": [
-          "尚未独立证明模拟训练能在不同领域和真实网页环境稳定迁移。",
-          "尚未证明特定 Agent 配置在企业系统中普遍改善可靠性、安全或成本。"
+          "厂商或作者材料不证明生产安全和效率。",
+          "英文或固定基准不代表真实地区与业务。"
         ],
         "mobile": {
-          "headline": "先验训练与编排",
-          "summary": "2条研究原文，覆盖深度研究 Agent 训练与执行配置。",
+          "headline": "先验收 Agent 边界",
+          "summary": "3条一手信号，覆盖持续执行、网页操作和多语言评测。",
           "primaryUses": [
-            "研究团队查环境对照",
-            "平台团队查调用回归"
+            "查权限与审批",
+            "查拒绝与分语种回归"
           ],
-          "proofBoundary": "尚未获得独立复现，仍需真实任务与生产数据。"
+          "proofBoundary": "均需独立测试与真实任务数据。"
         }
       },
       "changeSummary": {
-        "headline": "12月2日08点新增2条 Agent 训练与编排信号",
+        "headline": "12月3日08点新增3条 Agent 治理与评测信号",
         "freshFacts": [
-          "本期新增：Ai2 发布 DR Tulu 2 与 DR-Anything 的开放深度研究 Agent/模拟训练材料。",
-          "本期新增：IBM Research 发布 CUGA 在 VAKRA 上的 Agent harness 配置实验说明。"
+          "OpenAI 扩大 Dots 可用范围并描述审批与活动视图。",
+          "Ai2 发布 MolmoWeb 2 的开放网页 Agent 材料。",
+          "ServiceNow 发布九语言 EVA-Multilingual。"
         ],
         "repeatedContext": [
-          "延续边界：作者基准与成本结果不等于独立复现或生产 SLA。",
-          "延续边界：开放代码或模型不等于真实企业工作流已验证。"
+          "厂商功能与作者基准均非独立部署证明。"
         ]
       },
       "coverageMix": [
         {
-          "label": "核对深度研究 Agent 的训练环境",
+          "label": "持续型 Agent 治理",
           "count": 1,
-          "meaning": "研究团队用来核对模拟/真实环境、数据、检索与评测闭环。"
+          "meaning": "核对连接器、审批、日志与停用。"
         },
         {
-          "label": "核对 Agent 的执行编排",
+          "label": "网页 Agent 安全",
           "count": 1,
-          "meaning": "平台团队用来检查工具筛选、逐步调用、输出校验与回归。"
+          "meaning": "核对拒绝、权限和真实站点失败。"
+        },
+        {
+          "label": "多语言语音评测",
+          "count": 1,
+          "meaning": "核对逐语言质量与人工转接。"
         }
       ],
       "sourceFamilies": [
         {
           "family": "official",
+          "label": "OpenAI 官方产品原文",
+          "count": 1,
+          "role": "核对可用范围与功能描述。"
+        },
+        {
+          "family": "research",
           "label": "Hugging Face 公开研究原文",
           "count": 2,
-          "role": "用于核对作者发布、方法与实验范围；性能和部署结论仍需独立复现。"
+          "role": "核对发布、方法和作者实验范围。"
         }
       ],
       "sourceRisk": {
-        "label": "单一研究发布平台集中",
-        "note": "2/2集中于 Hugging Face 这一来源主体托管的研究发布：可核对作者发布和实验范围，并非独立复现。",
-        "nextCheck": "复核第三方技术报告、独立复现实验、真实工作流指标与权限压力测试。"
+        "label": "研究材料占多数",
+        "note": "2/3来自 Hugging Face 托管的研究原文，适合核对材料与实验边界。",
+        "nextCheck": "补查独立复现、客户侧指标与真实任务审计。"
       },
       "overreadBoundary": {
-        "label": "不要把本期读成生产能力认证",
-        "body": "本期是 Agent 训练环境与执行编排的研究雷达，不是通用模型排行榜或企业部署案例。",
-        "doNotConclude": "不能由本期推出模拟训练已普遍迁移到真实任务，或任一 Agent 配置已普遍提高生产可靠性。",
-        "useInstead": "应该用独立技术报告、第三方复现、真实任务指标、权限测试和事故记录更新判断。"
+        "label": "不要把发布或基准读成生产认证",
+        "body": "本期是 Agent 治理与评测雷达。",
+        "doNotConclude": "不能据此推出通用安全、效率或跨语种可靠性。",
+        "useInstead": "用独立测试、权限审计、真实任务和逐语言数据更新判断。"
       },
       "topicGroups": [
         {
-          "id": "agent",
-          "label": "核对深度研究 Agent 的训练环境",
+          "id": "agent-governance",
+          "label": "持续型 Agent 治理",
           "count": 1,
           "itemIds": [
-            "ai2-dr-tulu2-simulated-research-agent-2026-12-02"
+            "openai-dots-plus-expansion-2026-12-03"
           ],
-          "meaning": "研究团队用来检查模拟/真实环境、数据、检索与评测闭环。"
+          "meaning": "核对权限与审批。"
         },
         {
-          "id": "developer-tooling",
-          "label": "核对 Agent 的执行编排",
-          "count": 1,
+          "id": "agent-evaluation",
+          "label": "网页与多语言评测",
+          "count": 2,
           "itemIds": [
-            "ibm-cuga-vakra-harness-configuration-2026-12-02"
+            "ai2-molmoweb2-open-web-agent-2026-12-03",
+            "servicenow-eva-multilingual-voice-benchmark-2026-12-03"
           ],
-          "meaning": "平台团队用来检查工具筛选、逐步调用、输出校验与回归。"
+          "meaning": "核对拒绝和本地化错误。"
         }
       ],
       "trendNotes": [
         {
-          "topic": "深度研究 Agent",
-          "label": "训练环境成为工程变量",
-          "note": "跨期看，开放研究材料正把检索环境、任务生成和评分规则作为可控训练资产。",
-          "boundary": "这不证明模拟环境可替代真实网页、私有数据或持续变化的业务任务；仍需独立迁移验证。"
-        },
-        {
-          "topic": "Agent 工程",
-          "label": "编排与模型同等需要验收",
-          "note": "跨期看，工具选择、执行节奏与输出约束越来越是决定 Agent 表现的工程变量。",
-          "boundary": "这不证明某一 harness 配置对所有模型、工具或权限环境有效；仍需第三方复现数据、独立消融实验与生产测试记录。"
+          "topic": "Agent 上线",
+          "label": "能力之外的控制面",
+          "note": "连接器、拒绝与语言覆盖正成为验收变量。",
+          "boundary": "仍需真实环境证据。"
         }
       ],
-      "topicContinuity": [
-        {
-          "topic": "agent",
-          "label": "训练环境的可控性",
-          "status": "stronger",
-          "previousPattern": "此前归档持续关注研究 Agent 的检索、评测和可复现边界。",
-          "currentSignal": "本期 Ai2 发布以模拟搜索环境训练开放深度研究 Agent 的材料。",
-          "signalDirection": "可复现训练材料增强，跨环境迁移证据仍未增强。",
-          "stillUnproven": "仍需独立复现、数据审计与真实任务的成本/准确性对照。"
-        },
-        {
-          "topic": "developer-tooling",
-          "label": "Agent harness 的可测性",
-          "status": "stronger",
-          "previousPattern": "此前归档持续将工具使用、权限、测试和人工审核视为同一 Agent 上线链。",
-          "currentSignal": "本期 IBM Research 以同一模型下的 CUGA/VAKRA 配置实验强调工具筛选与逐步执行。",
-          "signalDirection": "基准层面的工程假设增强，生产成效证据仍未增强。",
-          "stillUnproven": "仍需独立消融、真实权限策略、故障记录及业务指标。"
-        }
-      ],
-      "companyContinuity": [
-        {
-          "company": "Ai2",
-          "label": "开放深度研究训练材料新增",
-          "lastMention": "此前归档持续关注开放研究 Agent 的检索、评测与复现边界。",
-          "whatChanged": "本期新增 DR Tulu 2 与 DR-Anything 的公开发布。",
-          "stillUnproven": "仍不证明模拟训练在其他领域或真实任务中可泛化；需独立复现与数据/成本审计。"
-        },
-        {
-          "company": "IBM Research",
-          "label": "Agent 编排实验新增",
-          "lastMention": "此前归档持续关注 Agent 工具调用、评测与上线控制。",
-          "whatChanged": "本期新增 CUGA 在 VAKRA 上的配置实验说明。",
-          "stillUnproven": "仍不证明基准收益能迁移至企业系统；需消融、权限测试和生产指标。"
-        }
-      ],
+      "topicContinuity": [],
+      "companyContinuity": [],
       "sourceConcentration": {
         "sourceId": "huggingface-blog",
         "sourceName": "Hugging Face Blog",
         "count": 2,
-        "share": "2/2",
-        "note": "本期2/2集中于同一来源主体 Hugging Face Blog 托管的研究发布：可核对作者发布、方法和实验范围，不构成独立复现。",
-        "nextCheck": "优先补查技术报告、代码/数据、第三方复现、真实工作流指标与安全测试。"
+        "share": "2/3",
+        "note": "两条研究原文来自同一平台托管，非独立复现。",
+        "nextCheck": "补查技术报告、复现和真实部署数据。"
+      },
+      "statusLabel": "已发布",
+      "briefing": {
+        "label": "今日简报",
+        "headline": "Agent 进入运行环境，先验收控制面",
+        "summary": "持续执行、网页操作和多语言服务都需要权限、拒绝与分场景评测。",
+        "cta": "在新闻流查看 3 条 Agent 信号 →",
+        "watchPoints": [
+          {
+            "title": "权限",
+            "body": "查连接器、审批和审计。"
+          },
+          {
+            "title": "拒绝",
+            "body": "查越权与危险请求。"
+          },
+          {
+            "title": "语言",
+            "body": "查逐语种最低表现。"
+          }
+        ]
+      },
+      "deepBriefing": {
+        "kicker": "08点情报版｜Agent 治理与评测",
+        "title": "别只测成功率：Agent 的控制面也要验收",
+        "subtitle": "三条一手材料分别指向持续执行、网页操作和多语言服务的运行边界。",
+        "dateLabel": "2026年12月3日 08:00 JST",
+        "status": "已发布｜3条治理/评测信号",
+        "overview": "本期将产品和研究发布转为权限、拒绝与本地化检查清单。",
+        "timeline": [
+          {
+            "label": "1",
+            "title": "持续型助手扩展",
+            "body": "Dots 描述更多可用范围与活动视图。"
+          },
+          {
+            "label": "2",
+            "title": "开放网页 Agent 发布",
+            "body": "MolmoWeb 2 公开训练与评测材料。"
+          },
+          {
+            "label": "3",
+            "title": "多语言基准扩展",
+            "body": "EVA 覆盖九种语言。"
+          }
+        ],
+        "keyNumbers": [
+          {
+            "value": "3",
+            "label": "本期信号"
+          },
+          {
+            "value": "2/3",
+            "label": "研究原文"
+          },
+          {
+            "value": "9",
+            "label": "EVA 覆盖语言"
+          }
+        ],
+        "sections": [
+          {
+            "number": "01",
+            "label": "权限",
+            "title": "持续执行必须可见可停",
+            "body": "连接器与审批定义风险边界。",
+            "soWhat": "先做最小权限试运行。"
+          },
+          {
+            "number": "02",
+            "label": "拒绝",
+            "title": "网页 Agent 要测不该做什么",
+            "body": "拒绝和恢复与成功率同等重要。",
+            "soWhat": "用对抗任务压测。"
+          },
+          {
+            "number": "03",
+            "label": "语言",
+            "title": "英文分数不能替代本地化",
+            "body": "逐语言错误会改变上线风险。",
+            "soWhat": "按最弱语言设门槛。"
+          }
+        ],
+        "actions": [
+          {
+            "title": "安全/IT",
+            "body": "复核权限、日志与停用。"
+          },
+          {
+            "title": "研发/质控",
+            "body": "补真实网页和分语种回归。"
+          }
+        ],
+        "coverageLimits": [
+          {
+            "label": "时间窗口",
+            "body": "聚焦12月2日公开的一手材料。"
+          },
+          {
+            "label": "来源边界",
+            "body": "不把厂商或作者结果写成独立部署证据。"
+          }
+        ],
+        "sourceFrame": {
+          "sourceFacts": [
+            "OpenAI 发布 Dots 扩展说明。",
+            "Ai2 发布 MolmoWeb 2。",
+            "ServiceNow 发布 EVA-Multilingual。"
+          ],
+          "editorialJudgment": [
+            "控制面与评测切片应进入验收。"
+          ],
+          "unknowns": [
+            "真实部署的安全、成本和分语种表现。"
+          ]
+        },
+        "references": [
+          {
+            "label": "OpenAI News：OpenAI 扩大 Dots 可用范围：持续执行型助手进入 Plus 与企业工作区",
+            "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+          },
+          {
+            "label": "Hugging Face Blog：Ai2 发布 MolmoWeb 2：开放视觉网页 Agent 训练材料加入拒绝样本",
+            "url": "https://huggingface.co/blog/allenai/molmoweb2"
+          },
+          {
+            "label": "Hugging Face Blog：ServiceNow 扩展 EVA-Bench 至九种语言：英文语音 Agent 分数不能外推",
+            "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+          }
+        ]
       },
       "items": [
         {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "category": "product",
+          "label": "产品",
+          "source": "OpenAI News",
+          "sourceName": "OpenAI News",
+          "sourceId": "openai-news",
+          "sourceType": "official",
+          "trustLevel": "来源层级：官方产品发布，高可信（使用效果仍待独立证据）",
+          "sourceRole": "官方核对",
+          "id": "openai-dots-plus-expansion-2026-12-03",
+          "title": "OpenAI 扩大 Dots 可用范围：持续执行型助手进入 Plus 与企业工作区",
+          "body": "OpenAI 于12月2日宣布，Dots 向符合条件的 ChatGPT Plus 用户及企业工作区扩展，并描述了活动视图、跨应用连接与需用户批准的登录/购买流程。",
+          "summary": "持续执行的助手从单次对话走向跨应用、跨时段任务；部署重点随之转向连接范围、审批、凭据和可追溯性，而非只看回答质量。",
+          "detailBody": "OpenAI 的产品页说明 Dots 已向更多 ChatGPT 用户与企业工作区开放，并列出活动视图、任务进度、跨应用连接和经批准的登录/支付能力。\n\n这使评估重点更接近“持续运行的代理”治理：管理员需要明确哪些应用可连接、哪些动作必须停在审批点，以及如何回看任务轨迹。\n\n页面中的可靠性、客户案例和效率描述均为厂商材料；它不构成独立的安全、隐私或生产收益证明。",
+          "trend": "Agent 产品竞争正在从聊天界面扩展到长期任务、连接器和审批链路。",
+          "detailTrend": "当助手可在后台持续工作时，风险边界不再只是提示词，还包括凭据、外部系统写入、任务恢复和人类复核。",
+          "whyItMatters": "它为企业评估持续型 Agent 提供了具体检查面：可见性、权限、批准、连接器和审计。",
+          "whyRanked": "官方发布给出了产品可用范围和控制点，直接关联持续型 Agent 的上线治理。",
+          "detailWhyRanked": "该项可核对的是 OpenAI 的发布与功能描述；来源并不能独立证明具体客户的效率或安全结果。",
+          "topReason": "先把连接器与审批图画出来，再比较自动化覆盖率。",
+          "whoShouldCare": "部署 ChatGPT、自动化工作流或跨应用 Agent 的安全、IT 和业务负责人。",
+          "impact": "团队应为每个连接器设置最小权限、审批节点、日志保留与紧急停用路径。",
+          "readerUse": "用真实低风险任务试运行，记录后台动作、人工批准率、失败恢复和异常访问。",
+          "nextCheck": "查看适用地区、企业管理员控制、系统卡、隐私条款及独立安全测试或客户侧审计。",
+          "followUpQuestions": [
+            "哪些连接器和动作默认开启，管理员能否逐项收紧？",
+            "活动记录是否足以还原外部系统写入与审批责任？"
+          ],
+          "evidenceThreshold": "需要管理员控制文档、独立安全测试和客户侧审计，才能判断企业部署风险与成效。",
+          "claimBoundary": "该发布证明 OpenAI 宣布了 Dots 的扩展和所述控制功能；不证明其在所有地区、连接器或企业环境中安全可靠，也不证明效率收益。",
+          "counterEvidence": "若控制项无法覆盖高风险连接器、日志不可审计或独立测试发现越权行为，应下调部署成熟度判断。",
+          "sourceUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+          "provenance": "OpenAI 官方产品发布可核对日期、可用范围与功能描述；产品效果和安全表现仍需外部验证。",
+          "companies": [
+            "OpenAI"
+          ],
+          "tags": [
+            "持续型 Agent",
+            "权限治理",
+            "连接器",
+            "企业部署"
+          ],
+          "publishedAt": "2026-12-02T00:00:00+00:00",
+          "originalUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+          "time": "12/02 JST",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 4,
+            "narrativeStrength": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 20,
+            "note": "公开原文可核对发布范围；效果主张保留来源边界。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 16
+          }
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
           "category": "research",
           "label": "研究",
           "source": "Hugging Face Blog",
           "sourceName": "Hugging Face Blog",
           "sourceId": "huggingface-blog",
           "sourceType": "official",
-          "sourceReliability": "high",
-          "trustLevel": "来源层级：平台公开研究原文，高可信（实验结论待独立复现）",
-          "verificationStatus": "已核验",
-          "claimStatus": "confirmed",
-          "originalDependency": "recommended",
+          "trustLevel": "来源层级：公开研究原文，高可信（作者实验待独立复现）",
           "sourceRole": "研究原文",
-          "id": "ai2-dr-tulu2-simulated-research-agent-2026-12-02",
-          "title": "Ai2 发布开放深度研究 Agent DR Tulu 2：模拟搜索环境成为训练变量",
-          "body": "Ai2 于12月1日在 Hugging Face 发布 DR Tulu 2 与 DR-Anything，称其以本地模拟搜索环境训练开放深度研究 Agent，并公开模型、数据、训练框架与方法材料。文中的基准、成本与迁移结果均为作者实验结论。",
-          "summary": "Ai2 把深度研究 Agent 的训练重点从调用实时搜索 API 转向可自建的模拟搜索环境。公开材料便于复现，但不能据此认定其结果已在真实业务研究或所有网页环境中成立。",
-          "detailBody": "Ai2 于12月1日发布 DR Tulu 2 与 DR-Anything，并公开从文档集合和种子问题构建本地搜索、训练问题及评分环境的材料，以及模型、数据和代码入口。\n\n对研究或企业团队而言，训练环境可以成为可配置对象：把领域文档、检索器、任务与评分标准纳入可控闭环，而不把实时搜索 API 当作唯一依赖。\n\n文章同时报告模型与基准表现、训练成本和模拟到真实网页的迁移观察；这些是作者实验材料，并非独立复现、生产 SLA 或通用能力认证。",
-          "trend": "深度研究 Agent 的竞争正在延伸到训练环境、检索噪声与评分闭环，而不只是底座模型参数。",
-          "detailTrend": "若训练环境能被版本化，团队可分别审计语料、检索器、题目生成、评分规则和真实部署之间的偏差。对受成本、隐私或离线部署约束的团队，关键问题不再只是能否接入搜索，而是这些组件能否被复现、评测和持续更新。",
-          "whyItMatters": "它为构建领域研究 Agent 的团队提供了一个可复核方向：把环境、数据和评测一起纳入训练资产，而非只比较模型名称。",
-          "whyRanked": "研究发布同时提供了明确日期、模型/框架名称及公开复现入口，且直接关联 Agent 训练成本、环境控制和开放研究能力。",
-          "detailWhyRanked": "原文可核对发布内容、训练环境思路和作者报告的实验范围；其性能、成本及“模拟迁移”结论仍依赖作者的方法、基准选择和运行条件。该项适合作为训练架构信号，而不是采购成效证明。 页面同时列出可追溯的研究作者与公开材料入口，读者可据此回到方法和复现资产核验。",
-          "topReason": "把模拟环境与真实任务的偏差作为单独评测项，而不是把论文分数直接当成上线结论。",
-          "whoShouldCare": "构建检索增强/深度研究 Agent 的研发团队、研究机构、私有化部署团队与评测负责人。",
-          "impact": "团队可先将领域文档、检索策略、评分规则和外部搜索依赖分层记录，再测试模拟训练是否真的改善真实任务质量、成本和可控性。",
-          "readerUse": "研究与评测团队可将当前 Agent 评测拆成两组：版本化的离线/模拟环境与真实网页或真实业务环境；记录任务成功率、事实依据、检索成本、失败类型和环境漂移。",
-          "nextCheck": "核对 Ai2 技术报告、模型卡、训练数据许可和代码复现实验；优先寻找独立团队在不同领域、不同检索器和真实任务上的复现、成本口径与错误分析。",
+          "id": "ai2-molmoweb2-open-web-agent-2026-12-03",
+          "title": "Ai2 发布 MolmoWeb 2：开放视觉网页 Agent 训练材料加入拒绝样本",
+          "body": "Ai2 于12月2日在 Hugging Face 发布 MolmoWeb 2，并提供模型、训练数据、代码和评测材料；原文称训练中加入多网站任务与有害请求拒绝样本。",
+          "summary": "开放网页 Agent 的竞争开始把“何时不操作”与浏览能力一并纳入训练资产；但基准分数仍不能替代真实网站、权限与对抗测试。",
+          "detailBody": "Ai2 发布 MolmoWeb 2 的模型权重、数据、代码和评测材料，并说明训练覆盖多网站浏览任务与拒绝有害请求的示例。\n\n对开发者而言，公开训练配方让网页 Agent 的数据、轨迹、评测和拒绝策略可以被单独审计，而不是只比较演示效果。\n\n原文报告的完成率、比较对象和安全分数均属于作者的实验设置；动态网页、登录状态和真实权限环境仍会改变结果。",
+          "trend": "网页 Agent 的评估正从“会不会点”扩展到跨站任务、拒绝行为与可复现实验链。",
+          "detailTrend": "上线前应把可操作范围、拒绝策略和失败恢复与成功率一起压测。",
+          "whyItMatters": "它提供了开放网页 Agent 的可审计材料，适合用作训练和安全评测的比较起点。",
+          "whyRanked": "同日公开了模型、数据、代码和评测入口，且明确涉及网页操作与拒绝训练。",
+          "detailWhyRanked": "来源可核对发布内容和作者实验范围；不应把其基准表现升级为生产环境结论。",
+          "topReason": "把拒绝率、越权尝试和恢复流程与任务成功率一起验收。",
+          "whoShouldCare": "构建浏览器自动化、网页 Agent 或安全评测流程的研发团队。",
+          "impact": "团队可复核训练数据与评测，并在自有站点加入登录、权限变更和异常页面测试。",
+          "readerUse": "将公开评测作为基线，再用自有任务集衡量成功、拒绝、误操作和人工接管。",
+          "nextCheck": "核对技术报告、数据许可、评测实现与独立复现；重点观察真实站点和权限场景的错误率。",
           "followUpQuestions": [
-            "DR-Anything 的题目、评分标准、语料和检索器的代码、数据和评测记录如何版本化，并如何避免训练与评测泄漏？",
-            "独立复现能否在企业私有文档、实时网页与不同成本约束下验证相近的任务质量和检索行为？"
+            "训练轨迹是否覆盖需要登录、付费或高风险写入的站点？",
+            "拒绝策略面对提示注入和页面内容攻击时是否稳定？"
           ],
-          "evidenceThreshold": "需要独立复现实验、公开方法/数据审计及真实任务的成本、准确性和错误率对照，才能将作者实验结论升级为可泛化的部署证据。",
-          "claimBoundary": "该研究发布证明 Ai2 发布了 DR Tulu 2、DR-Anything 及其公开材料；不证明作者报告的基准、成本或模拟到真实环境的结果已由独立团队验证，也不证明生产部署效果。",
-          "counterEvidence": "若独立复现显示领域迁移失败、真实网页表现明显下滑、成本优势消失，或数据/评分存在泄漏，应下调其作为通用训练方案的外推价值。",
-          "sourceUrl": "https://huggingface.co/blog/allenai/dr-tulu2",
-          "originalUrl": "https://huggingface.co/blog/allenai/dr-tulu2",
-          "provenance": "Hugging Face Blog 的 Ai2 公开研究发布可核对日期、DR Tulu 2、DR-Anything 及其开放材料；性能、成本和迁移结论属于作者实验主张，需独立复现。",
+          "evidenceThreshold": "需要独立复现、真实网页对抗测试及权限环境的失败记录，才能外推部署能力。",
+          "claimBoundary": "该发布证明 Ai2 提供了 MolmoWeb 2 及所述开放材料；不证明作者报告的性能或拒绝行为在真实环境中普遍成立。",
+          "counterEvidence": "若独立测试显示动态站点失败、拒绝失效或误操作率过高，应下调其部署参考价值。",
+          "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+          "provenance": "Hugging Face 托管的 Ai2 公开研究发布可核对模型、材料和作者实验说明；性能与安全结论待独立验证。",
           "companies": [
             "Ai2",
             "Hugging Face"
           ],
           "tags": [
-            "深度研究 Agent",
+            "网页 Agent",
             "开放模型",
-            "模拟训练",
-            "检索评测"
+            "强化学习",
+            "安全评测"
           ],
-          "publishedAt": "2026-12-01T15:56:55+00:00",
-          "time": "12/02 00:56 JST",
+          "publishedAt": "2026-12-02T00:00:00+00:00",
+          "originalUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+          "time": "12/02 JST",
           "selectionScore": {
             "impact": 4,
             "novelty": 4,
             "narrativeStrength": 4,
             "evidenceQuality": 4,
-            "readerUtility": 5,
-            "total": 21,
-            "note": "研究原文与开放材料可核对；实验结果仍待独立复现。"
+            "readerUtility": 4,
+            "total": 20,
+            "note": "公开原文可核对发布范围；效果主张保留来源边界。"
           },
           "editorScore": {
             "impact": 4,
             "novelty": 4,
             "evidenceQuality": 4,
-            "readerUtility": 5,
-            "total": 17
+            "readerUtility": 4,
+            "total": 16
           }
         },
         {
-          "category": "tool",
-          "label": "工具",
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "category": "research",
+          "label": "研究",
           "source": "Hugging Face Blog",
           "sourceName": "Hugging Face Blog",
           "sourceId": "huggingface-blog",
           "sourceType": "official",
-          "sourceReliability": "high",
-          "trustLevel": "来源层级：平台公开研究原文，高可信（实验结论待独立复现）",
-          "verificationStatus": "已核验",
-          "claimStatus": "confirmed",
-          "originalDependency": "recommended",
+          "trustLevel": "来源层级：公开基准原文，高可信（结果范围受评测设置限制）",
           "sourceRole": "研究原文",
-          "id": "ibm-cuga-vakra-harness-configuration-2026-12-02",
-          "title": "IBM Research 以 VAKRA 评测 CUGA：Agent 编排配置可改变同一模型的任务表现",
-          "body": "IBM Research 于12月1日在 Hugging Face 发布 CUGA 的 VAKRA 实验说明，称在不替换 GPT-OSS-120B 的前提下，通过函数调用、工具候选筛选与答案流水线等配置改进多步任务表现；数字属于作者在特定基准和设置下的结果。",
-          "summary": "IBM Research 的实验把注意力放在 Agent harness，而非换更大模型：同一模型的工具选择、逐步执行和答案约束会影响任务成绩。它不证明这些配置已在真实企业系统带来同等收益。",
-          "detailBody": "来源事实：IBM Research 于12月1日发布 CUGA 在 VAKRA 基准上的工程说明，比较同一 GPT-OSS-120B 模型下的 Agent 编排，并公开讨论函数调用、工具短名单与答案流水线等配置。\n\n对 Agent 落地而言，模型之外的 harness 决定可见工具、调用节奏、上下文传递和可评分输出；这提示团队将这些组件作为可配置、可回归测试的产品面。\n\n文中分数来自一个基准、一个模型和作者设定；原文也说明部分首轮结果为估算，不能将其直接外推为真实企业自动化的可靠性或投资回报。",
-          "trend": "Agent 质量的可操作杠杆正从单一模型能力扩展到工具检索、执行纪律、输出约束与回归测试。",
-          "detailTrend": "当同一模型在不同 harness 下差异显著时，企业应把“模型比较”改成“完整工作流比较”：工具目录规模、依赖步骤、权限策略、失败恢复和可观测性都需要进入验收。配置并不消除模型限制，反而要求团队更清楚地界定任务和证据。",
-          "whyItMatters": "它把 Agent 优化从更换模型的单点选择，转成可被工程团队测试、版本化和回滚的工作流配置问题。",
-          "whyRanked": "作者提供了明确的基准、对照模型和配置说明，并直接指出多工具、多跳任务的工程失败模式和边界。",
-          "detailWhyRanked": "研究原文能够支持 IBM Research 发布该实验、使用的模型和其报告的比较范围；不支持对其他模型、私有工具、企业权限体系或真实业务 KPI 的通用结论。其价值在于提供可检验的工程假设。 页面同时列出可追溯的研究作者与公开材料入口，读者可据此回到方法和复现资产核验。",
-          "topReason": "在换模型之前，先用同一任务集检验工具筛选、逐步调用、输出校验与回归门槛。",
-          "whoShouldCare": "企业自动化团队、Agent 平台工程、评测负责人，以及采用开放权重模型的研发组织。",
-          "impact": "团队可将工具选择正确率、逐步依赖任务成功率、受策略约束任务失败率与答案可追溯性设为独立指标，而不是只看最终回答。",
-          "readerUse": "平台工程与评测团队可为现有 Agent 建立同模型 A/B：固定任务、工具目录和权限，逐项切换工具短名单、逐步调用与输出校验，并记录成功率、越权/幻觉调用、延迟和人工接管。",
-          "nextCheck": "核对 CUGA、VAKRA 的代码、数据划分与评测脚本；优先寻找独立团队在不同模型、更多工具目录、真实权限策略和生产工作流中的复现及故障记录。",
+          "id": "servicenow-eva-multilingual-voice-benchmark-2026-12-03",
+          "title": "ServiceNow 扩展 EVA-Bench 至九种语言：英文语音 Agent 分数不能外推",
+          "body": "ServiceNow 于12月2日发布 EVA-Multilingual，将 EVA-Bench 的213个企业语音场景扩展到九种语言，并报告六个系统在非英语场景的表现下降。",
+          "summary": "面向多语言客户的语音 Agent，英文基准不应被当作上线证据；本地化数据、语言特有错误和跨语种最低表现需要进入验收。",
+          "detailBody": "ServiceNow 的公开材料称 EVA-Multilingual 覆盖九种语言、213个企业场景，并用准确性与对话体验指标评测六个系统。\n\n这提醒采购和平台团队：平均英文得分可能掩盖专名、数字、性别语法和轮次管理等本地化失败。\n\n结果来自该基准的固定场景、裁判规则与选定系统，不能直接代表所有地区、口音、行业或电话基础设施。",
+          "trend": "Agent 评测正在从单语平均分转向跨语言、跨场景的最低表现与错误类型。",
+          "detailTrend": "多语言部署应把语言覆盖和本地错误分布写进采购与回归门槛。",
+          "whyItMatters": "它为多语言语音 Agent 增加了可复查的评测材料和清晰的外推边界。",
+          "whyRanked": "发布包含具体场景范围、语言覆盖和评测维度，直接影响跨境语音自动化的验收方法。",
+          "detailWhyRanked": "原文可核对基准扩展和作者报告的结果；跨供应商或真实呼叫中心的结论仍需独立测试。",
+          "topReason": "按语言分别设门槛，不能只看英文平均分。",
+          "whoShouldCare": "部署客服、IT 服务台或医疗/出行语音 Agent 的产品、质控和合规团队。",
+          "impact": "团队应补充真实语料、口音、专名和敏感流程的分语种回归测试。",
+          "readerUse": "要求供应商提供逐语言错误切片，并以最弱语言和高风险任务制定人工转接阈值。",
+          "nextCheck": "阅读论文与项目页，复现裁判设置，并以自有通话样本核验各语言的准确率、转接率和申诉率。",
           "followUpQuestions": [
-            "VAKRA 的代码、任务分布、工具接口和评分方法与目标企业工作流有哪些偏差？",
-            "函数调用、短名单和答案流水线各自对结果贡献多少，是否能在不同模型与权限策略下复现？"
+            "九种语言之外的方言与混合语码如何表现？",
+            "自动评测与人工质检对高风险语音任务是否一致？"
           ],
-          "evidenceThreshold": "需要独立复现、消融实验、真实工作流的可靠性/成本/安全指标和权限压力测试，才能将单一基准的配置收益升级为部署建议。",
-          "claimBoundary": "该发布证明 IBM Research 进行了所述 CUGA/VAKRA 实验并公开其配置说明；不证明这些分数适用于其他模型、企业工具、权限环境或实际业务成果。",
-          "counterEvidence": "若公开消融记录或第三方复现实验显示收益无法复现，或生产遥测显示越权调用、延迟和人工接管成本上升，应下调配置方案的通用性。",
-          "sourceUrl": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-          "originalUrl": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-          "provenance": "Hugging Face Blog 托管的 IBM Research 研究发布可核对日期、CUGA、VAKRA、对照模型与作者实验描述；结果是发布方在特定基准/设置下的主张，需独立复现。",
+          "evidenceThreshold": "需要开放评测复现、真实呼叫中心的逐语言质量数据和独立人工审计。",
+          "claimBoundary": "该发布证明 EVA-Multilingual 被发布并报告了所述基准结果；不证明任一系统在所有语言或行业中达到相同可靠性。",
+          "counterEvidence": "若真实呼叫数据未复现差异、或评测裁判与人工质检明显不一致，应重新评估其代表性。",
+          "sourceUrl": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+          "provenance": "Hugging Face 托管的 ServiceNow 公开基准说明可核对场景、语言和作者结果；外部部署结论需独立验证。",
           "companies": [
-            "IBM Research",
-            "Hugging Face",
-            "CUGA"
+            "ServiceNow",
+            "Hugging Face"
           ],
           "tags": [
-            "Agent 编排",
-            "工具调用",
-            "评测",
-            "开放权重模型"
+            "语音 Agent",
+            "多语言评测",
+            "企业 AI",
+            "可靠性"
           ],
-          "publishedAt": "2026-12-01T15:50:26+00:00",
-          "time": "12/02 00:50 JST",
+          "publishedAt": "2026-12-02T00:00:00+00:00",
+          "originalUrl": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+          "time": "12/02 JST",
           "selectionScore": {
             "impact": 4,
             "novelty": 4,
             "narrativeStrength": 4,
             "evidenceQuality": 4,
-            "readerUtility": 5,
-            "total": 21,
-            "note": "研究原文含对照与边界；真实企业收益仍待独立验证。"
+            "readerUtility": 4,
+            "total": 20,
+            "note": "公开原文可核对发布范围；效果主张保留来源边界。"
           },
           "editorScore": {
             "impact": 4,
             "novelty": 4,
             "evidenceQuality": 4,
-            "readerUtility": 5,
-            "total": 17
+            "readerUtility": 4,
+            "total": 16
           }
         }
-      ],
-      "briefing": {
-        "label": "今日简报",
-        "headline": "Agent 的训练环境与执行编排，都要放进验证环",
-        "summary": "Ai2 的模拟训练材料与 IBM Research 的 harness 实验提示：环境、检索、工具调用和输出约束都能影响 Agent 表现；两者均非生产成效认证。",
-        "cta": "在新闻流查看 2 条 Agent 工程信号 →",
-        "watchPoints": [
-          {
-            "title": "训练环境",
-            "body": "查语料、检索器、题目、评分和真实任务的偏差。"
-          },
-          {
-            "title": "执行编排",
-            "body": "查工具短名单、逐步调用、输出校验和回归门槛。"
-          },
-          {
-            "title": "独立证据",
-            "body": "查第三方复现、消融、成本口径、权限测试和故障记录。"
-          }
-        ]
-      },
-      "deepBriefing": {
-        "kicker": "08点情报版｜Agent 训练与编排",
-        "title": "别只比较模型：环境与 harness 也要进入验收",
-        "subtitle": "两篇研究发布分别提供模拟训练与工具调用编排的核对起点；真实部署效果仍待独立证据。",
-        "dateLabel": "2026年12月2日 08:00 JST",
-        "status": "已发布｜2条研究/工程信号",
-        "overview": "本期把两份研究发布转为工程检查单：用真实任务验证模拟训练，用固定模型和任务集验证 Agent 编排配置。",
-        "timeline": [
-          {
-            "label": "1",
-            "title": "DR Tulu 2 发布",
-            "body": "Ai2 发布开放深度研究 Agent 与模拟环境构建框架。"
-          },
-          {
-            "label": "2",
-            "title": "训练环境成为变量",
-            "body": "发布材料主张本地搜索环境可支撑深度研究 Agent 训练。"
-          },
-          {
-            "label": "3",
-            "title": "CUGA 配置实验公开",
-            "body": "IBM Research 讨论函数调用、工具筛选与答案流水线对基准任务的影响。"
-          }
-        ],
-        "keyNumbers": [
-          {
-            "value": "2",
-            "label": "本期研究发布"
-          },
-          {
-            "value": "模拟",
-            "label": "Ai2 的训练环境路线"
-          },
-          {
-            "value": "Harness",
-            "label": "IBM Research 的工程焦点"
-          }
-        ],
-        "sections": [
-          {
-            "number": "01",
-            "label": "训练环境",
-            "title": "可控模拟环境不等于真实任务",
-            "body": "公开材料让语料、检索、题目和评分可版本化。",
-            "soWhat": "以真实网页或业务任务复测迁移、成本和错误。"
-          },
-          {
-            "number": "02",
-            "label": "执行编排",
-            "title": "同一模型也需比较工具调用方式",
-            "body": "配置可改变工具选择、多步执行与输出校验。",
-            "soWhat": "固定模型和任务集，对编排做 A/B 与回归。"
-          },
-          {
-            "number": "03",
-            "label": "证据边界",
-            "title": "研究分数不是生产 SLA",
-            "body": "两条均是作者发布与特定实验设置。",
-            "soWhat": "要求独立复现、消融、权限测试和真实指标。"
-          }
-        ],
-        "actions": [
-          {
-            "title": "研究/评测团队",
-            "body": "版本化环境并用真实任务检查迁移偏差。"
-          },
-          {
-            "title": "平台工程团队",
-            "body": "记录工具调用、失败恢复、输出校验与回归结果。"
-          }
-        ],
-        "coverageLimits": [
-          {
-            "label": "时间窗口",
-            "body": "本期聚焦12月2日08:00 JST 前 RSS 可核对的两篇研究发布。"
-          },
-          {
-            "label": "来源边界",
-            "body": "两条均为研究发布，不能作为独立性能或企业部署结论。"
-          }
-        ],
-        "sourceFrame": {
-          "sourceFacts": [
-            "Ai2 发布 DR Tulu 2 和 DR-Anything 的公开材料。",
-            "IBM Research 发布 CUGA 在 VAKRA 上的配置实验说明。"
-          ],
-          "editorialJudgment": [
-            "训练环境和 Agent harness 均应作为可测、可回滚的工程变量。",
-            "上线判断需回到真实任务、权限、成本和错误记录。"
-          ],
-          "unknowns": [
-            "模拟训练在不同领域和实时网页上的可迁移性。",
-            "配置收益在不同模型、工具和企业权限环境中的可复现性。"
-          ]
-        },
-        "references": [
-          {
-            "label": "Ai2 / Hugging Face 研究原文：DR Tulu 2 与 DR-Anything",
-            "url": "https://huggingface.co/blog/allenai/dr-tulu2"
-          },
-          {
-            "label": "Hugging Face 博客：IBM Research 发布 CUGA/VAKRA 实验",
-            "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
-          }
-        ]
-      },
-      "statusLabel": "已发布"
+      ]
     }
   ]
 }
