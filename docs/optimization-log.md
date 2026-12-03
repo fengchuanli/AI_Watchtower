@@ -11896,3 +11896,14 @@ Use this file to record every automated or manual optimization. New entries go a
 - Publication readiness：ready - 当前版与归档镜像、派生数据和数据校验均通过。
 - Commit note：【新闻更新】发布08点AI新闻：3条Agent治理与多语言评测信号。
 
+## 2026-12-03 23:00 JST｜08点新闻情报更新（延迟执行）
+
+- Focus：编辑前在授权网络下执行 `git pull --ff-only origin main`，确认本地已是最新。远端已有 `news-0800-2026-12-03` 的3条已发布并归档内容；按恢复政策不重复发布或倒灌遗漏批次。本次只复核上次成功运行后可见的登记 RSS/官方入口，并以既有当前版与历史版做 URL、标题和时间边界核对。
+- Sources & boundary：检查 OpenAI Developers、Google AI 与 Hugging Face 的公开 RSS。Google 与 OpenAI 的最新条目早于本窗口或不是新的新闻事实；Hugging Face 的 `VisionPsy2` 在 14:01 JST 发布，晚于本次08点批次的时间边界，留给后续正常窗口复核，未倒灌进早报。未使用付费/登录墙正文、随机页面、社区讨论、传闻、旧闻或厂商材料补数；这只说明已查登记入口的结果，不代表全网无新闻。
+- Candidate intake / archive mirror：`hold-no-safe-batch`；没有在08点窗口内通过来源、时效、非重复、证据边界与版权安全门槛的新条目。`data/news.json`、`data/news-history.json` 与派生数据保持不变，保留已发布的12月3日08点版及其镜像。
+- Changed files：`docs/optimization-log.md`。
+- 网站可见变化：首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页和详情页继续显示12月3日08点已发布的持续型 Agent、网页 Agent 与多语言评测3条解读；本次没有新增卡片。
+- Archive mirror：not-needed - 当前版未改，最新归档与派生数据无需重建。
+- Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、6 份相关 JSON 解析和6个静态 HTML 壳解析通过；`node scripts/validate-pages.mjs` 通过，`git diff --check` 通过。`node scripts/validate-data.mjs` 对既有12月3日当前版及最新归档报告字段完整性、排序、来源边界与连续性元数据告警；本轮未改动这批已发布数据。`node scripts/validate-site.mjs` 仍报告既有首页阅读路径、跨页导航文案和 feed metadata 三项基线断言；未改页面实现或掩盖问题。
+- Commit note：【新闻更新】发布08点AI新闻：0条当前窗口无新增信号。
+
