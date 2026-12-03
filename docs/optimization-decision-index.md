@@ -7,8 +7,15 @@ This index is a short companion to `docs/optimization-log.md`. It helps daily op
 - Plan: `docs/optimization-plan.md`
 - Window: 2026-11-17 through 2026-12-16
 - Current phase: Phase 3, Detail Pages That Read Like Briefings
-- Last indexed run: 2026-12-01 11:00 JST
-- Network status: authorized-network `git pull --ff-only origin main` succeeded before this run; the baseline matched `origin/main`.
+- Last indexed run: 2026-12-02 20:00 JST
+- Network status: local `git pull --ff-only origin main` could not resolve `github.com`; this run used the current local `main` baseline.
+
+## Current Cycle Day 12 Completion
+
+- Complete: Audited the official Ai2 research detail page's opening rhythm. Its first paragraph now states only the dated publication and the released materials; the reader-use interpretation and experimental boundary remain in the following paragraphs, so the visible `最小事实` block no longer repeats a `来源事实` claim label.
+- Boundary: This does not change the source, date, models, public materials, status, rank, trend, or evidence conclusion. The reported benchmark, cost, and simulated-to-web observations remain explicitly limited to author experiments rather than independent or production proof.
+- Mirror: The current edition and its same-day archive item carry the identical copy; derived reading data will be rebuilt from the archive before validation.
+- Next useful task: Day 13 — audit one media-backed detail page for source-substitution risk and original-source reminder placement.
 
 ## Current Cycle Day 11 Completion
 
