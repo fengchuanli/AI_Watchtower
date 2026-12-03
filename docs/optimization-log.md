@@ -63,6 +63,16 @@
 - Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、6 份相关 JSON 解析、6 个静态 HTML 壳解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍报告既有首页阅读路径、跨页导航文案与 feed metadata 三项断言；本轮未改页面或掩盖这些基线问题。
 - Commit note：【新闻更新】发布17点AI新闻：0条当前窗口无新增信号。
 
+## 2026-12-03 22:37 JST｜内容优化
+
+- Focus：完成当前 30 天计划 Day 13。审读历史媒体详情页的阅读路径后，将“完整事实请回原文”提醒前置到文章标题区之后、关键事实与 30 秒速览之前；读者先知道本站不是原文替代，再决定是否继续阅读站内解读。提醒保留最小来源边界，并只给出一个“打开媒体原文”入口。
+- Changed files：`news-detail.js`、`styles.css`、`scripts/validate-site.mjs`、`docs/optimization-decision-index.md`、`docs/optimization-log.md`。
+- 网站可见变化：打开任何媒体来源的站内详情页时，标题区下方会先显示“完整事实请回原文”和一个 44px 的“打开媒体原文”按钮；手机上按钮占满一行，完整报道的引述、采访、图表、数据与上下文仍清楚归回原文。
+- Source boundary：不改写或增加媒体新闻事实，不改变标题、原文 URL、来源角色、状态、排名、证据边界或下一步核验；本站继续只提供中文简报与原创解读，不能替代媒体原文。
+- Verification：`node --check news-detail.js`、`node --check scripts/validate-site.mjs`、`node scripts/check-top3-cues.mjs`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 已通过本轮详情页入口和顺序守卫，仍输出既有首页阅读路径、跨页导航文案与首页 feed metadata 三项基线提示；本轮未修改或掩盖这些问题。
+- Sync：普通网络 `git pull --ff-only origin main` 因 DNS 无法解析失败；授权网络重试后确认与 `origin/main` 同步。
+- Commit：`a24b40a`（【VisionHub网站风格优化】前置媒体原文阅读入口）。
+
 ## 2026-11-30 09:40 JST｜17点新闻情报更新（提前执行）
 
 - Focus：按恢复政策跳过漏跑批次，只审查本次运行时可见的当前窗口。没有新增条目同时通过登记来源、可证明发布时间、非重复与站内事件简报的证据门槛，因此不发布新条目。
@@ -11873,4 +11883,16 @@ Use this file to record every automated or manual optimization. New entries go a
 - 网站可见变化：无；首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页与详情页继续显示现有12月2日08点版的两条已发布研究信号。
 - Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-pages.mjs`、6 份相关 JSON 解析与 `git diff --check` 通过；完整串行校验在本机 `validate-data` 阶段异常缓慢，已中断，未将其视作通过。`node scripts/validate-site.mjs` 仍报告既有首页阅读路径、跨页导航文案和 feed metadata 三项断言；本轮未改页面或掩盖这些基线问题。后续应在正常运行环境复跑 `node scripts/validate-data.mjs`。
 - Commit note：【新闻更新】发布17点AI新闻：0条当前窗口无新增信号。
+
+## 2026-12-03 08:00 JST｜新闻情报更新
+
+- Focus：编辑前在授权网络下执行 `git pull --ff-only origin main`，确认已同步。按 `data/sources.json` 与 `docs/source-policy.md` 核对 12 月 2 日的一手公开材料，发布 3 条非重复信号：OpenAI Dots 的持续执行/审批控制、Ai2 MolmoWeb 2 的开放网页 Agent 与拒绝训练、ServiceNow EVA-Multilingual 的九语言语音 Agent 评测。
+- Sources & boundary：仅使用 OpenAI 官方产品页和 Hugging Face 托管的公开研究原文；不使用付费或登录墙正文、随机页面、社区讨论或传闻。产品功能与作者基准只证明发布及其所述范围；不当作独立安全、效率或生产可靠性证明。候选 URL 已对编辑前的 `HEAD` 当前版/归档人工去重，未发现重复。
+- Changed files：`data/news.json`、`data/news-history.json`、`data/news-index.json`、`data/news-today.json`、`data/trends.json`、`docs/optimization-log.md`。
+- 网站可见变化：首页 TOP3/更多新闻流、全部 AI 新闻列表、归档页和三条详情页现在可查看持续型 Agent 权限治理、开放网页 Agent 拒绝训练与多语言语音评测的中文解读、影响、来源边界和下一步核验。
+- Archive mirror：done - data/news.json ↔ data/news-history.json；edition ID、reader/source framing、item count 和 item order match。
+- Derived data：done - data/news-index.json、data/news-today.json、data/trends.json rebuilt；`node scripts/build-derived-data.mjs --check` passed。
+- Validation：done - `node --check app.js`、`node scripts/validate-data.mjs`、JSON/HTML parsing 与 `git diff --check` passed；`node scripts/validate-site.mjs` 仍报告既有首页首屏顺序、跨页导航文案与 feed metadata 三项基线断言，本轮未修改或掩盖页面实现。
+- Publication readiness：ready - 当前版与归档镜像、派生数据和数据校验均通过。
+- Commit note：【新闻更新】发布08点AI新闻：3条Agent治理与多语言评测信号。
 

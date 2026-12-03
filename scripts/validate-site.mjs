@@ -789,11 +789,14 @@ if (
   !/先看这四点/.test(detailJs) ||
   !/function getDetailSourceReminder\(item\)/.test(detailJs) ||
   !/function getMediaOriginalCallout\(item\)/.test(detailJs) ||
-  !/renderMediaOriginalCallout\(mediaOriginalCallout\)/.test(detailJs) ||
+  !/function renderMediaOriginalCallout\(item\)/.test(detailJs) ||
+  !/renderMediaOriginalCallout\(item\)/.test(detailJs) ||
   !/media-original-callout/.test(styles) ||
-  !/完整事实入口/.test(detailJs) ||
+  !/media-original-link/.test(styles) ||
+  !/完整事实请回原文/.test(detailJs) ||
+  !/打开媒体原文/.test(detailJs) ||
   !/媒体原文必读/.test(detailJs) ||
-  !/id="quick-summary"[\s\S]*renderMediaOriginalCallout\(mediaOriginalCallout\)[\s\S]*class="canonical-briefing detail-scan-briefing"/.test(
+  !/class="incident-hero simplified-detail-hero"[\s\S]*renderMediaOriginalCallout\(item\)[\s\S]*renderKeyFacts\(item\)[\s\S]*id="quick-summary"/.test(
     detailJs,
   ) ||
   !/这条是媒体背景/.test(detailJs) ||

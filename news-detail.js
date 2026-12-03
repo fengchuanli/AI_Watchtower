@@ -630,15 +630,24 @@ function getMediaOriginalCallout(item) {
   return `媒体原文必读：本站先帮你判断意义和核验边界；金额、采访、图表、文件细节和上下文仍请回到 ${sourceName} 核对。`;
 }
 
-function renderMediaOriginalCallout(callout) {
+function renderMediaOriginalCallout(item) {
+  const callout = getMediaOriginalCallout(item);
+  const originalUrl = getDetailOriginalUrl(item);
+  const sourceName = getDetailSourceName(item);
+
   if (!callout) {
     return "";
   }
 
   return `
     <aside class="media-original-callout" aria-label="媒体原文阅读提醒">
-      <strong>完整事实入口</strong>
-      <p>${escapeHtml(callout)}</p>
+      <div>
+        <strong>完整事实请回原文</strong>
+        <p>${escapeHtml(callout)}</p>
+      </div>
+      ${isValidSourceUrl(originalUrl)
+        ? `<a class="media-original-link" href="${escapeHtml(originalUrl)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(`${sourceName}：打开完整事实原文（在新窗口打开）`)}">打开媒体原文 ↗</a>`
+        : ""}
     </aside>
   `;
 }
@@ -1520,8 +1529,6 @@ function renderDetail(item, data) {
   const claimStatus = getDetailClaimStatus(item);
   const originalDependency = getDetailOriginalDependency(item);
   const sourceReminder = getDetailSourceReminder(item);
-  const mediaOriginalCallout = getMediaOriginalCallout(item);
-
   const sourceEntries = getSourceEntries(item, data);
   const isMedia = isMediaSourcedItem(item);
 
@@ -1595,6 +1602,8 @@ function renderDetail(item, data) {
       <p class="detail-source-reminder">${escapeHtml(sourceReminder)}</p>
     </div>
 
+    ${renderMediaOriginalCallout(item)}
+
     ${renderKeyFacts(item)}
 
     <section class="quick-summary" id="quick-summary" aria-label="速览">
@@ -1606,8 +1615,6 @@ function renderDetail(item, data) {
         ${renderQuickSummary(quickSummary)}
       </ol>
     </section>
-
-    ${renderMediaOriginalCallout(mediaOriginalCallout)}
 
     ${hasDepth
       ? ""

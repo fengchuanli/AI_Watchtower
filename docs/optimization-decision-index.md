@@ -10,6 +10,13 @@ This index is a short companion to `docs/optimization-log.md`. It helps daily op
 - Last indexed run: 2026-12-02 20:00 JST
 - Network status: local `git pull --ff-only origin main` could not resolve `github.com`; this run used the current local `main` baseline.
 
+## Current Cycle Day 13 Completion
+
+- Complete: Media-backed detail pages now place a single `完整事实请回原文` reminder immediately after the article header, before the key facts and 30-second briefing. The reminder keeps its short source-boundary explanation and gives readers one 44px `打开媒体原文` action; on phones the action becomes full width.
+- Boundary: This is a renderer and layout change only. It does not alter any media item's headline, minimum fact, original URL, source role, claim status, claim boundary, ranking, or next verification path; the site remains a Chinese briefing rather than a substitute for the reported article.
+- Guard: `scripts/validate-site.mjs` now requires the reminder's header-before-briefing placement, its direct action, and the responsive style hook.
+- Next useful task: Day 14 — improve one mobile detail-page anchor or summary cue so readers can choose a section without scanning long prose.
+
 ## Current Cycle Day 12 Completion
 
 - Complete: Audited the official Ai2 research detail page's opening rhythm. Its first paragraph now states only the dated publication and the released materials; the reader-use interpretation and experimental boundary remain in the following paragraphs, so the visible `最小事实` block no longer repeats a `来源事实` claim label.

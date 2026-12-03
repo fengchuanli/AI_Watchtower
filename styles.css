@@ -3024,9 +3024,9 @@ h3 {
 
 .media-original-callout {
   display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr) auto;
   gap: 10px 14px;
-  align-items: start;
+  align-items: center;
   margin: 18px 0;
   padding: 14px 16px;
   color: var(--fg-secondary);
@@ -3037,10 +3037,10 @@ h3 {
 }
 
 .media-original-callout strong {
+  display: block;
   color: var(--accent-soft);
   font-size: 13px;
   font-weight: 900;
-  white-space: nowrap;
 }
 
 .media-original-callout p {
@@ -3049,6 +3049,27 @@ h3 {
   font-size: 14px;
   font-weight: 700;
   line-height: 1.6;
+}
+
+.media-original-link {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 14px;
+  color: var(--accent-fg);
+  background: var(--accent);
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 900;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.media-original-link:hover,
+.media-original-link:focus-visible {
+  color: var(--accent-fg);
+  background: var(--accent-soft);
 }
 
 .simplified-detail-grid {
@@ -3152,6 +3173,10 @@ h3 {
     grid-template-columns: 1fr;
     margin: 14px 0;
     padding: 13px 14px;
+  }
+
+  .media-original-link {
+    width: 100%;
   }
 
   .detail-secondary-context {
