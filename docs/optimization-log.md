@@ -11862,5 +11862,5 @@ Use this file to record every automated or manual optimization. New entries go a
 - Mirror / derived data：当前版与同日归档条目已同步；`node scripts/build-derived-data.mjs` 已重建 `data/news-index.json`、`data/news-today.json`、`data/trends.json`，其中仅 `data/news-today.json` 因包含详情字段而更新；随后 `--check` 通过。
 - Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、`node scripts/check-top3-cues.mjs` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告既有的首页首屏阅读路径、跨页导航文案与首页 feed metadata 三项断言；本轮未改页面实现或掩盖这些基线问题。
 - Sync：编辑前 `git pull --ff-only origin main` 因 DNS 无法解析 `github.com` 失败，未能确认远端同步；以当前本地 `main` 为基线完成本轮。
-- Commit：`200d498`（【VisionHub网站风格优化】精炼研究详情页开场节奏）。
+- Commit：`1c98a57`（【VisionHub网站风格优化】精炼研究详情页开场节奏）。
 
