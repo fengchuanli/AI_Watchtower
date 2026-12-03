@@ -1,3 +1,13 @@
+## 2026-12-04 08:07 JST｜17点新闻情报更新
+
+- Focus：编辑前在授权网络下完成 `git pull --ff-only origin main` 并确认同步。按恢复政策跳过漏跑批次，以当前 12 月 3 日 08 点版为去重基线，复核登记官方来源与公开索引；发布 3 条短批次，分别覆盖对齐测量、风险报告内部对抗审阅和后量子密码迁移。
+- Sources & boundary：仅使用 OpenAI News 与 Anthropic Newsroom 的公开一手材料；候选在当前版与归档中均为 `manual-clear`。OpenAI 的方法说明不证明具体模型安全，Anthropic 的审阅摘录不等于完整报告或独立审计，八方联合声明也不证明任一 AI 服务完成密码迁移；未使用付费/登录墙正文、随机抓取页、社区讨论、传闻、旧稿或弱证据补数。
+- Candidate intake / archive mirror：`publish-partial-batch`；3 条都通过来源、发布日期、原始 URL、来源角色、重复和事件简报门槛。`data/news.json` 与 `data/news-history.json` 已镜像，`data/news-index.json`、`data/news-today.json`、`data/trends.json` 已重建。
+- Changed files：`data/news.json`、`data/news-history.json`、`data/news-index.json`、`data/news-today.json`、`data/trends.json`、`docs/optimization-log.md`。
+- 网站可见变化：首页 TOP3 和更多新闻流、全部 AI 新闻列表、12 月 4 日归档页及 3 个详情页现在可查看“测量、异议与密码依赖”的中文简报、影响、证据边界和下一步核验。
+- Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、6 份相关 JSON 解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍报告既有首页阅读路径、跨页导航文案与 feed metadata 三项断言；本轮未修改页面或掩盖这些基线问题。
+- Commit note：【新闻更新】发布17点AI新闻：3条对齐治理与密码迁移信号。
+
 ## 2026-11-30 23:00 JST｜08点新闻情报更新（延迟执行）
 
 - Focus：尝试在编辑前执行 `git pull --ff-only origin main`，但当前网络无法解析 `github.com`，未能确认远端同步；本地工作区干净。按恢复政策跳过漏跑批次，只审查上一轮完成审查（11月30日 09:41 JST）之后至本次运行时刻的当前窗口。没有新增条目同时通过登记来源、可证明发布时间、非重复与站内事件简报的证据门槛，因此不发布新条目。

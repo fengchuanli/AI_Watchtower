@@ -1,9 +1,68 @@
 {
   "version": 1,
   "generatedFrom": "data/news-history.json",
-  "updatedAt": "2026-12-03",
-  "totalItems": 1342,
+  "updatedAt": "2026-12-04",
+  "totalItems": 1345,
   "editions": [
+    {
+      "id": "news-1700-2026-12-04",
+      "date": "2026-12-04",
+      "timezone": "Asia/Tokyo",
+      "archiveLabel": "12月4日｜17点情报版",
+      "archiveStatus": "published",
+      "itemCount": 3,
+      "statusLabel": "已发布",
+      "items": [
+        {
+          "id": "openai-alignment-measurement-2026-12-04",
+          "title": "OpenAI 说明对齐测量框架：静态评测不能替代部署观察与对抗审计",
+          "category": "research",
+          "label": "研究",
+          "time": "12/03 JST",
+          "publishedAt": "2026-12-03T00:00:00+00:00",
+          "body": "OpenAI 于12月3日发布对齐测量说明，将已知风险的静态评测、训练/部署观察与对抗审计并列，并明确单一测量无法穷尽真实环境行为。",
+          "impact": "上线门槛应增加真实任务抽样、工具权限回放和高后果失败的对抗演练，而不是只保存离线成绩。",
+          "source": "OpenAI News",
+          "sourceId": "openai-news",
+          "sourceUrl": "https://openai.com/index/how-we-measure-alignment/",
+          "sourceRole": "官方核对",
+          "trustLevel": "来源层级：官方原文，高可信（实施、效果与覆盖范围仍待外部或运营证据）",
+          "sourceCaveat": "该文证明 OpenAI 发布了其测量方法与已知局限；不证明任一模型在外部部署中安全，也不证明三类测量已覆盖所有失败模式。"
+        },
+        {
+          "id": "openai-post-quantum-joint-statement-2026-12-04",
+          "title": "八家科技公司联署推进后量子密码迁移：AI 系统也需纳入密钥更新清单",
+          "category": "policy",
+          "label": "政策",
+          "time": "12/02 JST",
+          "publishedAt": "2026-12-02T00:00:00+00:00",
+          "body": "OpenAI 于12月2日发布与 Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft 和 Oracle 的联合声明，支持采用 NIST 后量子密码标准并加快迁移。",
+          "impact": "安全路线图需要把模型调用、插件、服务账户和跨云数据链路纳入加密敏捷性与证书轮换测试。",
+          "source": "OpenAI News",
+          "sourceId": "openai-news",
+          "sourceUrl": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+          "sourceRole": "官方核对",
+          "trustLevel": "来源层级：官方原文，高可信（实施、效果与覆盖范围仍待外部或运营证据）",
+          "sourceCaveat": "该联合声明证明八家公司支持加快采用 NIST 后量子密码标准；不证明任何一家已完成产品迁移，也不证明组织已消除量子相关风险。"
+        },
+        {
+          "id": "anthropic-risk-report-adversarial-review-2026-12-04",
+          "title": "Anthropic 公开风险报告内部对抗审阅摘录：安全评估需要可追问的反对意见",
+          "category": "policy",
+          "label": "政策",
+          "time": "12/02 JST",
+          "publishedAt": "2026-12-02T00:00:00+00:00",
+          "body": "Anthropic 于12月2日在其 Responsible Scaling Policy 页面公开了对2026年8月风险报告的内部对抗审阅摘录，并说明评论代表作者观点、外部评估仍另行进行。",
+          "impact": "供应商问卷可增加：审阅者独立性、异议记录、未采纳意见理由、外部评估范围及整改截止时间。",
+          "source": "Anthropic Newsroom",
+          "sourceId": "anthropic-news",
+          "sourceUrl": "https://www.anthropic.com/responsible-scaling-policy",
+          "sourceRole": "官方核对",
+          "trustLevel": "来源层级：官方原文，高可信（实施、效果与覆盖范围仍待外部或运营证据）",
+          "sourceCaveat": "该页面证明 Anthropic 公开了内部对抗审阅摘录和流程说明；不证明8月风险报告结论正确，也不证明其控制已在外部环境中有效。"
+        }
+      ]
+    },
     {
       "id": "news-0800-2026-12-03",
       "date": "2026-12-03",
@@ -13,22 +72,6 @@
       "itemCount": 3,
       "statusLabel": "已发布",
       "items": [
-        {
-          "id": "openai-dots-plus-expansion-2026-12-03",
-          "title": "OpenAI 扩大 Dots 可用范围：持续执行型助手进入 Plus 与企业工作区",
-          "category": "product",
-          "label": "产品",
-          "time": "12/02 JST",
-          "publishedAt": "2026-12-02T00:00:00+00:00",
-          "body": "OpenAI 于12月2日宣布，Dots 向符合条件的 ChatGPT Plus 用户及企业工作区扩展，并描述了活动视图、跨应用连接与需用户批准的登录/购买流程。",
-          "impact": "团队应为每个连接器设置最小权限、审批节点、日志保留与紧急停用路径。",
-          "source": "OpenAI News",
-          "sourceId": "openai-news",
-          "sourceUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
-          "sourceRole": "官方核对",
-          "trustLevel": "来源层级：官方产品发布，高可信（使用效果仍待独立证据）",
-          "sourceCaveat": "该发布证明 OpenAI 宣布了 Dots 的扩展和所述控制功能；不证明其在所有地区、连接器或企业环境中安全可靠，也不证明效率收益。"
-        },
         {
           "id": "ai2-molmoweb2-open-web-agent-2026-12-03",
           "title": "Ai2 发布 MolmoWeb 2：开放视觉网页 Agent 训练材料加入拒绝样本",
@@ -44,6 +87,22 @@
           "sourceRole": "研究原文",
           "trustLevel": "来源层级：公开研究原文，高可信（作者实验待独立复现）",
           "sourceCaveat": "该发布证明 Ai2 提供了 MolmoWeb 2 及所述开放材料；不证明作者报告的性能或拒绝行为在真实环境中普遍成立。"
+        },
+        {
+          "id": "openai-dots-plus-expansion-2026-12-03",
+          "title": "OpenAI 扩大 Dots 可用范围：持续执行型助手进入 Plus 与企业工作区",
+          "category": "product",
+          "label": "产品",
+          "time": "12/02 JST",
+          "publishedAt": "2026-12-02T00:00:00+00:00",
+          "body": "OpenAI 于12月2日宣布，Dots 向符合条件的 ChatGPT Plus 用户及企业工作区扩展，并描述了活动视图、跨应用连接与需用户批准的登录/购买流程。",
+          "impact": "团队应为每个连接器设置最小权限、审批节点、日志保留与紧急停用路径。",
+          "source": "OpenAI News",
+          "sourceId": "openai-news",
+          "sourceUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+          "sourceRole": "官方核对",
+          "trustLevel": "来源层级：官方产品发布，高可信（使用效果仍待独立证据）",
+          "sourceCaveat": "该发布证明 OpenAI 宣布了 Dots 的扩展和所述控制功能；不证明其在所有地区、连接器或企业环境中安全可靠，也不证明效率收益。"
         },
         {
           "id": "servicenow-eva-multilingual-voice-benchmark-2026-12-03",
