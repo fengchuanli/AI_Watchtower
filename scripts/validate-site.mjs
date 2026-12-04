@@ -782,6 +782,9 @@ if (
 if (
   !/Incident Briefing ·/.test(detailJs) ||
   !/incident-jump-nav/.test(detailJs) ||
+  !/incident-jump-intro/.test(detailJs) ||
+  !/按目的跳读/.test(detailJs) ||
+  !/手机可横向滑动查看全部/.test(detailJs) ||
   !/quick-summary/.test(detailJs) ||
   !/function getQuickSummary/.test(detailJs) ||
   !/class="canonical-briefing detail-scan-briefing"/.test(detailJs) ||
@@ -840,9 +843,10 @@ if (
 }
 if (
   !/@media \(max-width: 620px\)\s*\{[\s\S]*?\.incident-jump-nav\s*\{[^}]*flex-wrap:\s*nowrap;[^}]*overflow-x:\s*auto;[^}]*scroll-snap-type:\s*x proximity;/s.test(styles) ||
-  !/\.incident-jump-nav a\s*\{[^}]*flex:\s*0 0 auto;[^}]*white-space:\s*nowrap;[^}]*scroll-snap-align:\s*start;/s.test(styles)
+  !/\.incident-jump-nav a\s*\{[^}]*flex:\s*0 0 auto;[^}]*white-space:\s*nowrap;[^}]*scroll-snap-align:\s*start;/s.test(styles) ||
+  !/\.incident-jump-intro\s*\{[^}]*display:\s*flex;[\s\S]*?\.incident-jump-intro small\s*\{[^}]*color:\s*var\(--fg-muted\);/s.test(styles)
 ) {
-  errors.push("News detail mobile jump navigation must stay horizontally scrollable so section labels do not add a tall pre-article block.");
+  errors.push("News detail mobile jump navigation must explain its reading purpose and stay horizontally scrollable without adding a tall pre-article block.");
 }
 if (
   !/class="feed-expand"/.test(appJs) ||

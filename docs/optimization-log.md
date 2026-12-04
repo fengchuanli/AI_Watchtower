@@ -8,6 +8,16 @@
 - Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、6 份相关 JSON 解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍报告既有首页阅读路径、跨页导航文案与 feed metadata 三项断言；本轮未修改页面或掩盖这些基线问题。
 - Commit note：【新闻更新】发布17点AI新闻：3条对齐治理与密码迁移信号。
 
+## 2026-12-04 12:41 JST｜20点内容优化（提前执行）
+
+- Focus：完成当前 30 天计划 Day 14。在详情页“30 秒速览”和长正文之间，为既有锚点导航增加紧凑的“按目的跳读”提示；它明确读者可直接选择事实、证据边界、下一步核对或来源，手机端还能知道继续横向滑动可看到全部入口。
+- Changed files：`news-detail.js`、`styles.css`、`scripts/validate-site.mjs`、`docs/detail-page-review-guide.md`、`docs/optimization-decision-index.md`、`docs/optimization-log.md`。
+- 网站可见变化：打开任一站内新闻详情页时，速览与正文之间现在会显示“按目的跳读”；手机读者能据此横向浏览目录，直接跳到需要核对的事实、证据边界、下一步或来源，而不必先扫描整篇叙述。
+- Boundary：只增加阅读路径提示与样式，不改写或新增新闻事实，不改变来源、原文 URL、来源角色、状态、排名、趋势判断、证据边界或下一步核验。
+- Verification：`node --check news-detail.js`、`node --check scripts/validate-site.mjs`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 已通过本轮详情页跳读提示守卫，仍输出既有首页首屏阅读路径、跨页导航文案与首页 feed metadata 三项基线提示；本轮未修改或掩盖这些问题。
+- Sync：编辑前 `git pull --ff-only origin main` 因 DNS 无法解析 `github.com` 失败，未能确认远端同步；以当前本地 `main` 为基线完成本轮。
+- Commit：`f8c7f2b`（【VisionHub网站风格优化】优化详情页手机跳读路径）。
+
 ## 2026-11-30 23:00 JST｜08点新闻情报更新（延迟执行）
 
 - Focus：尝试在编辑前执行 `git pull --ff-only origin main`，但当前网络无法解析 `github.com`，未能确认远端同步；本地工作区干净。按恢复政策跳过漏跑批次，只审查上一轮完成审查（11月30日 09:41 JST）之后至本次运行时刻的当前窗口。没有新增条目同时通过登记来源、可证明发布时间、非重复与站内事件简报的证据门槛，因此不发布新条目。

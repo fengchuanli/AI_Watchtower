@@ -7,8 +7,15 @@ This index is a short companion to `docs/optimization-log.md`. It helps daily op
 - Plan: `docs/optimization-plan.md`
 - Window: 2026-11-17 through 2026-12-16
 - Current phase: Phase 3, Detail Pages That Read Like Briefings
-- Last indexed run: 2026-12-02 20:00 JST
+- Last indexed run: 2026-12-04 12:41 JST
 - Network status: local `git pull --ff-only origin main` could not resolve `github.com`; this run used the current local `main` baseline.
+
+## Current Cycle Day 14 Completion
+
+- Complete: Detail pages now put a compact `按目的跳读` cue immediately before their section anchors. It tells readers to choose the fact, proof boundary, next check, or sources they need, and explicitly says the anchor row can scroll horizontally on phones.
+- Boundary: This is a navigation and mobile-reading cue only. It does not change any item’s source fact, source role, claim status, original URL, ranking, interpretation, evidence boundary, or next-check content.
+- Guard: `scripts/validate-site.mjs` requires the cue, its phone-scroll instruction, and the existing horizontally scrollable anchor-row styling; `docs/detail-page-review-guide.md` records the review rule.
+- Next useful task: Day 15 — review end-of-article rhythm so reader impact, next check, and original source do not restate the same conclusion.
 
 ## Current Cycle Day 13 Completion
 

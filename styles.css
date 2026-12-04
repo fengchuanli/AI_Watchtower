@@ -3103,6 +3103,15 @@ h3 {
 }
 
 @media (max-width: 620px) {
+  .incident-jump-intro {
+    align-items: baseline;
+    gap: 4px 8px;
+  }
+
+  .incident-jump-intro small {
+    display: inline;
+  }
+
   .top-story {
     gap: 12px;
     padding: 18px;
@@ -4211,6 +4220,27 @@ h3 {
 
 .detail-block {
   border-left: 3px solid var(--accent);
+}
+
+/* Let phone readers choose a proof task before entering the long article. */
+.incident-jump-intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 24px 0 0;
+  color: var(--fg-secondary);
+  font-size: 13px;
+}
+
+.incident-jump-intro span {
+  color: var(--fg-primary);
+  font-weight: 750;
+}
+
+.incident-jump-intro small {
+  color: var(--fg-muted);
+  line-height: 1.5;
 }
 
 /* 归档与标签页：卡片、徽章统一走 token */

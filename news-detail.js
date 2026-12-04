@@ -1630,6 +1630,10 @@ function renderDetail(item, data) {
       </div>
     </section>`}
 
+    <div class="incident-jump-intro" aria-label="按目的跳读说明">
+      <span>按目的跳读</span>
+      <small>先选你要核对的内容；手机可横向滑动查看全部。</small>
+    </div>
     <nav class="incident-jump-nav" aria-label="本页目录">
       ${navItems.map(([href, index, label]) => `<a href="${href}"><i>${index}</i>${escapeHtml(label)}</a>`).join("")}
     </nav>

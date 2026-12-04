@@ -189,6 +189,7 @@ Do not move the media reminder into a large warning panel, repeat it before ever
 
 A useful detail page should be easy to scan on a phone.
 
+- Put a compact `按目的跳读` cue immediately before the section anchors. It should tell readers that they can jump to the fact, proof boundary, next check, or sources, and say that the row scrolls horizontally on phones. This cue is navigation help, not another editorial conclusion.
 - Put the four-block fact, impact, boundary, and next-check briefing immediately after the 30-second summary, before the longer prose sections. A phone reader should not need to scroll through narrative paragraphs before seeing what happened, why it matters, what remains unproven, and what evidence to check next.
 - Keep each paragraph focused on one job: fact, interpretation, boundary, or next check.
 - Prefer short Chinese clauses over stacked English technical terms.
