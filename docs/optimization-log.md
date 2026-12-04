@@ -16,7 +16,8 @@
 - Boundary：只增加阅读路径提示与样式，不改写或新增新闻事实，不改变来源、原文 URL、来源角色、状态、排名、趋势判断、证据边界或下一步核验。
 - Verification：`node --check news-detail.js`、`node --check scripts/validate-site.mjs`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 已通过本轮详情页跳读提示守卫，仍输出既有首页首屏阅读路径、跨页导航文案与首页 feed metadata 三项基线提示；本轮未修改或掩盖这些问题。
 - Sync：编辑前 `git pull --ff-only origin main` 因 DNS 无法解析 `github.com` 失败，未能确认远端同步；以当前本地 `main` 为基线完成本轮。
-- Commit：`f8c7f2b`（【VisionHub网站风格优化】优化详情页手机跳读路径）。
+- Commit：`2ec91fe`（【VisionHub网站风格优化】优化详情页手机跳读路径）。
+- Push：未推送；`git push origin main` 因 DNS 无法解析 `github.com` 失败，本地分支待网络恢复后推送。
 
 ## 2026-11-30 23:00 JST｜08点新闻情报更新（延迟执行）
 
