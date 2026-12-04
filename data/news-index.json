@@ -1,9 +1,52 @@
 {
   "version": 1,
   "generatedFrom": "data/news-history.json",
-  "updatedAt": "2026-12-04",
-  "totalItems": 1345,
+  "updatedAt": "2026-12-05",
+  "totalItems": 1347,
   "editions": [
+    {
+      "id": "news-0800-2026-12-05",
+      "date": "2026-12-05",
+      "timezone": "Asia/Tokyo",
+      "archiveLabel": "12月5日｜08点情报版",
+      "archiveStatus": "published",
+      "itemCount": 2,
+      "statusLabel": "已发布",
+      "items": [
+        {
+          "id": "qwen4-open-multimodal-release-2026-12-05",
+          "title": "Qwen 4 在 Hugging Face 发布：把原生多模态、百万上下文与主流推理栈放进同一开放入口",
+          "category": "model",
+          "label": "模型",
+          "time": "12/04 JST",
+          "publishedAt": "2026-12-04T08:00:00+00:00",
+          "body": "Hugging Face 于12月4日发布 Qwen 4 上线说明：Qwen4-35B-A3B 为原生文本、图像和视频输入的 MoE 模型，标注支持100万 token 上下文，并以 Apache-2.0 提供；页面同时列出 transformers、llama.cpp、vLLM、SGLang 与 MLX 的首日支持。",
+          "impact": "PoC 可直接测试现有推理栈对文本、图像、视频与长上下文的兼容性；生产决策仍要用本地负载、成本和安全评测验证。",
+          "source": "Hugging Face Blog",
+          "sourceId": "huggingface-blog",
+          "sourceUrl": "https://huggingface.co/blog/qwen4",
+          "sourceRole": "厂商主张",
+          "trustLevel": "来源层级：公开研究/发布原文，中可信（性能、可复现性与实际部署效果仍需独立证据）",
+          "sourceCaveat": "该页证明 Qwen 4 的公开入口、所列架构/许可与首日集成范围；不证明基准领先、100万上下文在所有任务有效，或任何部署环境已可生产运行。"
+        },
+        {
+          "id": "ash-compact-robot-model-2026-12-05",
+          "title": "Ash 紧凑机器人模型公开：把 VLA 压缩、微调与边缘设备验证连成一条证据链",
+          "category": "research",
+          "label": "研究",
+          "time": "12/04 JST",
+          "publishedAt": "2026-12-04T07:00:00+00:00",
+          "body": "Multiverse Computing 于12月4日在 Hugging Face 公开 Ash-Droid 与 Ash-Libero：两者基于 π0.5 压缩并再训练，作者报告在模拟基准与 Jetson Orin Nano 上的尺寸、内存和延迟比较，同时明确实体机器人成功率仍待受控对照。",
+          "impact": "团队可先复现目标板卡的内存与延迟，再将实体任务成功率、网络中断和故障降级列为单独验收，而非从仿真成绩外推。",
+          "source": "Hugging Face Blog",
+          "sourceId": "huggingface-blog",
+          "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "sourceRole": "厂商主张",
+          "trustLevel": "来源层级：公开研究/发布原文，中可信（性能、可复现性与实际部署效果仍需独立证据）",
+          "sourceCaveat": "该文证明作者发布模型、描述测量设置并报告其结果；不证明真实机器人任务更安全、更可靠，也不证明第三方可复现全部数字。"
+        }
+      ]
+    },
     {
       "id": "news-1700-2026-12-04",
       "date": "2026-12-04",

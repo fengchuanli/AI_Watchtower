@@ -1,3 +1,15 @@
+## 2026-12-05 06:00 JST｜08点新闻情报更新
+
+- Focus：编辑前已在授权网络下执行 `git pull --ff-only origin main` 并确认同步。按12月4日17:00至12月5日08:00 JST 的当前窗口，发布2条可核验、非重复的公开发布/研究信号：Qwen 4 的多模态开放模型与运行时入口，以及 Ash 紧凑机器人模型的板卡/仿真测量范围。
+- Sources & boundary：依据 `data/sources.json` 与 `docs/source-policy.md`，先检查登记 RSS 与官方公开入口，再以 Hugging Face Blog 的两篇原始公开页核对发布日期、原始 URL、模型入口、作者所述方法与范围。两项均标为“厂商主张”：Qwen 页面不证明成本、吞吐或长上下文质量；Ash 的模拟和作者设备测量不证明真实机器人可靠性。未使用付费/登录墙正文、随机抓取页、社区讨论、传闻或旧稿。
+- Candidate intake / duplicate / partial batch：`node scripts/report-duplicate-candidates.mjs data/.candidates-2026-12-05-0800.json` 对两条候选均为 `manual-clear`；Partial batch：`publish-partial-batch` — 本期发布2条安全非重复信号，少于10条是质量门槛结果，未用弱证据补数。
+- Changed files：`data/news.json`、`data/news-history.json`、`data/news-index.json`、`data/news-today.json`、`data/trends.json`、`docs/optimization-log.md`。
+- 网站可见变化：首页 TOP3 与更多新闻流、全部 AI 新闻列表、12月5日归档页和两条站内详情页现在可查看开放模型部署与边缘具身 AI 的中文简报、影响、厂商主张边界及下一步独立核验。
+- Archive mirror / derived data：done — `data/news.json` 与 `data/news-history.json` 的 edition ID、读者框架、条目顺序与数量已镜像；`data/news-index.json`、`data/news-today.json`、`data/trends.json` 已重建，`node scripts/build-derived-data.mjs --check` 通过。
+- Verification：`node --check app.js`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、5 份相关 JSON 解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告既有首页阅读路径、跨页导航文案与 feed metadata 三项基线断言；本轮未修改页面或掩盖这些问题。
+- Push scope audit：`push-held-unrelated-ahead` — 本轮开始前本地已有 `2ec91fe`、`664ebf7` 两个非本轮提交领先 `origin/main`，不会用本轮推送捎带它们。
+- Commit note：【新闻更新】发布08点AI新闻：2条开放模型与具身部署信号。
+
 ## 2026-12-04 08:07 JST｜17点新闻情报更新
 
 - Focus：编辑前在授权网络下完成 `git pull --ff-only origin main` 并确认同步。按恢复政策跳过漏跑批次，以当前 12 月 3 日 08 点版为去重基线，复核登记官方来源与公开索引；发布 3 条短批次，分别覆盖对齐测量、风险报告内部对抗审阅和后量子密码迁移。

@@ -7,394 +7,321 @@
     {
       "id": "policy",
       "label": "政策",
-      "description": "本期用于核对 Anthropic、OpenAI 的审阅与密码迁移，仍需审计和接口证据。"
+      "description": "本期用于筛选治理信号，但当前无政策事实，仍需等待原始文件。"
     },
     {
       "id": "tool",
       "label": "工具",
-      "description": "本期用于筛选工具信号，但当前无工具事实，仍需等待官方确认。"
+      "description": "本期用于筛选工具信号，但当前无独立工具事实，仍需等待官方确认。"
     },
     {
       "id": "product",
       "label": "产品",
-      "description": "本期用于检查产品信号，但当前无产品事实，仍需等待官方确认。"
+      "description": "本期用于筛选产品信号，但当前无产品事实，仍需等待官方确认。"
     },
     {
       "id": "model",
       "label": "模型",
-      "description": "本期用于核对模型信号，但当前无模型事实，仍需等待官方确认。"
+      "description": "本期用于核对 Qwen 4 的公开部署入口；厂商主张仍需模型卡与独立评测。"
     },
     {
       "id": "research",
       "label": "研究",
-      "description": "本期用于核对 OpenAI 对齐测量，仍需结合离线、部署与对抗证据。"
+      "description": "本期用于核对 Ash 的作者测量与实体验证缺口；仍需独立复现。"
     },
     {
       "id": "funding",
       "label": "融资",
-      "description": "本期用于筛选融资信号，但当前无融资事实，仍需等待官方确认。"
+      "description": "本期用于筛选融资信号，但当前无融资事实，仍需等待原始披露。"
     }
   ],
-  "updatedAt": "2026-12-04",
-  "editorNote": "本期聚焦 AI 上线的评测证据、治理异议与后量子密码依赖，不把官方材料写成实施认证。",
+  "updatedAt": "2026-12-05",
+  "editorNote": "本期聚焦开放模型的部署接口与边缘具身模型的可复现验收，不把公开发布或作者测量写成生产认证。",
   "edition": {
-    "id": "news-1700-2026-12-04",
-    "date": "2026-12-04",
+    "id": "news-0800-2026-12-05",
+    "date": "2026-12-05",
     "timezone": "Asia/Tokyo",
     "archiveStatus": "published",
-    "archiveLabel": "12月4日｜17点情报版",
-    "itemCount": 3,
-    "note": "新增对齐测量、风险审阅与后量子密码迁移三条治理信号。",
-    "operationalStatus": "已同步 origin/main；已检查登记官方原文、发布日期、原始 URL、来源角色与历史去重。",
-    "editorialInterpretation": "本期发布3条安全非重复信号；少于10条是质量门槛结果，未用旧稿、付费墙、登录墙、社区讨论、重复或弱证据补数。",
+    "archiveLabel": "12月5日｜08点情报版",
+    "itemCount": 2,
+    "note": "新增开放多模态模型部署与边缘机器人模型两条可核验信号。",
+    "operationalStatus": "已同步 origin/main；已检查登记 RSS/官方公开入口、发布日期、原始 URL、来源角色与历史去重。",
+    "editorialInterpretation": "本期发布 2 条安全非重复信号：公开模型与具身部署各一条；少于10条是质量门槛结果，未用旧稿、付费墙、登录墙、社区讨论、传闻或无独立边界的营销材料补数。",
     "readerFrame": {
-      "headline": "AI 上线治理，要把测量、异议与密码依赖一起验收。",
-      "whyItMatters": "三条官方材料共同提醒：离线分数、供应商自述和联合承诺都不足以替代部署日志、独立审阅与接口级迁移证据。",
+      "headline": "开放模型与具身 AI，都要从“能跑”走到“可复现地验收”。",
+      "whyItMatters": "本期两条材料分别把模型生态入口和边缘机器人测量写出来；它们支持试验设计，不替代本地负载、独立复现或实体安全验证。",
       "useThisIssueFor": [
-        "安全团队核对评测、红队与运行日志。",
-        "治理团队检查反对意见、外部复核与整改。"
+        "平台团队核对开放模型的运行时、许可和长上下文路径。",
+        "机器人团队拆分板卡、仿真、实体与故障回退验收。"
       ],
       "notProvenYet": [
-        "官方方法和声明不证明具体系统已经安全。",
-        "联合迁移立场不证明某个接口已完成加密更新。"
+        "公开发布不证明成本、吞吐或长上下文质量。",
+        "作者模拟与板卡数据不证明真实机器人可靠性。"
       ],
       "mobile": {
-        "headline": "治理证据要三层",
-        "summary": "3条官方信号，覆盖评测、审阅与密码迁移。",
+        "headline": "先验收，再外推",
+        "summary": "2条公开信号，覆盖开放模型与边缘 VLA。",
         "primaryUses": [
-          "安全团队查运行证据",
-          "治理团队查外部复核"
+          "平台团队查部署接口",
+          "机器人团队查实体证据"
         ],
-        "proofBoundary": "官方材料仍需日志、审计与接口级证据。"
+        "proofBoundary": "发布与作者测量仍需独立复现、真实负载或实体测试。"
       }
     },
     "changeSummary": {
-      "headline": "12月4日17点新增3条 AI 治理与安全信号",
+      "headline": "12月5日08点新增2条开放模型与具身部署信号",
       "freshFacts": [
-        "本期新增 OpenAI 的三层对齐测量说明。",
-        "本期新增 Anthropic 的内部对抗审阅摘录。",
-        "本期新增八方支持后量子密码迁移的联合声明。"
+        "本期新增 Qwen 4 公开页所列多模态、许可与多运行时入口。",
+        "本期新增 Ash 公开页所列模拟/板卡测量及实体验证缺口。"
       ],
       "repeatedContext": [
-        "仍是官方材料，不能替代独立安全审计。",
-        "延续 Agent 上线需要权限、日志与外部复核的背景。"
+        "延续开放模型须用本地负载验证的既有边界。",
+        "延续具身模型须以实体测试检验的既有边界。"
       ]
     },
     "coverageMix": [
       {
-        "label": "核对上线证据链",
+        "label": "核对开放模型部署清单",
         "count": 1,
-        "meaning": "用来更新离线、日志与对抗审计清单。"
+        "meaning": "用来更新平台团队的许可、运行时与输入模态核对表。"
       },
       {
-        "label": "核对治理与密码证据",
-        "count": 2,
-        "meaning": "用来检查反对意见、外部复核和接口迁移状态。"
+        "label": "核对边缘机器人验收清单",
+        "count": 1,
+        "meaning": "用来检查机器人团队的板卡、仿真、实体和回退证据。"
       }
     ],
     "sourceFamilies": [
       {
         "family": "official",
-        "label": "官方研究与政策原文",
-        "count": 3,
-        "role": "核对发布、方法、联合立场与来源边界。"
+        "label": "平台承载的厂商公开原文",
+        "count": 2,
+        "role": "只核对发布、作者方法和自述范围；性能与安全需独立证明。"
       }
     ],
     "sourceRisk": {
-      "label": "官方材料集中",
-      "note": "全部来自官方原文，集中于发布方的流程、立场与方法，不能替代独立结果。",
-      "nextCheck": "补查系统卡、审计报告、监管文件与供应商接口公告。"
+      "label": "单一平台与厂商材料集中",
+      "note": "2/2 来自同一平台承载的厂商发布；来源集中只能证明发布与作者自述，不能构成独立性能或安全证据。",
+      "nextCheck": "下一步核对独立原文模型卡、代码仓库、第三方基准复现、运行时公告及实体测试报告。"
     },
     "overreadBoundary": {
-      "label": "不要把治理材料读成安全认证",
-      "body": "本期适合用来整理证据缺口，不要过度推断实际保护效果。",
-      "doNotConclude": "不能据此证明模型部署安全、审阅有效或服务已经完成后量子迁移。",
-      "useInstead": "先把官方原文、日志、审计与接口公告用来建立逐项复核清单。"
+      "label": "不要把开放入口或作者测试读成生产证明",
+      "body": "本期适合建立试验与验收清单，不应据此外推实际成本、可靠性或安全性。",
+      "doNotConclude": "不能据此证明模型在所有运行时可用，或机器人已在真实环境可靠运行。",
+      "useInstead": "先把发布原文、模型卡、可复现配置、第三方基准与实体测试报告用来建立验收清单。"
     },
     "topicGroups": [
       {
-        "id": "agent",
-        "label": "Agent 上线证据",
+        "id": "model",
+        "label": "核对开放模型部署清单",
         "count": 1,
         "itemIds": [
-          "openai-alignment-measurement-2026-12-04"
+          "qwen4-open-multimodal-release-2026-12-05"
         ],
-        "meaning": "用来核对评测、日志和对抗审计。"
+        "meaning": "用来检查平台团队的许可、运行时和多模态长上下文接口。"
       },
       {
-        "id": "policy",
-        "label": "治理与密码迁移",
-        "count": 2,
+        "id": "infrastructure",
+        "label": "核对边缘机器人验收清单",
+        "count": 1,
         "itemIds": [
-          "openai-post-quantum-joint-statement-2026-12-04",
-          "anthropic-risk-report-adversarial-review-2026-12-04"
+          "ash-compact-robot-model-2026-12-05"
         ],
-        "meaning": "用来检查外部复核与接口迁移证据。"
+        "meaning": "用来检查机器人团队的板卡、仿真、实体与故障回退证据。"
       }
     ],
     "trendNotes": [
       {
-        "topic": "Agent 治理",
-        "label": "评测进入运行期",
-        "note": "跨期看，Agent 上线已连续从功能展示转向日志、权限与对抗证据。",
-        "boundary": "不证明控制有效，仍需官方系统卡、审计与真实运行数据复核。"
+        "topic": "开放模型",
+        "label": "工程接口成为发布的一部分",
+        "note": "跨期看，模型发布越来越与运行时、格式和部署入口绑定。",
+        "boundary": "不证明具体性能或成本，下一步仍需模型卡、运行时公告与第三方独立基准复现。"
       },
       {
-        "topic": "密码敏捷性",
-        "label": "身份依赖被前置",
-        "note": "跨期看，AI 连接器和服务身份连续成为安全治理的共同依赖。",
-        "boundary": "不证明接口已迁移，仍需供应商公告、测试记录与第三方审计。"
+        "topic": "具身智能",
+        "label": "边缘指标需回到实体",
+        "note": "跨期看，边缘具身模型开始更具体披露板卡测量与仿真协议，但实体证据仍是持续缺口。",
+        "boundary": "不证明仿真增益迁移到真实环境，仍需受控实体复现。"
       }
     ],
     "topicContinuity": [
       {
-        "topic": "agent",
-        "label": "上线证据加厚",
+        "topic": "model",
+        "label": "部署链条更完整",
         "status": "stronger",
-        "previousPattern": "上次归档聚焦持续 Agent 的权限、审批与活动记录。",
-        "currentSignal": "本期新增官方原文，把静态评测、部署观察和对抗审计并列。",
-        "signalDirection": "证据链要求增强，但不是安全结论增强。",
-        "stillUnproven": "不证明具体 Agent 安全，仍需系统卡、日志和独立审计。"
+        "previousPattern": "此前归档持续记录开放模型、运行时和评测材料。",
+        "currentSignal": "本期公开页把模型许可、多模态输入与多个运行时入口放在同一发布事实中。",
+        "signalDirection": "试用路径更清晰，但性能结论未增强。",
+        "stillUnproven": "不证明所有格式、硬件或长上下文任务都已可生产运行；仍需模型卡、运行时公告与第三方独立压测。"
       },
       {
-        "topic": "policy",
-        "label": "治理工件增多",
+        "topic": "infrastructure",
+        "label": "边缘测量更具体",
         "status": "stronger",
-        "previousPattern": "此前归档持续记录政策与安全治理的官方材料。",
-        "currentSignal": "本期新增审阅摘录与联合声明两类可核对治理工件。",
-        "signalDirection": "治理可见性增强，但实施证明仍未增加。",
-        "stillUnproven": "不证明整改或迁移完成，仍需官方公告、审计和接口测试数据。"
+        "previousPattern": "此前归档的具身和 Agent 信号多停留在模型或评测层。",
+        "currentSignal": "本期作者公开板卡、仿真与实体验证缺口。",
+        "signalDirection": "信号更强：可复核测量工件增加，但实体可靠性证据未增强。",
+        "stillUnproven": "仍需第三方在真实任务、未见场景和故障条件下验证。"
       }
     ],
     "companyContinuity": [
       {
-        "company": "OpenAI",
-        "label": "从产品到证据链",
-        "lastMention": "上次归档提到 OpenAI 的 Dots 扩展与审批控制。",
-        "whatChanged": "本期新增对齐测量说明和密码迁移联合立场。",
-        "stillUnproven": "不证明具体产品安全，仍需官方系统卡、运行日志与独立审计。"
+        "company": "Hugging Face",
+        "label": "从模型托管到部署入口",
+        "lastMention": "上次归档提到平台托管的开放 Agent 与评测材料。",
+        "whatChanged": "本期新增 Qwen 4 多运行时入口与 Ash 具身模型公开材料。",
+        "stillUnproven": "仍不证明平台承载的发布材料已获生产、性能或安全认证；需模型卡、独立评测与审计报告。"
       },
       {
-        "company": "Anthropic",
-        "label": "治理材料公开",
-        "lastMention": "此前归档持续收录 Anthropic 的安全与治理信号。",
-        "whatChanged": "本期新增内部对抗审阅摘录，并作为联合声明签署方出现。",
-        "stillUnproven": "不证明审阅与迁移已有效，仍需完整报告、官方公告和第三方审计。"
+        "company": "Qwen",
+        "label": "开放模型进入运行时核对",
+        "lastMention": "此前归档持续以开放模型与工程入口作为背景。",
+        "whatChanged": "本期发布页将 Qwen 4 的多模态、许可与多个运行时入口并列。",
+        "stillUnproven": "仍不证明性能或成本；需模型卡、独立本地压测与第三方评测报告。"
       }
     ],
     "sourceConcentration": {
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
       "count": 2,
-      "share": "2/3",
-      "note": "两条事实由 OpenAI News 原文承载，其中联合声明不等于各方产品迁移证明。",
-      "nextCheck": "补查 Anthropic 页面、NIST/CISA 文件及各供应商接口公告。"
+      "share": "2/2",
+      "note": "两条由同一平台承载，分别是模型协作发布与作者研究材料；均须按发布方主张和方法范围阅读。",
+      "nextCheck": "补查原始模型卡、代码仓库、运行时文档和独立复现。"
     }
   },
   "items": [
     {
-      "sourceReliability": "high",
+      "sourceReliability": "medium",
       "verificationStatus": "已核验",
       "claimStatus": "confirmed",
       "originalDependency": "recommended",
-      "sourceType": "official",
-      "trustLevel": "来源层级：官方原文，高可信（实施、效果与覆盖范围仍待外部或运营证据）",
-      "sourceRole": "官方核对",
-      "id": "openai-alignment-measurement-2026-12-04",
+      "sourceType": "research",
+      "trustLevel": "来源层级：公开研究/发布原文，中可信（性能、可复现性与实际部署效果仍需独立证据）",
+      "sourceRole": "厂商主张",
+      "id": "qwen4-open-multimodal-release-2026-12-05",
+      "category": "model",
+      "label": "模型",
+      "source": "Hugging Face Blog",
+      "sourceName": "Hugging Face Blog",
+      "sourceId": "huggingface-blog",
+      "title": "Qwen 4 在 Hugging Face 发布：把原生多模态、百万上下文与主流推理栈放进同一开放入口",
+      "body": "Hugging Face 于12月4日发布 Qwen 4 上线说明：Qwen4-35B-A3B 为原生文本、图像和视频输入的 MoE 模型，标注支持100万 token 上下文，并以 Apache-2.0 提供；页面同时列出 transformers、llama.cpp、vLLM、SGLang 与 MLX 的首日支持。",
+      "summary": "这不是只多一个模型选项：若实际工具链和许可保持一致，团队可在自托管、量化和云端推理间复用同一多模态工作流；但官方/平台页面尚不能证明成本、吞吐或长上下文质量。",
+      "detailBody": "Hugging Face 的公开发布页写明，Qwen4-35B-A3B 为原生多模态 MoE，页面列出约350亿主参数、每 token 约38亿活跃参数、文本/图像/视频输入与100万 token 原生上下文。页面还说明多个常见开源推理栈提供首日支持，并链接模型入口。\n\n这些信息证明公开可用范围、许可和集成入口；并不证明任一硬件、量化格式或业务数据上都能稳定实现页面所述能力。\n\n部署团队还应保存实际运行时版本、量化格式、上下文长度、输入预处理和失败日志，才可比较不同入口的结果。",
+      "trend": "开放模型竞争正从单一权重发布转向“模型、格式、运行时与部署路径”同日协同。",
+      "detailTrend": "对开发团队，真正的迁移成本往往不在下载模型，而在上下文、视觉/视频输入、量化格式和既有运行时是否能共享一套观测与回滚流程。首日支持降低试用摩擦，但不替代针对自身提示、工具和数据边界的验收。",
+      "whyItMatters": "需要私有化或多运行时选择的团队，可把模型许可、输入模态、上下文上限和推理栈支持一起列为选型的第一轮核对项。",
+      "whyRanked": "发布页同时给出模型形态、许可与多个运行时入口，足以形成具体的部署核对动作，而不必依赖二手性能转述。",
+      "detailWhyRanked": "该项的价值在于把开放模型从单独的权重事件，变成一组可复核的工程接口事实。排名不基于任何未独立验证的基准或成本结论。发布页的具体模型入口和运行时清单，是后续比对模型卡与版本文档的来源锚点。原始公开页中可核对的发布方模型入口、测试范围与方法说明，是后续对照模型卡、版本公告和第三方报告的具体来源锚点。",
+      "topReason": "先核对模型、运行时、量化与许可能否共用一条部署链。",
+      "whoShouldCare": "负责私有化模型、边缘/本地推理、平台工程和多模态 Agent 选型的团队。",
+      "impact": "PoC 可直接测试现有推理栈对文本、图像、视频与长上下文的兼容性；生产决策仍要用本地负载、成本和安全评测验证。",
+      "readerUse": "面向负责私有化模型、边缘/本地推理、平台工程和多模态 Agent 选型的团队。，用来更新可复现验收台账。",
+      "nextCheck": "查看模型卡、各运行时的版本说明与独立长上下文/多模态评测；在目标硬件上复测延迟、显存、拒答和工具调用边界。",
+      "followUpQuestions": [
+        "现有 vLLM、llama.cpp 或 MLX 版本是否完整支持所需输入模态和上下文长度？模型卡、版本说明、测试日志或实体测试报告如何核对？",
+        "在真实文档、视频与工具任务中，成本、延迟和安全过滤是否仍符合上线门槛？模型卡、版本说明、测试日志或实体测试报告如何核对？"
+      ],
+      "evidenceThreshold": "需要模型卡、可复现配置、独立评测及本地负载测试，才能把公开发布升级为生产性能或经济性结论。",
+      "claimBoundary": "该页证明 Qwen 4 的公开入口、所列架构/许可与首日集成范围；不证明基准领先、100万上下文在所有任务有效，或任何部署环境已可生产运行。",
+      "counterEvidence": "若模型卡、运行时 issue 或独立测试显示某格式缺失、长上下文显著退化、显存/延迟不达标或许可约束不匹配，应下调部署就绪度。 应以独立基准复现、模型卡/运行时 issue、测试日志或实体测试报告作为可观察证据。",
+      "sourceUrl": "https://huggingface.co/blog/qwen4",
+      "originalUrl": "https://huggingface.co/blog/qwen4",
+      "provenance": "厂商主张：Hugging Face Blog 的公开页支持发布方所述的Qwen 4 模型入口、许可与运行时支持；不构成独立性能或安全认证。",
+      "companies": [
+        "Qwen",
+        "Hugging Face"
+      ],
+      "tags": [
+        "开放模型",
+        "多模态",
+        "长上下文",
+        "推理部署"
+      ],
+      "publishedAt": "2026-12-04T08:00:00+00:00",
+      "time": "12/04 JST",
+      "selectionScore": {
+        "impact": 5,
+        "novelty": 4,
+        "narrativeStrength": 4,
+        "evidenceQuality": 4,
+        "readerUtility": 5,
+        "total": 22,
+        "note": "公开模型与多运行时入口可直接转为部署核对，但能力和成本仍是发布方/平台材料。"
+      },
+      "editorScore": {
+        "impact": 5,
+        "novelty": 4,
+        "evidenceQuality": 4,
+        "readerUtility": 5,
+        "total": 18
+      }
+    },
+    {
+      "sourceReliability": "medium",
+      "verificationStatus": "已核验",
+      "claimStatus": "confirmed",
+      "originalDependency": "recommended",
+      "sourceType": "research",
+      "trustLevel": "来源层级：公开研究/发布原文，中可信（性能、可复现性与实际部署效果仍需独立证据）",
+      "sourceRole": "厂商主张",
+      "id": "ash-compact-robot-model-2026-12-05",
       "category": "research",
       "label": "研究",
-      "source": "OpenAI News",
-      "sourceName": "OpenAI News",
-      "sourceId": "openai-news",
-      "title": "OpenAI 说明对齐测量框架：静态评测不能替代部署观察与对抗审计",
-      "body": "OpenAI 于12月3日发布对齐测量说明，将已知风险的静态评测、训练/部署观察与对抗审计并列，并明确单一测量无法穷尽真实环境行为。",
-      "summary": "对 Agent 而言，排行榜或离线评测只能提供一部分证据；上线前还要验证真实工具链、长期轨迹和主动找错的覆盖缺口。",
-      "detailBody": "OpenAI 的说明把对齐测量分为三类：针对已知风险的静态评测、训练和部署中的行为观察，以及用审计 Agent 主动诱发失配的对抗审计。页面明确指出，不可能穷尽模型会遇到的每一种环境。\n\n原文还列出静态评测的外部有效性、部署监控的漏检与稀有失败、对抗审计的访问和搜索预算等局限。它支持的是一套测量分工，不是某个模型已安全的结论。",
-      "trend": "Agent 验收正从一次性分数转向“离线、运行中、对抗式”三层证据链。",
-      "detailTrend": "随着模型更能识别评测环境，单一固定测试的代表性会下降。对齐测量开始转向离线回归、生产观察与对抗演练的组合，并要求分别理解不同场景下的行为差异，以及模型对测试线索的识别能力如何变化。",
-      "whyItMatters": "这为团队补齐 Agent 上线证据链提供了明确框架：既测已知错误，也观察真实工具调用，并安排主动找错。",
-      "whyRanked": "官方研究说明直接讨论评测与真实部署之间的缺口，能转成安全、工程和采购共同使用的验收清单。",
-      "detailWhyRanked": "OpenAI 原文逐项列出静态评测的外部有效性、部署监控漏检与对抗审计成本，使该项不只是新增一个分数，而是把“评测通过”拆回三类可核对证据。因为真实任务、监控能力和审计预算不同，团队不能把方法框架当作自身系统的安全证明。",
-      "topReason": "把静态分数、运行日志和对抗审计放进同一上线门槛。",
-      "whoShouldCare": "负责 Agent 安全评估、模型治理、自动化上线和内控审计的团队。",
-      "impact": "上线门槛应增加真实任务抽样、工具权限回放和高后果失败的对抗演练，而不是只保存离线成绩。",
-      "readerUse": "安全与工程团队用来更新评测台账：每项关键能力分别标记离线证据、部署日志证据和对抗审计的缺口。",
-      "nextCheck": "查看公开系统卡、独立评测报告、内部审计日志与红队复测，核对该框架是否在具体模型和业务中落实。",
+      "source": "Hugging Face Blog",
+      "sourceName": "Hugging Face Blog",
+      "sourceId": "huggingface-blog",
+      "title": "Ash 紧凑机器人模型公开：把 VLA 压缩、微调与边缘设备验证连成一条证据链",
+      "body": "Multiverse Computing 于12月4日在 Hugging Face 公开 Ash-Droid 与 Ash-Libero：两者基于 π0.5 压缩并再训练，作者报告在模拟基准与 Jetson Orin Nano 上的尺寸、内存和延迟比较，同时明确实体机器人成功率仍待受控对照。",
+      "summary": "物理 AI 的关键瓶颈不只在模型分数，也在能否装进控制板并持续运行。该材料提供了值得复查的测量路径，但所有性能数字首先仍是作者自己运行的结果。",
+      "detailBody": "作者公开两种紧凑视觉—语言—动作模型及其模型卡入口，并描述了压缩、蒸馏式再训练和微调流程。文章报告在模拟机器人基准、数据中心/桌面 GPU 与 Jetson Orin Nano 上的比较，也明确说明任务成功率来自模拟环境和作者自己的运行。\n\n页面的“范围”段落还把受控实体机器人成功率列为下一步。因而它可作为边缘 VLA 可测量性的信号，不能写成已验证的真实机器人可靠性或安全结论。",
+      "trend": "具身模型的竞争指标开始从参数量和排行榜扩展到控制板内存、延迟、测量协议与实体复现。",
+      "detailTrend": "要把 VLA 放进机器人，团队需要同时检查控制循环速度、峰值内存、硬件软件栈、仿真到实体的差距和失效保护。单一模拟基准或设备演示不足以回答这些问题。把相同硬件、软件版本、控制频率和故障注入写入测试记录，才能判断该类边缘优化是否跨环境保持。",
+      "whyItMatters": "机器人团队可以据此将“能否在目标板卡运行”和“是否在实体场景有效”拆成两道独立上线门槛。",
+      "whyRanked": "原文同时披露压缩路径、测试硬件、测量限制和下一步实体验证，读者可把它转换为可审计的边缘部署清单。",
+      "detailWhyRanked": "这不是把作者的分数当作市场事实；它的信号价值在于，发布方已把尺寸、延迟和评测范围写出，方便用相同协议或独立实体测试进行证伪。原文明确模拟与作者自测的范围，读者可据此要求模型卡、代码和独立实体报告，而非复述排名。原始公开页中可核对的发布方模型入口、测试范围与方法说明，是后续对照模型卡、版本公告和第三方报告的具体来源锚点。",
+      "topReason": "边缘 VLA 要同时过内存、延迟、仿真和实体四道验证。",
+      "whoShouldCare": "负责机器人基础模型、嵌入式推理、仿真评测和现场安全的研发与运营团队。",
+      "impact": "团队可先复现目标板卡的内存与延迟，再将实体任务成功率、网络中断和故障降级列为单独验收，而非从仿真成绩外推。",
+      "readerUse": "面向负责机器人基础模型、嵌入式推理、仿真评测和现场安全的研发与运营团队。，用来更新可复现验收台账。",
+      "nextCheck": "核对模型卡、训练数据与代码；用独立团队和相同硬件复跑，并在真实机器人、不同场景和故障注入下报告成功率及安全失败。",
       "followUpQuestions": [
-        "哪些高后果工具调用尚只有离线分数、没有运行日志或模型卡证据？",
-        "对抗审计报告是否覆盖了凭据、越权、隐瞒失败和跨系统写入？"
+        "目标板卡在真实控制闭环中是否保持所需帧率、功耗和热稳定性？模型卡、版本说明、测试日志或实体测试报告如何核对？",
+        "压缩和微调后的模型在未见物体、网络故障和紧急停止条件下会怎样失效？模型卡、版本说明、测试日志或实体测试报告如何核对？"
       ],
-      "evidenceThreshold": "需要系统卡、真实任务日志、独立红队或审计报告，才能把该方法信号升级为已确认的具体系统控制结论。",
-      "claimBoundary": "该文证明 OpenAI 发布了其测量方法与已知局限；不证明任一模型在外部部署中安全，也不证明三类测量已覆盖所有失败模式。",
-      "counterEvidence": "若独立红队在真实工具链发现离线测试未捕捉的高后果失败，或日志显示监控漏检，应下调现有评测的代表性。",
-      "sourceUrl": "https://openai.com/index/how-we-measure-alignment/",
-      "originalUrl": "https://openai.com/index/how-we-measure-alignment/",
-      "provenance": "OpenAI News 官方研究说明可核对12月3日发布、三类测量方法及其局限；具体模型与部署效果仍需系统卡、日志和独立审计验证。",
+      "evidenceThreshold": "需要开源代码/模型卡、独立复现和受控实体机器人测试，才能将作者的模拟与设备数据升级为可靠性或生产适用性结论。",
+      "claimBoundary": "该文证明作者发布模型、描述测量设置并报告其结果；不证明真实机器人任务更安全、更可靠，也不证明第三方可复现全部数字。",
+      "counterEvidence": "若独立复现无法达到报告的内存/延迟或仿真差距，或实体测试在未见场景出现高后果失败，应下调其边缘部署信号。 应以独立基准复现、模型卡/运行时 issue、测试日志或实体测试报告作为可观察证据。",
+      "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "originalUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "provenance": "厂商主张：Hugging Face Blog 的公开页支持发布方所述的Ash 模型、测试设置与范围；不构成独立性能或安全认证。",
       "companies": [
-        "OpenAI"
+        "Multiverse Computing",
+        "Hugging Face"
       ],
       "tags": [
-        "对齐评测",
-        "Agent 安全",
-        "对抗审计",
-        "部署监控"
+        "具身智能",
+        "机器人",
+        "边缘推理",
+        "模型压缩"
       ],
-      "publishedAt": "2026-12-03T00:00:00+00:00",
-      "time": "12/03 JST",
-      "selectionScore": {
-        "impact": 5,
-        "novelty": 4,
-        "narrativeStrength": 4,
-        "evidenceQuality": 4,
-        "readerUtility": 5,
-        "total": 22,
-        "note": "官方原文同时说明方法与限制，能落到可执行的上线验收，但不是独立安全验证。"
-      },
-      "editorScore": {
-        "impact": 5,
-        "novelty": 4,
-        "evidenceQuality": 4,
-        "readerUtility": 5,
-        "total": 18
-      }
-    },
-    {
-      "sourceReliability": "high",
-      "verificationStatus": "已核验",
-      "claimStatus": "confirmed",
-      "originalDependency": "recommended",
-      "sourceType": "official",
-      "trustLevel": "来源层级：官方原文，高可信（实施、效果与覆盖范围仍待外部或运营证据）",
-      "sourceRole": "官方核对",
-      "id": "openai-post-quantum-joint-statement-2026-12-04",
-      "category": "policy",
-      "label": "政策",
-      "source": "OpenAI News",
-      "sourceName": "OpenAI News",
-      "sourceId": "openai-news",
-      "title": "八家科技公司联署推进后量子密码迁移：AI 系统也需纳入密钥更新清单",
-      "body": "OpenAI 于12月2日发布与 Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft 和 Oracle 的联合声明，支持采用 NIST 后量子密码标准并加快迁移。",
-      "summary": "对 AI 平台而言，模型和 Agent 的身份、密钥、证书、数据管道与供应商接口也依赖密码基础设施；迁移应先做资产盘点和依赖验证。",
-      "detailBody": "OpenAI 发布的联合声明由八家科技公司署名，支持美国政府关于采用 NIST 后量子密码标准并尽快推进迁移的指引。原文没有公布各家公司产品的迁移时间表、覆盖范围或完成度。\n\n对运行模型、插件和 Agent 的组织而言，迁移对象不只是通用 IT：还包括服务身份、API 密钥、证书、模型数据管道和外部工具连接。声明是行业立场信号，不是某项服务已完成迁移的证明。",
-      "trend": "AI 系统的长期安全议题正在与传统密码迁移计划合流，身份和连接器将成为共同的清点对象。",
-      "detailTrend": "Agent 越多地调用外部工具，证书、密钥轮换和供应链依赖越难仅靠平台团队单独处理。联合声明仅支持 NIST 标准与加快迁移，没有给出产品完成度，因此密码资产清册要细到接口和服务身份。这样可提前发现无法替换的连接器与遗留协议。",
-      "whyItMatters": "它把后量子密码从抽象安全议题落到 AI 工作流：先确认哪些身份、API 和数据链路会被迁移窗口影响。",
-      "whyRanked": "多家基础设施与模型公司共同签署，且直接指向 NIST 标准与政府迁移指引，提供了可执行但仍需逐服务核验的安全信号。",
-      "detailWhyRanked": "OpenAI 官方原文列出八家签署方，并直接支持 NIST 标准与美国政府迁移指引，因此这不是对量子风险时间表的预测，而是一份可核对的联合立场。因为声明没有列出实施细节，读者应把它用于启动依赖盘点和供应商问询，而不能推断任何 AI 服务已具备后量子保护。",
-      "topReason": "先盘点 Agent 身份、证书和外部工具依赖，再问供应商迁移证据。",
-      "whoShouldCare": "负责 AI 平台安全、PKI、云身份、供应链治理和关键数据管道的团队。",
-      "impact": "安全路线图需要把模型调用、插件、服务账户和跨云数据链路纳入加密敏捷性与证书轮换测试。",
-      "readerUse": "AI 平台安全与 PKI 团队用来更新密码资产清单，并按工作流列出密钥、证书、协议和供应商迁移状态。",
-      "nextCheck": "核对 NIST 标准、CISA 指引、各云/模型供应商的产品公告、密码清单和第三方迁移审计。",
-      "followUpQuestions": [
-        "哪些 Agent 服务账户和插件仍依赖难以替换的证书、协议或资产清单记录？",
-        "供应商能否提供按服务、区域和接口拆分的后量子迁移计划与测试记录？"
-      ],
-      "evidenceThreshold": "需要供应商产品公告、密码资产清单、迁移测试记录和独立安全审计，才能把联合立场升级为已确认的具体 AI 服务后量子准备度。",
-      "claimBoundary": "该联合声明证明八家公司支持加快采用 NIST 后量子密码标准；不证明任何一家已完成产品迁移，也不证明组织已消除量子相关风险。",
-      "counterEvidence": "若供应商无法提供接口级公告、旧协议替代说明或迁移测试记录，相关 AI 工作流的准备度应下调。",
-      "sourceUrl": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-      "originalUrl": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-      "provenance": "OpenAI News 官方联合声明发布并确认12月2日八方对 NIST 标准、政府指引及 AI 模型服务密码迁移的支持；各产品的迁移状态仍需供应商公告、清单和审计证据。",
-      "companies": [
-        "OpenAI",
-        "Anthropic",
-        "Amazon",
-        "Google",
-        "Microsoft",
-        "Apple",
-        "Cloudflare",
-        "Oracle"
-      ],
-      "tags": [
-        "后量子密码",
-        "AI 安全",
-        "身份治理",
-        "供应链"
-      ],
-      "publishedAt": "2026-12-02T00:00:00+00:00",
-      "time": "12/02 JST",
-      "selectionScore": {
-        "impact": 5,
-        "novelty": 4,
-        "narrativeStrength": 4,
-        "evidenceQuality": 4,
-        "readerUtility": 5,
-        "total": 22,
-        "note": "多方官方联合声明直接指向标准和迁移动作，但不提供任何产品完成度，需按接口复核。"
-      },
-      "editorScore": {
-        "impact": 5,
-        "novelty": 4,
-        "evidenceQuality": 4,
-        "readerUtility": 5,
-        "total": 18
-      }
-    },
-    {
-      "sourceReliability": "high",
-      "verificationStatus": "已核验",
-      "claimStatus": "confirmed",
-      "originalDependency": "recommended",
-      "sourceType": "official",
-      "trustLevel": "来源层级：官方原文，高可信（实施、效果与覆盖范围仍待外部或运营证据）",
-      "sourceRole": "官方核对",
-      "id": "anthropic-risk-report-adversarial-review-2026-12-04",
-      "category": "policy",
-      "label": "政策",
-      "source": "Anthropic Newsroom",
-      "sourceName": "Anthropic Newsroom",
-      "sourceId": "anthropic-news",
-      "title": "Anthropic 公开风险报告内部对抗审阅摘录：安全评估需要可追问的反对意见",
-      "body": "Anthropic 于12月2日在其 Responsible Scaling Policy 页面公开了对2026年8月风险报告的内部对抗审阅摘录，并说明评论代表作者观点、外部评估仍另行进行。",
-      "summary": "安全报告不应只有结论和流程；让反对意见可被追问，能帮助董事会、采购和风险团队区分“已审阅”与“已证实”。",
-      "detailBody": "Anthropic 在其 RSP 页面新增内部 Alignment Stress-Testing Team 对8月风险报告的对抗审阅摘录，并说明这些评论反映作者个人观点。页面称内部审阅通常不公开，此次发布是为了展示审阅过程的一种形态。\n\n同页也强调，这类内部反馈只是安全、安保和研究团队所用证据的一部分，并补充外部评估。公开摘录本身不等于完整未删节报告、独立审计或监管认可。",
-      "trend": "前沿模型治理开始把“谁提出异议、异议如何进入证据链”视为安全报告质量的一部分。",
-      "detailTrend": "模型治理的可追溯性不只来自结论，还来自反对意见是否留下记录、是否能被外部追问。Anthropic 说明摘录仅反映作者观点且另有外部评估，这使内部流程与独立证据必须分开阅读。",
-      "whyItMatters": "采购和治理团队可以把反对意见、外部复核和整改追踪纳入安全材料的阅读顺序，而不是只比较承诺措辞。",
-      "whyRanked": "该材料是官方新增的治理透明度信号，并明确指出内部审阅与外部评估的边界，适合转化为供应商尽调问题。",
-      "detailWhyRanked": "Anthropic 官方 RSP 页面明确标注摘录来自内部对抗审阅、评论反映作者个人观点，并说明外部评估另行进行；这让公开审阅摘录成为可观察的治理工件，而非单纯安全声明。判断治理有效性仍要回到完整报告、外部评估与后续整改证据。",
-      "topReason": "把反对意见、外部复核和整改闭环写进模型供应商尽调。",
-      "whoShouldCare": "审计委员会、模型风险负责人、采购法务与需要审阅前沿模型安全材料的团队。",
-      "impact": "供应商问卷可增加：审阅者独立性、异议记录、未采纳意见理由、外部评估范围及整改截止时间。",
-      "readerUse": "治理与采购团队用来检查安全报告是否同时提供结论、反对意见、外部复核路径和可追踪的整改证据。",
-      "nextCheck": "查阅完整风险报告、第三方评估范围、后续整改公告与适用监管文件，确认摘录中的问题是否被独立复核。",
-      "followUpQuestions": [
-        "审阅者能否访问未删节报告，哪些异议被采纳或保留？",
-        "外部评估报告覆盖哪些模型、能力阈值和整改验证？"
-      ],
-      "evidenceThreshold": "需要未删节或可审计的报告、独立评估结论、整改记录和监管或董事会监督材料，才能把透明度信号升级为已确认的治理有效性结论。",
-      "claimBoundary": "该页面证明 Anthropic 公开了内部对抗审阅摘录和流程说明；不证明8月风险报告结论正确，也不证明其控制已在外部环境中有效。",
-      "counterEvidence": "若独立评估报告发现未披露的重大问题、整改记录没有闭环，或审阅范围不足以覆盖高风险能力，应降低透明度信号的权重。",
-      "sourceUrl": "https://www.anthropic.com/responsible-scaling-policy",
-      "originalUrl": "https://www.anthropic.com/document/aug-2026-risk-report-review",
-      "provenance": "Anthropic Newsroom 官方 RSP 页面发布并说明12月2日新增的内部对抗审阅摘录、作者观点和外部评估边界；报告完整性和控制有效性仍待独立审计。",
-      "companies": [
-        "Anthropic"
-      ],
-      "tags": [
-        "风险报告",
-        "安全治理",
-        "对抗审阅",
-        "外部评估"
-      ],
-      "publishedAt": "2026-12-02T00:00:00+00:00",
-      "time": "12/02 JST",
+      "publishedAt": "2026-12-04T07:00:00+00:00",
+      "time": "12/04 JST",
       "selectionScore": {
         "impact": 4,
         "novelty": 4,
         "narrativeStrength": 4,
-        "evidenceQuality": 4,
+        "evidenceQuality": 3,
         "readerUtility": 5,
-        "total": 21,
-        "note": "官方政策页提供可核对的透明度动作，并清楚保留完整报告与独立评估的证据边界。"
+        "total": 20,
+        "note": "作者透明披露硬件、协议和限制，适合作为复现清单；性能仍非独立认证。"
       },
       "editorScore": {
         "impact": 4,
         "novelty": 4,
-        "evidenceQuality": 4,
+        "evidenceQuality": 3,
         "readerUtility": 5,
-        "total": 17
+        "total": 16
       }
     }
   ],
