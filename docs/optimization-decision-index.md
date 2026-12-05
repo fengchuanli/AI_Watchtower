@@ -7,8 +7,15 @@ This index is a short companion to `docs/optimization-log.md`. It helps daily op
 - Plan: `docs/optimization-plan.md`
 - Window: 2026-11-17 through 2026-12-16
 - Current phase: Phase 3, Detail Pages That Read Like Briefings
-- Last indexed run: 2026-12-04 12:41 JST
-- Network status: local `git pull --ff-only origin main` could not resolve `github.com`; this run used the current local `main` baseline.
+- Last indexed run: 2026-12-05 23:09 JST
+- Network status: authorized retry confirmed `origin/main` is current before this run.
+
+## Current Cycle Day 15 Completion
+
+- Complete: Detail pages now end with a compact “读到这里，下一步只选一个” action strip after the source list. It offers only the original source for complete facts or a return to the concrete next check, so reader impact, next-check work, and source framing do not reopen the same conclusion.
+- Boundary: This changes only the closing reader path. It does not alter any item’s fact, impact, trend, source URL, source role, claim status, original dependency, evidence boundary, ranking, or follow-up questions.
+- Guard: `scripts/validate-site.mjs` requires the exit strip’s two-path wording and phone layout; `docs/detail-page-review-guide.md` records that it cannot restate the article’s conclusion.
+- Next useful task: Day 16 — tighten one dense paragraph pattern only when it makes a source boundary or practical use easier to scan.
 
 ## Current Cycle Day 14 Completion
 

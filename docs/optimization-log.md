@@ -11952,3 +11952,13 @@ Use this file to record every automated or manual optimization. New entries go a
 - Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、6 份相关 JSON 解析和6个静态 HTML 壳解析通过；`node scripts/validate-pages.mjs` 通过，`git diff --check` 通过。`node scripts/validate-data.mjs` 对既有12月3日当前版及最新归档报告字段完整性、排序、来源边界与连续性元数据告警；本轮未改动这批已发布数据。`node scripts/validate-site.mjs` 仍报告既有首页阅读路径、跨页导航文案和 feed metadata 三项基线断言；未改页面实现或掩盖问题。
 - Commit note：【新闻更新】发布08点AI新闻：0条当前窗口无新增信号。
 
+## 2026-12-05 23:09 JST｜20点内容优化
+
+- Focus：完成当前 30 天计划 Day 15。详情页在来源清单之后新增紧凑的“读到这里，下一步只选一个”收束区：读者只需选择回原文核对完整事实，或回到具体的下一步核对；不再在文章结尾重述影响、趋势或来源免责声明。
+- Changed files：`news-detail.js`、`styles.css`、`scripts/validate-site.mjs`、`docs/detail-page-review-guide.md`、`docs/optimization-decision-index.md`、`docs/optimization-log.md`。
+- 网站可见变化：打开任一站内新闻详情页并读到来源列表后，读者现在会看到两个明确出口——按原文依赖级别打开完整原文，或回到“下一步核对”；手机端该区块会纵向排列，避免结尾重复占用阅读空间。
+- Boundary：只调整详情页结尾的阅读与核验路径；未改写新闻事实、读者影响、趋势判断、来源 URL、来源角色、声明状态、原文依赖、证据边界、排名或追问内容。原文仍是完整事实的入口。
+- Verification：`node --check news-detail.js`、`node --check scripts/validate-site.mjs`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、`node scripts/build-derived-data.mjs --check` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仅输出既有首页阅读路径、跨页导航文案与 feed metadata 三项基线提示；本轮新增详情页结尾守卫已通过。
+- Sync：编辑前普通 `git pull --ff-only origin main` 因 DNS 无法解析失败；授权网络重试成功，确认 `origin/main` 已是最新。
+- Commit：待本轮实现提交后补记。
+

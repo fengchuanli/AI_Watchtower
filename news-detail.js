@@ -1726,6 +1726,18 @@ function renderDetail(item, data) {
       </ol>
     </section>
 
+    <section class="detail-reading-exit" aria-label="读完后的核验路径">
+      <div>
+        <p class="eyebrow">Close The Loop</p>
+        <h2>读到这里，下一步只选一个</h2>
+        <p>完整事实回原文；想继续跟进，再回到本页的具体核验项。不重复结论，也不把本站当作原文替代。</p>
+      </div>
+      <div class="detail-reading-exit-actions">
+        <a class="button primary" href="${escapeHtml(originalUrl)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(`${sourceName}：查看完整原文（在新窗口打开）`)}">${escapeHtml(getDetailOriginalDependencyLabel(item))}：查看原文 ↗</a>
+        <a class="button secondary" href="#incident-next">回到下一步核对 ↑</a>
+      </div>
+    </section>
+
     <div class="detail-actions">
       <a class="button primary" href="./#feed">返回新闻流</a>
       <a class="button secondary" href="./all-news.html">查看全部 AI 新闻</a>

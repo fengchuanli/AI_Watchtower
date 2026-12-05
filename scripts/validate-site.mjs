@@ -785,6 +785,9 @@ if (
   !/incident-jump-intro/.test(detailJs) ||
   !/按目的跳读/.test(detailJs) ||
   !/手机可横向滑动查看全部/.test(detailJs) ||
+  !/detail-reading-exit/.test(detailJs) ||
+  !/读到这里，下一步只选一个/.test(detailJs) ||
+  !/不重复结论，也不把本站当作原文替代/.test(detailJs) ||
   !/quick-summary/.test(detailJs) ||
   !/function getQuickSummary/.test(detailJs) ||
   !/class="canonical-briefing detail-scan-briefing"/.test(detailJs) ||
@@ -847,6 +850,13 @@ if (
   !/\.incident-jump-intro\s*\{[^}]*display:\s*flex;[\s\S]*?\.incident-jump-intro small\s*\{[^}]*color:\s*var\(--fg-muted\);/s.test(styles)
 ) {
   errors.push("News detail mobile jump navigation must explain its reading purpose and stay horizontally scrollable without adding a tall pre-article block.");
+}
+if (
+  !/\.detail-reading-exit\s*\{[^}]*grid-template-columns:\s*minmax\(0, 1fr\) auto;[^}]*border-left:\s*4px solid var\(--cyan\);/s.test(styles) ||
+  !/\.detail-reading-exit-actions\s*\{[^}]*display:\s*grid;/.test(styles) ||
+  !/@media \(max-width: 620px\)\s*\{[\s\S]*?\.detail-reading-exit\s*\{[^}]*grid-template-columns:\s*1fr;/s.test(styles)
+) {
+  errors.push("News detail pages must end with a compact, phone-readable original-source or next-check exit path.");
 }
 if (
   !/class="feed-expand"/.test(appJs) ||

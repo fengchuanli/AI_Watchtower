@@ -119,6 +119,7 @@ The final third of a detail page should close the reader's verification path, no
 2. `nextCheck` gives the first concrete thing to check next.
 3. `followUpQuestions` add at most two sharper editorial questions, each naming the source artifact, observable result, or status change to look for.
 4. The source link list names the original source, source role, date, and AI Watchtower archive context so readers can verify the claim without treating the link block as another article section.
+5. The final action strip offers only two exits: open the original source for complete facts, or return to the concrete next check. It must not repeat `impact`, `detailTrend`, or a longer source caveat.
 
 Do not end by repeating `detailTrend`, `impact`, or the same media-original caveat in longer form. If the ending needs a reminder, use one short sentence that tells readers which complete facts still belong in the original source. A good ending should let a phone reader stop after "先做这一件" plus the source link list and still know exactly where to verify the item.
 
