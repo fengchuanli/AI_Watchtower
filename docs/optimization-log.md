@@ -1,3 +1,15 @@
+## 2026-12-05 23:06 JST｜08点新闻情报更新（补充核验）
+
+- Focus：编辑前已在授权网络下执行 `git pull --ff-only origin main` 并确认同步。本次以已发布的 `news-0800-2026-12-05`（06:00 JST）为基线，只检查其后至本次运行时刻可见的当前信号；没有新增条目同时通过登记来源、可证明时效、非重复和站内事件简报门槛，故不改写当前版或制造重复批次。
+- Sources & boundary：依据 `data/sources.json` 与 `docs/source-policy.md` 复核 OpenAI Developers、Google AI、Hugging Face、AWS Machine Learning、Google Workspace、The Verge AI 等登记 RSS 与候选官方页。Hugging Face、Google、OpenAI 的最新相关条目均早于已发布批次；AWS 的 Kiro/Quick 使用监测页面发布时间也早于该基线，不能倒灌。The Verge RSS 仅给出 Jensen Huang 政治表述和 DoorDash 安全事件转述，前者缺少本期可引用的原始听证/监管材料，后者尚未取得可核验的原始事件公告，均不作为确定 AI 新闻。未使用付费/登录墙正文、随机抓取页、社区讨论、传闻、旧稿或单方营销补数；已查范围不代表全网没有新闻。
+- Candidate intake / archive mirror：`hold-no-safe-batch`；`data/news.json`、`data/news-history.json` 与派生数据不变，避免把已发布窗口前材料或未完成原件核验的媒体线索写成新事实。
+- Changed files：`docs/optimization-log.md`。
+- 网站可见变化：无新增卡片；首页 TOP3、更多新闻流、全部 AI 新闻列表、12月5日归档页和详情页继续显示已发布的开放模型部署与边缘具身 AI 两条中文解读。
+- Archive mirror：not-needed - 当前 `data/news.json` 未改，最新 `data/news-history.json` 镜像与派生数据无需重建。
+- Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、相关 JSON/HTML 解析和 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告既有首页阅读路径、跨页导航文案与 feed metadata 三项基线断言；本轮未改页面或掩盖这些问题。
+- Push scope audit：`push-held-unrelated-ahead` — 本轮开始前本地已有 `2ec91fe`、`664ebf7` 及新闻提交 `200baed` 领先 `origin/main`，不会用本轮推送捎带非本轮提交。
+- Commit note：【新闻更新】发布08点AI新闻：0条当前窗口无新增信号。
+
 ## 2026-12-05 06:00 JST｜08点新闻情报更新
 
 - Focus：编辑前已在授权网络下执行 `git pull --ff-only origin main` 并确认同步。按12月4日17:00至12月5日08:00 JST 的当前窗口，发布2条可核验、非重复的公开发布/研究信号：Qwen 4 的多模态开放模型与运行时入口，以及 Ash 紧凑机器人模型的板卡/仿真测量范围。
