@@ -11960,5 +11960,5 @@ Use this file to record every automated or manual optimization. New entries go a
 - Boundary：只调整详情页结尾的阅读与核验路径；未改写新闻事实、读者影响、趋势判断、来源 URL、来源角色、声明状态、原文依赖、证据边界、排名或追问内容。原文仍是完整事实的入口。
 - Verification：`node --check news-detail.js`、`node --check scripts/validate-site.mjs`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、`node scripts/build-derived-data.mjs --check` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仅输出既有首页阅读路径、跨页导航文案与 feed metadata 三项基线提示；本轮新增详情页结尾守卫已通过。
 - Sync：编辑前普通 `git pull --ff-only origin main` 因 DNS 无法解析失败；授权网络重试成功，确认 `origin/main` 已是最新。
-- Commit：待本轮实现提交后补记。
+- Commit：`550fe36`（【VisionHub网站风格优化】收束详情页原文核验出口）。
 
