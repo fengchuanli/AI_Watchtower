@@ -8563,7 +8563,7 @@
 - Mirror / derived data：当前版与最新归档条目的两处 `detailWhyRanked` 同步；重建 `data/news-today.json` 后，`node scripts/build-derived-data.mjs --check` 通过。
 - Verification：`node --check news-detail.js`、`node scripts/validate-data.mjs`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-pages.mjs`、`node scripts/check-top3-cues.mjs` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告既有首页阅读路径、跨页导航文案和首页 feed metadata 三项基线断言；本轮未改首页实现或掩盖这些提示。
 - Sync：编辑前普通 `git pull --ff-only origin main` 因 DNS 无法解析失败；授权网络重试成功，确认 `origin/main` 已是最新。
-- Commit：待本次提交生成。
+- Commit：`a628ec4`（【VisionHub网站风格优化】精炼详情页核对段落）。
 
 Use this file to record every automated or manual optimization. New entries go at the top.
 
