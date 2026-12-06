@@ -108,6 +108,16 @@
 - Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、6 份相关 JSON 解析、6 个静态 HTML 壳解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍报告既有首页阅读路径、跨页导航文案与 feed metadata 三项断言；本轮未改页面或掩盖这些基线问题。
 - Commit note：【新闻更新】发布17点AI新闻：0条当前窗口无新增信号。
 
+## 2026-12-06 22:57 JST｜08点新闻情报更新（延迟执行）
+
+- Focus：编辑前已在授权网络下执行 `git pull --ff-only origin main` 并确认同步。按恢复政策不补漏跑批次，只复核 12 月 6 日截至本次运行的登记 RSS/官方公开入口；登记的 OpenAI News、Anthropic Newsroom、Google DeepMind/AI 与 Hugging Face Blog 未发现同时具备当天可证明发布日期、原始来源、非重复性和站内事件简报证据的新条目。
+- Sources & boundary：仅用 `data/sources.json` 登记的公开官方/平台原文入口核对。OpenAI 最新公开条目为 12 月 5 日，Anthropic 为 12 月 3 日，Hugging Face 主要候选为 12 月 4 日；Google DeepMind 公开列表虽显示 12 月内容，但未提供可确认在本运行日新增的具体发布日期。未使用付费或登录墙正文、随机页面、社区讨论、传闻、旧闻或厂商单方性能叙述补数；该结论只覆盖已核对的登记入口。
+- Candidate intake / archive mirror：`hold-no-safe-batch`；`data/news.json`、`data/news-history.json`、`data/news-index.json`、`data/news-today.json` 与 `data/trends.json` 保持不变，避免把早前信号重新包装为本次新闻。
+- Changed files：`docs/optimization-log.md`。
+- 网站可见变化：首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页和详情页本次无新增卡片；读者继续查看 12 月 5 日的开放模型与具身部署两条已发布信号。
+- Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs` 与 `git diff --check` 通过；本轮未改页面实现。
+- Commit note：【新闻更新】发布08点AI新闻：0条当前窗口无新增信号。
+
 ## 2026-12-03 22:37 JST｜内容优化
 
 - Focus：完成当前 30 天计划 Day 13。审读历史媒体详情页的阅读路径后，将“完整事实请回原文”提醒前置到文章标题区之后、关键事实与 30 秒速览之前；读者先知道本站不是原文替代，再决定是否继续阅读站内解读。提醒保留最小来源边界，并只给出一个“打开媒体原文”入口。
