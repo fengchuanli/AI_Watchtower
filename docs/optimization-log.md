@@ -8554,6 +8554,17 @@
 
 # AI Watchtower Optimization Log
 
+## 2026-12-06 14:54 JST｜20点内容优化
+
+- Focus：完成当前 30 天计划 Day 16 的一处密集段落收紧。审读本期两条公开研究详情页的“为什么这条值得占用你的时间”后，移除同一条不增加信息的通用来源尾句；保留每条自身的来源锚点、未独立验证边界和可执行的核对/复现用法。Qwen 4 条目改为先核对入口是否匹配现有链路、再实测性能与成本；Ash 条目改为把协议、板卡与实体测试拆入复现清单，不以单项分数替代部署判断。
+- Changed files：`data/news.json`、`data/news-history.json`、`data/news-today.json`、`docs/detail-page-review-guide.md`、`docs/optimization-log.md`。
+- 网站可见变化：打开首页本期 Qwen 4 或 Ash 新闻的站内详情页，在“为什么这条值得占用你的时间”中可更快读到该条目的具体核对动作；重复的泛化来源说明不再占用手机阅读段落，原文链接、来源边界和下一步核验仍完整保留。
+- Boundary：未改新闻事实、发布日期、来源 URL、来源角色、声明状态、原文依赖、排名、趋势判断或证据结论；性能、成本、实体可靠性与第三方复现仍未被写成已验证结果。
+- Mirror / derived data：当前版与最新归档条目的两处 `detailWhyRanked` 同步；重建 `data/news-today.json` 后，`node scripts/build-derived-data.mjs --check` 通过。
+- Verification：`node --check news-detail.js`、`node scripts/validate-data.mjs`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-pages.mjs`、`node scripts/check-top3-cues.mjs` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告既有首页阅读路径、跨页导航文案和首页 feed metadata 三项基线断言；本轮未改首页实现或掩盖这些提示。
+- Sync：编辑前普通 `git pull --ff-only origin main` 因 DNS 无法解析失败；授权网络重试成功，确认 `origin/main` 已是最新。
+- Commit：待本次提交生成。
+
 Use this file to record every automated or manual optimization. New entries go at the top.
 
 ## 2026-06-24 16:04 JST

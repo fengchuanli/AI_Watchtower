@@ -152,6 +152,15 @@ evidenceThreshold：需要客户上线记录、审计日志样例和第三方法
 
 Stop and split when `detailTrend` reads like "趋势 + 对读者怎么用 + 下一步要看什么" in one paragraph. That shape slows mobile scanning and makes fact, interpretation, proof boundary, and next action harder to distinguish.
 
+## Why This Item Is Here
+
+`detailWhyRanked` explains why the signal deserves a reader's time; it is not a second source directory. Keep it to the item-specific editorial judgment, its specific evidence boundary, and at most one concrete source anchor that has not already appeared in that paragraph.
+
+- Delete a reusable closing sentence that merely says the original page can be checked against model cards, version notes, or third-party reports when the paragraph has already named the actual model entry, test scope, method, or evidence path.
+- Keep the item-specific anchor and any negative boundary such as `不基于任何未独立验证的基准或成本结论`; do not shorten away uncertainty to make a paragraph neater.
+- The source panel, `provenance`, `claimBoundary`, `nextCheck`, and the original link remain the complete verification path. Do not move their jobs into this ranking explanation.
+- Review one item manually at a time. A repeated phrase can be necessary when it introduces a different proof object or preserves a material qualification.
+
 ## Trend Voice Without Repeated Labels
 
 趋势段落直接写清“什么正在变化、为什么”，不要在已有趋势标题后，每段再加“这意味着”“趋势上看”或“从趋势角度看”。通用详情页用“03 · 趋势判断”定位章节、“可能带来的变化”提出阅读问题，保留“趋势推断｜尚未被证据锁定”的状态提示；正文无需再次解释自己是趋势段。
