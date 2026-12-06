@@ -11962,3 +11962,13 @@ Use this file to record every automated or manual optimization. New entries go a
 - Sync：编辑前普通 `git pull --ff-only origin main` 因 DNS 无法解析失败；授权网络重试成功，确认 `origin/main` 已是最新。
 - Commit：`550fe36`（【VisionHub网站风格优化】收束详情页原文核验出口）。
 
+## 2026-12-06 12:41 JST｜17点新闻情报更新（提前执行）
+
+- Focus：编辑前已在授权网络下执行 `git pull --ff-only origin main` 并确认同步。按恢复政策跳过漏跑批次，只筛选本次运行日（12 月 6 日）截至运行时刻可见的当前材料；登记来源中没有新的条目同时满足可证明发布日期、非重复和站内事件简报的证据门槛，故不发布新条目。
+- Sources & boundary：依据 `data/sources.json` 与 `docs/source-policy.md` 核对 OpenAI、Anthropic、Google 与 Hugging Face 的登记公开入口及公开索引。可核验的最新候选均为 12 月 5 日或更早（包括 OpenAI/Anthropic 的密码学联合声明及 Hugging Face 的模型发布），属于本次运行日窗口外；未使用付费/登录墙正文、随机抓取页、社区讨论、传闻、旧闻或厂商单方性能叙述补数。检索范围仅说明已核对登记入口的结果，不代表全网没有新闻。
+- Candidate intake / archive mirror：`hold-no-safe-batch`；`data/news.json`、`data/news-history.json` 与派生数据保持不变，避免将漏跑时段的材料误标为今天的当前新闻。
+- Changed files：`docs/optimization-log.md`。
+- 网站可见变化：本次无新增首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页或详情页内容；读者继续看到 12 月 5 日已发布的开放模型与具身部署信号。
+- Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、相关 JSON 解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告既有首页阅读路径、跨页导航文案及 feed metadata 三项断言；本轮未改页面实现或掩盖这些基线问题。
+- Commit note：【新闻更新】发布17点AI新闻：0条当前窗口无新增信号。
+
