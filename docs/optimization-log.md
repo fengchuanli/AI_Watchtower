@@ -11993,3 +11993,13 @@ Use this file to record every automated or manual optimization. New entries go a
 - Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、相关 JSON 解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告既有首页阅读路径、跨页导航文案及 feed metadata 三项断言；本轮未改页面实现或掩盖这些基线问题。
 - Commit note：【新闻更新】发布17点AI新闻：0条当前窗口无新增信号。
 
+## 2026-12-07 09:34 JST｜17点新闻情报更新（提前执行）
+
+- Focus：编辑前已在授权网络下执行 `git pull --ff-only origin main` 并确认同步。按当天 08:00 后至本次运行时刻的当前窗口，优先检查登记公开 RSS、官方新闻页和可检索官方索引；没有新增条目同时满足可证明发布时间、非重复、来源角色和站内事件简报的证据门槛，故不发布新条目。
+- Sources & boundary：依据 `data/sources.json` 与 `docs/source-policy.md` 核对 OpenAI、Anthropic、Google、Meta、AWS 与 Hugging Face 的公开入口和官方检索结果。可核验的 OpenAI/Anthropic 密码学联合声明为12月5日，Hugging Face 搜索结果为社区帖或既有12月4日模型发布，均不属于本窗口或不足以作事实来源；未使用付费/登录墙正文、随机抓取页、社区讨论、传闻、旧闻或厂商单方性能叙述补数。检索范围仅说明已核对登记入口的结果，不代表全网没有新闻。
+- Candidate intake / archive mirror：`hold-no-safe-batch`；没有充分来源的新事实，`data/news.json`、`data/news-history.json` 和派生数据保持不变，避免把12月5—6日材料或弱证据倒灌为本期内容。
+- Changed files：`docs/optimization-log.md`。
+- 网站可见变化：本次无新增首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页或详情页内容；读者继续看到12月5日08点版的开放模型与具身部署信号。
+- Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、相关 JSON/HTML 解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告既有的首页阅读路径、跨页导航文案及 feed metadata 三项断言；本轮未改页面实现或掩盖这些基线问题。
+- Commit note：【新闻更新】发布17点AI新闻：0条当前窗口无新增信号。
+
