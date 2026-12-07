@@ -47,7 +47,7 @@ Before content, source framing, detail-page copy, continuity, or visual-briefing
 - Day 14: Improve one mobile detail-page anchor or summary cue so readers can choose a section without scanning long prose.
 - Day 15: Review end-of-article rhythm: reader impact, next check, and original source should not restate the same conclusion.
 - Day 16: Tighten one dense paragraph pattern only when it makes a source boundary or practical use easier to scan.
-- Day 17: Document the human-review gap for the new detail-page readability choice.
+- Day 17: ✅ Document the human-review gap for the new detail-page readability choice.
 
 ## Phase 4: Continuity And Archive As Reader Tools (Day 18-23)
 

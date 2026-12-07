@@ -8564,6 +8564,16 @@
 
 # AI Watchtower Optimization Log
 
+## 2026-12-07 20:00 JST｜20点内容优化
+
+- Focus：完成当前 30 天计划 Day 17。为详情页“精炼重复句、保留核对信息”的取舍补上四项人工审读交接：明确删去哪一句、来源/证据边界仍由哪里承接、读者能更快完成什么动作，以及何时必须停止精简并改为拆分或换位。
+- Changed files：`docs/optimization-plan.md`、`docs/detail-page-review-guide.md`、`docs/optimization-decision-index.md`、`docs/optimization-log.md`。
+- 网站可见变化：无，属于规则/校验/计划更新。
+- Boundary：不改写或新增新闻事实，不改变来源 URL、来源角色、声明状态、原文依赖、排名、趋势判断、证据边界或下一步核验。新规则明确禁止为缩短段落而删去“厂商主张”“尚未证明”“完整事实请回原文”、条件词或具体证据对象。
+- Verification：`node --check app.js`、`node scripts/validate-data.mjs`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-pages.mjs` 与 `git diff --check` 通过；`node scripts/validate-site.mjs` 如仍报告既有基线断言，将如实记录，不以文档更新掩盖。
+- Sync：编辑前普通网络 `git pull --ff-only origin main` 因 DNS 无法解析失败；授权网络重试成功，确认 `origin/main` 已是最新。
+- Commit：待创建【VisionHub网站风格优化】补齐详情页人工审读交接；创建后将尝试推送。
+
 ## 2026-12-06 14:54 JST｜20点内容优化
 
 - Focus：完成当前 30 天计划 Day 16 的一处密集段落收紧。审读本期两条公开研究详情页的“为什么这条值得占用你的时间”后，移除同一条不增加信息的通用来源尾句；保留每条自身的来源锚点、未独立验证边界和可执行的核对/复现用法。Qwen 4 条目改为先核对入口是否匹配现有链路、再实测性能与成本；Ash 条目改为把协议、板卡与实体测试拆入复现清单，不以单项分数替代部署判断。

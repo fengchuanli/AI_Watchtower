@@ -161,6 +161,17 @@ Stop and split when `detailTrend` reads like "趋势 + 对读者怎么用 + 下�
 - The source panel, `provenance`, `claimBoundary`, `nextCheck`, and the original link remain the complete verification path. Do not move their jobs into this ranking explanation.
 - Review one item manually at a time. A repeated phrase can be necessary when it introduces a different proof object or preserves a material qualification.
 
+### Readability Change: Human Review Handoff
+
+When tightening a detail paragraph for mobile reading, record this four-part decision before publishing. This is a one-item review, not a batch rewrite rule:
+
+1. **删去什么**：指出被删的具体重复句、套语或第二次来源提醒；不要只写“已精简”。
+2. **保留什么**：逐项确认来源锚点、否定式证据边界、原文依赖和下一步证据对象仍在合适的字段或页面出口中。
+3. **读者先得到什么**：用一句话说明读者现在能更快完成的动作，例如判断是否点原文、把哪项指标放入复测清单，或知道哪条结论尚未成立。
+4. **何时停止**：若删改会让“厂商主张”“尚未证明”“完整事实请回原文”、条件词（如“可能”“仅”“尚未”）或具体证据对象消失，就保留原句并改拆分、换位或增段，不以更短为目标。
+
+自动校验只能发现字符长度、句首重复或结构缺失；它不能确认删去的句子是否承载必要因果、证据限定或媒体原文依赖。人工应连续阅读章节标题、状态提示、首段与紧邻的来源/下一步区块，并在 390px 或 768px 代表性宽度复看换行与停顿。没有实际浏览器或截图条件时，记录为“未做视觉验收”，不要把静态检查写成阅读舒适度证明。
+
 ## Trend Voice Without Repeated Labels
 
 趋势段落直接写清“什么正在变化、为什么”，不要在已有趋势标题后，每段再加“这意味着”“趋势上看”或“从趋势角度看”。通用详情页用“03 · 趋势判断”定位章节、“可能带来的变化”提出阅读问题，保留“趋势推断｜尚未被证据锁定”的状态提示；正文无需再次解释自己是趋势段。
