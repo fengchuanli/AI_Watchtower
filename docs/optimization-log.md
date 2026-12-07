@@ -8564,7 +8564,7 @@
 
 # AI Watchtower Optimization Log
 
-## 2026-12-07 20:00 JST｜20点内容优化
+## 2026-12-07 18:35 JST｜20点内容优化（提前执行）
 
 - Focus：完成当前 30 天计划 Day 17。为详情页“精炼重复句、保留核对信息”的取舍补上四项人工审读交接：明确删去哪一句、来源/证据边界仍由哪里承接、读者能更快完成什么动作，以及何时必须停止精简并改为拆分或换位。
 - Changed files：`docs/optimization-plan.md`、`docs/detail-page-review-guide.md`、`docs/optimization-decision-index.md`、`docs/optimization-log.md`。
