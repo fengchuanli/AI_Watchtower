@@ -1,3 +1,13 @@
+## 2026-12-08 08:02 JST｜17点新闻情报更新
+
+- Focus：按恢复政策跳过漏跑批次，以12月7日08点的审查结果为当前窗口基线；本次仅检查截至运行时可见的最新登记来源信号。未发现同时满足登记来源、可证明发布日期、非重复与站内事件简报门槛的新增 AI 事实，故不以旧料、活动预告或社区贴文补数。
+- Sources & boundary：编辑前执行 `git pull --ff-only origin main`，但当前环境无法解析 `github.com`，未能取得远端同步确认。依据 `data/sources.json` 与 `docs/source-policy.md` 复核 OpenAI、Anthropic、Google AI/DeepMind、NVIDIA、AWS 与 Hugging Face 的公开官方入口/RSS 索引。OpenAI 与 Anthropic 的12月5日密码学声明、Google/NVIDIA/AWS 的12月1日至3日材料均早于本窗口；Google 12月7日的 AI Evaluation Intensive 为课程报名公告，Anthropic 12月8日伦敦活动为尚未发生的预告，均未作为当前新闻事件。未使用付费或登录墙正文、随机抓取页、社区讨论、传闻或旧稿；检索范围不代表全网没有新闻。
+- Candidate intake / archive mirror：`hold-no-safe-batch`；`data/news.json`、`data/news-history.json`、`data/news-index.json`、`data/news-today.json` 与 `data/trends.json` 保持不变，避免把窗口外材料重新包装为本次新闻。
+- Changed files：`docs/optimization-log.md`。
+- 网站可见变化：首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页和详情页本次无新增卡片；读者继续查看12月5日的开放模型部署与边缘具身 AI 两条已发布信号。
+- Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、相关 JSON 解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍报告既有首页阅读路径、跨页导航文案与 homepage feed metadata 三项断言；本轮未改页面或掩盖这些基线问题。
+- Commit note：【新闻更新】发布17点AI新闻：0条当前窗口无新增信号。
+
 ## 2026-12-07 08:00 JST｜08点新闻情报更新
 
 - Focus：按恢复政策跳过漏跑批次，并以 12 月 6 日已完成审查为当前窗口基线；未发现同时满足登记来源、可证明发布日期、非重复与站内事件简报门槛的新增 AI 信号，因此不以旧料或单方叙述补数。
