@@ -523,6 +523,8 @@ if (
   homepageExploreIndex <= homepageTop3Index ||
   homepageExploreIndex >= homepageDeepBriefingIndex ||
   !homepageNavOrderPattern.test(html) ||
+  !/class="hero-actions">\s*<a class="button primary" href="#top3">先看今日 TOP3<\/a>\s*<\/div>/.test(html) ||
+  /class="hero-actions"[\s\S]*?href="#feed"/.test(html) ||
   !/id="todayKeyLink" href="#top3">看今日 TOP3 →<\/a>/.test(html) ||
   !/todayKeyLink\.href = "#top3"/.test(appJs) ||
   !/todayKeyLink\.textContent = topItemCount > 2 \? "看今日 TOP3 →" : `看本期 \$\{topItemCount\} 条重点 →`/.test(appJs) ||
