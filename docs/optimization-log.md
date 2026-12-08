@@ -1,3 +1,14 @@
+## 2026-12-08 23:38 JST｜08点新闻情报更新（延迟执行）
+
+- Focus：先在授权网络下执行 `git pull --ff-only origin main` 并确认同步。按当前窗口与恢复政策，仅发布 2 条可核验、非重复的官方公开信号：OpenAI 与 Millennium 扩大 ChatGPT、Codex 和应用工程支持的多年度合作；NVIDIA 在 NeurIPS 列出 Agent、具身与科学计算相关模型/工具的公开或计划公开入口。
+- Sources & boundary：依据 `data/sources.json` 与 `docs/source-policy.md`，先核对 OpenAI News 与 NVIDIA AI Blog 的原始公开页、发布日期和原始 URL，并完成当前/历史 URL 与近似标题去重。OpenAI 公告只证明协议和支持方向，不证明金融流程已生产化或带来业务成效；NVIDIA 文章只证明其发布、展示和所列入口，不证明性能、机器人安全或外部采用。未使用付费/登录墙正文、随机抓取页、社区讨论、传闻或旧稿。
+- Candidate intake / archive mirror：`publish-partial-batch`；2 条候选均为 `manual-clear`，并写入 `data/news.json` 与 `data/news-history.json` 的同一版次；`data/news-index.json`、`data/news-today.json`、`data/trends.json` 已重建。
+- Changed files：`data/news.json`、`data/news-history.json`、`data/news-index.json`、`data/news-today.json`、`data/trends.json`、`docs/optimization-log.md`。
+- 网站可见变化：首页 TOP3 与更多新闻流、全部 AI 新闻列表、12月8日归档页和两条详情页现在可查看金融业 AI 交付、开源研究基础设施的中文简报、影响、证据边界和下一步核验。
+- Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、5 份数据 JSON 解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍报告既有的 Today Briefing CTA、首页首屏顺序、跨页导航文案与首页 feed metadata 四项断言；本轮未改页面实现或掩盖这些基线问题。
+- Push scope audit：`push-held-unrelated-ahead` — 本轮开始前本地已有 `45cd291`、`faedd01`、`122dd47` 三个非本轮提交领先 `origin/main`，为避免将它们捎带进远端，本轮不推送。
+- Commit note：【新闻更新】发布08点AI新闻：2条金融交付与开源研究信号。
+
 ## 2026-12-08 08:02 JST｜17点新闻情报更新
 
 - Focus：按恢复政策跳过漏跑批次，以12月7日08点的审查结果为当前窗口基线；本次仅检查截至运行时可见的最新登记来源信号。未发现同时满足登记来源、可证明发布日期、非重复与站内事件简报门槛的新增 AI 事实，故不以旧料、活动预告或社区贴文补数。
