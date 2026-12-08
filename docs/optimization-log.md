@@ -8594,6 +8594,16 @@
 - Sync：编辑前普通网络 `git pull --ff-only origin main` 因 DNS 无法解析失败；授权网络重试成功，确认 `origin/main` 已是最新。
 - Commit：`014ec33`（【VisionHub网站风格优化】补齐详情页人工审读交接）。
 
+## 2026-12-08 11:03 JST｜20点内容优化（提前执行）
+
+- Focus：完成当前 30 天计划 Day 1 的 390px 首屏阅读路径审计。Hero 原有的“浏览更多新闻”会直接跳过排名简报并进入更多新闻流；现改为唯一的“先看今日 TOP3”入口，五秒要点继续作为同目的地的紧凑接力，今日深挖内容不变。
+- Changed files：`index.html`、`scripts/validate-site.mjs`、`docs/optimization-plan.md`、`docs/optimization-decision-index.md`、`docs/optimization-log.md`。
+- 网站可见变化：首页 Hero 现在只有“先看今日 TOP3”一个主行动；手机读者点击后直接进入本期排名重点，不会在首屏被带往 TOP3 之后的新闻流。
+- Boundary：未改写或新增新闻事实、来源 URL、来源角色、声明状态、原文依赖、排名、趋势判断、证据边界或下一步核验。
+- Verification：`node --check app.js`、`node --check scripts/validate-site.mjs`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、`node scripts/build-derived-data.mjs --check` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍报告既有的首页阅读路径、跨页导航文案与首页 feed metadata 三项基线断言；本轮新增 Hero 直达 TOP3 守卫已执行，未掩盖这些基线问题。
+- Sync：编辑前 `git pull --ff-only origin main` 因 DNS 无法解析 `github.com` 失败，未能确认远端同步；以当前本地 `main` 为基线完成本轮。
+- Commit：`faedd01`（【VisionHub网站风格优化】直达首页TOP3首屏入口）。
+
 ## 2026-12-06 14:54 JST｜20点内容优化
 
 - Focus：完成当前 30 天计划 Day 16 的一处密集段落收紧。审读本期两条公开研究详情页的“为什么这条值得占用你的时间”后，移除同一条不增加信息的通用来源尾句；保留每条自身的来源锚点、未独立验证边界和可执行的核对/复现用法。Qwen 4 条目改为先核对入口是否匹配现有链路、再实测性能与成本；Ash 条目改为把协议、板卡与实体测试拆入复现清单，不以单项分数替代部署判断。
