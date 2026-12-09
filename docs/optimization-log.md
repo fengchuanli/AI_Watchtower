@@ -12075,3 +12075,13 @@ Use this file to record every automated or manual optimization. New entries go a
 - Push scope audit：本轮开始前本地已有4个非本轮提交领先 `origin/main`；同时 DNS 无法解析远端。为避免将无关提交捎带发布，本轮不执行推送，待网络恢复并确认提交范围后再处理。
 - Commit note：【新闻更新】发布17点AI新闻：0条当前窗口无新增信号。
 
+## 2026-12-09 23:04 JST｜08点新闻情报更新（延迟执行）
+
+- Focus：先执行 `git pull --ff-only origin main`，但运行环境无法解析 `github.com`，未能确认远端同步；以当前本地 `main` 和本日已审查版次为去重基线。按日常窗口优先核对 `data/sources.json` 登记的官方/RSS 入口及 `docs/source-policy.md` 的来源边界。
+- Sources & boundary：复核 OpenAI News、Anthropic Newsroom、Google 官方 AI feed 与 Hugging Face Blog 的公开索引。OpenAI 的最新可核对项目仍为12月8日；Anthropic 的最新公开公告为12月5日；Hugging Face 的公开博客索引最新为12月8日，未发现可证明为12月9日当前窗口的新事件。Hugging Face 社区帖子、活动预告和没有独立原始发布页的材料均未入选。未使用付费/登录墙正文、随机页面、传闻或旧料补数；本轮检查范围不代表全网没有新闻。
+- Candidate intake / archive mirror：`hold-no-safe-batch`；所有可见候选均因 `reject-stale-no-current-hook`、`reject-repeated-source-fact` 或 `reject-unverifiable-or-community-only` 未通过当前窗口和来源门槛。`data/news.json`、`data/news-history.json` 及派生数据保持不变，避免把12月8日或更早材料重包装为12月9日新闻。
+- Changed files：`docs/optimization-log.md`。
+- 网站可见变化：首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页和详情页本次无新增卡片；读者继续查看12月8日08点版的金融交付与开源研究基础设施信号。
+- Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、相关 JSON 解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告既有首页阅读顺序、跨页导航文案与 homepage feed metadata 三项断言；本轮未改页面实现或掩盖这些基线问题。
+- Commit note：【新闻更新】发布08点AI新闻：0条当前窗口无新增信号。
+
