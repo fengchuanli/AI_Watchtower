@@ -26,7 +26,7 @@ Before content, source framing, detail-page copy, continuity, or visual-briefing
 
 - Day 0: ✅ Make the five-second takeaway point directly to today’s TOP3, so the first action matches the mobile reading path.
 - Day 1: ✅ Audit the hero, five-second takeaway, and Today Briefing at 390px; remove the smallest duplicate instruction that delays TOP3.
-- Day 2: Make the Today Briefing CTA tell readers whether it opens ranked signals, a reader job, or deeper context; avoid ambiguous “查看” labels.
+- Day 2: ✅ Make the Today Briefing CTA tell readers whether it opens ranked signals, a reader job, or deeper context; avoid ambiguous “查看” labels.
 - Day 3: Review the first-screen source/trust cue and shorten one phrase that is process-heavy or repeats a later boundary.
 - Day 4: Test a low-item edition (one or two signals) and ensure its first screen still feels intentional rather than empty or over-explained.
 - Day 5: Run a mobile reading-path QA at 390px and 768px; fix the smallest visible tap, spacing, or hierarchy problem.

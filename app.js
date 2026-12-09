@@ -466,6 +466,7 @@ function updateTodayBriefing(briefing) {
   if (briefingCta) {
     briefingCta.textContent = briefing.cta;
     briefingCta.setAttribute("aria-label", briefing.cta);
+    briefingCta.href = briefing.destination === "deep-briefing" ? "#deep-briefing" : "#top3";
   }
 
   briefingWatchPoints.innerHTML = briefing.watchPoints

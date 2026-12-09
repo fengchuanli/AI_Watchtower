@@ -66,7 +66,8 @@ The optional top-level `briefing` object powers the homepage Today Briefing sect
 - `label`: Short Chinese label shown above the briefing headline.
 - `headline`: Chinese editorial headline for the daily briefing.
 - `summary`: Chinese paragraph that frames the current feed and verification posture.
-- `cta`: Short link text pointing readers toward the feed.
+- `cta`: Short link text that explicitly names whether the reader will open ranked signals or deeper context; avoid a bare “查看”.
+- `destination`: Optional CTA route. Use `top3` (default) for ranked signals, or `deep-briefing` for deeper context. Keep the visible CTA wording aligned with this route.
 - `watchPoints`: Exactly three Chinese observation objects, each with `title` and `body`.
 
 The VisionHub briefing scorecard runtime guard in `scripts/validate-site.mjs` treats this block as first-screen scan copy. Keep `headline` and `summary` compact, keep all three `watchPoints` short enough for mobile, and make sure the current TOP3 items expose reader audience, reader use, source role, claim status, proof boundary, and a concrete `nextCheck` evidence path in their visible fields.

@@ -19,6 +19,16 @@
 - Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、相关 JSON 解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍报告既有首页阅读路径、跨页导航文案与 homepage feed metadata 三项断言；本轮未改页面或掩盖这些基线问题。
 - Commit note：【新闻更新】发布17点AI新闻：0条当前窗口无新增信号。
 
+## 2026-12-09 20:28 JST｜20点内容优化
+
+- Focus：完成当前 30 天计划 Day 2。首页“今日深挖”CTA 现在明确写出它会打开“已排序”的本期信号，并默认直达今日 TOP3；数据可显式选择“深度简报”作为另一种去向，避免读者把模糊“查看”误解成新闻流或外部原文。
+- Changed files：`index.html`、`app.js`、`data/news.json`、`docs/news-data-format.md`、`docs/optimization-plan.md`、`scripts/validate-site.mjs`、`docs/optimization-log.md`。
+- 网站可见变化：首页“今日深挖”右侧入口现显示“查看已排序的金融业 AI 交付与治理信号 →”，点击后直达今日 TOP3；读者在展开前即可知道这是排名信号而非泛新闻流。
+- Boundary：未改动新闻事实、来源、排序、趋势判断、原文依赖或核验边界；CTA 只重述已发布的首页阅读路径。
+- Verification：`node --check app.js`、`node --check scripts/validate-site.mjs`、`node scripts/validate-data.mjs`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-pages.mjs` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 的本轮 CTA 目的地守卫通过，但仍报告既有首页首屏顺序、跨页导航文案和首页 feed metadata 三项基线断言；本轮未改动或掩盖这些问题。
+- Sync：编辑前 `git fetch origin main` 因 DNS 无法解析 `github.com` 失败；以当前本地 `main` 为基线，未推送。
+- Commit：`07297a7`（【VisionHub网站风格优化】明确今日简报排名入口）。
+
 ## 2026-12-07 08:00 JST｜08点新闻情报更新
 
 - Focus：按恢复政策跳过漏跑批次，并以 12 月 6 日已完成审查为当前窗口基线；未发现同时满足登记来源、可证明发布日期、非重复与站内事件简报门槛的新增 AI 信号，因此不以旧料或单方叙述补数。

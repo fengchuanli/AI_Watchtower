@@ -104,6 +104,7 @@ function validateVisionhubBriefingRuntimeData() {
   const promotedItems = items.slice(0, Math.min(items.length, 3));
   const briefingSummary = [briefing.headline, briefing.summary, briefing.cta].filter(Boolean).join("\n");
   const briefingCta = String(briefing.cta || "");
+  const briefingDestination = String(briefing.destination || "top3");
 
   if (
     !hasChineseText(briefingSummary) ||
@@ -118,11 +119,21 @@ function validateVisionhubBriefingRuntimeData() {
   }
 
   if (
-    !/(新闻流|TOP3|深度简报|按目的阅读)/.test(briefingCta) ||
+    !/(已排序|TOP3|深度简报)/.test(briefingCta) ||
     !/(查看|阅读|进入|前往|继续)/.test(briefingCta)
   ) {
     errors.push(
-      "VisionHub briefing scorecard runtime guard requires the Today Briefing CTA to name both its reader action and destination, rather than a vague 查看 label.",
+      "VisionHub briefing scorecard runtime guard requires the Today Briefing CTA to name both its reader action and ranked/deeper destination, rather than a vague 查看 label.",
+    );
+  }
+
+  if (
+    !["top3", "deep-briefing"].includes(briefingDestination) ||
+    (briefingDestination === "top3" && !/(已排序|TOP3)/.test(briefingCta)) ||
+    (briefingDestination === "deep-briefing" && !/深度简报/.test(briefingCta))
+  ) {
+    errors.push(
+      "VisionHub briefing scorecard runtime guard requires the Today Briefing CTA wording to match its ranked-signal or deeper-context destination.",
     );
   }
 
@@ -531,7 +542,8 @@ if (
   !/briefingHeadline/.test(appJs) ||
   !/briefingSummary/.test(appJs) ||
   !/briefingCta\.setAttribute\("aria-label", briefing\.cta\);/.test(appJs) ||
-  !/id="briefingCta" aria-label="在新闻流查看相关信号">在新闻流查看相关信号 →<\/a>/.test(html) ||
+  !/briefingCta\.href = briefing\.destination === "deep-briefing" \? "#deep-briefing" : "#top3";/.test(appJs) ||
+  !/id="briefingCta" aria-label="查看已排序的重点信号">查看已排序的重点信号 →<\/a>/.test(html) ||
   !/updateTodayBriefing\(data\.briefing\);/.test(appJs) ||
   !/const dailyTopItems = getDailyTopStories\(data, history\);/.test(appJs) ||
   !/updateTopStories\(dailyTopItems\);/.test(appJs) ||
