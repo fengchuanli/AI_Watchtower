@@ -12054,3 +12054,14 @@ Use this file to record every automated or manual optimization. New entries go a
 - Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、相关 JSON/HTML 解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告既有的首页阅读路径、跨页导航文案及 feed metadata 三项断言；本轮未改页面实现或掩盖这些基线问题。
 - Commit note：【新闻更新】发布17点AI新闻：0条当前窗口无新增信号。
 
+## 2026-12-09 10:06 JST｜17点新闻情报更新（提前执行）
+
+- Focus：先执行 `git pull --ff-only origin main`，但运行环境无法解析 `github.com`，未能确认远端同步；以当前本地 `main` 为审查基线。按日常窗口优先核对登记的官方/RSS 入口，并将本次提前执行的时间边界限制在运行时已可确认的材料。
+- Sources & boundary：依据 `data/sources.json` 与 `docs/source-policy.md` 核对 OpenAI News、Anthropic Newsroom、Google DeepMind 等登记官方入口。OpenAI 的两条最新项目均为12月8日，已由当前版的 Millennium 合作与 NVIDIA 开源研究基础设施信号覆盖；Anthropic 最新可核对的联合密码学声明为12月5日，Google DeepMind 当前列表未提供12月9日可证明日期的新事件。RSS 地址在本轮浏览环境不可读取，未据此猜测内容。未使用付费/登录墙正文、随机页面、社区讨论、传闻、活动预告或旧料补数；本轮检查范围不代表全网没有新闻。
+- Candidate intake / archive mirror：`hold-no-safe-batch`；没有候选同时通过登记来源、可证明发布日期、当前窗口、非重复与站内事件简报门槛。`data/news.json`、`data/news-history.json` 及派生数据保持不变，避免把12月8日材料重包装为12月9日当前新闻。
+- Changed files：`docs/optimization-log.md`。
+- 网站可见变化：无；首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页与详情页继续显示12月8日08点版的两条已发布信号。
+- Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、相关 JSON 解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍报告既有的首页阅读路径、跨页导航文案和首页 feed metadata 断言；本轮未改页面实现或掩盖这些基线问题。
+- Push scope audit：本轮开始前本地已有4个非本轮提交领先 `origin/main`；同时 DNS 无法解析远端。为避免将无关提交捎带发布，本轮不执行推送，待网络恢复并确认提交范围后再处理。
+- Commit note：【新闻更新】发布17点AI新闻：0条当前窗口无新增信号。
+
