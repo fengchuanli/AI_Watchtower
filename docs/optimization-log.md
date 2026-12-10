@@ -12085,3 +12085,18 @@ Use this file to record every automated or manual optimization. New entries go a
 - Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、相关 JSON 解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告既有首页阅读顺序、跨页导航文案与 homepage feed metadata 三项断言；本轮未改页面实现或掩盖这些基线问题。
 - Commit note：【新闻更新】发布08点AI新闻：0条当前窗口无新增信号。
 
+## 2026-12-10 09:37 JST｜17点新闻情报更新（提前执行）
+
+- Focus：先尝试 `git fetch origin main` 与 `git merge --ff-only origin/main`，但运行环境无法解析 `github.com`，未能确认远端同步；以当前本地 `main` 为审查基线。按正常当天窗口（12 月 10 日 08:00 JST 至本次运行时刻）优先核对 `data/sources.json` 登记的官方/RSS 入口，并按 `docs/source-policy.md` 执行来源、时效、去重和站内简报门槛。
+- Sources & boundary：核对 OpenAI News、Anthropic Newsroom、Google DeepMind、Google Innovation & AI 与 NVIDIA 官方公开索引。OpenAI 的最新可核对条目仍为12月8日，Anthropic 为12月5日，NVIDIA 的最新相关公开索引为12月8日；Google DeepMind 列表虽显示12月内容，但未提供可证明为12月10日当前窗口的发布日期。未将 Google 12月3日的月度回顾、活动/课程提示、旧料或单方营销描述重包装为今日事实；未使用付费/登录墙正文、随机页面、社区讨论或传闻补数。检索范围仅说明已核对登记入口的结果，不代表全网没有新闻。
+- Candidate intake / archive mirror：`hold-no-safe-batch`；没有候选同时通过登记来源、可证明发布日期、当前窗口、非重复、证据边界与站内事件简报门槛。`data/news.json`、`data/news-history.json` 与派生数据保持不变，避免把12月8日或更早材料误标为12月10日新闻。
+- Changed files：`docs/optimization-log.md`。
+- 网站可见变化：首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页和详情页本次无新增卡片；读者继续查看12月8日08点版的金融交付与开源研究基础设施信号。
+- Archive mirror：not-needed - data/news.json ↔ data/news-history.json；当前版未变，最新归档的 edition ID、reader/source framing、item count 和 item order 保持 match。
+- Derived data：done - data/news-index.json、data/news-today.json、data/trends.json unchanged-after-rebuild；`node scripts/build-derived-data.mjs --check` passed。
+- Validation：done - `node --check app.js`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、相关 JSON/HTML 解析与 `git diff --check` passed；`node scripts/validate-site.mjs` 执行完成但仍输出既有首页阅读路径、跨页导航文案和 homepage feed metadata 三项基线断言，本轮未改页面实现或掩盖问题。
+- Publication readiness：ready - 当前/归档未变，派生数据检查与必要数据、页面校验通过；站点断言为既有基线提示。
+- Archive diff：skipped because only one same-day edition exists and current homepage was unchanged.
+- Push scope audit：`origin/main...HEAD` 为 `0 7`，本轮开始前已有7个本地提交领先远端，其中包含非本轮网站优化提交；为避免捎带发布，不执行 `git push origin main`。远端 DNS 仍不可用；下一步应在网络恢复后先核对并拆分/确认这组领先提交的发布范围。
+- Commit note：【新闻更新】发布17点AI新闻：0条当前窗口无新增信号。
+
