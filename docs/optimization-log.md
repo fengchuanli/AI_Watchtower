@@ -6,7 +6,7 @@
 - Boundary：未改新闻事实、当前版 TOP3、来源 URL、来源角色、声明状态、原文依赖、趋势判断或排名；新计划只安排基于既有已核对数据和读者路径的后续工作。
 - Verification：`node --check app.js`、`node --check scripts/validate-site.mjs`、`node scripts/validate-data.mjs`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-pages.mjs` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告既有的首页阅读顺序、跨页导航文案与首页 feed metadata 三项基线断言；本轮新增的 Hero 来源库标签守卫未报告问题。
 - Sync：编辑前授权网络 `git pull --ff-only origin main` 已成功，确认与远端一致；本地此前已有 8 个领先提交，推送前将只审计本轮提交范围，避免捎带发布。
-- Commit：`7fef64f`（【VisionHub网站风格优化】明确首屏来源库含义）。
+- Commit：`1ac2c53`（【VisionHub网站风格优化】明确首屏来源库含义）。
 
 ## 2026-12-08 23:38 JST｜08点新闻情报更新（延迟执行）
 
