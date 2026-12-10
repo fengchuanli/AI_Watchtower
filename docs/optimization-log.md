@@ -30,6 +30,17 @@
 - Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、相关 JSON 解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍报告既有首页阅读路径、跨页导航文案与 homepage feed metadata 三项断言；本轮未改页面或掩盖这些基线问题。
 - Commit note：【新闻更新】发布17点AI新闻：0条当前窗口无新增信号。
 
+## 2026-12-10 23:01 JST｜08点新闻情报更新（延迟执行）
+
+- Focus：编辑前已在授权网络下执行 `git pull --ff-only origin main` 并确认本地已是最新。按恢复政策不补跑停机期间的批次，只检查本运行日截至当前时刻可确认的材料；优先使用 `data/sources.json` 登记的公开 RSS，并按 `docs/source-policy.md` 执行时效、来源角色、去重与证据边界筛选。
+- Sources & boundary：读取 OpenAI Developers、Google AI、Hugging Face、arXiv cs.AI 与 PyTorch 的公开 RSS；并以本地已发布的12月8日版作 URL、标题和时间边界去重。OpenAI RSS 的可见条目发布日期不在当前窗口；其余入口未提供可证明属于12月10日当前窗口、且可形成独立站内事件简报的新事实。未使用付费/登录墙正文、随机页面、社区讨论、传闻、活动预告或旧料补数；本轮检查范围不代表全网没有新闻。
+- Candidate intake / archive mirror：`hold-no-safe-batch`；没有候选同时通过登记来源、可证明发布日期、当前窗口、非重复与站内简报门槛。`data/news.json`、`data/news-history.json` 和派生数据保持不变，避免将旧材料误标为当前新闻。
+- Changed files：`docs/optimization-log.md`。
+- 网站可见变化：首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页和详情页本次无新增卡片；读者继续查看12月8日08点版的金融交付与开源研究基础设施信号。
+- Archive mirror：not-needed - 当前版未变，归档与派生数据无需重建。
+- Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、6 份相关 JSON 解析、3 个静态 HTML 壳解析和 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告既有首页阅读路径、跨页导航文案和 homepage feed metadata 三项基线断言；本轮未改页面实现或掩盖问题。
+- Commit note：【新闻更新】发布08点AI新闻：0条当前窗口无新增信号。
+
 ## 2026-12-09 20:28 JST｜20点内容优化
 
 - Focus：完成当前 30 天计划 Day 2。首页“今日深挖”CTA 现在明确写出它会打开“已排序”的本期信号，并默认直达今日 TOP3；数据可显式选择“深度简报”作为另一种去向，避免读者把模糊“查看”误解成新闻流或外部原文。
