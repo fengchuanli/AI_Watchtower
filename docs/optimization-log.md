@@ -12122,3 +12122,14 @@ Use this file to record every automated or manual optimization. New entries go a
 - Push scope audit：`origin/main...HEAD` 为 `0 7`，本轮开始前已有7个本地提交领先远端，其中包含非本轮网站优化提交；为避免捎带发布，不执行 `git push origin main`。远端 DNS 仍不可用；下一步应在网络恢复后先核对并拆分/确认这组领先提交的发布范围。
 - Commit note：【新闻更新】发布17点AI新闻：0条当前窗口无新增信号。
 
+## 2026-12-11 08:00 JST｜17点新闻情报更新（提前执行）
+
+- Focus：先执行 `git pull --ff-only origin main`，但运行环境仍无法解析 `github.com`，未能确认远端同步；以当前本地 `main` 为审查基线。按恢复政策跳过漏跑批次，并因本次17点任务在08:00提前执行，仅检查12月11日00:00 JST至运行时可证明属于当前日窗口的材料。
+- Sources & boundary：依据 `data/sources.json` 与 `docs/source-policy.md`，优先复核 OpenAI News、Anthropic Newsroom、Google AI 与 NVIDIA 官方公开索引。OpenAI 最新可核对条目为12月9日，NVIDIA 可见最新 AI 文章为12月10日，Anthropic 公告仍停留在12月5日；这些都不属于本次12月11日当前窗口，也没有将其重新包装为今天的新闻。未使用付费/登录墙正文、随机抓取页、社区讨论、传闻、活动预告或厂商单方叙述补数；检索范围仅说明已核对登记入口的结果，不代表全网没有新闻。
+- Candidate intake / archive mirror：`hold-no-safe-batch`；没有候选同时通过登记来源、可证明发布时间、当前窗口、非重复、证据边界与站内事件简报门槛。`data/news.json`、`data/news-history.json` 与派生数据保持不变，避免将漏跑日期材料倒灌为本期内容。
+- Changed files：`docs/optimization-log.md`。
+- 网站可见变化：无；首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页与详情页继续显示12月8日08点版的金融交付与开源研究基础设施信号，本次没有新增卡片。
+- Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、相关 JSON 校验、7个静态 HTML 壳解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只输出既有首页阅读路径、跨页导航文案和 homepage feed metadata 三项基线提示；本轮未改页面实现或掩盖问题。
+- Push scope audit：运行开始时本地已领先 `origin/main` 1 个提交，且远端 DNS 不可用；为避免在无法核对远端状态时捎带发布，待网络恢复后先确认范围再推送。
+- Commit note：【新闻更新】发布17点AI新闻：0条当前窗口无新增信号。
+
