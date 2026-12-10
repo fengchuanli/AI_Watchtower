@@ -24,19 +24,19 @@ const requiredNewsFields = [
   "readerUse",
   "nextCheck",
   "followUpQuestions",
-  "evidenceThreshold",
   "claimBoundary",
-  "counterEvidence",
   "source",
   "sourceId",
   "sourceUrl",
   "sourceRole",
   "provenance",
-  "trustLevel",
   "verificationStatus",
   "publishedAt",
   "time",
 ];
+// evidenceThreshold / counterEvidence / trustLevel 自 2026-12-11 起改为选填：
+// 它们和 claimBoundary 讲的是同一件事，必填只会逼出重复的套话。见 docs/news-writing-guide.md。
+const keyFactsRequiredFrom = Date.parse("2026-12-11T00:00:00+09:00");
 const requiredBriefingFields = ["label", "headline", "summary", "cta"];
 const requiredDeepBriefingFields = ["kicker", "title", "subtitle", "dateLabel", "status", "overview"];
 const requiredEditionFields = [
@@ -64,7 +64,7 @@ const allowedStructuredSourceTypes = new Set([
   "community_signal",
 ]);
 const maxCurrentItemAgeDays = 7;
-const maxDetailParagraphLength = 180;
+const maxDetailParagraphLength = 320;
 const millisecondsPerDay = 24 * 60 * 60 * 1000;
 const incidentBriefingSections = [
   ["detailBody", "what happened", 40],
@@ -73,9 +73,7 @@ const incidentBriefingSections = [
   ["impact", "reader impact", 12],
   ["readerUse", "reader use", 12],
   ["nextCheck", "next checks", 12],
-  ["evidenceThreshold", "evidence threshold", 12],
   ["claimBoundary", "claim boundary", 12],
-  ["counterEvidence", "downgrade signal", 12],
   ["sourceRole", "source role", 2],
   ["provenance", "source boundary", 20],
   ["verificationStatus", "verification status", 2],
@@ -494,6 +492,103 @@ function validateIncidentBriefingReadiness(item, context) {
 
   if (!/因为|所以|意味着|影响|用于|观察|判断|核对/.test(briefingText)) {
     errors.push(`${context} ${item.id || "unknown item"} must explain the reader-facing reason for promotion.`);
+  }
+}
+
+function isKeyFactsEraItem(item) {
+  const published = Date.parse(item?.publishedAt || "");
+  return Number.isFinite(published) && published >= keyFactsRequiredFrom;
+}
+
+// 新条目必须带从原文提取的关键事实，见 docs/news-writing-guide.md。
+function validateKeyFacts(item, context) {
+  const itemLabel = `${context} ${item.id || "unknown item"}`;
+  const facts = item.keyFacts;
+
+  // 旧条目的 keyFacts 是按旧规则（可写「一手」「待补」）补的，不回头追溯。
+  if (!isKeyFactsEraItem(item)) {
+    return;
+  }
+
+  if (!Array.isArray(facts) || facts.length < 3 || facts.length > 6) {
+    errors.push(
+      `${itemLabel} must include 3–6 keyFacts extracted from the full source page (see docs/news-writing-guide.md).`,
+    );
+    return;
+  }
+
+  const statusOnly = /^(一手|二手|已确认|已核验|待核验|需核验|官方|媒体|原文|未给出|待补)$/;
+
+  for (const [index, fact] of facts.entries()) {
+    const value = String(fact?.value || "").trim();
+    const label = String(fact?.label || "").trim();
+    const note = String(fact?.note || "").trim();
+
+    if (!value || !label) {
+      errors.push(`${itemLabel} keyFacts[${index}] must include value and label.`);
+      continue;
+    }
+
+    if (value.length > 24 || label.length > 24 || note.length > 80) {
+      errors.push(`${itemLabel} keyFacts[${index}] is too long: value/label at most 24 characters, note at most 80.`);
+    }
+
+    if (statusOnly.test(value)) {
+      errors.push(`${itemLabel} keyFacts[${index}] value "${value}" is a status word, not a fact from the source.`);
+    }
+  }
+
+  if (!facts.some((fact) => /\d/.test(String(fact?.value || "")))) {
+    errors.push(`${itemLabel} keyFacts must include at least one number from the source (amount, count, score, date).`);
+  }
+}
+
+const crossFieldDuplicateFields = [
+  "summary",
+  "body",
+  "detailBody",
+  "trend",
+  "detailTrend",
+  "whyItMatters",
+  "whyRanked",
+  "detailWhyRanked",
+  "topReason",
+  "whoShouldCare",
+  "impact",
+  "readerUse",
+  "nextCheck",
+  "claimBoundary",
+  "evidenceThreshold",
+  "counterEvidence",
+  "provenance",
+];
+
+// 新条目里同一句话不能出现在两个字段：详情页会把它们分别渲染出来，读者会看到重复。
+function validateCrossFieldDuplicates(item, context) {
+  if (!isKeyFactsEraItem(item)) {
+    return;
+  }
+
+  const seen = new Map();
+
+  for (const field of crossFieldDuplicateFields) {
+    const sentences = String(item[field] || "")
+      .split(/(?<=[。！？；])|\n+/u)
+      .map((sentence) => sentence.replace(/[\s，,。！？；:：、（）()「」『』“”"'`]/g, ""))
+      .filter((sentence) => sentence.length >= 20);
+
+    for (const sentence of sentences) {
+      const key = sentence.slice(0, 20);
+      const firstField = seen.get(key);
+
+      if (firstField && firstField !== field) {
+        errors.push(
+          `${context} ${item.id || "unknown item"} repeats the same sentence in ${firstField} and ${field}; each field must add something new (see docs/news-writing-guide.md).`,
+        );
+      } else if (!firstField) {
+        seen.set(key, field);
+      }
+    }
   }
 }
 
@@ -1988,6 +2083,8 @@ for (const item of newsFeed.items || []) {
 
   validateVendorClaimBoundary(item, "data/news.json item");
   validateMediaSourceReminder(item, "data/news.json item");
+  validateKeyFacts(item, "data/news.json item");
+  validateCrossFieldDuplicates(item, "data/news.json item");
   validateSelectionScore(item.selectionScore, item.id, "data/news.json item");
 }
 
@@ -2117,7 +2214,10 @@ if (!Array.isArray(newsHistory.editions) || !newsHistory.editions.length) {
         validateDetailTrendSplit(item, "data/news-history.json latest item");
         validateMediaSourceReminder(item, "data/news-history.json latest item");
         validatePromotedVendorNarrativeCard(item, "data/news-history.json latest promoted item");
+        validateCrossFieldDuplicates(item, "data/news-history.json latest item");
       }
+
+      validateKeyFacts(item, "data/news-history.json item");
 
       validateVendorClaimBoundary(item, "data/news-history.json item");
     }

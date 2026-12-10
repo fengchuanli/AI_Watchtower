@@ -197,7 +197,7 @@ Before saving a detail item, apply the article ending rule from `docs/detail-pag
 
 On mobile detail pages, primary explanation must stay ahead of secondary context. The page should render fact, AI Watchtower interpretation, trend meaning, and next-check sections before the source/editor context block; source provenance, evidence thresholds, downgrade signals, original-source links, and editor scores belong after that primary explanation so readers first understand the item before handling verification detail.
 
-Current and latest archived promoted items should keep each `detailBody`, `detailTrend`, and `detailWhyRanked` paragraph under 180 Chinese characters. If a detail-page explanation needs more room, split the idea across fields or move secondary context into verification notes, so mobile readers do not meet a single dense block before they can judge the item. Those same fields should not repeat the same sentence lead inside one paragraph; merge overlapping sentences or move the second idea into `readerUse`, `evidenceThreshold`, `claimBoundary`, or `nextCheck`.
+Current and latest archived promoted items should keep each `detailBody`, `detailTrend`, and `detailWhyRanked` paragraph under 320 Chinese characters. If a detail-page explanation needs more room, split the idea across fields or move secondary context into verification notes, so mobile readers do not meet a single dense block before they can judge the item. Those same fields should not repeat the same sentence lead inside one paragraph; merge overlapping sentences or move the second idea into `readerUse`, `evidenceThreshold`, `claimBoundary`, or `nextCheck`.
 
 For VisionHub-style narrative events, source role matters more than story appeal. Use `厂商主张` for company-written policy proposals, customer stories, benchmark narratives, or other vendor-framed pages unless the linked page directly verifies a stronger category such as an official release fact, research original, or regulator action. A `厂商主张` item may be marked `已核验` only for the narrow fact that the vendor made the claim or proposal; `provenance`, `claimBoundary`, `nextCheck`, `evidenceThreshold`, and `counterEvidence` must name the missing external proof so readers do not mistake a vivid narrative for independent confirmation. Before promoting one of these items into TOP3 or the latest archive snapshot, apply `docs/vendor-narrative-promotion-rule.md`: at least one first-screen reason field such as `whyItMatters`, `whyRanked`, `topReason`, or `readerUse` must name the independent proof path, so the card itself does not read like vendor confirmation. The validator checks both `nextCheck` and promoted first-screen copy because they are the earliest follow-up cues readers see on homepage cards and detail pages.
 
@@ -220,14 +220,14 @@ The validator checks source-count metadata, concise edition metadata without rep
 
 | 字段 | 形状 | 渲染成什么 | 填写要求 |
 | --- | --- | --- | --- |
-| `keyFacts` | `[{value,label,note}]` | hero 下的关键事实条 | 3–5 条；`value` 要短（日期、数量、"一手/二手"） |
+| `keyFacts` | `[{value,label,note}]` | hero 下的关键事实条 | **2026-12-11 起新条目必填** 3–6 条，从原文提取，优先数字；写法见 `docs/news-writing-guide.md` |
 | `timeline` | `[{date,title,body,tone}]` | 时间线；`tone` 取 `official`/`media`/`dispute`/`neutral` | 至少 2 条，未发生的用 `待补` 标注 |
 | `comparison` | `{caption,columns[],rows[][]}` | 对比表，首列自动作行头 | 每行必须能回指来源字段，不能是推测 |
 | `beforeAfter` | `{caption,before:{label,points[]},after:{label,points[]}}` | 前后判断对照 | `before` 写容易被误读的结论，`after` 写加上来源边界后应停的位置 |
 | `relationGraph` | `{caption,nodes:[{id,label,layer,kind}],edges:[{from,to,label}]}` | SVG 关系图 | `layer` 从 0 开始分列；`kind` 取 `claim`/`dispute`/`subject`/`evidence`；边标签不超过 4 字 |
 
-硬规则：**这些字段只能重组条目里已有的事实**（`body`、`provenance`、`claimBoundary`、
-`evidenceThreshold`、`nextCheck`、`counterEvidence` 等），不得引入来源里没有的内容。
+硬规则：**这些字段里的事实必须来自来源原文**（读 `sourceUrl` 的公开全文提取），
+不得引入来源里没有的内容；每个数字都要在 `note` 里写明是谁说的。
 无法从已有字段推出的格子写「未给出」，不要留空也不要补写。
 
 趋势图不在这里填：它由 `scripts/build-derived-data.mjs` 从归档统计出

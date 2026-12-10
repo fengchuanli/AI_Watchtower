@@ -1,5 +1,10 @@
 # Codex 抓情报，Claude 做二次加工
 
+> **2026-12-11 更新**：这里设计的「Claude 每天二次加工」一直没有对应的定时任务，
+> 所以新条目都停留在只有模板文字的版面。从现在起，`keyFacts` 和 TOP3 第一条的
+> `deepSections` 由 Codex 抓取时直接完成，写法见 `docs/news-writing-guide.md`。
+> 下文仍保留图表（`techDiagram`、`relationGraph` 等）的分工和画图规则。
+
 两边分工固定，各自只做自己擅长的那一半。
 
 | | Codex（每天 08:00 / 17:00 JST） | Claude（每天一次，Codex 跑完之后） |

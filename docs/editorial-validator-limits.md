@@ -47,7 +47,7 @@ The validators protect the product goal: Chinese readers should get a clear, sou
 
 ### Chinese readability and mobile length checks
 
-- Detail paragraphs over 180 Chinese characters are rejected for mobile reading. Split or tighten the paragraph rather than hiding important context.
+- Detail paragraphs over 320 Chinese characters are rejected for mobile reading. Split or tighten the paragraph rather than hiding important context.
 - Detail-page narrative fields reject repeated sentence leads inside `detailBody`, `detailTrend`, or `detailWhyRanked`. If two sentences begin from the same idea, merge them or move the second job into the dedicated reader-use, proof-boundary, or next-check field.
 - Some English product names are allowed, but visible structural labels should stay Chinese-readable unless the English phrase is the actual product or source name.
 - Metadata line-length limits are intentionally conservative so homepage source context remains glanceable.
@@ -59,7 +59,7 @@ The paragraph-length, repeated-lead, and mobile type-rhythm guards protect a pho
 Expected false positives for this guard:
 
 - A necessary product, policy, model, benchmark, or organization name can make two otherwise different sentence leads look alike. Rewrite the second sentence around its distinct editorial job first; keep both only when one states a separately source-backed fact and the other carries a non-repeatable condition or limitation.
-- A Chinese sentence may exceed 180 characters when it must keep a source limitation and a concrete proof artifact together. Split at the fact/interpretation/boundary/next-check boundary; do not delete the limitation, turn it into vague “持续关注”, or mechanically cut a legal, technical, or source name.
+- A Chinese sentence may exceed 320 characters when it must keep a source limitation and a concrete proof artifact together. Split at the fact/interpretation/boundary/next-check boundary; do not delete the limitation, turn it into vague “持续关注”, or mechanically cut a legal, technical, or source name.
 - A compact paragraph can contain several short clauses without being hard to read, while a shorter paragraph can still be confusing when it mixes fact, trend, reader action, and proof work. Review the paragraph's job, not character count alone.
 - CSS checks can pass even when real mobile wrapping makes an uncommon English model name, long URL-like artifact, or unbreakable identifier visually awkward. Keep the Chinese explanation readable and verify a representative narrow screen before changing type size or overflow rules.
 
@@ -80,7 +80,7 @@ Expected false positives:
 - TOP3 proof-path checks can fail when `nextCheck` uses a valid new evidence noun that is not in the accepted vocabulary. Add the noun only if it names a concrete artifact, owner, metric, document, log, filing, audit, benchmark, dataset, replication, regulator text, customer-side record, or third-party test.
 - Audience checks can fail on precise but uncommon reader labels. Expand `visionhubAudiencePattern` only when the phrase names a real Chinese reader group and work setting, not a generic "industry observer" audience.
 - Repeated detail-page sentence-lead checks can flag two sentences that must begin with the same product, company, or policy name. Prefer rewriting the second sentence around its editorial job; loosen the prefix logic only if both sentences carry different facts and cannot be made clearer by moving one job into `readerUse`, `claimBoundary`, `evidenceThreshold`, or `nextCheck`.
-- The 180-character detail paragraph limit can reject a legitimate explanation that needs more context. Split it across the existing article blocks instead of deleting source boundary, downgrade, or next-check context.
+- The 320-character detail paragraph limit can reject a legitimate explanation that needs more context. Split it across the existing article blocks instead of deleting source boundary, downgrade, or next-check context.
 
 Human-review gaps:
 

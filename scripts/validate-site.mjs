@@ -783,7 +783,7 @@ if (!/href="\$\{escapeHtml\(originalUrl\)\}" target="_blank" rel="noopener noref
 }
 
 if (
-  !/const requiredDetailFields = \[[\s\S]*"counterEvidence"[\s\S]*"time"[\s\S]*\];/.test(detailJs) ||
+  !/const requiredDetailFields = \[[\s\S]*"claimBoundary"[\s\S]*"time"[\s\S]*\];/.test(detailJs) ||
   !/const incidentBriefingSections = \[[\s\S]*"detailBody"[\s\S]*"verificationStatus"[\s\S]*\];/.test(detailJs) ||
   !/"detailWhyRanked"/.test(detailJs) ||
   !/validateDetailFeed\(currentFeed\);/.test(detailJs) ||
@@ -805,9 +805,6 @@ if (
   !/不重复结论，也不把本站当作原文替代/.test(detailJs) ||
   !/quick-summary/.test(detailJs) ||
   !/function getQuickSummary/.test(detailJs) ||
-  !/class="canonical-briefing detail-scan-briefing"/.test(detailJs) ||
-  !/getCanonicalBriefingBlocks\(item\)/.test(detailJs) ||
-  !/先看这四点/.test(detailJs) ||
   !/function getDetailSourceReminder\(item\)/.test(detailJs) ||
   !/function getMediaOriginalCallout\(item\)/.test(detailJs) ||
   !/function renderMediaOriginalCallout\(item\)/.test(detailJs) ||
@@ -833,8 +830,9 @@ if (
   errors.push("News detail page must render a simplified reader-first structure with media-specific source reminders and source boundaries at the end.");
 }
 
-if (!/id="quick-summary"[\s\S]*class="canonical-briefing detail-scan-briefing"[\s\S]*class="detail-grid simplified-detail-grid"/.test(detailJs)) {
-  errors.push("News detail page must put the fact, impact, boundary, and next-check scan before the long explanation.");
+// 「先看这四点」已移除（2026-12-11）：它逐字重复了下文四个栏目。现在要求关键事实和速览排在正文之前。
+if (!/renderKeyFacts\(item\)[\s\S]*id="quick-summary"[\s\S]*class="detail-grid simplified-detail-grid"/.test(detailJs)) {
+  errors.push("News detail page must put key facts and the quick summary before the long explanation.");
 }
 if (/<span>\$\{escapeHtml\(node\.label\)\}<\/span>/.test(detailJs)) {
   errors.push("News detail overview diagram must not render redundant small text labels inside each node.");
@@ -1696,10 +1694,10 @@ if (!/docs\/product-principles\.md/.test(optimizationPlan)) {
 if (
   !/原文中文版替代品/.test(copyrightSafety) ||
   !/媒体来源/.test(copyrightSafety) ||
-  !/最小必要事实/.test(copyrightSafety) ||
+  !/关键事实提取/.test(copyrightSafety) ||
   !/仍需要点原始来源/.test(copyrightSafety) ||
   !/禁止抓取付费墙或登录墙标题以外内容/.test(copyrightSafety) ||
-  !/不得把媒体全文、大段正文或多个段落直接输入 AI/.test(copyrightSafety) ||
+  !/不得把整篇文章翻译或逐段改写成中文长文/.test(copyrightSafety) ||
   !/originalDependency/.test(copyrightSafety) ||
   !/must-read/.test(copyrightSafety) ||
   !/原文引用上限/.test(copyrightSafety) ||
@@ -1939,7 +1937,7 @@ if (
   !/A compact paragraph can contain several short clauses/.test(editorialValidatorLimits) ||
   !/Validators cannot judge whether a visible line break, scroll distance, jump-navigation row, or section pause feels calm at 390px and 768px/.test(editorialValidatorLimits) ||
   !/copyright substitution risk/.test(editorialValidatorLimits) ||
-  !/180 Chinese characters/.test(editorialValidatorLimits) ||
+  !/320 Chinese characters/.test(editorialValidatorLimits) ||
   !/docs\/source-policy\.md/.test(editorialValidatorLimits) ||
   !/docs\/copyright-safety\.md/.test(editorialValidatorLimits)
 ) {

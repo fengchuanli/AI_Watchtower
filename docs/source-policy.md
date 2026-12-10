@@ -2,6 +2,8 @@
 
 AI Watchtower should grow from a clear source list instead of scraping random pages. The canonical source list lives in `data/sources.json`.
 
+**Before writing any item, read `docs/news-writing-guide.md`.** Every new item (published on or after 2026-12-11) must read the full public source page and carry 3–6 `keyFacts` extracted from it; the validator rejects new items without them.
+
 ## Priority
 
 1. Official sources: product releases, model announcements, policy posts, research notes, and platform updates.

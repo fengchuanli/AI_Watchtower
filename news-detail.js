@@ -1,5 +1,4 @@
 const detailShell = document.querySelector("#detailShell");
-let detailTrends = null;
 const requiredDetailFields = [
   "label",
   "title",
@@ -13,14 +12,11 @@ const requiredDetailFields = [
   "readerUse",
   "nextCheck",
   "followUpQuestions",
-  "evidenceThreshold",
   "claimBoundary",
-  "counterEvidence",
   "source",
   "sourceUrl",
   "sourceRole",
   "provenance",
-  "trustLevel",
   "verificationStatus",
   "publishedAt",
   "time",
@@ -32,9 +28,7 @@ const incidentBriefingSections = [
   ["impact", 12],
   ["readerUse", 12],
   ["nextCheck", 12],
-  ["evidenceThreshold", 12],
   ["claimBoundary", 12],
-  ["counterEvidence", 12],
   ["sourceRole", 2],
   ["provenance", 20],
   ["verificationStatus", 2],
@@ -84,16 +78,7 @@ async function loadDetail() {
   }
 
   try {
-    const [currentFeed] = await Promise.all([
-      fetchJson("./data/news.json"),
-      fetchJson("./data/trends.json")
-        .then((trends) => {
-          detailTrends = trends;
-        })
-        .catch(() => {
-          detailTrends = null;
-        }),
-    ]);
+    const currentFeed = await fetchJson("./data/news.json");
     validateDetailFeed(currentFeed);
     const currentContext = toDetailContext(currentFeed);
     const currentItem = (!editionId || editionId === currentFeed.edition.id)
@@ -265,31 +250,6 @@ function getRiskCards(item) {
   ];
 }
 
-function getCanonicalBriefingBlocks(item) {
-  return [
-    {
-      label: "01",
-      title: "最小事实",
-      body: stripDetailBoilerplate(item.detailBody),
-    },
-    {
-      label: "02",
-      title: "影响判断",
-      body: item.impact,
-    },
-    {
-      label: "03",
-      title: "核验边界",
-      body: item.claimBoundary,
-    },
-    {
-      label: "04",
-      title: "下一步核对",
-      body: item.nextCheck,
-    },
-  ];
-}
-
 function getSourceBoundaryCards(item) {
   return [
     {
@@ -308,20 +268,6 @@ function getSourceBoundaryCards(item) {
       body: item.claimBoundary,
     },
   ];
-}
-
-function renderCanonicalBriefingBlocks(blocks) {
-  return blocks
-    .map(
-      (block) => `
-        <article>
-          <span>${escapeHtml(block.label)}</span>
-          <h3>${escapeHtml(block.title)}</h3>
-          <p>${escapeHtml(block.body)}</p>
-        </article>
-      `,
-    )
-    .join("");
 }
 
 function renderSourceBoundaryCards(cards) {
@@ -630,6 +576,16 @@ function getMediaOriginalCallout(item) {
   return `媒体原文必读：本站先帮你判断意义和核验边界；金额、采访、图表、文件细节和上下文仍请回到 ${sourceName} 核对。`;
 }
 
+// 详情页不加载 app.js，这里需要自己的一份；之前缺失导致所有媒体来源条目的详情页渲染失败。
+function isValidSourceUrl(sourceUrl) {
+  try {
+    const url = new URL(sourceUrl);
+    return url.protocol === "https:" || url.protocol === "http:";
+  } catch {
+    return false;
+  }
+}
+
 function renderMediaOriginalCallout(item) {
   const callout = getMediaOriginalCallout(item);
   const originalUrl = getDetailOriginalUrl(item);
@@ -658,17 +614,18 @@ function getDetailFactArticle(item) {
 
 function getQuickSummary(item) {
   return [
+    // 顶部导语已经显示 summary，下文另有「接下来要看哪里」，这里不再重复这两项。
     {
-      label: "这件事是什么",
-      body: getDetailSummary(item),
+      label: "发生了什么",
+      body: item.body,
     },
     {
       label: "为什么和你有关",
       body: getDetailWhyItMatters(item),
     },
     {
-      label: "继续看哪里",
-      body: item.nextCheck,
+      label: "可能走向哪里",
+      body: item.trend,
     },
   ];
 }
@@ -1400,110 +1357,6 @@ function renderFigure(item) {
   return "";
 }
 
-function renderTrendChart(item, trends) {
-  if (!trends?.weeks?.length) {
-    return "";
-  }
-
-  const company = (item.companies || []).find((name) => trends.companies?.[name]);
-  const tag = (item.tags || []).find((name) => trends.tags?.[name]);
-  const subject = company || tag;
-  const series = company ? trends.companies[company] : tag ? trends.tags[tag] : null;
-
-  if (!series) {
-    return "";
-  }
-
-  let lastFilled = series.length - 1;
-
-  while (lastFilled >= 0 && series[lastFilled] === 0) {
-    lastFilled -= 1;
-  }
-
-  if (lastFilled < 0) {
-    return "";
-  }
-
-  const visible = series.slice(Math.max(0, lastFilled - 11), lastFilled + 1);
-  const weeks = trends.weeks.slice(Math.max(0, lastFilled - 11), lastFilled + 1);
-  const peak = Math.max(...visible);
-
-  if (!peak) {
-    return "";
-  }
-
-  const W = 640;
-  const H = 180;
-  const PAD_L = 34;
-  const PAD_B = 28;
-  const PAD_T = 16;
-  const plotW = W - PAD_L - 12;
-  const plotH = H - PAD_B - PAD_T;
-  const slot = plotW / visible.length;
-  const barW = Math.min(30, slot - 6);
-  const lastIndex = visible.length - 1;
-  const peakIndex = visible.indexOf(peak);
-
-  const gridValues = [0, Math.round(peak / 2), peak].filter((value, index, list) => list.indexOf(value) === index);
-
-  const bars = visible
-    .map((value, index) => {
-      const barH = Math.max(value > 0 ? 3 : 0, (value / peak) * plotH);
-      const x = PAD_L + index * slot + (slot - barW) / 2;
-      const y = PAD_T + plotH - barH;
-      const showLabel = index === peakIndex || index === lastIndex;
-
-      return `
-        <g class="trend-bar">
-          <rect x="${x}" y="${y}" width="${barW}" height="${barH}" rx="4" />
-          ${showLabel && value > 0 ? `<text x="${x + barW / 2}" y="${y - 6}" class="trend-value">${value}</text>` : ""}
-          <title>${escapeHtml(weeks[index])} 当周 · ${value} 条</title>
-          <rect x="${PAD_L + index * slot}" y="${PAD_T}" width="${slot}" height="${plotH}" class="trend-hit" />
-        </g>
-      `;
-    })
-    .join("");
-
-  const axis = gridValues
-    .map((value) => {
-      const y = PAD_T + plotH - (value / peak) * plotH;
-      return `
-        <line x1="${PAD_L}" y1="${y}" x2="${W - 12}" y2="${y}" class="trend-grid" />
-        <text x="${PAD_L - 8}" y="${y + 4}" class="trend-axis" text-anchor="end">${value}</text>
-      `;
-    })
-    .join("");
-
-  const ticks = weeks
-    .map((week, index) =>
-      index % 3 === 0 || index === lastIndex
-        ? `<text x="${PAD_L + index * slot + slot / 2}" y="${H - 8}" class="trend-axis" text-anchor="middle">${week.slice(5)}</text>`
-        : "",
-    )
-    .join("");
-
-  const total = visible.reduce((sum, value) => sum + value, 0);
-  const body = `
-    <div class="detail-chart-scroll">
-      <svg class="trend-chart" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img"
-        aria-label="${escapeHtml(`${subject} 近 12 周在站内归档中的信号数，合计 ${total} 条`)}">
-        ${axis}
-        ${bars}
-        ${ticks}
-      </svg>
-    </div>
-    <p class="detail-chart-note">近 12 周合计 ${total} 条；数据来自站内归档 <code>data/trends.json</code>，按发布周统计，不是外部热度指标。</p>
-  `;
-
-  return renderVisualSection(
-    "detail-trend",
-    "Trend",
-    `${subject}：最近 12 周站内信号数`,
-    "每一根柱子是那一周被 AI Watchtower 收录的相关条目数量，用来看这家公司/这个主题是不是在持续出现。",
-    body,
-  );
-}
-
 function renderError(title, message, canRetry = false) {
   detailShell.innerHTML = `
     <p class="eyebrow">News Explainer</p>
@@ -1616,19 +1469,6 @@ function renderDetail(item, data) {
       </ol>
     </section>
 
-    ${hasDepth
-      ? ""
-      : `
-    <section class="canonical-briefing detail-scan-briefing" aria-label="事实、影响、边界和下一步核对速览">
-      <div>
-        <p class="eyebrow">Proof Path</p>
-        <h2>先看这四点</h2>
-        <p class="detail-board-note">左起：来源给了什么事实、可能影响谁、还证明不了什么、下一步查什么。</p>
-      </div>
-      <div class="canonical-briefing-grid">
-        ${renderCanonicalBriefingBlocks(getCanonicalBriefingBlocks(item))}
-      </div>
-    </section>`}
 
     <div class="incident-jump-intro" aria-label="按目的跳读说明">
       <span>按目的跳读</span>
@@ -1663,14 +1503,18 @@ function renderDetail(item, data) {
               <span>尚不能证明</span>
               <p>${escapeHtml(item.claimBoundary)}</p>
             </article>
-            <article>
+            ${item.evidenceThreshold
+              ? `<article>
               <span>确认门槛</span>
               <p>${escapeHtml(item.evidenceThreshold)}</p>
-            </article>
-            <article>
+            </article>`
+              : ""}
+            ${item.counterEvidence
+              ? `<article>
               <span>降级信号</span>
               <p>${escapeHtml(item.counterEvidence)}</p>
-            </article>
+            </article>`
+              : ""}
           </div>
           <dl class="source-verification-list">
             <div><dt>来源</dt><dd>${escapeHtml(sourceName)}</dd></div>
@@ -1700,8 +1544,6 @@ function renderDetail(item, data) {
             : ""}
         </section>
 
-        ${renderTrendChart(item, detailTrends)}
-
         <section class="detail-block incident-block detail-editorial-section" id="incident-editorial">
           <span>06 · 编辑判断</span>
           <h2>本站为什么把它排进这一期</h2>
@@ -1710,7 +1552,6 @@ function renderDetail(item, data) {
             <p><strong>为什么入选</strong>${escapeHtml(getDetailTopReason(item))}</p>
             ${renderDetailSelectionScore(getDetailEditorScore(item))}
           </details>
-          <p class="detail-source-reminder">${escapeHtml(sourceReminder)}</p>
         </section>
       </div>
     </section>
