@@ -1455,6 +1455,13 @@ function renderDetail(item, data) {
       <p class="detail-source-reminder">${escapeHtml(sourceReminder)}</p>
     </div>
 
+    ${item.focus
+      ? `<a class="focus-entry" href="./focus.html?id=${encodeURIComponent(item.id)}">
+          <strong>这条有「今日焦点」一页版 →</strong>
+          <span>全局图、关键数字、原文与本站看法对照</span>
+        </a>`
+      : ""}
+
     ${renderMediaOriginalCallout(item)}
 
     ${renderKeyFacts(item)}

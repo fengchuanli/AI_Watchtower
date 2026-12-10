@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 812 1736" width="812" height="1736" role="img" aria-labelledby="t d">
+  <title id="t">原理图解：Nemotron-Labs-Sigma 的整块生成与 Nemotron-Cascade 的逐域训练</title>
+  <desc id="d">左：传统模型逐词生成，每一步只产出一个 token；Sigma 从噪声出发整块生成，原文称每次 16 个以上 token。右：常见做法把所有领域混在一次训练里，Cascade 一次只训练一个领域，14B 学生模型在编程基准上超过教师模型 DeepSeek-R1-0528。底部为本站补充的背景知识。</desc>
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; fill: #14203a; }
+      .serif { font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", Georgia, serif; }
+      .h1 { font-size: 34px; font-weight: 800; }
+      .sub { font-size: 16px; fill: #5f687c; }
+      .h2 { font-size: 24px; font-weight: 800; }
+      .no { font-size: 26px; font-weight: 800; fill: #96660a; }
+      .row { font-size: 17px; font-weight: 700; }
+      .rowtag { font-size: 14px; font-weight: 700; fill: #5f687c; }
+      .cell { font-size: 17px; font-weight: 700; text-anchor: middle; }
+      .cell-muted { font-size: 17px; text-anchor: middle; fill: #a4a9b5; }
+      .small { font-size: 13px; fill: #5f687c; text-anchor: middle; }
+      .fact { font-size: 15.5px; font-weight: 700; fill: #6e4a05; }
+      .note { font-size: 14.5px; fill: #3f4b63; }
+      .bg { font-size: 14.5px; fill: #5f687c; }
+      .bgtag { font-size: 14.5px; font-weight: 700; fill: #5f687c; }
+      .card-h { font-size: 17px; font-weight: 800; }
+      .card-b { font-size: 14.5px; fill: #3f4b63; }
+      .legend { font-size: 14px; fill: #3f4b63; }
+      .box { fill: #fffdf8; stroke: #cfc6b4; stroke-width: 1.5; }
+      .box-old { fill: #f1ede4; stroke: #cfc6b4; stroke-width: 1.5; }
+      .box-new { fill: #f6e6bf; stroke: #96660a; stroke-width: 2; }
+      .box-noise { fill: #ebe6db; stroke: #cfc6b4; stroke-width: 1.5; stroke-dasharray: 4 3; }
+      .arrow { stroke: #5f687c; stroke-width: 2; fill: none; marker-end: url(#ah); }
+      .arrow-gold { stroke: #96660a; stroke-width: 2.5; fill: none; marker-end: url(#ahg); }
+      .rule { stroke: #ddd6c8; stroke-width: 1.5; }
+    </style>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5f687c"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#96660a"/></marker>
+  </defs>
+
+  <rect width="812" height="1736" fill="#f6f3ec"/>
+
+  <!-- 标题 -->
+  <text class="h1 serif" x="24" y="58" style="font-size:30px">原理图解：这两项 Agent 研究改了什么</text>
+  <text class="sub" x="24" y="92">金色是 NVIDIA 原文给出的事实；标「背景」的灰字是本站补充的知识。</text>
+
+  <!-- ============ 左栏：整块生成 ============ -->
+  <rect x="24" y="122" width="764" height="586" rx="16" fill="#fffdf8" stroke="#ddd6c8" stroke-width="1.5"/>
+  <text class="no serif" x="48" y="166">①</text>
+  <text class="h2 serif" x="84" y="166">整块生成：Nemotron-Labs-Sigma</text>
+
+  <!-- 行 1：逐词生成 -->
+  <text class="row" x="48" y="212">传统做法：逐词生成</text>
+  <text class="rowtag" x="214" y="212">（自回归）</text>
+  <g>
+    <rect class="box-old" x="48"  y="228" width="88" height="44" rx="8"/><text class="cell" x="92"  y="256">今天</text>
+    <rect class="box-old" x="166" y="228" width="88" height="44" rx="8"/><text class="cell" x="210" y="256">天气</text>
+    <rect class="box-old" x="284" y="228" width="88" height="44" rx="8"/><text class="cell" x="328" y="256">很</text>
+    <rect class="box-old" x="402" y="228" width="88" height="44" rx="8"/><text class="cell" x="446" y="256">好</text>
+    <rect class="box-old" x="520" y="228" width="88" height="44" rx="8"/><text class="cell" x="564" y="256">，</text>
+    <rect class="box-old" x="638" y="228" width="88" height="44" rx="8"/><text class="cell" x="682" y="256">适合</text>
+    <path class="arrow" d="M138 250H162"/><path class="arrow" d="M256 250H280"/><path class="arrow" d="M374 250H398"/>
+    <path class="arrow" d="M492 250H516"/><path class="arrow" d="M610 250H634"/>
+    <text class="small" x="92"  y="292">第 1 步</text><text class="small" x="210" y="292">第 2 步</text><text class="small" x="328" y="292">第 3 步</text>
+    <text class="small" x="446" y="292">第 4 步</text><text class="small" x="564" y="292">第 5 步</text><text class="small" x="682" y="292">第 6 步</text>
+  </g>
+  <text class="note" x="48" y="320">每一步只产出 1 个 token，后一个必须等前一个写完。</text>
+
+  <line class="rule" x1="48" y1="342" x2="764" y2="342"/>
+
+  <!-- 行 2：整块生成 -->
+  <text class="row" x="48" y="378">Sigma：整块生成</text>
+  <text class="rowtag" x="186" y="378">（扩散式，从噪声逐步「锐化」）</text>
+  <g>
+    <text class="rowtag" x="48" y="424">第 1 轮</text>
+    <rect class="box-noise" x="118" y="398" width="420" height="40" rx="8"/>
+    <text class="cell-muted" x="153" y="424">░</text><text class="cell-muted" x="223" y="424">░</text><text class="cell-muted" x="293" y="424">░</text>
+    <text class="cell-muted" x="363" y="424">░</text><text class="cell-muted" x="433" y="424">░</text><text class="cell-muted" x="503" y="424">░</text>
+
+    <text class="rowtag" x="48" y="474">第 2 轮</text>
+    <rect class="box-noise" x="118" y="448" width="420" height="40" rx="8"/>
+    <text class="cell" x="153" y="474">今天</text><text class="cell-muted" x="223" y="474">░</text><text class="cell" x="293" y="474">很</text>
+    <text class="cell-muted" x="363" y="474">░</text><text class="cell" x="433" y="474">，</text><text class="cell-muted" x="503" y="474">░</text>
+
+    <text class="rowtag" x="48" y="524">第 3 轮</text>
+    <rect class="box-new" x="118" y="498" width="420" height="40" rx="8"/>
+    <text class="cell" x="153" y="524">今天</text><text class="cell" x="223" y="524">天气</text><text class="cell" x="293" y="524">很</text>
+    <text class="cell" x="363" y="524">好</text><text class="cell" x="433" y="524">，</text><text class="cell" x="503" y="524">适合</text>
+
+    <path d="M556 400 Q572 400 572 418 V500 Q572 536 556 536" fill="none" stroke="#96660a" stroke-width="2"/>
+    <text class="note" x="586" y="450">整块里所有位置</text>
+    <text class="note" x="586" y="472">每一轮同时更新</text>
+    <text class="bg" x="586" y="500">块与块之间仍按顺序</text>
+  </g>
+  <text class="small" x="328" y="560" style="text-anchor: middle">示意：轮数和字词为本站举例，不是 Sigma 的实际输出</text>
+
+  <rect x="48" y="578" width="716" height="44" rx="10" fill="#f6e6bf"/>
+  <text class="fact" x="64" y="606">原文：数学推理和编程任务上，每次生成 16+ token；8B 级，两周下载 4 万+</text>
+
+  <text class="bgtag" x="48" y="652">背景</text>
+  <text class="bg" x="88" y="652">Agent 一个任务要反复调用模型，每次等待会累加，单次产出越多，任务完成越快。</text>
+  <text class="bgtag" x="48" y="680">背景</text>
+  <text class="bg" x="88" y="680">并行生成要经过多轮去噪，轮数少则快、质量可能下降；原文没有给出质量对比。</text>
+
+  <g transform="translate(-788 606)">
+  <!-- ============ 右栏：逐域训练 ============ -->
+  <rect x="812" y="122" width="764" height="586" rx="16" fill="#fffdf8" stroke="#ddd6c8" stroke-width="1.5"/>
+  <text class="no serif" x="836" y="166">②</text>
+  <text class="h2 serif" x="872" y="166">逐域训练：Nemotron-Cascade</text>
+
+  <!-- 行 1：混合训练 -->
+  <text class="row" x="836" y="212">常见做法：所有领域混在一次训练里</text>
+  <rect class="box-old" x="836" y="228" width="340" height="60" rx="10"/>
+  <rect class="box" x="850" y="243" width="72" height="30" rx="15"/><text class="cell" x="886" y="264" style="font-size:15px">数学</text>
+  <rect class="box" x="932" y="243" width="72" height="30" rx="15"/><text class="cell" x="968" y="264" style="font-size:15px">代码</text>
+  <rect class="box" x="1014" y="243" width="72" height="30" rx="15"/><text class="cell" x="1050" y="264" style="font-size:15px">科学</text>
+  <rect class="box" x="1096" y="243" width="72" height="30" rx="15"/><text class="cell" x="1132" y="264" style="font-size:15px">对话</text>
+  <path class="arrow" d="M1180 258H1226"/>
+  <rect class="box-old" x="1230" y="234" width="120" height="48" rx="10"/><text class="cell" x="1290" y="264">一个模型</text>
+  <text class="note" x="1366" y="254">原文：混在一起</text>
+  <text class="note" x="1366" y="276">训练更难调</text>
+  <text class="small" x="1006" y="308">示意：领域名称为本站举例</text>
+
+  <line class="rule" x1="836" y1="326" x2="1552" y2="326"/>
+
+  <!-- 行 2：逐域级联 -->
+  <text class="row" x="836" y="362">Cascade：一次只学一个领域</text>
+  <rect class="box-old" x="836" y="378" width="96" height="48" rx="10"/><text class="cell" x="884" y="408">基座模型</text>
+  <path class="arrow-gold" d="M934 402H966"/>
+  <rect class="box-new" x="970" y="378" width="110" height="48" rx="10"/><text class="cell" x="1025" y="408">阶段 A</text>
+  <path class="arrow-gold" d="M1082 402H1114"/>
+  <rect class="box-new" x="1118" y="378" width="110" height="48" rx="10"/><text class="cell" x="1173" y="408">阶段 B</text>
+  <path class="arrow-gold" d="M1230 402H1262"/>
+  <rect class="box-new" x="1266" y="378" width="110" height="48" rx="10"/><text class="cell" x="1321" y="408">阶段 C</text>
+  <path class="arrow-gold" d="M1378 402H1410"/>
+  <rect class="box-new" x="1414" y="378" width="138" height="48" rx="10"/><text class="cell" x="1483" y="408">14B 模型</text>
+  <text class="fact" x="836" y="458">原文：很少遗忘前面阶段学到的技能，有时还会进步</text>
+  <text class="bgtag" x="836" y="486">背景</text>
+  <text class="bg" x="876" y="486">按顺序训练通常会「灾难性遗忘」，学新领域时忘掉旧的，所以这个结果值得注意。</text>
+  <text class="small" x="836" y="510" style="text-anchor: start">示意：原文没有列出具体领域和顺序，A / B / C 只表示阶段</text>
+
+  <line class="rule" x1="836" y1="528" x2="1552" y2="528"/>
+
+  <!-- 行 3：学生超过老师 -->
+  <text class="row" x="836" y="562">学生超过了老师</text>
+  <rect class="box-old" x="836" y="576" width="270" height="48" rx="10"/><text class="cell" x="971" y="606">教师：DeepSeek-R1-0528</text>
+  <path class="arrow" d="M1110 600H1166"/>
+  <text class="small" x="1138" y="590">示范</text>
+  <rect class="box-new" x="1170" y="576" width="250" height="48" rx="10"/><text class="cell" x="1295" y="606">学生：Cascade 14B</text>
+  <rect x="1432" y="580" width="120" height="40" rx="20" fill="#96660a"/>
+  <text class="cell" x="1492" y="606" style="fill:#fffdf8;font-size:15px">编程 学生 &gt; 老师</text>
+  <text class="fact" x="836" y="652">原文：编程基准超过教师模型，2025 年 IOI 达到银牌水平</text>
+  <text class="bgtag" x="836" y="680">背景</text>
+  <text class="bg" x="876" y="680">教师模型提供示范答案来训练小模型（蒸馏），学生通常很难超过老师；这里只限编程基准。</text>
+
+  </g>
+
+  <g transform="translate(0 600)">
+  <!-- ============ 底部：背景知识 ============ -->
+  <text class="h2 serif" x="40" y="760" style="font-size:21px">背景知识</text>
+  <text class="sub" x="148" y="760" style="font-size:14.5px">本站补充，帮助理解上面的图，不是 NVIDIA 原文内容</text>
+
+  <rect x="24"   y="778" width="372" height="124" rx="12" fill="#fffdf8" stroke="#ddd6c8" stroke-width="1.5"/>
+  <text class="card-h" x="44" y="812">Token</text>
+  <text class="card-b" x="44" y="842">模型处理文字的最小单位，可能是</text>
+  <text class="card-b" x="44" y="866">一个字、一个词或词的一部分。</text>
+
+  <rect x="416"  y="778" width="372" height="124" rx="12" fill="#fffdf8" stroke="#ddd6c8" stroke-width="1.5"/>
+  <text class="card-h" x="436" y="812">自回归生成</text>
+  <text class="card-b" x="436" y="842">一次生成一个 token，下一个依赖上</text>
+  <text class="card-b" x="436" y="866">一个。目前多数大语言模型这样工作。</text>
+
+  </g>
+  <g transform="translate(-784 746)">
+  <rect x="808"  y="778" width="372" height="124" rx="12" fill="#fffdf8" stroke="#ddd6c8" stroke-width="1.5"/>
+  <text class="card-h" x="828" y="812">扩散模型</text>
+  <text class="card-b" x="828" y="842">从随机噪声出发，经过多轮逐步还原</text>
+  <text class="card-b" x="828" y="866">出结果。图像生成模型多用这种方式。</text>
+
+  <rect x="1200" y="778" width="376" height="124" rx="12" fill="#fffdf8" stroke="#ddd6c8" stroke-width="1.5"/>
+  <text class="card-h" x="1220" y="812">蒸馏</text>
+  <text class="card-b" x="1220" y="842">用大模型（教师）的输出训练小模型</text>
+  <text class="card-b" x="1220" y="866">（学生），让小模型学到相近的能力。</text>
+
+  </g>
+
+  <!-- 图例与出处 -->
+  <g transform="translate(-16 736)">
+  <rect x="40" y="934" width="16" height="16" rx="3" fill="#f6e6bf" stroke="#96660a" stroke-width="1.5"/>
+  <text class="legend" x="64" y="947">金色：原文事实</text>
+  <rect x="200" y="934" width="16" height="16" rx="3" fill="#ebe6db" stroke="#cfc6b4" stroke-dasharray="3 2"/>
+  <text class="legend" x="224" y="947">虚线：示意</text>
+  <text class="legend" x="336" y="947">灰字「背景」：本站补充</text>
+  <text class="legend" x="40" y="975">出处：NVIDIA 博客（2026-12-07）· AI Watchtower 绘制</text>
+  </g>
+</svg>

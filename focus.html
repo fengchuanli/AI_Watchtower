@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#f6f3ec" />
+    <meta name="description" content="AI Watchtower 今日焦点：一页讲清一件事。" />
+    <meta name="robots" content="noindex" />
+    <title>AI Watchtower | 今日焦点</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./focus.css" />
+  </head>
+  <body class="focus-body">
+    <a class="skip-link" href="#main-content">跳到主要内容</a>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="AI Watchtower 首页">
+        <span class="brand-mark">AW</span>
+        <span>AI Watchtower</span>
+      </a>
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="siteNav"
+        aria-label="打开栏目菜单"
+      >
+        <span></span>
+      </button>
+      <nav class="nav-links" id="siteNav" aria-label="站内页面">
+        <a href="./#feed">返回最新新闻流</a>
+        <a href="./all-news.html">全部题目列表</a>
+        <a href="./tags.html">公司连续观察</a>
+        <a href="./archive.html">期次归档状态</a>
+      </nav>
+      <a class="header-action" href="./#updates">更新方式</a>
+    </header>
+
+    <main id="main-content" class="focus-page">
+      <article class="focus-shell" id="focusShell" aria-live="polite">
+        <p class="focus-kicker">今日焦点</p>
+        <h1 class="focus-title">正在读取…</h1>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>AI Watchtower</span>
+      <span>In-site AI news explainers.</span>
+    </footer>
+
+    <script src="./nav.js" defer></script>
+    <script src="./focus.js"></script>
+  </body>
+</html>

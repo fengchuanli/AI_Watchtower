@@ -286,7 +286,142 @@
           "label": "NVIDIA 在会上的论文、演讲和研讨会",
           "note": "NVIDIA 自述；会议持续到 12 月 12 日"
         }
-      ]
+      ],
+      "focus": {
+        "kicker": "今日焦点 · 开放模型 × NeurIPS",
+        "headline": [
+          {
+            "text": "NVIDIA 在 NeurIPS 一次放出"
+          },
+          {
+            "text": "Agent、机器人、气候三类开放模型",
+            "em": true
+          },
+          {
+            "text": "，其中 14B 模型"
+          },
+          {
+            "text": "在编程上超过了自己的老师",
+            "em": true
+          }
+        ],
+        "lede": "NVIDIA 博客 12 月 7 日发文（作者 Ming-Yu Liu），介绍公司在 NeurIPS（悉尼，持续到 12 月 12 日）带来的开放模型和工具。最受关注的是两项 Agent 研究：获最佳论文的 Nemotron-Cascade 采用「一次只学一个领域」的训练方式，14B 版本在编程基准上超过了用来教它的 DeepSeek-R1-0528；Nemotron-Labs-Sigma 不再逐词生成，而是像图像模型那样整块写出文字。另外还有面向机器人和气候模拟的一批开放模型。",
+        "board": {
+          "title": "一张图看三条线",
+          "note": "只列原文给出的模型和数字，数字均为 NVIDIA 自述。",
+          "tracks": [
+            {
+              "name": "Agent",
+              "subtitle": "更快生成，更早发现错误",
+              "items": [
+                {
+                  "model": "Nemotron-Cascade",
+                  "fact": "14B · 逐域训练 · NeurIPS 最佳论文 · 2025 IOI 银牌水平"
+                },
+                {
+                  "model": "Nemotron-Labs-Sigma",
+                  "fact": "8B 级 · 整块生成 · 每次 16+ token · 两周下载 4 万+"
+                },
+                {
+                  "model": "NeMo User Sim",
+                  "fact": "用模拟用户测试 Agent，在真实用户之前发现错误"
+                }
+              ]
+            },
+            {
+              "name": "物理 AI",
+              "subtitle": "补上真实训练数据的缺口",
+              "items": [
+                {
+                  "model": "Cosmos + PhyProbe",
+                  "fact": "生成合成视频，并打分检验是否符合物理规律"
+                },
+                {
+                  "model": "WorldTrace",
+                  "fact": "免训练的记忆框架，镜头回到原处时场景保持一致"
+                },
+                {
+                  "model": "Alpamayo 2 Edge",
+                  "fact": "2B 视觉-语言-动作模型，3 项视觉推理与导航榜单第一"
+                },
+                {
+                  "model": "GR00T 2",
+                  "fact": "人形机器人多步操作，3 项榜单第一，即将开放"
+                }
+              ]
+            },
+            {
+              "name": "气候",
+              "subtitle": "用更少的电模拟整个大气层",
+              "items": [
+                {
+                  "model": "STRATA",
+                  "fact": "24 小时全球模拟 · 约 5 公里分辨率 · 能耗约低 50 倍"
+                },
+                {
+                  "model": "合作方",
+                  "fact": "劳伦斯伯克利国家实验室、西北太平洋国家实验室"
+                }
+              ]
+            }
+          ]
+        },
+        "factsTitle": "数字背后",
+        "factsNote": "全部来自 NVIDIA 博客原文，尚无第三方复现。「超过老师」只限编程基准。",
+        "debate": {
+          "question": "这批开放模型，真正新的是哪一点？",
+          "note": "选一项：左边是原文写了什么，右边是本站的看法。",
+          "tabs": [
+            {
+              "label": "整块生成",
+              "source": [
+                "现有语言模型一次写一个词，每个词都要等前一个写完。",
+                "Sigma 从噪声出发，把一整块文字逐步「锐化」成文本，做法类似图像生成模型。",
+                "在数学推理和编程任务上，每次生成 16 个以上 token；8B 级，已在 Hugging Face 开放，两周下载 4 万+。"
+              ],
+              "take": "Agent 的瓶颈是每一步都在等模型。如果「每次多出十几个 token」的说法成立，最先受益的是工具调用循环很长的编程 Agent。但原文没有给出和同尺寸逐词模型的质量对比，速度是否以质量为代价，要等第三方评测。"
+            },
+            {
+              "label": "逐域训练",
+              "source": [
+                "Nemotron-Cascade 一次只训练一个领域，而不是把所有领域混在一次训练里。",
+                "研究发现模型很少遗忘前面阶段学到的技能，有时还会进步。",
+                "14B 模型在编程基准上超过教师模型 DeepSeek-R1-0528，在 2025 年国际信息学奥赛（IOI）达到银牌水平；模型和训练数据都已开放。"
+              ],
+              "take": "「学生超过老师」只限编程基准，不是全面超越。更值得注意的是方法本身：如果逐域训练可以复现，小团队就能按领域分批追加训练，不必一次凑齐所有数据。这比单个分数更有长期价值。"
+            },
+            {
+              "label": "物理 AI 数据",
+              "source": [
+                "NVIDIA 统计，会上至少 288 篇物理 AI 论文用到了它的技术（包括 GPU）。",
+                "真实世界训练数据不足是这个领域最顽固的问题；NVIDIA 用 Cosmos 生成合成数据，再用 PhyProbe 筛出符合物理规律的视频。",
+                "Alpamayo 2 Edge、Halos SAFE、Cosmos 已在 Hugging Face 开放，GR00T 2 即将开放。"
+              ],
+              "take": "在这里，开放模型是入口而不是终点：合成数据、物理检验、仿真评测都跑在 NVIDIA 的平台上。用的人越多，训练和仿真对它的 GPU 与工具链依赖越深。这是正常的商业逻辑，但评估「开放」二字时要把这一层算进去。"
+            }
+          ]
+        },
+        "desk": {
+          "take": "这批模型的共同点不只是「开放」，而是把研究者的下一步——合成数据、仿真、评测——都接到了 NVIDIA 自己的平台上。",
+          "forWhom": [
+            {
+              "who": "做 Agent 的工程师",
+              "what": "Sigma 和 Cascade 都能直接下载，值得用自己的任务实测速度和质量。"
+            },
+            {
+              "who": "机器人与仿真团队",
+              "what": "Cosmos、Alpamayo 2 Edge 可以先当基线，再评估平台依赖。"
+            }
+          ]
+        },
+        "sourceLine": "出处：NVIDIA 博客「NVIDIA Open Models Invite Researchers to Break Ground Across Fields」（Ming-Yu Liu，2026-12-07）。所有数字均为 NVIDIA 自述，尚无第三方复现。「本站判断」是 AI Watchtower 的编辑观点，不是 NVIDIA 的表述。",
+        "explainer": {
+          "title": "这两项 Agent 研究到底改了什么",
+          "note": "左边讲 Sigma 为什么能更快，右边讲 Cascade 怎么训练、为什么「学生超过老师」值得注意。",
+          "image": "./assets/focus/nvidia-neurips-open-models-2026-12-08.svg",
+          "alt": "原理图解：左为逐词生成与 Sigma 整块生成的对比，右为混合训练与 Cascade 逐域训练的对比，底部为 Token、自回归、扩散模型、蒸馏四个背景知识。"
+        }
+      }
     },
     {
       "sourceReliability": "high",

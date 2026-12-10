@@ -1,0 +1,466 @@
+/* 今日焦点页：浅色纸面阅读版式。页头页脚沿用全站深色，正文区单独换成纸色。 */
+
+.focus-page {
+  --paper: #f6f3ec;
+  --paper-raised: #fffdf8;
+  --ink: #14203a;
+  --ink-soft: #46526b;
+  --ink-faint: #5f687c;
+  --rule: #ddd6c8;
+  --accent: #a8740c; /* 全站琥珀金在浅底上的加深版，保证对比度 */
+  --accent-wash: #f6e6bf;
+
+  background: var(--paper);
+  color: var(--ink);
+  padding: 56px 24px 72px;
+}
+
+.focus-shell {
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+/* ---- 头部 ---- */
+
+.focus-kicker {
+  margin: 0 0 18px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+
+.focus-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(30px, 4.6vw, 50px);
+  line-height: 1.28;
+  font-weight: 800;
+  color: var(--ink);
+  max-width: none; /* 全站 h1 限宽 680px，焦点页标题要用满版心 */
+  text-wrap: pretty;
+}
+
+.focus-title em {
+  font-style: normal;
+  background: linear-gradient(transparent 62%, var(--accent-wash) 62%);
+}
+
+.focus-lede {
+  margin: 26px 0 0;
+  max-width: 760px;
+  font-size: 17px;
+  line-height: 1.9;
+  color: var(--ink-soft);
+}
+
+.focus-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin: 22px 0 0;
+  padding-top: 18px;
+  border-top: 1px solid var(--rule);
+  font-size: 14px;
+  color: var(--ink-faint);
+}
+
+.focus-meta a,
+.focus-source a {
+  color: var(--accent);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.focus-meta a:hover,
+.focus-source a:hover {
+  text-decoration: underline;
+}
+
+/* ---- 通用区块 ---- */
+
+.focus-section {
+  margin-top: 64px;
+}
+
+.focus-index {
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--ink-faint);
+}
+
+.focus-section h2 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(22px, 3vw, 30px);
+  line-height: 1.4;
+  color: var(--ink);
+}
+
+.focus-note {
+  margin: 10px 0 0;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--ink-faint);
+}
+
+.focus-note-after {
+  margin-top: 14px;
+}
+
+/* ---- 原理图解（SVG 图片） ---- */
+
+.focus-explainer {
+  margin: 24px 0 0;
+}
+
+.focus-explainer a {
+  display: block;
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--paper-raised);
+}
+
+.focus-explainer img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.focus-explainer figcaption {
+  margin-top: 10px;
+  font-size: 13px;
+  color: var(--ink-faint);
+}
+
+/* ---- 01 全局图 ---- */
+
+.focus-board {
+  display: grid;
+  grid-template-columns: repeat(var(--track-count, 3), minmax(0, 1fr));
+  gap: 0;
+  margin-top: 24px;
+  background: var(--paper-raised);
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.focus-track {
+  padding: 22px 22px 24px;
+}
+
+.focus-track + .focus-track {
+  border-left: 1px solid var(--rule);
+}
+
+.focus-track header {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 10px;
+  align-items: baseline;
+  padding-bottom: 14px;
+  margin-bottom: 14px;
+  border-bottom: 2px solid var(--ink);
+}
+
+.focus-track-no {
+  grid-row: span 2;
+  font-family: var(--font-serif);
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--accent);
+}
+
+.focus-track header strong {
+  font-size: 18px;
+  color: var(--ink);
+}
+
+.focus-track header small {
+  font-size: 13px;
+  color: var(--ink-faint);
+}
+
+.focus-track ul {
+  display: grid;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.focus-track li b {
+  display: block;
+  font-size: 15px;
+  color: var(--ink);
+}
+
+.focus-track li span {
+  display: block;
+  margin-top: 3px;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+
+/* ---- 02 数字 ---- */
+
+.focus-facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.focus-facts li {
+  display: flex;
+  flex-direction: column;
+  padding: 18px 18px 20px;
+  background: var(--paper-raised);
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--accent);
+  border-radius: 10px;
+}
+
+.focus-fact-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.focus-facts strong {
+  margin-top: 8px;
+  font-family: var(--font-serif);
+  font-size: 34px;
+  line-height: 1.15;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.focus-fact-note {
+  margin-top: 10px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink-faint);
+}
+
+/* ---- 03 论点切换 ---- */
+
+.focus-debate {
+  margin-top: 24px;
+  background: var(--paper-raised);
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.focus-debate-tabs {
+  display: flex;
+  gap: 4px;
+  padding: 8px;
+  overflow-x: auto;
+  background: #efe9dc;
+  border-bottom: 1px solid var(--rule);
+}
+
+.focus-debate-tabs button {
+  flex: none;
+  padding: 10px 18px;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink-soft);
+  background: transparent;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.focus-debate-tabs button:hover {
+  color: var(--ink);
+}
+
+.focus-debate-tabs button[aria-selected="true"] {
+  color: var(--paper-raised);
+  background: var(--ink);
+}
+
+.focus-debate-tabs button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.focus-debate-panel {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+}
+
+.focus-debate-panel[hidden] {
+  display: none;
+}
+
+.focus-debate-source,
+.focus-debate-take {
+  padding: 24px 26px 28px;
+}
+
+.focus-debate-take {
+  background: #fbf4e2;
+  border-left: 1px solid var(--rule);
+}
+
+.focus-tag {
+  display: inline-block;
+  margin-bottom: 12px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--ink-faint);
+}
+
+.focus-tag-take {
+  color: var(--accent);
+}
+
+.focus-debate-source ul {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding-left: 1.1em;
+}
+
+.focus-debate-source li,
+.focus-debate-take p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.85;
+  color: var(--ink);
+}
+
+/* ---- 04 本站判断 ---- */
+
+.focus-desk {
+  padding: 32px 34px 34px;
+  background: var(--ink);
+  border-radius: 14px;
+}
+
+.focus-desk .focus-index {
+  color: var(--gold-300, #f7cf72);
+}
+
+.focus-section .focus-desk-take {
+  font-size: clamp(21px, 2.6vw, 27px);
+  line-height: 1.6;
+  color: #fffdf8;
+}
+
+.focus-for-whom {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 26px 0 0;
+}
+
+.focus-for-whom div {
+  padding-top: 14px;
+  border-top: 1px solid rgb(255 255 255 / 18%);
+}
+
+.focus-for-whom dt {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--gold-300, #f7cf72);
+}
+
+.focus-for-whom dd {
+  margin: 6px 0 0;
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: rgb(255 253 248 / 82%);
+}
+
+/* ---- 出处 ---- */
+
+.focus-source {
+  margin-top: 56px;
+  padding-top: 20px;
+  border-top: 1px solid var(--rule);
+}
+
+.focus-source p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.8;
+  color: var(--ink-faint);
+}
+
+.focus-source nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  margin-top: 16px;
+  font-size: 14px;
+}
+
+/* ---- 手机 ---- */
+
+@media (max-width: 760px) {
+  .focus-page {
+    padding: 36px 18px 56px;
+  }
+
+  .focus-lede {
+    font-size: 16px;
+  }
+
+  .focus-section {
+    margin-top: 48px;
+  }
+
+  .focus-board {
+    grid-template-columns: 1fr;
+  }
+
+  .focus-track + .focus-track {
+    border-left: 0;
+    border-top: 1px solid var(--rule);
+  }
+
+  .focus-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .focus-facts li {
+    padding: 14px 14px 16px;
+  }
+
+  .focus-facts strong {
+    font-size: 26px;
+  }
+
+  .focus-debate-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .focus-debate-take {
+    border-left: 0;
+    border-top: 1px solid var(--rule);
+  }
+
+  .focus-desk {
+    padding: 24px 22px 26px;
+  }
+
+  .focus-for-whom {
+    grid-template-columns: 1fr;
+  }
+}

@@ -28,6 +28,17 @@ const pageChecks = [
     ],
   },
   {
+    file: "focus.html",
+    label: "focus page",
+    required: [
+      [/<a class="skip-link" href="#main-content">跳到主要内容<\/a>/, "must keep the skip link."],
+      [/<main\b(?=[^>]*\bid="main-content")(?=[^>]*\bclass="focus-page")[^>]*>/s, "must include the focus main landmark."],
+      [/<article\b(?=[^>]*\bid="focusShell")(?=[^>]*\baria-live="polite")[^>]*>/s, "must expose the dynamic focus shell."],
+      [/<a href="\.\/#feed">返回最新新闻流<\/a>/, "must return readers to the latest feed."],
+      [/<script src="\.\/focus\.js"><\/script>/, "must load the focus renderer."],
+    ],
+  },
+  {
     file: "all-news.html",
     label: "all-news page",
     required: [
@@ -76,7 +87,7 @@ const commonRequirements = [
   [/<html\b[^>]*\blang="zh-CN"/, "must declare zh-CN language."],
   [/<meta\b(?=[^>]*\bcharset="utf-8")[^>]*>/s, "must declare UTF-8."],
   [/<meta\b(?=[^>]*\bname="viewport")(?=[^>]*\bcontent="width=device-width, initial-scale=1")[^>]*>/s, "must include responsive viewport metadata."],
-  [/<meta\b(?=[^>]*\bname="color-scheme")(?=[^>]*\bcontent="dark")[^>]*>/s, "must declare dark color scheme."],
+  [/<meta\b(?=[^>]*\bname="color-scheme")(?=[^>]*\bcontent="light")[^>]*>/s, "must declare light color scheme."],
   [/<title>[^<]*AI Watchtower[^<]*<\/title>/, "must keep an AI Watchtower title."],
   [/<link\b(?=[^>]*\brel="stylesheet")(?=[^>]*\bhref="\.\/styles\.css")[^>]*>/s, "must reuse the root site stylesheet."],
   [/<header class="site-header">/, "must include the site header."],
