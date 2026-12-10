@@ -589,6 +589,7 @@ if (
   !/id="heroSignalCount">--<\/dt>/.test(html) ||
   !/id="heroSourceCount">--<\/dt>/.test(html) ||
   !/id="heroChecklistMode">逐条<\/dt>/.test(html) ||
+  !/id="heroSourceCount">--<\/dt>\s*<dd>可核对来源库<\/dd>/.test(html) ||
   !/function updateHeroStats\(data = \{\}\)/.test(appJs) ||
   !/heroSignalCount\.textContent = Array\.isArray\(data\.items\) \? String\(data\.items\.length\) : "--";/.test(
     appJs,

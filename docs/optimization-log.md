@@ -1,3 +1,13 @@
+## 2026-12-10 18:09 JST｜20点内容优化
+
+- Focus：上一轮 30 天计划的 Day 3–30 已可在已提交实现、阅读守卫与优化日志中核对完成，故先发布 2026-12-10 至 2027-01-08 的下一轮“证据优先阅读决策”计划；随后完成新计划 Day 0，把首页 Hero 的来源计数从流程化的“来源登记”改为“可核对来源库”。
+- Changed files：`docs/optimization-plan.md`、`index.html`、`scripts/validate-site.mjs`、`docs/optimization-log.md`。
+- 网站可见变化：首页 Hero 中来源数量（例如当前的 133）现在标为“可核对来源库”，读者可立即知道它是网站的参考来源规模，而非本期两条信号的独立来源数量。
+- Boundary：未改新闻事实、当前版 TOP3、来源 URL、来源角色、声明状态、原文依赖、趋势判断或排名；新计划只安排基于既有已核对数据和读者路径的后续工作。
+- Verification：`node --check app.js`、`node --check scripts/validate-site.mjs`、`node scripts/validate-data.mjs`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-pages.mjs` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告既有的首页阅读顺序、跨页导航文案与首页 feed metadata 三项基线断言；本轮新增的 Hero 来源库标签守卫未报告问题。
+- Sync：编辑前授权网络 `git pull --ff-only origin main` 已成功，确认与远端一致；本地此前已有 8 个领先提交，推送前将只审计本轮提交范围，避免捎带发布。
+- Commit：`7fef64f`（【VisionHub网站风格优化】明确首屏来源库含义）。
+
 ## 2026-12-08 23:38 JST｜08点新闻情报更新（延迟执行）
 
 - Focus：先在授权网络下执行 `git pull --ff-only origin main` 并确认同步。按当前窗口与恢复政策，仅发布 2 条可核验、非重复的官方公开信号：OpenAI 与 Millennium 扩大 ChatGPT、Codex 和应用工程支持的多年度合作；NVIDIA 在 NeurIPS 列出 Agent、具身与科学计算相关模型/工具的公开或计划公开入口。
