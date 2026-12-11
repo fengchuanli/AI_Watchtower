@@ -7,6 +7,7 @@
 - Verification：`node --check app.js`、`node --check scripts/validate-site.mjs`、`node scripts/validate-data.mjs`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-pages.mjs` 与 `git diff --check` 通过；`node scripts/validate-site.mjs` 已通过本轮 Hero 数据来源守卫，但仍报告既有的首页阅读顺序、跨页导航文案与首页 feed metadata 三项基线断言，本轮未改动或掩盖它们。
 - Sync：编辑前 `git pull --ff-only origin main` 因 DNS 无法解析 `github.com` 失败；以当前本地 `main` 为基线，未取得远端同步确认。
 - Commit：`2a48703`（【VisionHub网站风格优化】精简首页首屏流程提示）。
+- Push scope audit：`git rev-list --left-right --count origin/main...HEAD` 为 `0 4`；本轮两项提交之前已有 `3951dcf`、`badc3a3` 两个新闻更新提交，未尝试推送，以免在 DNS 不可用且未确认远端状态时捎带非本轮提交。
 
 ## 2026-12-10 18:09 JST｜20点内容优化
 
