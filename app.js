@@ -31,7 +31,6 @@ const top3FollowupTitle = document.querySelector("#top3FollowupTitle");
 const top3FollowupCopy = document.querySelector("#top3FollowupCopy");
 const heroSignalCount = document.querySelector("#heroSignalCount");
 const heroSourceCount = document.querySelector("#heroSourceCount");
-const heroChecklistMode = document.querySelector("#heroChecklistMode");
 const deepKicker = document.querySelector("#deepKicker");
 const deepDate = document.querySelector("#deepDate");
 const deepTitle = document.querySelector("#deepTitle");
@@ -1343,9 +1342,6 @@ function updateHeroStats(data = {}) {
       Number.isInteger(data.sourceCount) && data.sourceCount > 0 ? String(data.sourceCount) : "--";
   }
 
-  if (heroChecklistMode) {
-    heroChecklistMode.textContent = Array.isArray(data.items) && data.items.length ? "逐条" : "--";
-  }
 }
 
 function updateCategoryMeta(filter) {

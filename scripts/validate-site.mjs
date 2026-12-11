@@ -588,7 +588,6 @@ if (
 if (
   !/id="heroSignalCount">--<\/dt>/.test(html) ||
   !/id="heroSourceCount">--<\/dt>/.test(html) ||
-  !/id="heroChecklistMode">逐条<\/dt>/.test(html) ||
   !/id="heroSourceCount">--<\/dt>\s*<dd>可核对来源库<\/dd>/.test(html) ||
   !/function updateHeroStats\(data = \{\}\)/.test(appJs) ||
   !/heroSignalCount\.textContent = Array\.isArray\(data\.items\) \? String\(data\.items\.length\) : "--";/.test(
@@ -600,7 +599,7 @@ if (
   !/updateHeroStats\(data\);/.test(appJs) ||
   !/updateHeroStats\(\);/.test(appJs)
 ) {
-  errors.push("Hero stats must render from validated feed data instead of hard-coded counts.");
+  errors.push("Hero stats must render the current-edition and reference-library counts from validated feed data instead of hard-coded process cues.");
 }
 
 if (!/<script src="\.\/all-news\.js"><\/script>/.test(allNewsHtml)) {

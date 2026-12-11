@@ -1,3 +1,13 @@
+## 2026-12-11 10:59 JST｜20点内容优化
+
+- Focus：完成当前 30 天计划 Day 1。审读短版首页 Hero、五秒要点与今日简报后，移除仍像编辑流程的“逐条／核对清单”统计；它不帮助读者决定先读什么，并且与卡片、详情页中的核验信息重复。
+- Changed files：`index.html`、`app.js`、`scripts/validate-site.mjs`、`docs/optimization-plan.md`、`docs/optimization-decision-index.md`、`docs/optimization-log.md`。
+- 网站可见变化：首页 Hero 现在只显示“本期信号”和“可核对来源库”两项：前者是此版可读内容，后者是站点参考规模。读者在手机上更快进入五秒要点与今日 TOP3；逐项核对仍在卡片和详情页提供。
+- Boundary：未改新闻事实、当前版来源、来源角色、声明状态、原文依赖、趋势判断、排名或核验结论；未把来源库数量表述为本期独立来源数。
+- Verification：`node --check app.js`、`node --check scripts/validate-site.mjs`、`node scripts/validate-data.mjs`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-pages.mjs` 与 `git diff --check` 通过；`node scripts/validate-site.mjs` 已通过本轮 Hero 数据来源守卫，但仍报告既有的首页阅读顺序、跨页导航文案与首页 feed metadata 三项基线断言，本轮未改动或掩盖它们。
+- Sync：编辑前 `git pull --ff-only origin main` 因 DNS 无法解析 `github.com` 失败；以当前本地 `main` 为基线，未取得远端同步确认。
+- Commit：待提交。
+
 ## 2026-12-10 18:09 JST｜20点内容优化
 
 - Focus：上一轮 30 天计划的 Day 3–30 已可在已提交实现、阅读守卫与优化日志中核对完成，故先发布 2026-12-10 至 2027-01-08 的下一轮“证据优先阅读决策”计划；随后完成新计划 Day 0，把首页 Hero 的来源计数从流程化的“来源登记”改为“可核对来源库”。
