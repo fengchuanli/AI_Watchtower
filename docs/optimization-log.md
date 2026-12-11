@@ -12154,3 +12154,13 @@ Use this file to record every automated or manual optimization. New entries go a
 - Verification：`git pull --ff-only origin main` 成功；RSS 与 5 个公开原文已读取。因数据未改动，本轮未运行站点构建校验。
 - Commit note：未提交；没有完成的数据更新不创建新闻提交。
 
+## 2026-12-12 17:00 JST｜17点新闻情报更新
+
+- Focus：编辑前执行 `git pull --ff-only origin main`，但运行环境仍无法解析 `github.com`；本地追踪引用显示 `main` 与 `origin/main` 指向同一提交，仍不能将其视为本轮联网同步成功。按当前日常窗口与上次已审查批次，复核登记的官方与 RSS 入口以及公开原文。
+- Sources & boundary：完整阅读 OpenAI 公开 Model Release Notes（12月11日）、Hugging Face 的 `hf-s3ream` 发布页及其多 Agent 教程第二篇。OpenAI 页面可确认 GPT-6.3 Astra 及三种医疗配置已列入 API，但没有提供本次模型的独立能力、价格或区域可用性证据；Hugging Face 存储页给出的是自家 S3→Bucket 单次迁移测量，多 Agent 页是作者在特定 HiddenBench/本地设置下的教学实验。后两者不证明跨云迁移可靠性、通用 Agent 协作收益或企业采用。未使用付费/登录墙正文、随机抓取页、社区讨论、传闻或旧稿补数。
+- Candidate intake / archive mirror：`hold-no-safe-batch`；1项官方发布说明缺少本次 API 版本的可独立核对技术/可用性细节，2项 Hugging Face 候选分别属于厂商运行测量与教学实验，尚不足以形成兼具事件张力、独立核验路径和站内简报价值的当前批次。`data/news.json`、`data/news-history.json` 与派生数据保持不变，避免把产品索引、单方测量或教程结论包装为已验证新闻。
+- Changed files：`docs/optimization-log.md`。
+- 网站可见变化：无新增卡片；首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页与详情页继续显示12月8日08点版的金融交付与开源研究基础设施信号。
+- Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、相关 JSON/HTML 解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告既有首页阅读路径、跨页导航文案与 feed metadata 三项基线断言；本轮未修改页面实现或掩盖问题。
+- Commit note：【新闻更新】发布17点AI新闻：0条当前窗口候选待独立核验。
+
