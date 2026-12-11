@@ -12144,3 +12144,13 @@ Use this file to record every automated or manual optimization. New entries go a
 - Push scope audit：运行开始时本地已领先 `origin/main` 1 个提交，且远端 DNS 不可用；为避免在无法核对远端状态时捎带发布，待网络恢复后先确认范围再推送。
 - Commit note：【新闻更新】发布17点AI新闻：0条当前窗口无新增信号。
 
+## 2026-12-11 23:05 JST｜08点新闻情报更新（延迟执行）
+
+- Focus：已在授权网络下执行 `git pull --ff-only origin main`，确认本地已同步。按 `data/sources.json`、`docs/source-policy.md` 与新闻写作规范核对登记 RSS，并完整阅读 5 个公开候选页面。
+- Sources & boundary：安全候选包括 Google SynthID Detector/C2PA、Google Playground 地区扩展，以及 Hugging Face 承载的 Nemotron 数据、Olmo TPU 训练和 TranscribePsy2 发布页。前两项为官方产品事实；后三项为作者/厂商主张，性能、开放性、训练效率和采用均须模型卡、数据卡、技术报告或独立评测补证。未使用付费/登录墙正文、社区讨论或传闻。
+- Publication decision：`hold-no-safe-batch`。数据写入准备阶段的本地生成脚本发生语法错误，未对 `data/news.json`、归档或派生数据写入不完整内容；保留当前已发布版，候选留待下一次完整去重和数据校验后重试。
+- Changed files：`docs/optimization-log.md`。
+- 网站可见变化：无；首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页和详情页继续显示12月8日08点版。
+- Verification：`git pull --ff-only origin main` 成功；RSS 与 5 个公开原文已读取。因数据未改动，本轮未运行站点构建校验。
+- Commit note：未提交；没有完成的数据更新不创建新闻提交。
+
