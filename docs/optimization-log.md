@@ -12164,3 +12164,13 @@ Use this file to record every automated or manual optimization. New entries go a
 - Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、相关 JSON/HTML 解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告既有首页阅读路径、跨页导航文案与 feed metadata 三项基线断言；本轮未修改页面实现或掩盖问题。
 - Commit note：【新闻更新】发布17点AI新闻：0条当前窗口候选待独立核验。
 
+## 2026-12-12 11:06 JST｜20点内容优化
+
+- Focus：完成当前 30 天计划 Day 2。首页 TOP3 卡片的首条来源提示改为“本期来源 + 来源名 + 来源角色”，例如“本期来源 NVIDIA AI Blog · 厂商主张”。读者在读到发布事实与结论证据前，即可先判断该材料在本期扮演的角色；它不是独立验证标记。
+- Changed files：`app.js`、`scripts/check-top3-cues.mjs`、`scripts/validate-site.mjs`、`docs/homepage-edition-preflight.md`、`docs/optimization-decision-index.md`、`docs/optimization-plan.md`、`docs/optimization-log.md`。
+- 网站可见变化：首页任一 TOP3 卡片的“来源边界”第一行现在会显示“本期来源”、来源名称与材料角色；例如厂商公告会先标明“厂商主张”，读者不会把它直接读成独立成效验证。
+- Boundary：仅重排并重复展示既有 `sourceName` 与 `sourceRole`，未改新闻事实、排名、来源 URL、声明状态、原文依赖、证据边界或下一步核验；后续“来源角色／事实状态／结论证据”三项仍保留具体边界。
+- Verification：`node --check app.js`、`node --check scripts/check-top3-cues.mjs`、`node --check scripts/validate-site.mjs`、`node scripts/check-top3-cues.mjs`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告既有首页阅读路径、跨页导航文案与 homepage feed metadata 三项基线断言；本轮未改或掩盖这些问题。
+- Sync：编辑前授权网络下 `git pull --ff-only origin main` 成功，远端基线已同步。提交前发现本地已有 1 个非本轮提交领先 `origin/main`；本轮完成后为 2 个领先提交，为避免捎带发布，未执行 `git push origin main`。
+- Commit：`d776a10`（【VisionHub网站风格优化】明确TOP3本期来源角色）。
+
