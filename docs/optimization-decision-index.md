@@ -203,7 +203,8 @@ These compact anchors keep validation and future automation aware of the most im
 ## Next Useful Task
 
 - 2026-12-10 至 2027-01-08 Day 1 complete: 首页 Hero 删除“逐条／核对清单”这一编辑流程统计，只保留本期信号数与可核对来源库数。短版读者先知道本期有什么、站点参考规模多大；逐项核对留在卡片与详情页，不再占用进入 TOP3 前的首屏注意力。
-- Next useful task: Day 2 — make the first current-edition source cue name its role without implying independent confirmation.
+- 2026-12-12 Day 2 complete: 首页 TOP3 的首条来源提示现在先写“本期来源 + 来源名 + 来源角色”，例如“本期来源 NVIDIA AI Blog · 厂商主张”。读者在看到确认发布事实或后续结论证据前，即可知道这是一份本期材料及其角色，而不是独立验证；既有的来源角色、事实状态与结论证据标签继续保留。
+- Next useful task: Day 3 — review the Today Briefing summary for one concrete reader decision before any process explanation.
 
 - Current-cycle Day 1 complete: 390px 首页 Hero 现在只有“先看今日 TOP3”一个首屏行动，直接进入排名简报；原先会跳过 TOP3、直达更多新闻流的重复入口已移除。五秒要点继续提供同一目的地的紧凑接力，今日深挖保留内容而不再增加第二条首屏分流。`index.html` 与 `scripts/validate-site.mjs` 同步守住这一直接阅读路径。
 - Current-cycle Day 6 complete: TOP3 cards now show `适合谁先看` and `现在怎么用` together after the minimum fact, using the existing `whoShouldCare` and `readerUse` fields. The numeric score no longer occupies the card face; it remains under `展开评分与原文依赖`, so readers can compare work context and checklists before optional editorial scoring.

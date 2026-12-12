@@ -661,7 +661,7 @@ function updateTopStories(items) {
               </div>
               <div class="top-proof-step">
                 <dt>来源边界</dt>
-                <dd class="top-source-frame"><span class="top-source-name">来源：${escapeHtml(sourceName)}</span><span><strong>来源角色</strong>${escapeHtml(sourceRole)}</span><span><strong>事实状态</strong>${escapeHtml(factCue)}</span><span><strong>结论证据</strong>${escapeHtml(outcomeEvidenceCue)}</span>${renderTopSourceDependency(item)}</dd>
+                <dd class="top-source-frame"><span class="top-source-name"><strong>本期来源</strong>${escapeHtml(sourceName)} · ${escapeHtml(sourceRole)}</span><span><strong>来源角色</strong>${escapeHtml(sourceRole)}</span><span><strong>事实状态</strong>${escapeHtml(factCue)}</span><span><strong>结论证据</strong>${escapeHtml(outcomeEvidenceCue)}</span>${renderTopSourceDependency(item)}</dd>
               </div>
               <div class="top-proof-step">
                 <dt>尚未证明</dt>

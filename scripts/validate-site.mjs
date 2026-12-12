@@ -485,6 +485,7 @@ if (
   !/适合谁先看/.test(appJs) ||
   !/现在怎么用/.test(appJs) ||
   !/来源边界/.test(appJs) ||
+  !/本期来源/.test(appJs) ||
   !/来源角色/.test(appJs) ||
   !/事实状态/.test(appJs) ||
   !/结论证据/.test(appJs) ||

@@ -41,6 +41,7 @@ export function checkTop3Cues(appJs) {
   };
   const official = render(base);
   const officialFull = renderFull(base);
+  assert.match(official, /本期来源<\/strong>校验来源 · 厂商主张/, "The first source cue must name this edition's source role.");
   assert.match(official, /来源角色<\/strong>厂商主张/);
   assert.match(official, /事实状态<\/strong>发布事实已确认/);
   assert.match(official, /结论证据<\/strong>独立成效仍待核验/, "Vendor outcomes must remain unverified before expansion");
