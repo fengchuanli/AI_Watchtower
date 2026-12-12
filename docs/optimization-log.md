@@ -12174,3 +12174,13 @@ Use this file to record every automated or manual optimization. New entries go a
 - Sync：编辑前授权网络下 `git pull --ff-only origin main` 成功，远端基线已同步。提交前发现本地已有 1 个非本轮提交领先 `origin/main`；本轮完成后为 2 个领先提交，为避免捎带发布，未执行 `git push origin main`。
 - Commit：`d776a10`（【VisionHub网站风格优化】明确TOP3本期来源角色）。
 
+## 2026-12-12 22:59 JST｜08点新闻情报更新（延迟执行）
+
+- Focus：编辑前已在授权网络下执行 `git pull --ff-only origin main`，确认本地与远端同步。按上次已审查批次后的当前窗口，优先核对 `data/sources.json` 登记的官方 RSS 与研究源，并遵循 `docs/source-policy.md` 和新闻写作规范。
+- Sources & boundary：复核 OpenAI Developers RSS、Google AI RSS、Hugging Face Blog RSS 与 arXiv cs.AI RSS。OpenAI 开发者 RSS 没有本窗口新条目；Google 最新可见条目为12月10日；Hugging Face 的12月11日项目已在上次运行完整审查，分别是厂商迁移测量与多 Agent 教学实验，不能重新包装为今日新闻；arXiv 当前 RSS 未给出可供本版写作的研究条目。未使用付费/登录墙正文、随机页面、社区讨论、传闻或旧料补数。
+- Candidate intake / archive mirror：`hold-no-safe-batch`；没有候选同时通过当前窗口、登记来源、完整公开原文、历史去重和站内事件简报门槛。`data/news.json`、`data/news-history.json` 与派生数据保持不变，避免把已经审查或证据不足的材料写成新增事实。
+- Changed files：`docs/optimization-log.md`。
+- 网站可见变化：本次无新增首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页或详情页卡片；读者继续看到12月8日08点版的金融交付与开源研究基础设施信号。
+- Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、相关 JSON 解析、7 个静态 HTML 壳解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告既有首页阅读路径、跨页导航文案和 homepage feed metadata 三项基线断言；本轮未修改页面实现或掩盖问题。
+- Commit note：【新闻更新】发布08点AI新闻：0条当前窗口无新增信号。
+
