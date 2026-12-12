@@ -12184,3 +12184,15 @@ Use this file to record every automated or manual optimization. New entries go a
 - Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、相关 JSON 解析、7 个静态 HTML 壳解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告既有首页阅读路径、跨页导航文案和 homepage feed metadata 三项基线断言；本轮未修改页面实现或掩盖问题。
 - Commit note：【新闻更新】发布08点AI新闻：0条当前窗口无新增信号。
 
+## 2026-12-13 07:59 JST｜17点新闻情报更新（提前执行）
+
+- Focus：编辑前先执行 `git fetch origin main` 与 `git pull --ff-only origin main`，但运行环境无法解析 `github.com`，未能确认远端同步；以本地 `main` 与现有归档为去重基线。按上次08点审查后窗口，优先检查 `data/sources.json` 登记的公开 RSS/官方入口，并遵循 `docs/source-policy.md` 与新闻写作规范。
+- Sources & boundary：复核 OpenAI、Anthropic、Google DeepMind 等官方公开索引及已登记 RSS；未发现可在本窗口内完整核读并形成站内简报的安全非重复条目。OpenAI 官方 `math` 仓库在12月12日记录新增12份手稿，涉及 abc 猜想与 Dedekind ζ 函数的扩展黎曼假设；该记录只能确认 OpenAI 新增了这些预印本，不能证明数学结论成立。当前环境无法完整读取各单篇原稿，且没有同行评审或独立数学核验材料，故按 `hold-proof-boundary-missing` 留作待核线索。未使用付费/登录墙正文、随机抓取页、社区讨论、传闻或旧稿补数。
+- Candidate intake / archive mirror：`hold-no-safe-batch`；`data/news.json`、`data/news-history.json` 与派生数据保持不变，避免把官方仓库的预印本目录记录写成已证实的数学突破。Partial batch: hold-no-safe-batch - remaining candidates could not state a complete proof boundary, independent verification path, and copyright-safe full-text drafting path.
+- Changed files：`docs/optimization-log.md`。
+- 网站可见变化：本次无新增首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页或详情页卡片；读者继续看到12月8日08点版的金融交付与开源研究基础设施信号。
+- Archive mirror：not-needed - data/news.json ↔ data/news-history.json；当前版未变，最新归档的 edition ID、reader/source framing、item count 和 item order 保持 match。
+- Derived data：done - data/news-index.json、data/news-today.json、data/trends.json unchanged-after-rebuild；`node scripts/build-derived-data.mjs --check` passed。
+- Validation：`node --check app.js`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、相关 JSON/HTML 解析与 `git diff --check` 通过；`node scripts/validate-site.mjs` 完成并仍输出既有首页阅读路径、跨页导航文案与 homepage feed metadata 三项基线提示，本轮未修改页面实现或掩盖问题。
+- Commit note：【新闻更新】发布17点AI新闻：0条预印本主张待独立核验。
+
