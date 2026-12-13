@@ -12206,3 +12206,13 @@ Use this file to record every automated or manual optimization. New entries go a
 - Validation：`node --check app.js`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、相关 JSON/HTML 解析与 `git diff --check` 通过；`node scripts/validate-site.mjs` 完成并仍输出既有首页阅读路径、跨页导航文案与 homepage feed metadata 三项基线提示，本轮未修改页面实现或掩盖问题。
 - Commit note：【新闻更新】发布17点AI新闻：0条预印本主张待独立核验。
 
+## 2026-12-13 22:56 JST｜08点新闻情报更新（延迟执行）
+
+- Focus：编辑前已在授权网络下执行 `git pull --ff-only origin main`，确认本地已同步。按上次已审查批次后的当前窗口，优先核对 `data/sources.json` 登记的官方/RSS 入口，并遵循 `docs/source-policy.md` 与新闻写作规范。
+- Sources & boundary：复核 OpenAI News/Developers、Anthropic Newsroom、Google AI、Hugging Face Blog 与 NVIDIA AI 的公开索引；同时以可靠媒体检索交叉发现线索。可见的 OpenAI GPT-6.3（12月11日）、Anthropic 风险报告（12月10日）及 Hugging Face 12月11日文章均早于本轮窗口或已经审查，不能重包装为新增。12月12日 OpenAI `math` 仓库的12份手稿已由当日早前审查标记为预印本线索：仓库只能证明材料已提交，不能证明数学结论成立，且尚无可用于站内完整简报的同行评审/独立核验。未使用付费/登录墙正文、随机页面、社区讨论或传闻补数。
+- Candidate intake / archive mirror：`hold-no-safe-batch`；没有候选同时通过当前窗口、登记来源、完整公开原文、历史去重、证据边界和站内事件简报门槛。`data/news.json`、`data/news-history.json` 与派生数据保持不变，避免将旧讯或未证实预印本写成当前事实。
+- Changed files：`docs/optimization-log.md`。
+- 网站可见变化：本次无新增首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页或详情页卡片；读者继续看到12月8日08点版的金融交付与开源研究基础设施信号。
+- Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、相关 JSON/HTML 解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告既有首页阅读路径、跨页导航文案和 homepage feed metadata 三项基线提示；本轮未修改页面实现或掩盖问题。
+- Commit note：【新闻更新】发布08点AI新闻：0条当前窗口无新增信号。
+
