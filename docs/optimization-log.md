@@ -1,3 +1,13 @@
+## 2026-12-13 11:05 JST｜20点内容优化
+
+- Focus：完成当前 30 天计划 Day 3。审读首页 Today Briefing 后，把摘要的第一句改为具体读者决策：正在评估金融 AI 合作时，先把公告用作交付清单入口；随后才说明应核对的数据、权限、日志、人工复核，以及不能从协议外推成效的边界。
+- Changed files：`data/news.json`、`docs/optimization-plan.md`、`docs/optimization-log.md`。
+- 网站可见变化：首页「今日深挖」摘要现在先告诉采购、合规、平台和安全读者该如何使用本期信号，再呈现核验动作与证据边界；手机读者无需先理解编辑流程。
+- Boundary：未改新闻事实、来源、排名、来源角色、声明状态、原文依赖、趋势判断或核验结论；“已证实成效”仍明确为未被公告证明。
+- Verification：`node --check app.js`、`node scripts/validate-data.mjs`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-pages.mjs`、JSON 解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 的本轮简报守卫通过，但仍报告既有的首页首屏阅读顺序、跨页导航文案与首页 feed metadata 三项基线断言；本轮未改动或掩盖它们。
+- Sync：编辑前在授权网络下执行 `git pull --ff-only origin main`，已确认与远端一致。
+- Commit：待本轮提交。
+
 ## 2026-12-11 10:59 JST｜20点内容优化
 
 - Focus：完成当前 30 天计划 Day 1。审读短版首页 Hero、五秒要点与今日简报后，移除仍像编辑流程的“逐条／核对清单”统计；它不帮助读者决定先读什么，并且与卡片、详情页中的核验信息重复。

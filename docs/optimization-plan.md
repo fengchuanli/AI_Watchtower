@@ -27,7 +27,7 @@ Before content, source framing, detail-page copy, continuity, or visual-briefing
 - Day 0: ✅ Rename one first-screen source-library label so readers can distinguish the reference library from this edition’s sources.
 - Day 1: ✅ Audit a short edition's hero and five-second takeaway; remove one remaining phrase that sounds like workflow rather than reader guidance.
 - Day 2: ✅ Make the first current-edition source cue name its role without implying independent confirmation.
-- Day 3: Review the Today Briefing summary for one concrete reader decision before any process explanation.
+- Day 3: ✅ Review the Today Briefing summary for one concrete reader decision before any process explanation.
 - Day 4: Test a one- and two-item edition at 390px; preserve the count and direct ranked-briefing action without adding empty-state copy.
 - Day 5: Add or refine the smallest guard for the first-screen distinction between current-edition facts and reference-library facts.
 
