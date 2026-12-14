@@ -6,7 +6,7 @@
 - Boundary：未改新闻事实、来源、排名、来源角色、声明状态、原文依赖、趋势判断或核验结论；“已证实成效”仍明确为未被公告证明。
 - Verification：`node --check app.js`、`node scripts/validate-data.mjs`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-pages.mjs`、JSON 解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 的本轮简报守卫通过，但仍报告既有的首页首屏阅读顺序、跨页导航文案与首页 feed metadata 三项基线断言；本轮未改动或掩盖它们。
 - Sync：编辑前在授权网络下执行 `git pull --ff-only origin main`，已确认与远端一致。
-- Commit：`ae23991`（【VisionHub网站风格优化】短版重点入口统一数量）。
+- Commit：`c99d31c`（【VisionHub网站风格优化】首页简报前置读者决策）。
 
 ## 2026-12-11 10:59 JST｜20点内容优化
 
@@ -12234,5 +12234,6 @@ Use this file to record every automated or manual optimization. New entries go a
 - Boundary：仅同步现有已排序条目的数量、既有 `#top3` 目的地与可点按样式；未增加新闻事实、未解释市场是否安静、未用空状态或旧稿补足短版。
 - Verification：`node --check app.js`、`node --check scripts/check-top3-cues.mjs`、`node scripts/check-top3-cues.mjs`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、`node scripts/build-derived-data.mjs --check` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍复现既有首页阅读顺序、跨页导航文案与 homepage feed metadata 三项断言（退出码 1），本轮未修改或掩盖这些基线问题。浏览器环境未提供本地预览页，故以真实渲染器的一条、两条、三条 fixture 与响应式 CSS 审查替代人工视觉验收。
 - Sync：编辑前 `git pull --ff-only origin main` 因 `github.com` DNS 无法解析而失败；提交后将再次尝试推送。
-- Commit：待本轮提交。
+- Commit：`ae23991`（【VisionHub网站风格优化】短版重点入口统一数量）。
+- Push：blocked-dns；`git push origin main` 同样无法解析 `github.com`，本地相对 `origin/main` 保留待同步提交，待网络恢复后先 `git pull --ff-only origin main` 再推送。
 
