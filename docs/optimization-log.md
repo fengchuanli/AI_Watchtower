@@ -6,7 +6,7 @@
 - Boundary：未改新闻事实、来源、排名、来源角色、声明状态、原文依赖、趋势判断或核验结论；“已证实成效”仍明确为未被公告证明。
 - Verification：`node --check app.js`、`node scripts/validate-data.mjs`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-pages.mjs`、JSON 解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 的本轮简报守卫通过，但仍报告既有的首页首屏阅读顺序、跨页导航文案与首页 feed metadata 三项基线断言；本轮未改动或掩盖它们。
 - Sync：编辑前在授权网络下执行 `git pull --ff-only origin main`，已确认与远端一致。
-- Commit：`99d8d39`（【VisionHub网站风格优化】短版重点入口统一数量）。
+- Commit：`ae23991`（【VisionHub网站风格优化】短版重点入口统一数量）。
 
 ## 2026-12-11 10:59 JST｜20点内容优化
 
