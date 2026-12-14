@@ -3470,6 +3470,15 @@ h3 {
   border-bottom-color: var(--accent);
 }
 
+/* 短版时 CTA 会带数量；手机上仍保留完整的可点按行。 */
+@media (max-width: 620px) {
+  #today .section-heading .text-link {
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
+  }
+}
+
 /* 按目的阅读：三条路径 */
 .explore-grid {
   display: grid;

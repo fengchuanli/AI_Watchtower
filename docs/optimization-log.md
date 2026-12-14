@@ -6,7 +6,7 @@
 - Boundary：未改新闻事实、来源、排名、来源角色、声明状态、原文依赖、趋势判断或核验结论；“已证实成效”仍明确为未被公告证明。
 - Verification：`node --check app.js`、`node scripts/validate-data.mjs`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-pages.mjs`、JSON 解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 的本轮简报守卫通过，但仍报告既有的首页首屏阅读顺序、跨页导航文案与首页 feed metadata 三项基线断言；本轮未改动或掩盖它们。
 - Sync：编辑前在授权网络下执行 `git pull --ff-only origin main`，已确认与远端一致。
-- Commit：待本轮提交。
+- Commit：`99d8d39`（【VisionHub网站风格优化】短版重点入口统一数量）。
 
 ## 2026-12-11 10:59 JST｜20点内容优化
 
@@ -12225,4 +12225,14 @@ Use this file to record every automated or manual optimization. New entries go a
 - 网站可见变化：无新增卡片；首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页和详情页继续显示 12 月 8 日 08 点版的金融交付与开源研究基础设施信号。
 - Verification：`node --check app.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍复现既有首页阅读顺序、跨页导航文案与 homepage feed metadata 三项断言（退出码 1）；本轮未修改页面实现或掩盖这些基线问题。
 - Commit note：【新闻更新】发布17点AI新闻：0条当前窗口无新增信号。
+
+## 2026-12-14 11:03 JST｜20点内容优化
+
+- Focus：完成当前 30 天计划 Day 4。首页在一条或两条重点的短版中，将 Hero、五秒要点、今日深挖 CTA 与重点标题统一为带数量的“本期 N 条重点”；读者不再从任一首屏入口看到泛称的“今日 TOP3”。390px 下今日深挖 CTA 也保持 44px 的可点按高度。
+- Changed files：`index.html`、`app.js`、`styles.css`、`scripts/check-top3-cues.mjs`、`docs/homepage-edition-preflight.md`、`docs/optimization-plan.md`、`docs/optimization-decision-index.md`、`docs/optimization-log.md`。
+- 网站可见变化：首页短版（本期 1 条或 2 条重点）中，Hero 显示“先看本期 N 条重点”，今日深挖显示“查看已排序的 N 条重点”，标题显示“本期 N 条重点”；手机读者可从任一入口清楚进入同一组已排序卡片。
+- Boundary：仅同步现有已排序条目的数量、既有 `#top3` 目的地与可点按样式；未增加新闻事实、未解释市场是否安静、未用空状态或旧稿补足短版。
+- Verification：`node --check app.js`、`node --check scripts/check-top3-cues.mjs`、`node scripts/check-top3-cues.mjs`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、`node scripts/build-derived-data.mjs --check` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍复现既有首页阅读顺序、跨页导航文案与 homepage feed metadata 三项断言（退出码 1），本轮未修改或掩盖这些基线问题。浏览器环境未提供本地预览页，故以真实渲染器的一条、两条、三条 fixture 与响应式 CSS 审查替代人工视觉验收。
+- Sync：编辑前 `git pull --ff-only origin main` 因 `github.com` DNS 无法解析而失败；提交后将再次尝试推送。
+- Commit：待本轮提交。
 

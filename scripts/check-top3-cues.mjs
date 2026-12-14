@@ -10,6 +10,8 @@ export function checkTop3Cues(appJs) {
     style: { setProperty: () => {} },
   };
   const shortEditionNodes = {
+    "#heroTop3Cta": { textContent: "", setAttribute: () => {} },
+    "#briefingCta": { textContent: "", href: "", setAttribute: () => {} },
     "#top3Heading": { textContent: "" },
     "#top3Summary": { textContent: "" },
     "#top3FollowupTitle": { textContent: "" },
@@ -93,10 +95,14 @@ export function checkTop3Cues(appJs) {
   assert.doesNotMatch(target.innerHTML, /今日 TOP3/);
 
   context.updateTopStories([base]);
-  assert.equal(shortEditionNodes["#top3Heading"].textContent, "本期重点");
+  assert.equal(shortEditionNodes["#top3Heading"].textContent, "本期 1 条重点");
   assert.match(shortEditionNodes["#top3Summary"].textContent, /仅 1 条信号达到首页解读门槛/);
+  assert.equal(shortEditionNodes["#heroTop3Cta"].textContent, "先看本期 1 条重点");
+  assert.equal(shortEditionNodes["#briefingCta"].textContent, "查看已排序的 1 条重点 →");
   context.updateTopStories([base, { ...base, id: "cue-fixture-two" }]);
-  assert.equal(shortEditionNodes["#top3Heading"].textContent, "本期重点");
+  assert.equal(shortEditionNodes["#top3Heading"].textContent, "本期 2 条重点");
+  assert.equal(shortEditionNodes["#heroTop3Cta"].textContent, "先看本期 2 条重点");
+  assert.equal(shortEditionNodes["#briefingCta"].textContent, "查看已排序的 2 条重点 →");
   context.updateTopStories([base, { ...base, id: "cue-fixture-two" }, { ...base, id: "cue-fixture-three" }]);
   assert.equal(shortEditionNodes["#top3Heading"].textContent, "今日 TOP3");
 }

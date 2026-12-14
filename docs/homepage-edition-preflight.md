@@ -103,7 +103,7 @@ On every homepage TOP3 card, the first visible source line must begin with `本�
 
 ## Day 4 Short-Edition First-Screen Rule
 
-When the current edition has one or two eligible same-day signals, the homepage must not call them `TOP3` or promise three ranked items. Keep the same `#top3` destination and evidence-card structure, but switch the visible heading to `本期重点`; the five-second link must say `看本期 1 条重点 →` or `看本期 2 条重点 →`. State only that the displayed count met the homepage briefing threshold, then offer the all-news list as optional background. Do not invent an absence reason, claim that the market was quiet, or add a compensating process explanation. At three items, restore the normal `今日 TOP3` wording. `scripts/validate-site.mjs` checks the runtime branch and its low-count rendering fixture.
+When the current edition has one or two eligible same-day signals, the homepage must not call them `TOP3` or promise three ranked items. Keep the same `#top3` destination and evidence-card structure, but make every pre-ranking action carry the same count: the Hero says `先看本期 1 条重点` / `先看本期 2 条重点`, the five-second link says `看本期 1 条重点 →` / `看本期 2 条重点 →`, and Today Briefing says `查看已排序的 1 条重点 →` / `查看已排序的 2 条重点 →`. The visible heading must be `本期 1 条重点` or `本期 2 条重点`. State only that the displayed count met the homepage briefing threshold, then offer the all-news list as optional background. Do not invent an absence reason, claim that the market was quiet, or add a compensating process explanation. At three items, restore the normal `今日 TOP3` wording. `scripts/check-top3-cues.mjs` exercises the runtime branch and its one-/two-item rendering fixture.
 
 ## Day 5 Mobile Reading-Path Tap Rule
 

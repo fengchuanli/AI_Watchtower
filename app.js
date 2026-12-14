@@ -24,6 +24,7 @@ const briefingHeadline = document.querySelector("#briefingHeadline");
 const briefingSummary = document.querySelector("#briefingSummary");
 const briefingCta = document.querySelector("#briefingCta");
 const briefingWatchPoints = document.querySelector("#briefingWatchPoints");
+const heroTop3Cta = document.querySelector("#heroTop3Cta");
 const topStories = document.querySelector("#topStories");
 const top3Heading = document.querySelector("#top3Heading");
 const top3Summary = document.querySelector("#top3Summary");
@@ -358,7 +359,19 @@ function updateTopBriefingPresentation(topItemCount) {
   const isEmptyEdition = topItemCount === 0;
 
   if (top3Heading) {
-    top3Heading.textContent = isEmptyEdition ? "本期重点暂未形成" : isShortEdition ? "本期重点" : "今日 TOP3";
+    top3Heading.textContent = isEmptyEdition ? "本期重点暂未形成" : isShortEdition ? `本期 ${topItemCount} 条重点` : "今日 TOP3";
+  }
+
+  if (heroTop3Cta && isShortEdition) {
+    heroTop3Cta.textContent = `先看本期 ${topItemCount} 条重点`;
+    heroTop3Cta.setAttribute("aria-label", `查看已排序的本期 ${topItemCount} 条重点`);
+  }
+
+  if (briefingCta && isShortEdition) {
+    const shortEditionCta = `查看已排序的 ${topItemCount} 条重点 →`;
+    briefingCta.textContent = shortEditionCta;
+    briefingCta.setAttribute("aria-label", shortEditionCta);
+    briefingCta.href = "#top3";
   }
 
   if (top3Summary) {
