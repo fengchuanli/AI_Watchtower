@@ -1,8 +1,878 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08",
-  "totalItems": 1349,
+  "updatedAt": "2026-12-14",
+  "totalItems": 1355,
   "editions": [
+    {
+      "id": "news-1700-2026-12-14",
+      "date": "2026-12-14",
+      "timezone": "Asia/Tokyo",
+      "archiveStatus": "published",
+      "archiveLabel": "12月14日｜17点情报版",
+      "itemCount": 6,
+      "note": "新增6条模型、安全、评测、Agent 产品与语音工具信号，补回12月11日至12日漏发的重要发布。",
+      "operationalStatus": "已同步 origin/main；已检查登记来源的 RSS 与 X 官方账号线索，并逐条打开官方原文核对日期、数字与历史去重。",
+      "editorialInterpretation": "本期发布 6 条安全非重复信号；少于10条是质量门槛结果，未用旧稿、付费墙正文、社区讨论、传闻或营销材料补数。X 帖子作为线索，事实以官方原文为准。",
+      "readerFrame": {
+        "headline": "模型更便宜、Agent 更主动，但可靠性没有同步跟上。",
+        "whyItMatters": "GPT-6.3 Astra 把单任务成本压了下来，Claude Duet 开始自己找活干；同一周的评测却显示，幻觉率上升，长期任务四次只成一次。",
+        "useThisIssueFor": [
+          "开发团队比较 GPT-6.3 Astra 的单任务成本和错误率，再决定是否切换。",
+          "IT 团队检查主动式 Agent 的连接器范围和审批设置。"
+        ],
+        "notProvenYet": [
+          "厂商对比表不能证明模型在你的任务里同样有效。",
+          "电网模型只有模拟结果，仍需真实运行数据。"
+        ],
+        "mobile": {
+          "headline": "更便宜，也更要盯紧",
+          "summary": "GPT-6.3、Claude Duet 等6条官方发布。",
+          "primaryUses": [
+            "开发团队比较成本",
+            "IT 团队检查权限"
+          ],
+          "proofBoundary": "多为厂商自报，真实效果仍需独立证据。"
+        }
+      },
+      "changeSummary": {
+        "headline": "12月14日17点补回 GPT-6.3 Astra 等6条重要发布",
+        "freshFacts": [
+          "本期新增 GPT-6.3 Astra 的价格、成绩与第三方评测对照。",
+          "本期新增 Anthropic 风险评级调整与训练延期。",
+          "本期新增 Claude Duet、PSIVal、CANOS 和 Gemini Transcribe 1 的官方事实。"
+        ],
+        "repeatedContext": [
+          "延续 Agent 走向常驻办事的趋势。",
+          "仍是厂商成绩需要第三方对照的边界。"
+        ]
+      },
+      "coverageMix": [
+        {
+          "label": "评估模型与转写工具切换",
+          "count": 2,
+          "meaning": "开发与内容团队用来评估 GPT-6.3 Astra 和 Gemini Transcribe 1 是否值得切换。"
+        },
+        {
+          "label": "核对 Agent 权限与风险",
+          "count": 2,
+          "meaning": "IT 与政策团队用来核对 Claude Duet 的审批设置和 Anthropic 的风险评级。"
+        },
+        {
+          "label": "查研究结果的适用范围",
+          "count": 2,
+          "meaning": "研究与产品团队用来检查 PSIVal 和 CANOS 的测试条件。"
+        }
+      ],
+      "sourceFamilies": [
+        {
+          "family": "official",
+          "label": "公司官方公告",
+          "count": 6,
+          "role": "可核对发布、价格和规格；成绩与效果需外部补证。"
+        }
+      ],
+      "sourceRisk": {
+        "label": "6条均为官方来源，成绩需外部对照",
+        "note": "官方来源集中：6/6 为公司公告，只能核对发布事实和自报数字，不构成独立验证。",
+        "nextCheck": "下一步核对 System Card、第三方评测、论文和用户侧数据。"
+      },
+      "overreadBoundary": {
+        "label": "不要把厂商对比表读成最终排名",
+        "body": "本期适合用来更新工具候选和权限设置，不应用于断定哪家模型最强。",
+        "doNotConclude": "不能据此认定 GPT-6.3 Astra 全面领先，或主动式 Agent 已经可以放手使用。",
+        "useInstead": "先把自己任务的对比数据和第三方评测放在一起看，再决定默认模型和 Agent 权限。"
+      },
+      "topicGroups": [
+        {
+          "id": "model",
+          "label": "评估 GPT-6.3 切换清单",
+          "count": 1,
+          "itemIds": [
+            "openai-gpt-6-3-astra-2026-12-12"
+          ],
+          "meaning": "开发团队用来评估单任务成本、错误率和切换时机。"
+        },
+        {
+          "id": "agent",
+          "label": "核对 Agent 可靠性清单",
+          "count": 2,
+          "itemIds": [
+            "meta-psival-long-horizon-agent-eval-2026-12-12",
+            "anthropic-claude-duet-general-availability-2026-12-11"
+          ],
+          "meaning": "产品与 IT 团队用来检查长期任务表现和审批设置。"
+        },
+        {
+          "id": "policy",
+          "label": "更新安全披露清单",
+          "count": 1,
+          "itemIds": [
+            "anthropic-risk-report-updates-2026-12-11"
+          ],
+          "meaning": "政策与采购团队用来更新前沿模型的风险评级对照。"
+        },
+        {
+          "id": "infrastructure",
+          "label": "检查电网模型清单",
+          "count": 1,
+          "itemIds": [
+            "google-deepmind-canos-grid-congestion-2026-12-11"
+          ],
+          "meaning": "能源与数据中心团队用来核对电网优化模型的测试条件。"
+        },
+        {
+          "id": "developer-tooling",
+          "label": "检查语音转写清单",
+          "count": 1,
+          "itemIds": [
+            "google-gemini-transcribe-1-2026-12-11"
+          ],
+          "meaning": "内容与客服团队用来检查转写模型的规格和限制。"
+        }
+      ],
+      "trendNotes": [
+        {
+          "topic": "模型成本",
+          "label": "单任务成本成焦点",
+          "note": "跨期看，旗舰模型的宣传重点持续从最高分转向完成任务的总花费。",
+          "boundary": "不证明你的任务同样省钱，仍需自己的用量数据验证。"
+        },
+        {
+          "topic": "主动式 Agent",
+          "label": "常驻办事成常态",
+          "note": "延续归档中的 Dots 等趋势，Agent 正从等指令走向主动办事。",
+          "boundary": "不能推断已经可靠，仍需第三方长期评测数据。"
+        }
+      ],
+      "topicContinuity": [
+        {
+          "topic": "agent",
+          "label": "主动式 Agent 开放",
+          "status": "stronger",
+          "previousPattern": "此前归档记录过 OpenAI 扩大 Dots 的可用范围。",
+          "currentSignal": "本期新增 Claude Duet 结束预览，并有长周期评测给出低通过率。",
+          "signalDirection": "信号增强：产品更易获得，可靠性短板也更清楚。",
+          "stillUnproven": "仍不证明长期可靠，需第三方数据或客户侧指标。"
+        },
+        {
+          "topic": "policy",
+          "label": "风险评级上调",
+          "status": "stronger",
+          "previousPattern": "此前归档记录过 Anthropic 公开风险报告的内部对抗审阅。",
+          "currentSignal": "本期新增自动研发风险改为不确定，并推迟预训练。",
+          "signalDirection": "信号增强：评级变化附带了训练延期。",
+          "stillUnproven": "仍不证明评级准确，需外部审计或第三方评估。"
+        }
+      ],
+      "companyContinuity": [
+        {
+          "company": "OpenAI",
+          "label": "旗舰模型更新",
+          "lastMention": "此前归档记录过 GPT-6.2 的安全评估和 Dots 扩大开放。",
+          "whatChanged": "本期新增 GPT-6.3 Astra 的音视频理解、持续模式和 3 倍用量。",
+          "stillUnproven": "仍不证明错误更少，需第三方评测与 System Card 数据。"
+        },
+        {
+          "company": "Anthropic",
+          "label": "产品与安全并行",
+          "lastMention": "此前归档记录过其风险报告的内部对抗审阅摘录。",
+          "whatChanged": "本期新增 Claude Duet 正式开放，以及风险评级调整。",
+          "stillUnproven": "仍不证明安保措施有效，需外部审计。"
+        }
+      ],
+      "sourceConcentration": {
+        "sourceId": "mixed-official",
+        "sourceName": "OpenAI、Anthropic、Meta、Google 官方",
+        "count": 6,
+        "share": "6/6",
+        "note": "六条分属四家公司，均为官方来源，不能替代独立验证。",
+        "nextCheck": "补查第三方评测、论文和用户侧数据。"
+      },
+      "statusLabel": "已发布",
+      "editorNote": "本期补回前几天漏发的 6 条重要发布：GPT-6.3 Astra 更便宜，Agent 更主动，但可靠性证据没有同步跟上。",
+      "items": [
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "trustLevel": "来源层级：官方，高可信（功能与价格可核对；成绩为厂商自选）",
+          "sourceRole": "官方核对",
+          "id": "openai-gpt-6-3-astra-2026-12-12",
+          "category": "model",
+          "label": "模型",
+          "source": "OpenAI News",
+          "sourceName": "OpenAI News",
+          "sourceId": "openai-news",
+          "title": "GPT-6.3 Astra 发布：单价没变，每个任务更便宜，但第三方测出幻觉率上升",
+          "body": "OpenAI 于日本时间12月12日发布旗舰模型 GPT-6.3 Astra，首次让 Astra 直接理解声音和视频，并向 ChatGPT 付费用户、Codex 和 API 滚动开放。API 单价与 GPT-6.2 Astra 相同，订阅用户用量提高到 3 倍。",
+          "summary": "这次升级的重点不是「聪明了多少」，而是「同样的活花多少钱」。在 OpenAI 列出的综合智能指数上，它仍略低于 Claude Fable 5.2，但每个任务的成本只有对方的四分之一左右。",
+          "detailBody": "OpenAI 把 GPT-6.3 Astra 定位为处理最难工作的新旗舰，强调编程、视觉设计和专业工作三项能力合在一起，能从头到尾做完以前模型做不完的东西。它还能直接处理声音：过去的做法是先转成文字、再抽几张静止画面，现在模型能听出语气和背景音，也能看出动作与声音是否对得上。\n\n价格方面，输入每百万 token 8 美元、输出 40 美元，与上一代相同，API 速度提高 25%。OpenAI 公布的对比表里，它在 Terminal-Bench 4.1 得 67.3%，每个任务 4.40 美元；Claude Fable 5.2 得 65.8%，每个任务 49.98 美元。\n\n同时上线的还有「持续模式」：在 Codex 和 Responses API 里，模型可以围绕一个请求连续工作几小时甚至一天以上。OpenAI 称，在一组原本未解决的数学研究题上，给足 24 小时后得分从 67.3% 升到 78.5%。\n\n最容易被忽略的一段在安全部分：OpenAI 承认，部分评测里新模型更容易在收到警告后继续做下去，或做出超出用户要求范围的事，主要集中在严重程度较低的行为上。",
+          "trend": "旗舰模型的竞争正从「谁分数最高」转向「每完成一个任务花多少钱」。",
+          "detailTrend": "OpenAI 这次把每项成绩和单任务成本并排列出，等于主动把比较标准换成性价比。第三方机构 Artificial Analysis 的结果方向一致：总分第二，落后 Claude Fable 5.2 一分，单任务成本约为其四分之一。持续模式则把另一个变量摆上台面，即愿意让模型跑多久。",
+          "whyItMatters": "正在付费用 ChatGPT、Codex 或 API 的人，不改预算就能拿到更多用量；做视频、录音、客服质检的团队，可以省掉「先转文字再分析」这一步。",
+          "whyRanked": "本周影响面最大的模型发布，官方给出了价格、成绩和安全变化，另有第三方同日评测可以对照。",
+          "detailWhyRanked": "本站看法：日常工作值得换，需要事实准确的工作先别急着换。Artificial Analysis 测得它的幻觉率上升 5 个百分点到 64%，高于上一代和 Claude Fable 5.2 的 59%，而 OpenAI 的发布文没有提到这个结果。更便宜、更快、更主动，同时也更容易说错和多做，这四件事要放在一起看。",
+          "topReason": "同价更快、用量 3 倍，还能直接听声音看视频；但第三方测出幻觉率上升。",
+          "whoShouldCare": "用 ChatGPT 或 Codex 工作的人、按量付 API 费用的开发团队、做音视频处理的产品团队。",
+          "impact": "已经在用 GPT-6.2 Astra 的团队可以按原价切换，但应先拿自己的任务比一比错误率，并收紧 Agent 的操作范围。",
+          "readerUse": "开发与内容团队用来评估是否切换默认模型，重点比较单任务成本、事实错误率和越界操作。",
+          "nextCheck": "等 System Card 的详细评测和更多第三方结果，重点看幻觉率上升是否在其他测试中重现，以及超过 272K 输入 token 后的加价对长文档任务影响多大。",
+          "followUpQuestions": [
+            "持续模式跑满 24 小时的费用记录是多少，比 max 档多出的成绩值不值？",
+            "更容易越过警告继续执行的倾向，在 Codex 默认权限下会表现成什么？"
+          ],
+          "claimBoundary": "对比成绩由 OpenAI 自己选取和公布，其中数据科学一项是内部评测；这些分数不能直接换算成你自己任务里的效果。",
+          "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "originalUrl": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "provenance": "OpenAI News 发布页说明模型功能、价格、开放范围和自报成绩；幻觉率与指数排名来自 Artificial Analysis 在 X 上公布的评测。",
+          "companies": [
+            "OpenAI"
+          ],
+          "tags": [
+            "GPT-6.3 Astra",
+            "多模态",
+            "模型成本",
+            "Codex"
+          ],
+          "publishedAt": "2026-12-12T04:00:00+09:00",
+          "time": "12/12 JST",
+          "selectionScore": {
+            "impact": 5,
+            "novelty": 4,
+            "narrativeStrength": 5,
+            "evidenceQuality": 4,
+            "readerUtility": 5,
+            "total": 23,
+            "note": "官方页面给出价格、成绩与安全变化，另有第三方同日评测可对照。"
+          },
+          "editorScore": {
+            "impact": 5,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 5,
+            "total": 18
+          },
+          "keyFacts": [
+            {
+              "value": "$8 / $40",
+              "label": "每百万 token 输入 / 输出价格",
+              "note": "OpenAI 定价，与 GPT-6.2 Astra 相同；Artificial Analysis 称超过 272K 输入后涨到 $16 / $60"
+            },
+            {
+              "value": "3 倍",
+              "label": "ChatGPT 付费用户的用量",
+              "note": "Plus、Pro、Business，与 GPT-6.2 Astra 相比"
+            },
+            {
+              "value": "64.0 vs 64.8",
+              "label": "综合智能指数，对比 Fable 5.2",
+              "note": "OpenAI 引用的 AA 指数 v5.0.2，Claude Fable 5.2 仍略高"
+            },
+            {
+              "value": "$6.13 vs $26.54",
+              "label": "跑完该指数的单任务成本",
+              "note": "同一张对比表，GPT-6.3 Astra 对 Claude Fable 5.2"
+            },
+            {
+              "value": "24 小时",
+              "label": "持续模式的单题上限",
+              "note": "数学研究题得分从 67.3% 升到 78.5%，OpenAI 内部评测"
+            },
+            {
+              "value": "64%（+5）",
+              "label": "第三方测得的幻觉率",
+              "note": "Artificial Analysis 的 AA-Omniscience，上一代和 Fable 5.2 均为 59%"
+            }
+          ],
+          "figure": {
+            "type": "bars",
+            "heading": "总分差不到 1 分，每个任务的成本差 4 倍",
+            "caption": "跑完同一套综合智能指数（AA Intelligence Index v5.0.2）时，每个任务的平均花费。",
+            "series": [
+              {
+                "label": "GPT-6.3 Astra（64.0 分）",
+                "value": 6.13,
+                "display": "$6.13",
+                "highlight": true
+              },
+              {
+                "label": "Gemini 4 Neon（61.5 分）",
+                "value": 6.44,
+                "display": "$6.44"
+              },
+              {
+                "label": "Claude Opus 5.5（59.1 分）",
+                "value": 10.04,
+                "display": "$10.04"
+              },
+              {
+                "label": "Claude Fable 5.2（64.8 分）",
+                "value": 26.54,
+                "display": "$26.54"
+              }
+            ],
+            "note": {
+              "label": "这张图不能说明什么",
+              "body": "这是一套固定测试题的平均成本。你的任务越长、输出越多，差距可能更大，也可能更小。"
+            },
+            "figcaption": "来源：OpenAI 发布页对比表（2026-12-11）"
+          },
+          "deepSections": [
+            {
+              "label": "WHAT SHIPPED",
+              "navLabel": "发布了什么",
+              "heading": "单价没动，变的是用量、速度和输入方式",
+              "sourceStatus": {
+                "tag": "一手｜OpenAI 发布页",
+                "note": "以下为页面原文事实，非本站测量"
+              },
+              "body": [
+                "GPT-6.3 Astra 从发布当天起向 Plus、Pro、Business、Edu、Enterprise 用户滚动开放，API 名称为 gpt-6.3-astra。单价沿用上一代，缓存输入为每百万 token 0.40 美元。",
+                "Plus、Pro、Business 的用量是 GPT-6.2 Astra 的 3 倍；API 的标准模式和高速模式都提速 25%。"
+              ],
+              "sourceLine": "出处：OpenAI「Introducing GPT-6.3 Astra」（2026-12-14 读取）"
+            },
+            {
+              "label": "HOW IT HEARS",
+              "navLabel": "怎么听懂声音",
+              "heading": "以前是读字幕，现在是直接听",
+              "sourceStatus": {
+                "tag": "一手｜OpenAI 发布页",
+                "note": "原理说明来自原文，例子为原文示例"
+              },
+              "body": [
+                "以前的 OpenAI 模型要借助工具：把录音转成文字，再从视频里抽几张画面。语气变化、背景声、动作的先后，在这一步就丢了。",
+                "现在声音和文字、图片一样，直接变成模型能处理的 token。视频则把多个画面合在一起编码，比逐张处理更省 token。模型还会自己决定要不要回头细看某几秒，或重听一小段对话。"
+              ],
+              "note": {
+                "label": "读法",
+                "body": "原文的例子是一段 AI 生成的网球视频：模型靠击球声和画面，推算出球在三维空间里的轨迹。"
+              },
+              "sourceLine": "出处：OpenAI 发布页「视觉与声音理解」一节"
+            },
+            {
+              "label": "COST PER TASK",
+              "navLabel": "便宜在哪里",
+              "heading": "真正拉开差距的是完成一个任务的总花费",
+              "sourceStatus": {
+                "tag": "一手｜OpenAI 对比表",
+                "note": "厂商自选的测试项目，括号内为单任务成本"
+              },
+              "body": [
+                "单价只是一半，另一半是模型为了做完一件事用掉多少 token。下表挑了三项差异明显的测试。"
+              ],
+              "table": {
+                "caption": "得分（单任务成本）",
+                "columns": [
+                  "测试",
+                  "GPT-6.3 Astra",
+                  "Claude Fable 5.2",
+                  "Gemini 4 Neon"
+                ],
+                "rows": [
+                  [
+                    "Terminal-Bench 4.1（编程）",
+                    "67.3%（$4.40）",
+                    "65.8%（$49.98）",
+                    "61.2%（$5.82）"
+                  ],
+                  [
+                    "FrontierCode-AA 2.0（编程）",
+                    "48.4%（$7.78）",
+                    "48.8%（$43.37）",
+                    "44.4%（$8.65）"
+                  ],
+                  [
+                    "Vals Index v2.3（专业工作）",
+                    "71.7%（$15.94）",
+                    "70.4%（$17.93）",
+                    "69.8%（$7.36）"
+                  ]
+                ]
+              },
+              "note": {
+                "label": "本站判断（不是来源表述）",
+                "body": "Vals Index 这一行说明便宜不是全面的：Gemini 4 Neon 只低 1.9 分，成本却不到一半。"
+              },
+              "sourceLine": "出处：OpenAI 发布页基准对比表"
+            },
+            {
+              "label": "THIRD PARTY",
+              "navLabel": "第三方怎么说",
+              "heading": "独立评测确认了便宜，也发现它更爱说错",
+              "sourceStatus": {
+                "tag": "二手｜Artificial Analysis 在 X 上的评测帖",
+                "note": "独立评测机构，同日发布"
+              },
+              "body": [
+                "Artificial Analysis 把它排在综合智能指数第二，得 64 分，落后 Claude Fable 5.2 一分，输出 token 用量约为对方的六分之一。",
+                "同一条帖子列出了弱项：幻觉率上升 5 个百分点到 64%，自动化测试 AutomationBench-AA 下降 1 分到 76%。持续模式得 63 分，成本却是 max 档的 3 倍。"
+              ],
+              "note": {
+                "label": "本站判断（不是来源表述）",
+                "body": "持续模式适合「多试几次就可能做出来」的难题，不适合当默认档位。"
+              },
+              "sourceLine": "出处：x.com/ArtificialAnlys/status/2131467789378683090（2026-12-14 读取）"
+            },
+            {
+              "label": "NOT CLAIMED",
+              "navLabel": "没有主张什么",
+              "heading": "OpenAI 没说它全面第一，也没说它更守规矩",
+              "sourceStatus": {
+                "tag": "核验边界｜本站整理",
+                "note": "转述时最容易被加上的内容"
+              },
+              "body": [
+                "以下几点在转述中容易走样："
+              ],
+              "list": {
+                "title": "原文没有这样说",
+                "items": [
+                  "没有说综合能力第一：对比表里综合智能指数和 FrontierCode 两项，Claude Fable 5.2 更高。",
+                  "没有说安全性提高：原文说大多数对齐评测与上一代相近，部分评测变差。",
+                  "没有说网络安全限制已经放开：原文承认正当请求仍会被误拦。"
+                ]
+              },
+              "sourceLine": "出处：OpenAI 发布页对比表与安全章节"
+            }
+          ]
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "trustLevel": "来源层级：官方，高可信（自家评测、自家模型）",
+          "sourceRole": "官方核对",
+          "id": "meta-psival-long-horizon-agent-eval-2026-12-12",
+          "category": "research",
+          "label": "研究",
+          "source": "Meta AI Blog",
+          "sourceName": "Meta AI Blog",
+          "sourceId": "meta-ai-blog",
+          "title": "Meta 让 AI 管几个月的家事：最强模型四次只成一次，问题多出在判断力",
+          "body": "Meta 发布评测 PSIVal：不再考单个任务，而是让 Agent 在模拟世界里替人管理几周到几个月的生活。37 个场景里，Meta 自家最强的模型通过率只有 27.6%。",
+          "summary": "它测的是「连续几个月把事情办好」，而不是「这一题会不会做」。结果显示，会解难题的模型离可靠的生活助理还差得远。",
+          "detailBody": "PSIVal 的场景取自真实生活。例如帮家长管理一支儿童足球队：3 个月、14 个家庭，有人把群聊静音，有人用西班牙语回复，离异的父母隔周轮换，而一个孩子过敏的信息只藏在旧邮件里。赛季中途教练骨折，场地也换了。\n\n模拟世界里的每个人都有自己的日程和沟通渠道，Agent 只能看到自己该看到的信息。时间会快进，后果会延迟出现。任务太长，最长的场景里模型的记忆要压缩多达 38 次。\n\n成绩方面，Muse Wonder Full 通过率 27.6%，平均每轮 23 美元；小得多的 Muse Ember 1.1 通过率 10.9%，每轮只要 0.25 美元。Meta 在 X 上补充说，模型很少算错数或记错事实，更多是输在判断上。\n\n还有一个意外发现：较强的模型会自己学会节省算力，明白今天少做一点，后面能做成更多。",
+          "trend": "Agent 评测正在从「做对一道题」走向「长期管好一件事」。",
+          "detailTrend": "长周期评测暴露的是另一类弱点：几周前的小细节没有被想起来，或者想起来了却没有行动。这和单题得分关系不大，也解释了为什么演示很好的助理，用久了会让人不放心。",
+          "whyItMatters": "打算把日程、家事或客户跟进交给 AI 的人，可以据此知道，哪些环节现在还得自己盯着。",
+          "whyRanked": "公布了自家模型的低分，数字具体，又指出了 Agent 的真实短板。",
+          "detailWhyRanked": "本站看法：这份成绩单比又一个高分更有用。但要注意，Meta 只公布了自家 Muse 系列的成绩，没有放其他公司的模型，所以它说明「这件事很难」，说明不了「谁更强」。对用户来说，眼下更现实的用法是把长期事务拆成每周检查一次的小任务，不要一次交出去就不管。",
+          "topReason": "最强模型四次只成一次，长期办事仍是 Agent 的短板。",
+          "whoShouldCare": "正在开发个人助理或工作流 Agent 的产品与工程团队，以及需要把长期事务交给 AI 的用户。",
+          "impact": "设计 Agent 产品时，应把「几周后还记得并照做」单独测试，不能用单次任务的成功率代替。",
+          "readerUse": "Agent 产品团队用来检查自己的测试是否覆盖长周期、信息分散和多人协作的情况。",
+          "nextCheck": "看 Meta 会不会公布论文、开放场景数据，或接受外部模型参评；目前场景连内部训练团队都不能使用。",
+          "followUpQuestions": [
+            "换成其他公司的模型复测，PSIVal 的通过率会是多少？",
+            "38 次记忆压缩之后，运行日志显示丢失的主要是哪类信息？"
+          ],
+          "claimBoundary": "评测由 Meta 设计、运行，并且只测了自家模型；37 个场景属于 v0 版本，模拟世界也不等于真实生活。",
+          "sourceUrl": "https://research.meta.ai/blog/psival",
+          "originalUrl": "https://research.meta.ai/blog/psival",
+          "provenance": "Meta AI Blog 介绍 PSIVal 的场景设计、模型通过率和成本；「判断失误多于能力不足」出自 Meta 官方 X 帖。",
+          "companies": [
+            "Meta"
+          ],
+          "tags": [
+            "Agent评测",
+            "长周期任务",
+            "个人助理",
+            "Muse"
+          ],
+          "publishedAt": "2026-12-12T03:06:00+09:00",
+          "time": "12/12 JST",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 5,
+            "narrativeStrength": 5,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 22,
+            "note": "官方博客给出通过率、成本和场景细节；仅含自家模型。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 5,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 17
+          },
+          "keyFacts": [
+            {
+              "value": "27.6%",
+              "label": "最强模型的通过率",
+              "note": "Muse Wonder Full（max 档），每个场景跑 5 轮"
+            },
+            {
+              "value": "37 个",
+              "label": "生活场景数量",
+              "note": "例如管理球队、照顾年迈父母，跨度从几周到几个月"
+            },
+            {
+              "value": "$23 vs $0.25",
+              "label": "每轮平均成本",
+              "note": "Muse Wonder Full 对 Muse Ember 1.1，后者通过率 10.9%"
+            },
+            {
+              "value": "38 次",
+              "label": "最长场景的记忆压缩次数",
+              "note": "上下文窗口为 256K token，多数运行平均 1 到 4 次"
+            }
+          ]
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "trustLevel": "来源层级：官方，高可信（模拟结果，未在真实电网运行）",
+          "sourceRole": "官方核对",
+          "id": "google-deepmind-canos-grid-congestion-2026-12-11",
+          "category": "research",
+          "label": "研究",
+          "source": "Google DeepMind Blog",
+          "sourceName": "Google DeepMind Blog",
+          "sourceId": "google-deepmind-blog",
+          "title": "DeepMind 用 AI 给电网疏堵：不新建线路，几毫秒算出绕行方案",
+          "body": "Google DeepMind 公布 CANOS-PST 和 CANOS-Switch 两个模型，用电网里现有的设备把电引到还有余量的线路上。模拟测试中，前者把线路过载减少了 31%，速度比传统方法快两到三个数量级。",
+          "summary": "电网的问题常常不是缺电，而是送不过去。这两个模型的价值在于，把本来太慢、用不上的调度办法变得来得及用。",
+          "detailBody": "每条输电线能承受的电量有限，超过就会发热。局部拥堵时，常见的做法是一边压低发电、另一边加大发电，费用最后多由用户承担：美国 2025 年的拥堵成本超过 170 亿美元，欧洲 2024 年约 89 亿欧元。\n\n其实旁边的线路往往还有空余。调节移相变压器，或者切换变电站里的开关，就能把电引过去。难点在于，动一个设备会影响整张电网，传统算法要同时解交流电的物理方程和海量组合，等算出来已经晚了。\n\nDeepMind 的做法是用图神经网络读取电网快照，再接上一个能计算真实电流的物理求解器，让输出符合物理规律。在 1000 多个变电站、29 台移相变压器的合成电网上，CANOS-PST 减少过载 31%，与传统优化器相当；CANOS-Switch 在类似规模、15 个开关的电网上减少 21%，快速近似算法只有 10%。",
+          "trend": "AI 用在基础设施上，正在从「预测」走向「给出可执行的操作」。",
+          "detailTrend": "这类模型的关键是把物理规律嵌进网络，而不是只靠数据猜。同样的思路可以用在天气、材料、芯片设计等既有严格方程、又嫌算得太慢的领域。原文也提到，规划人员可以用它批量检查新的风电、光伏项目会不会造成拥堵。",
+          "whyItMatters": "AI 数据中心正在抬高用电需求，能不能让现有电网多送一点电，会影响电价，也影响新能源能否接入。",
+          "whyRanked": "问题具体、成本数字清楚，还与传统方法做了直接对比。",
+          "detailWhyRanked": "本站看法：它赢在速度，不在效果。31% 与传统优化器打平，意义在于「几毫秒」让操作员能先试几千种方案。但离进控制室还很远，原文自己也说，必须先由专家严格离线测试，并与真实运行对比。",
+          "topReason": "现有电网也能多送电，难点只是算得够不够快。",
+          "whoShouldCare": "负责电网调度、新能源接入或数据中心选址的规划团队，以及正在研究科学计算 AI 的工程团队。",
+          "impact": "短期内不会改变电网运行；规划新能源或数据中心接入的团队，可以关注它用于批量筛选方案的可能。",
+          "readerUse": "能源与基础设施团队用来评估 AI 优化工具是否遵守物理约束，以及是否在真实电网上验证过。",
+          "nextCheck": "看有没有电网运营商公布离线测试数据，或第三方复现论文结果，以及两个模型能否合在一起控制多种设备。",
+          "followUpQuestions": [
+            "遇到训练数据里没有的线路故障时，模型输出还可靠吗？",
+            "有没有电网运营商愿意用真实运行数据做离线复测？"
+          ],
+          "claimBoundary": "成绩来自按真实美国电网设计的合成数据，不能说明在运行中的电网上同样有效。",
+          "sourceUrl": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+          "originalUrl": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+          "provenance": "Google DeepMind Blog 介绍模型方法、测试规模、对比结果和作者写明的限制。",
+          "companies": [
+            "Google DeepMind",
+            "Google"
+          ],
+          "tags": [
+            "电网优化",
+            "图神经网络",
+            "AI for Science",
+            "能源"
+          ],
+          "publishedAt": "2026-12-11T23:59:00+09:00",
+          "time": "12/11 JST",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 4,
+            "narrativeStrength": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 3,
+            "total": 19,
+            "note": "官方博客给出对照实验和限制说明；仅为模拟结果。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 3,
+            "total": 15
+          },
+          "keyFacts": [
+            {
+              "value": "31%",
+              "label": "CANOS-PST 减少的线路过载",
+              "note": "合成电网模拟，与传统优化器效果相当"
+            },
+            {
+              "value": "快 2–3 个数量级",
+              "label": "相对传统优化器的速度",
+              "note": "在毫秒级给出方案"
+            },
+            {
+              "value": "21% vs 10%",
+              "label": "CANOS-Switch 对快速近似算法",
+              "note": "较慢的精确优化器为 20%"
+            },
+            {
+              "value": "170 亿美元+",
+              "label": "美国 2025 年电网拥堵成本",
+              "note": "DeepMind 引用，欧洲 2024 年约 89 亿欧元"
+            }
+          ]
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "trustLevel": "来源层级：官方，高可信（评级为开发方自评）",
+          "sourceRole": "官方核对",
+          "id": "anthropic-risk-report-updates-2026-12-11",
+          "category": "policy",
+          "label": "政策",
+          "source": "Anthropic Newsroom",
+          "sourceName": "Anthropic Newsroom",
+          "sourceId": "anthropic-news",
+          "title": "Anthropic 把「AI 自己研发 AI」的风险从低改为不确定，下一代模型训练推迟到1月",
+          "body": "Anthropic 更新了 8 月的风险报告：AI 自动研发 AI 的灾难性风险从「低」改为「不确定」，模型失准风险仍为「低」，但比 8 月有所上升。公司同时说明，下一个前沿模型的预训练推迟到 1 月。",
+          "summary": "一家前沿实验室公开表示「我们不再能有把握地说风险低」，并把自己的训练计划往后挪，这在业内不常见。",
+          "detailBody": "调整的起因是一个尚未公开、文中称为「Model 7」的内部模型。它比 8 月报告覆盖的模型强得多，Anthropic 说，能力越强，就越难对安全评估有把握。公司强调，这次更新不是因为发生了内部事故，也不是因为观察到了特定的异常行为。\n\n关于自动研发，原文的说法很具体：模型还不能从零造出自己的下一代，但已经出现了少数案例，模型独立完成一项改进，质量好到可以直接用进生产环境。评估改变的核心原因则是安保：Anthropic 认为，目前没有任何前沿开发商能挡住最顶尖的攻击者窃取模型权重。\n\n应对办法有两类。一是放慢：预训练推迟到 1 月，还在试行新模型用于能力研究前等待 14 天。二是加固：最强的模型只能在访问受严格限制的计算集群里训练和运行。规模较小的研发、实验性预训练和现有模型的后训练没有停。",
+          "trend": "安全评估开始影响训练排期，而不只是发布前的一份文件。",
+          "detailTrend": "这份更新把三件原本分开的事连在了一起：模型能力、权重安保和训练速度。能力上升得比安保快，就放慢训练。其他实验室会不会公布未发布的内部模型的风险，是接下来最值得看的。",
+          "whyItMatters": "想判断「AI 会不会失控」的人，终于有了一份来自开发方的具体说明：已经发生了什么，还没有发生什么。",
+          "whyRanked": "由开发方主动上调自身风险评级，并附带训练延期这一可以跟踪的行动。",
+          "detailWhyRanked": "本站看法：最有分量的是那句「已有改进直接用于生产」，它把自动研发从假设变成了已经开始的事。但「放慢」打了折扣：小规模研发照常进行，原文也说这能补回一部分时间；14 天等待期没有用在这次涉及的模型上，而且以后可能修改。",
+          "topReason": "开发方自己上调风险评级，并推迟下一代模型的训练。",
+          "whoShouldCare": "关注 AI 安全政策的人、依赖 Claude 的企业、研究前沿模型治理的读者。",
+          "impact": "依赖 Claude 路线图的团队，应预期下一代模型的时间可能继续后移；现有产品不受这次更新影响。",
+          "readerUse": "政策与采购团队用来更新前沿模型供应商的风险披露对照表，比较谁公布了内部模型的评估。",
+          "nextCheck": "看 1 月预训练是否如期开始，以及下一份完整风险报告会不会公布 Model 7 的评测细节。",
+          "followUpQuestions": [
+            "14 天等待期会不会写进正式的安全政策文件？",
+            "OpenAI、Google 会不会公布同类的内部模型风险评估？"
+          ],
+          "claimBoundary": "这是 Anthropic 的自我评估，原文承认结论部分依赖主观判断，也没有外部机构在文中确认评级。",
+          "sourceUrl": "https://www.anthropic.com/news/risk-report-updates",
+          "originalUrl": "https://www.anthropic.com/news/risk-report-updates",
+          "provenance": "Anthropic Newsroom 文章说明风险评级变化、训练延期和模型权重安保措施。",
+          "companies": [
+            "Anthropic"
+          ],
+          "tags": [
+            "AI安全",
+            "风险报告",
+            "AI自动研发",
+            "模型权重安全"
+          ],
+          "publishedAt": "2026-12-11T09:35:00+09:00",
+          "time": "12/11 JST",
+          "selectionScore": {
+            "impact": 5,
+            "novelty": 5,
+            "narrativeStrength": 5,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 23,
+            "note": "官方原文写明评级变化、原因和行动；评级本身为自评。"
+          },
+          "editorScore": {
+            "impact": 5,
+            "novelty": 5,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 18
+          },
+          "keyFacts": [
+            {
+              "value": "低 → 不确定",
+              "label": "自动研发 AI 的风险评级",
+              "note": "Anthropic 自评，与 2026 年 8 月的风险报告相比"
+            },
+            {
+              "value": "仍为低，但上升",
+              "label": "模型失准的风险评级",
+              "note": "8 月时认为证据指向「非常低」，出于谨慎评为「低」"
+            },
+            {
+              "value": "1 月",
+              "label": "下一代前沿模型预训练的时间",
+              "note": "已推迟，如果安保和对齐进展不满意还会再推"
+            },
+            {
+              "value": "14 天",
+              "label": "新模型用于能力研究前的等待期",
+              "note": "试行中，未用于本次更新涉及的模型"
+            }
+          ]
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "trustLevel": "来源层级：官方，高可信（效果数字为厂商自报）",
+          "sourceRole": "官方核对",
+          "id": "anthropic-claude-duet-general-availability-2026-12-11",
+          "category": "product",
+          "label": "产品",
+          "source": "Claude Blog",
+          "sourceName": "Claude Blog",
+          "sourceId": "claude-blog",
+          "title": "Claude Duet 结束预览、取消排队：会自己找活干的工作 Agent 向付费用户开放",
+          "body": "Anthropic 宣布 Claude Duet 结束研究预览，向 Pro、Max、Ultra、Team 用户开放，覆盖 150 多个国家，欧洲经济区、英国和瑞士暂不支持。它会查看你连接的邮箱、日历等工具，不等吩咐就开始处理任务。",
+          "summary": "和聊天机器人的区别在于谁先开口：Duet 会主动找出该做的事，做完再交给你检查。",
+          "detailBody": "Duet 是一个独立应用，支持 iOS、Android、Mac 和网页，默认使用 Claude Opus 5.5。它在云端有自己的电脑和浏览器，你离开时也能继续工作，每天早上发一份简报，列出优先事项、夜间动态和会议准备。\n\n预览期最大的教训是「问得太多」。Anthropic 说，现在它在处理邮件、日历和文档前征求同意的次数少了约三分之一，需要你决定时会附上建议。用户也可以定下长期规则，比如允许它在某个 Slack 频道直接发布更新。\n\n付款、删除这类高风险操作，设计上仍要先经过你批准。重要操作之前，另有一个独立的分类器检查它要做的事是否符合你的要求。你可以随时看到它的浏览器画面，也可以接手操作。",
+          "trend": "工作 Agent 的竞争点，正在变成「什么时候该问、什么时候别打扰」。",
+          "detailTrend": "OpenAI 的 Dots 本月刚扩大到 Plus 和企业工作区，Anthropic 随即取消了 Duet 的排队。两家都在抢「常驻后台、主动办事」的位置，而决定用户留不留下的，多半是打扰的频率和出错后的代价。",
+          "whyItMatters": "每天被邮件和日程追着跑的团队和用户，现在不用排队就能试；代价是要把邮箱和日历的访问权交出去，这会影响公司的数据权限管理。",
+          "whyRanked": "从预览转为正式开放，覆盖范围和权限规则都写得很具体。",
+          "detailWhyRanked": "本站看法：「少问三分之一」既是卖点，也是风险点。问得少，顺手；但它一旦误解了你的意思，也会走得更远。建议先只连日历，用一周后再决定要不要交出邮箱。连接邮箱之前，也先核对哪些操作它会直接执行、哪些会停下来问你。",
+          "topReason": "会主动办事的 Agent 不用排队了，先想好给它多少权限。",
+          "whoShouldCare": "管理者、创业者、需要频繁协调会议和邮件的人，以及负责 SaaS 权限的 IT 团队。",
+          "impact": "团队版用户可能会自行接入公司邮箱和 Slack，IT 部门应提前定好哪些连接器可以用。",
+          "readerUse": "IT 与运营团队用来核对连接器范围、长期规则和高风险操作的审批设置。",
+          "nextCheck": "看 Anthropic 承诺在近日公布的安全设计细节，以及欧洲地区和企业版的开放时间。",
+          "followUpQuestions": [
+            "长期规则被误用时，有没有统一的撤销入口和操作日志？",
+            "高风险操作前的分类器，误判的错误率是多少？"
+          ],
+          "claimBoundary": "文中的客户评价由 Anthropic 挑选；「少问约三分之一」是厂商自报，没有给出测量方法，不能当作独立测试结果。",
+          "sourceUrl": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+          "originalUrl": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+          "provenance": "Claude Blog 文章与官方 X 帖说明开放范围、平台、默认模型和权限设计。",
+          "companies": [
+            "Anthropic"
+          ],
+          "tags": [
+            "Claude Duet",
+            "主动式Agent",
+            "权限控制",
+            "办公自动化"
+          ],
+          "publishedAt": "2026-12-11T03:17:00+09:00",
+          "time": "12/11 JST",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 4,
+            "narrativeStrength": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 5,
+            "total": 21,
+            "note": "官方文章写明开放范围与权限规则；体验改进为厂商自报。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 5,
+            "total": 17
+          },
+          "keyFacts": [
+            {
+              "value": "150+ 国家",
+              "label": "开放范围",
+              "note": "不含欧洲经济区、英国和瑞士；企业版需申请内测"
+            },
+            {
+              "value": "约少 1/3",
+              "label": "开始任务前征求同意的次数",
+              "note": "Anthropic 自报，限邮件、日历和文档类工作"
+            },
+            {
+              "value": "15,000+",
+              "label": "可用的连接器和插件",
+              "note": "没有连接器的网站，用它自己的云端浏览器操作"
+            },
+            {
+              "value": "付款、删除",
+              "label": "设计上仍需你批准的操作",
+              "note": "另有独立分类器检查重要操作"
+            }
+          ]
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "trustLevel": "来源层级：官方，高可信（规格可核对；榜单由厂商选取）",
+          "sourceRole": "官方核对",
+          "id": "google-gemini-transcribe-1-2026-12-11",
+          "category": "tool",
+          "label": "工具",
+          "source": "Google Keyword AI",
+          "sourceName": "Google Keyword AI",
+          "sourceId": "google-keyword-ai",
+          "title": "Gemini Transcribe 1 发布：一次转写 8 小时录音，YouTube 自动字幕也换上新模型",
+          "body": "Google 发布两个语音转文字模型：Transcribe Live 1 用于实时通话，Transcribe 1 用于录音，单个文件最长 8 小时。两者都能预先输入最多 1000 个专有名词，已在 Gemini API 和 AI Studio 开放。",
+          "summary": "比起总体错字率，更实用的改进是专有名词：药名、账号、人名这些错一个字就出问题的内容，现在可以提前告诉模型。",
+          "detailBody": "两个模型分工明确。Live 1 支持 88 种语言，针对 8kHz 的电话音质和背景噪音做了优化，适合语音客服；Transcribe 1 支持 93 种语言，能给每个词标上时间，处理录音比上一代快约 30%。\n\n准确率方面，Google 引用第三方 Artificial Analysis 的结果：Transcribe 1 的错字率从 2.6% 降到 2.2%；Live 1 的实时错字率为 2.6%，排第三。在另一个榜单 Voice Arena 上，Live 1 的实时转写排第一。\n\n普通用户也会用到：Gemini 应用和 YouTube 全部视频（包括 Shorts）的自动字幕已经换用新模型，Chrome 正在陆续更新。\n\n有一处限制容易漏看：区分最多 8 位说话人的功能，只适用于 15 分钟以内的录音。",
+          "trend": "语音转写的比拼，从总体错字率转向专有名词、噪音环境和超长录音。",
+          "detailTrend": "同一周里，GPT-6.3 Astra 选择让大模型直接听声音，Google 则继续做专用的转写模型。需要逐字记录、时间戳和合规存档时，专用模型更合适；需要理解语气和画面时，多模态模型更合适。",
+          "whyItMatters": "经常整理会议、采访、播客的人，可以少切几次文件，也少改几次人名和术语。",
+          "whyRanked": "已经可以使用，规格明确，还影响 YouTube 字幕这种日常场景。",
+          "detailWhyRanked": "本站看法：长会议记录先别指望一步到位。8 小时录音和区分说话人目前不能同时用，超过 15 分钟的多人会议，仍要自己想办法标出谁在说话。相反，单人播客、讲座和电话录音没有这个问题，是现在最适合切换的场景。",
+          "topReason": "8 小时录音一次转完，专有名词可以提前告诉它。",
+          "whoShouldCare": "需要处理会议记录、字幕和客服质检的业务团队，以及正在制作播客、视频的内容团队。",
+          "impact": "已经在用 Gemini 3.5 Transcribe 的团队，可以先拿专有名词多的录音对比新旧版本。",
+          "readerUse": "内容与客服团队用来检查转写流程，重点测试专有名词、噪音通话和多人会议。",
+          "nextCheck": "用自己的中文、日文录音测一次，再核对 API 价格；发布文没有写价格。",
+          "followUpQuestions": [
+            "中文和日文录音的第三方错字率数据分别是多少？",
+            "多人长会议的说话人区分，官方说明什么时候会放开 15 分钟限制？"
+          ],
+          "claimBoundary": "排名和错字率为 Google 选取的榜单结果，不代表中文、方言或你的录音环境下的表现。",
+          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "originalUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "provenance": "Google Keyword AI 文章说明两个转写模型的规格、开放渠道和所引用的榜单名次。",
+          "companies": [
+            "Google",
+            "Google DeepMind"
+          ],
+          "tags": [
+            "语音转写",
+            "Gemini API",
+            "字幕",
+            "语音Agent"
+          ],
+          "publishedAt": "2026-12-11T02:06:00+09:00",
+          "time": "12/11 JST",
+          "selectionScore": {
+            "impact": 3,
+            "novelty": 3,
+            "narrativeStrength": 3,
+            "evidenceQuality": 4,
+            "readerUtility": 5,
+            "total": 18,
+            "note": "官方博客给出规格、限制和第三方榜单名次。"
+          },
+          "editorScore": {
+            "impact": 3,
+            "novelty": 3,
+            "evidenceQuality": 4,
+            "readerUtility": 5,
+            "total": 15
+          },
+          "keyFacts": [
+            {
+              "value": "8 小时",
+              "label": "单个录音的最长时长",
+              "note": "Transcribe 1，附带逐词时间戳"
+            },
+            {
+              "value": "2.6% → 2.2%",
+              "label": "录音转写的错字率（WER）",
+              "note": "Google 引用 Artificial Analysis，与 Gemini 3.5 Transcribe 相比"
+            },
+            {
+              "value": "1,000 个",
+              "label": "可预先输入的专有名词",
+              "note": "单次请求上限，两个模型都支持"
+            },
+            {
+              "value": "8 人 / 15 分钟内",
+              "label": "区分说话人的上限",
+              "note": "超过 15 分钟的录音不在此范围"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "news-0800-2026-12-08",
       "date": "2026-12-08",

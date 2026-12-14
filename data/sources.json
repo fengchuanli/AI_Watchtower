@@ -17,7 +17,7 @@
       "id": "openai-news",
       "name": "OpenAI News",
       "url": "https://openai.com/news",
-      "feedUrl": null,
+      "feedUrl": "https://openai.com/news/rss.xml",
       "category": [
         "model",
         "product",
@@ -26,7 +26,7 @@
         "policy"
       ],
       "trustLevel": "official",
-      "hasRss": false,
+      "hasRss": true,
       "language": "en",
       "notes": "官方核对 OpenAI 产品、模型、安全、研究和全球事务事实；效果、采用和影响结论仍需外部证据。"
     },
@@ -81,7 +81,7 @@
       "id": "google-deepmind-blog",
       "name": "Google DeepMind Blog",
       "url": "https://deepmind.google/discover/blog/",
-      "feedUrl": null,
+      "feedUrl": "https://deepmind.google/blog/rss.xml",
       "category": [
         "model",
         "research",
@@ -89,7 +89,7 @@
         "safety"
       ],
       "trustLevel": "official",
-      "hasRss": false,
+      "hasRss": true,
       "language": "en",
       "notes": "官方核对 Gemini、DeepMind 研究、AI 科学和责任说明；研究结论需看方法、评测和复现边界。"
     },
@@ -113,7 +113,7 @@
       "id": "mistral-news",
       "name": "Mistral AI News",
       "url": "https://mistral.ai/news/",
-      "feedUrl": null,
+      "feedUrl": "https://mistral.ai/rss.xml",
       "category": [
         "model",
         "product",
@@ -121,7 +121,7 @@
         "enterprise"
       ],
       "trustLevel": "official",
-      "hasRss": false,
+      "hasRss": true,
       "language": "en",
       "notes": "官方核对 Mistral 模型、平台、开源模型和企业策略；性能和客户效果仍需独立评测或客户证据。"
     },
@@ -145,7 +145,7 @@
       "id": "nvidia-blog-ai",
       "name": "NVIDIA AI Blog",
       "url": "https://blogs.nvidia.com/blog/category/deep-learning/",
-      "feedUrl": null,
+      "feedUrl": "https://blogs.nvidia.com/feed/",
       "category": [
         "infrastructure",
         "model",
@@ -153,7 +153,7 @@
         "hardware"
       ],
       "trustLevel": "official",
-      "hasRss": false,
+      "hasRss": true,
       "language": "en",
       "notes": "厂商原文，用于 AI 基础设施、GPU 生态、企业 AI 和模型加速消息；性能、交付和客户成效需外部证明。"
     },
@@ -235,7 +235,7 @@
       "id": "techcrunch-ai",
       "name": "TechCrunch AI",
       "url": "https://techcrunch.com/tag/artificial-intelligence/",
-      "feedUrl": null,
+      "feedUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "category": [
         "startup",
         "funding",
@@ -243,7 +243,7 @@
         "market"
       ],
       "trustLevel": "reliable_media",
-      "hasRss": false,
+      "hasRss": true,
       "language": "en",
       "notes": "可靠媒体背景，用于创业公司、融资和产品市场动向；只摘最小事实，官方或文件能替代时优先换源。"
     },
@@ -267,7 +267,7 @@
       "id": "mit-technology-review-ai",
       "name": "MIT Technology Review AI",
       "url": "https://www.technologyreview.com/topic/artificial-intelligence/",
-      "feedUrl": null,
+      "feedUrl": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
       "category": [
         "research",
         "policy",
@@ -275,7 +275,7 @@
         "analysis"
       ],
       "trustLevel": "reliable_media",
-      "hasRss": false,
+      "hasRss": true,
       "language": "en",
       "notes": "可靠媒体/深度分析背景，用于 AI 研究、社会和政策影响；区分事实报道、分析判断和作者观点。"
     },
@@ -283,14 +283,14 @@
       "id": "hacker-news-ai-search",
       "name": "Hacker News AI Search",
       "url": "https://hn.algolia.com/?q=AI",
-      "feedUrl": null,
+      "feedUrl": "https://hnrss.org/newest?q=AI+OR+LLM&points=150",
       "category": [
         "community",
         "developer",
         "trend"
       ],
       "trustLevel": "community_signal",
-      "hasRss": false,
+      "hasRss": true,
       "language": "en",
       "notes": "社区发现入口，只用于发现开发者讨论和早期线索；重要事实必须另找官方、论文或可靠媒体。"
     },
@@ -522,7 +522,7 @@
       "id": "wired-ai",
       "name": "WIRED AI",
       "url": "https://www.wired.com/tag/artificial-intelligence/",
-      "feedUrl": null,
+      "feedUrl": "https://www.wired.com/feed/tag/ai/latest/rss",
       "category": [
         "company",
         "product",
@@ -530,7 +530,7 @@
         "consumer"
       ],
       "trustLevel": "reliable_media",
-      "hasRss": false,
+      "hasRss": true,
       "language": "en",
       "notes": "可靠媒体背景，用于 AI 产品、平台、文化、政策和公司报道；只摘最小事实，完整上下文留在 WIRED 原文。"
     },
@@ -848,7 +848,7 @@
       "id": "google-cloud-ai-blog",
       "name": "Google Cloud AI & Machine Learning Blog",
       "url": "https://cloud.google.com/blog/products/ai-machine-learning",
-      "feedUrl": null,
+      "feedUrl": "https://cloudblog.withgoogle.com/products/ai-machine-learning/rss/",
       "category": [
         "product",
         "enterprise",
@@ -856,7 +856,7 @@
         "infrastructure"
       ],
       "trustLevel": "official",
-      "hasRss": false,
+      "hasRss": true,
       "language": "en",
       "notes": "官方核对 Google Cloud AI、Gemini Enterprise、行业 Agent、MCP 连接器和云端 AI 平台更新；客户成效、ROI 与性能仍需客户侧指标、合同或第三方测试。"
     },
@@ -970,7 +970,7 @@
       "id": "aws-machine-learning-blog",
       "name": "AWS Machine Learning Blog",
       "url": "https://aws.amazon.com/blogs/machine-learning/",
-      "feedUrl": null,
+      "feedUrl": "https://aws.amazon.com/blogs/machine-learning/feed/",
       "category": [
         "enterprise",
         "infrastructure",
@@ -978,7 +978,7 @@
         "agent"
       ],
       "trustLevel": "official",
-      "hasRss": false,
+      "hasRss": true,
       "language": "en",
       "notes": "AWS 官方机器学习博客，用于核对 Bedrock、SageMaker、AgentCore 和企业 AI 架构发布；客户效果、成本和安全结果仍需客户侧或第三方证据。"
     },
@@ -1032,7 +1032,7 @@
       "id": "google-research-blog",
       "name": "Google Research Blog",
       "url": "https://research.google/blog/",
-      "feedUrl": null,
+      "feedUrl": "https://research.google/blog/rss/",
       "category": [
         "research",
         "model",
@@ -1040,7 +1040,7 @@
         "developer"
       ],
       "trustLevel": "official",
-      "hasRss": false,
+      "hasRss": true,
       "language": "en",
       "notes": "Google Research 官方研究博客，用于核对研究发布、模型方法、代码/模型开放和 benchmark 声明；效果结论仍需论文细节、复现、第三方评测或真实业务数据。"
     },
@@ -1048,7 +1048,7 @@
       "id": "microsoft-research-blog",
       "name": "Microsoft Research Blog",
       "url": "https://www.microsoft.com/en-us/research/blog/",
-      "feedUrl": null,
+      "feedUrl": "https://www.microsoft.com/en-us/research/feed/",
       "category": [
         "research",
         "infrastructure",
@@ -1056,7 +1056,7 @@
         "developer"
       ],
       "trustLevel": "research",
-      "hasRss": false,
+      "hasRss": true,
       "language": "en",
       "notes": "Microsoft Research 研究发布入口，用于核对系统、模型、AI 基础设施和论文项；性能、可移植性和生产收益仍需论文、代码、公开 benchmark 或第三方复现。"
     },
@@ -1141,14 +1141,14 @@
       "id": "nvidia-technical-blog",
       "name": "NVIDIA Technical Blog",
       "url": "https://developer.nvidia.com/blog/",
-      "feedUrl": null,
+      "feedUrl": "https://developer.nvidia.com/blog/feed/",
       "category": [
         "developer",
         "infrastructure",
         "hardware"
       ],
       "trustLevel": "official",
-      "hasRss": false,
+      "hasRss": true,
       "language": "en",
       "notes": "NVIDIA 技术原文，用于核对开发者工具、本地推理、GPU 软件栈和示例指标；性能、兼容性和稳定性仍需第三方测试或用户侧日志。"
     },
@@ -1216,7 +1216,7 @@
       "id": "meta-newsroom",
       "name": "Meta Newsroom",
       "url": "https://about.fb.com/news/",
-      "feedUrl": null,
+      "feedUrl": "https://about.fb.com/news/feed/",
       "category": [
         "product",
         "model",
@@ -1224,7 +1224,7 @@
         "policy"
       ],
       "trustLevel": "official",
-      "hasRss": false,
+      "hasRss": true,
       "language": "en",
       "notes": "官方核对 Meta 产品、公司和 AI 发布事实；隐私、安全和采用效果仍需外部审计、用户侧数据或监管材料。"
     },
@@ -1467,14 +1467,14 @@
       "id": "ars-technica-ai",
       "name": "Ars Technica AI",
       "url": "https://arstechnica.com/technology/ai/",
-      "feedUrl": null,
+      "feedUrl": "https://arstechnica.com/ai/feed/",
       "category": [
         "policy",
         "technology",
         "security"
       ],
       "trustLevel": "reliable_media",
-      "hasRss": false,
+      "hasRss": true,
       "language": "en",
       "notes": "可靠媒体背景，用于AI政策、平台治理、安全和技术行业事件；法律结论、监管效果和公司状态仍需法院文件、公告或监管材料复核。"
     },
@@ -1528,7 +1528,7 @@
       "id": "microsoft-official-blog",
       "name": "Official Microsoft Blog",
       "url": "https://blogs.microsoft.com/blog/",
-      "feedUrl": null,
+      "feedUrl": "https://blogs.microsoft.com/feed/",
       "category": [
         "product",
         "enterprise",
@@ -1536,7 +1536,7 @@
         "agent"
       ],
       "trustLevel": "official",
-      "hasRss": false,
+      "hasRss": true,
       "language": "en",
       "notes": "官方核对Microsoft公司级产品、Copilot、企业AI和平台策略公告；采用效果、客户价值和安全成效仍需客户侧指标、审计或独立评测。"
     },
@@ -1778,7 +1778,7 @@
       "id": "pytorch-blog",
       "name": "PyTorch Blog",
       "url": "https://pytorch.org/blog/",
-      "feedUrl": "https://pytorch.org/feed.xml",
+      "feedUrl": "https://pytorch.org/blog/feed/",
       "hasRss": true,
       "category": [
         "developer",
@@ -1866,14 +1866,14 @@
       "id": "semianalysis",
       "name": "SemiAnalysis",
       "url": "https://semianalysis.com/",
-      "feedUrl": null,
+      "feedUrl": "https://newsletter.semianalysis.com/feed",
       "category": [
         "infrastructure",
         "hardware",
         "analysis"
       ],
       "trustLevel": "reliable_media",
-      "hasRss": false,
+      "hasRss": true,
       "language": "en",
       "notes": "媒体侧的算力与芯片工程拆解。付费墙部分不可抓取，只收公开文章，并标注为二手分析而非一手数据；关键数字仍需原文核对。"
     },

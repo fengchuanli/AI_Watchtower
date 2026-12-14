@@ -96,6 +96,20 @@ When a source is mainly a company narrative, customer story, policy proposal, be
 
 News intelligence jobs run at 08:00 and 17:00 JST. They should start with sources where `hasRss` is `true`, then add official non-RSS pages with conservative fetching rules. Each run should aim to publish at least 10 qualified current-news items after duplicate, paywall, source-role, and copyright checks. If fewer than 10 safe items are available, publish only the safe items and write the shortage reason in `edition.operationalStatus` and `docs/optimization-log.md`; do not pad the batch with weak, repeated, or unsafe stories. The site should summarize and explain the news in Chinese, while keeping original URLs as references rather than forcing readers to leave the page.
 
+### Collection window: unpublished, not "today" (2026-12-14)
+
+This rule replaces any "current-day window only" reading of older instructions. From 2026-12-10 to 2026-12-14 eight runs in a row published 0 items: GPT-6.3 Astra was first held for missing independent evidence, then rejected by every later run as "before the window", so it could never be published.
+
+1. **Start every run with `node scripts/collect-candidates.mjs --days 4`.** It reads every registered RSS feed and lists each entry from the last 4 days whose URL is not in the archive. `★` marks likely major official releases.
+2. **An item is eligible if it is unpublished and no more than 4 days old.** "Released before the previous run", "already reviewed", and "held last time" are not rejection reasons. Keep the real `publishedAt`; never relabel it as today.
+3. **A major official release does not wait for independent proof.** A new flagship model, a product going generally available, a price change, or a safety-policy change from a registered official source is publishable as "the company announced X". Put what is unproven in `claimBoundary`, once. Missing third-party evidence limits the wording, not publication.
+4. **0 items needs a reason per candidate.** If the script lists any `★` item and the run publishes nothing, the log must say why each one was rejected.
+5. **A network failure is not "no news".** If the script exits with code 2, log `fetch-failed` and stop. The next run picks the items up automatically because they are still unpublished.
+
+### X as a lead source
+
+X is for discovery only. Use posts from official company accounts and recognised evaluators to find events that RSS misses, then open the official page and write from that. A post may be cited directly only for what its own author states (for example an evaluator's published score), with the account named in the text. Do not publish from viral posts, reposts, or anonymous claims, and do not copy posts in full. Reading only: never like, repost, reply, follow, or message.
+
 Daily TOP3 is not the first three items of a single capture run. It is the best three items for the editorial date across all captured editions that day, ranked by reader utility, impact, evidence quality, narrative strength, and freshness. Later runs can replace the morning TOP3 if a stronger same-day signal appears.
 
 Each published item should have enough material for an in-site incident briefing: what happened, why it matters, trend meaning, timeline, source boundaries, and next checks. If an item cannot support that structure, do not promote it into the homepage feed.

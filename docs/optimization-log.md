@@ -1,3 +1,12 @@
+## 2026-12-14 18:00 JST｜17点新闻情报更新（补发）与抓取修复
+
+- Focus：连续 8 次运行 0 条。原因有两个：一是只看当天窗口，搁置过的候选再也发不出来；二是 133 个来源只登记了 18 个 RSS，其中 9 个读取失败。
+- Changed files：新增 `scripts/collect-candidates.mjs`；`data/sources.json` 补登 17 个来源的 RSS 并修正 PyTorch 地址；`docs/source-policy.md` 新增「未发布即可收录」窗口规则与 X 线索规则；`data/news.json`、`data/news-history.json` 与派生数据。
+- Sources & boundary：6 条均打开官方原文核对。X 官方账号帖子用作线索；GPT-6.3 Astra 的幻觉率和指数排名直接引用 Artificial Analysis 的 X 帖，正文已注明。
+- 网站可见变化：首页 TOP3、更多新闻流、全部 AI 新闻、归档页和详情页新增 6 条；GPT-6.3 Astra 详情页有逐节拆解和成本对比图。
+- Verification：`validate-data`、`validate-pages`、`check-top3-cues`、`build-derived-data --check` 通过；`validate-site` 仅剩原有的首页断言。
+- Commit note：【新闻更新】发布17点AI新闻：6条GPT-6.3与Agent信号，修复连续0条。
+
 ## 2026-12-13 11:05 JST｜20点内容优化
 
 - Focus：完成当前 30 天计划 Day 3。审读首页 Today Briefing 后，把摘要的第一句改为具体读者决策：正在评估金融 AI 合作时，先把公告用作交付清单入口；随后才说明应核对的数据、权限、日志、人工复核，以及不能从协议外推成效的边界。
