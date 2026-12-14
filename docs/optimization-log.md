@@ -12256,3 +12256,13 @@ Use this file to record every automated or manual optimization. New entries go a
 - Verification：`node --check app.js`、`node scripts/validate-data.mjs`、`node scripts/validate-site.mjs`、`data/news.json` 与 `data/news-history.json` 的 JSON 解析、`git diff --check` 通过；站点检查继续输出首页阅读路径、跨页导航文案和 feed metadata 的既有提示，本轮未修改页面实现或掩盖问题。
 - Commit note：【新闻更新】发布08点AI新闻：0条RSS抓取失败。
 
+## 2026-12-15 07:58 JST｜17点新闻情报更新（提前执行）
+
+- Focus：编辑前已在授权网络下执行 `git pull --ff-only origin main`，确认本地与远端同步。随后按新版 Collection window 首先运行 `node scripts/collect-candidates.mjs --days 4`；脚本以退出码 2 结束，35 个登记 RSS 均因 DNS 解析失败而无法读取。
+- Sources & boundary：`fetch-failed`，不是“没有新闻”。本轮没有取得可读取的候选或 `★` 标记项，因而无逐项拒绝理由可记；没有以随机网页、付费/登录墙正文、社区讨论或传闻替代登记来源。网络恢复后，未归档且仍在四日窗口内的条目会继续由候选脚本列出。
+- Candidate intake / archive mirror：`fetch-failed`；未编辑 `data/news.json`、`data/news-history.json` 或派生数据，避免在来源不可达时把空结果误写成无新闻或未经核读的事实。
+- Changed files：`docs/optimization-log.md`。
+- 网站可见变化：无；首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页与详情页保持当前已发布内容，本次没有新增卡片。
+- Verification：`node --check app.js`、`node scripts/validate-data.mjs`、`data/news.json` 与 `data/news-history.json` 的 JSON 解析、`git diff --check` 通过。`node scripts/validate-site.mjs` 以退出码 1 复现首页阅读路径、跨页导航文案和 feed metadata 三项既有基线断言；本轮未修改页面实现或掩盖问题。
+- Commit note：【新闻更新】发布17点AI新闻：0条RSS抓取失败。
+
