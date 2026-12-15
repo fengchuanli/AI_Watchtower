@@ -119,5 +119,6 @@ if (asJson) {
 
 if (failures.length === sources.length) {
   console.error("所有 RSS 都读取失败：这是网络故障，不能记录成「没有新闻」。");
+  console.error("如果是在 Codex 里运行：默认沙箱没有网络，请用 require_escalated 权限重新运行本命令（与 git pull 相同）。");
   process.exit(2);
 }

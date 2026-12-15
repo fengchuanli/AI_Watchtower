@@ -399,11 +399,11 @@ const localReferenceCount = Array.from(htmlPages).reduce(
 );
 
 const heroImageMatch = html.match(
-  /<img\b(?=[^>]*\bclass="hero-media")(?=[^>]*\bsrc="\.\/assets\/ai-intel-hero\.jpg")(?=[^>]*\bwidth="1672")(?=[^>]*\bheight="941")(?=[^>]*\bdecoding="async")(?=[^>]*\bfetchpriority="high")[^>]*>/s,
+  /<img\b(?=[^>]*\bclass="hero-art")(?=[^>]*\bsrc="\.\/assets\/hero-signal\.svg")(?=[^>]*\bwidth="1600")(?=[^>]*\bheight="720")(?=[^>]*\bdecoding="async")[^>]*>/s,
 );
 
 if (!heroImageMatch) {
-  errors.push("Hero image must use the optimized JPEG with intrinsic dimensions and priority hints.");
+  errors.push("Hero background must use the light-theme signal artwork with intrinsic dimensions.");
 }
 
 if (/\.\/assets\/ai-intel-hero\.png/.test(html)) {
@@ -486,31 +486,22 @@ if (
   !/id="top3"/.test(html) ||
   !/function updateTopStories/.test(appJs) ||
   !/function getItemSummary/.test(appJs) ||
-  !/function getWhyItMatters/.test(appJs) ||
-  !/function getCompactTopReason/.test(appJs) ||
-  !/function getReaderUse/.test(appJs) ||
-  !/function getReaderAudience/.test(appJs) ||
   !/class="top-summary"/.test(appJs) ||
-  !/class="top-reader-job"/.test(appJs) ||
-  !/class="top-brief-list"/.test(appJs) ||
-  !/为什么现在/.test(appJs) ||
-  !/适合谁先看/.test(appJs) ||
-  !/现在怎么用/.test(appJs) ||
-  !/来源边界/.test(appJs) ||
-  !/本期来源/.test(appJs) ||
-  !/来源角色/.test(appJs) ||
-  !/事实状态/.test(appJs) ||
-  !/结论证据/.test(appJs) ||
-  !/下一步核验/.test(appJs) ||
-  !/class="top-editor-details"/.test(appJs) ||
-  !/展开评分与原文依赖/.test(appJs) ||
-  /class="top-score"/.test(appJs) ||
-  !/\.top-reader-job/.test(styles) ||
-  !/\.top-brief-list/.test(styles) ||
-  !/\.top-source-frame/.test(styles) ||
-  !/\.top-editor-details/.test(styles)
+  !/class="top-read-more"/.test(appJs)
 ) {
-  errors.push("Homepage TOP3 must show title, minimum fact, reader job, why now, distinct source-role/fact-status/outcome-evidence cues, next-check path, and keep scoring details expandable.");
+  errors.push("Homepage TOP3 must show title, summary and a read-more link.");
+}
+
+// 用户要求（2026-12-15）：TOP3 卡片下不再显示适合谁先看/现在怎么用/为什么现在/来源边界等标注，以后优化也不要加回来。
+{
+  const top3Start = appJs.indexOf("function updateTopStories");
+  const top3End = appJs.indexOf("\nfunction ", top3Start + 1);
+  const top3Renderer = appJs.slice(top3Start, top3End);
+  const bannedTop3Cues = ["适合谁先看", "现在怎么用", "为什么现在", "来源边界", "来源角色", "事实状态", "结论证据", "尚未证明", "下一步核验", "展开评分", "top-reader-job", "top-brief-list", "top-editor-details", "top-source-frame"];
+  const found = bannedTop3Cues.filter((cue) => top3Renderer.includes(cue));
+  if (found.length) {
+    errors.push(`Homepage TOP3 cards must not show annotation blocks (user request 2026-12-15): ${found.join(", ")}`);
+  }
 }
 
 if (

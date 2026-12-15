@@ -642,17 +642,6 @@ function updateTopStories(items) {
   topStories.innerHTML = topItems
     .map((item, index) => {
       const detailUrl = getDetailUrl(item);
-      const sourceName = getSourceName(item);
-      const sourceType = getSourceType(item);
-      const claimStatus = getClaimStatus(item);
-      const factCue = getTopFactCue(item);
-      const outcomeEvidenceCue = getTopOutcomeEvidenceCue(item);
-      const sourceRole = getTopSourceRole(item, sourceType);
-      const topReason = getTopReason(item);
-      const compactTopReason = getCompactTopReason(item);
-      const readerAudience = getReaderAudience(item);
-      const readerUse = getReaderUse(item);
-      const nextCheck = item.nextCheck;
 
       return `
         <article class="top-story">
@@ -663,36 +652,7 @@ function updateTopStories(items) {
             <p class="eyebrow top-signal-context"><span class="top-signal-cue">${escapeHtml(item.label || "未分类")}信号</span><span class="top-signal-time">${escapeHtml(item.time)}</span></p>
             <h3><a href="${detailUrl}">${escapeHtml(item.title)}</a></h3>
             <p class="top-summary">${escapeHtml(getItemSummary(item))}</p>
-            <div class="top-reader-job" aria-label="这条信号适合谁以及如何使用">
-              <p><strong>适合谁先看</strong><span>${escapeHtml(readerAudience)}</span></p>
-              <p><strong>现在怎么用</strong><span>${escapeHtml(readerUse)}</span></p>
-            </div>
-            <dl class="top-brief-list" aria-label="TOP3 入选理由与核验边界">
-              <div>
-                <dt>为什么现在</dt>
-                <dd>${escapeHtml(compactTopReason || getWhyItMatters(item))}</dd>
-              </div>
-              <div class="top-proof-step">
-                <dt>来源边界</dt>
-                <dd class="top-source-frame"><span class="top-source-name"><strong>本期来源</strong>${escapeHtml(sourceName)} · ${escapeHtml(sourceRole)}</span><span><strong>来源角色</strong>${escapeHtml(sourceRole)}</span><span><strong>事实状态</strong>${escapeHtml(factCue)}</span><span><strong>结论证据</strong>${escapeHtml(outcomeEvidenceCue)}</span>${renderTopSourceDependency(item)}</dd>
-              </div>
-              <div class="top-proof-step">
-                <dt>尚未证明</dt>
-                <dd>${escapeHtml(item.claimBoundary || "证据边界未标注，请先核对原文。")}</dd>
-              </div>
-              <div class="top-proof-step">
-                <dt>下一步核验</dt>
-                <dd>${escapeHtml(nextCheck)}</dd>
-              </div>
-            </dl>
-            <details class="top-editor-details">
-              <summary>展开评分与原文依赖</summary>
-              <p><strong>为什么入选 TOP3</strong>${escapeHtml(topReason)}</p>
-              ${renderSelectionScore(getEditorScore(item))}
-              <p><strong>可核验程度</strong>${escapeHtml(claimStatus)}</p>
-              <p><strong>下一步核验项</strong>${escapeHtml(nextCheck)}</p>
-              <p><strong>原文依赖</strong>${escapeHtml(getOriginalDependencyLabel(item))}</p>
-            </details>
+            <a class="top-read-more" href="${detailUrl}">阅读全文 →</a>
           </div>
         </article>
       `;

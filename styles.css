@@ -4334,9 +4334,36 @@ h3 {
   }
 }
 
-/* hero 图：picture 不参与网格，由内部 img 直接占位 */
-.hero-picture {
-  display: contents;
+/* hero 背景：浅色主题的信号网络图，放在标题右侧，不遮挡文字 */
+.hero-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right center;
+  pointer-events: none;
+  user-select: none;
+}
+
+@media (max-width: 760px) {
+  .hero-art {
+    opacity: 0.35;
+  }
+}
+
+.top-read-more {
+  justify-self: start;
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.top-read-more:hover,
+.top-read-more:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 
 /* ============================================================

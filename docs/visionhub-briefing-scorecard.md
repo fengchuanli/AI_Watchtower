@@ -11,7 +11,7 @@ Rate each line as `pass`, `partial`, or `fail` before editing.
 | Check | Pass condition |
 | --- | --- |
 | `fiveSecondUnderstanding` | A phone reader can say what changed today from the hero, today briefing, and TOP3 titles without reading process notes. |
-| `top3ReaderUse` | Each TOP3 card names why the item matters now, who should care, and the next evidence path without becoming a long detail page. |
+| `top3ReaderUse` | Each TOP3 card shows only rank, label/time, title, one-sentence summary and a read-more link. Pass means no annotation rows (适合谁先看 / 现在怎么用 / 为什么现在 / 来源边界 / 尚未证明 / 下一步核验 / 评分) on the card — user decision 2026-12-15; those belong on the detail page. |
 | `sourceBoundaryVisible` | Official, research, regulator, vendor, media, or community status is visible early enough to prevent overreading. |
 | `originalSourceDependency` | Media-backed or `must-read` items still make the original article necessary for full facts, interviews, charts, and context. |
 | `mobileBurden` | The first 1 to 3 minutes prioritize today's change, TOP3, and compact latest highlights before internal workflow language. |

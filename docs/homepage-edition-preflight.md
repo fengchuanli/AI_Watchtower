@@ -97,10 +97,6 @@ The Today Briefing CTA must name both the reader action and the page area it ope
 
 The hero's single trust cue should help a first-time reader decide whether to keep reading, not explain the editorial workflow. Keep one short sentence that says the signals have sources and that some points still need verification—for example, `每日梳理有来源的 AI 信号，说明今天的变化与仍需核对之处。` Do not repeat the later card-level process of sorting source roles, explaining selection reasons, and listing next checks. Those concrete boundaries belong with the relevant TOP3 card and detail page, where the source and claim can be named. `scripts/validate-site.mjs` keeps this cue compact and protects both its source grounding and open-question boundary.
 
-## Current Cycle Day 2 First Source Boundary Cue
-
-On every homepage TOP3 card, the first visible source line must begin with `本期来源`, then name the existing source and its existing `sourceRole` together—for example, `本期来源 NVIDIA AI Blog · 厂商主张`. This identifies the material used for this edition; it is not an independent-confirmation badge. Keep the separate `来源角色`、`事实状态` and `结论证据` labels immediately after it: the first line aids a fast scan, while the remaining labels retain the exact fact and proof boundary. Do not infer a role from source type, rank, or title, and do not alter the source data merely to improve the label.
-
 ## Day 4 Short-Edition First-Screen Rule
 
 When the current edition has one or two eligible same-day signals, the homepage must not call them `TOP3` or promise three ranked items. Keep the same `#top3` destination and evidence-card structure, but make every pre-ranking action carry the same count: the Hero says `先看本期 1 条重点` / `先看本期 2 条重点`, the five-second link says `看本期 1 条重点 →` / `看本期 2 条重点 →`, and Today Briefing says `查看已排序的 1 条重点 →` / `查看已排序的 2 条重点 →`. The visible heading must be `本期 1 条重点` or `本期 2 条重点`. State only that the displayed count met the homepage briefing threshold, then offer the all-news list as optional background. Do not invent an absence reason, claim that the market was quiet, or add a compensating process explanation. At three items, restore the normal `今日 TOP3` wording. `scripts/check-top3-cues.mjs` exercises the runtime branch and its one-/two-item rendering fixture.
@@ -113,13 +109,13 @@ At 390px and 768px, the five-second takeaway remains the one explicit action bef
 
 When no item reaches the homepage ranking condition, do not leave a generic loading-style message or imitate a published briefing. Change the visible heading to `本期重点暂未形成` and state the data condition plainly: no currently published item met the homepage ranking condition. Add the boundary that this is not a claim that there is no news, no change, or no update; do not invent an absence reason or promote a filler item. Offer the existing more-news flow first and archive only as older background. `scripts/check-top3-cues.mjs` renders this branch and keeps its wording separate from the normal `今日 TOP3` presentation.
 
-## Day 11 TOP3 Comparison-Order Guard
+## TOP3 卡片简洁规则（用户决定，2026-12-15）
 
-The on-card comparison path must remain readable before optional editorial scoring: `适合谁先看` → `现在怎么用` → `为什么现在` → `来源角色` / `事实状态` / `结论证据` → `尚未证明` → `下一步核验` → `展开评分与原文依赖`. This is an order rule, not an invitation to add copy or infer new facts. For media `must-read` cards, the `媒体原文必读` label, its single original-source action, and the context reminder must also remain before the score disclosure. `scripts/check-top3-cues.mjs` renders both a vendor-style and a media-style fixture to prevent these comparison cues from being moved behind the fold or into the score details.
+首页 TOP3 每张卡片只显示：排名、信号标签与时间、标题、一句摘要、「阅读全文 →」链接。
 
-## Day 6 TOP3 Reader-Job Comparison Rule
+卡片下**不显示任何标注**：适合谁先看、现在怎么用、为什么现在、来源边界（来源角色 / 事实状态 / 结论证据 / 原文必读）、尚未证明、下一步核验、展开评分与原文依赖。读者觉得这些没有用，这些内容只放在详情页。
 
-Before any expandable score detail, each TOP3 card must expose two distinct existing fields: `whoShouldCare` as `适合谁先看`, followed by `readerUse` as `现在怎么用`. This lets readers compare cards by their work context and immediate checklist before judging rank or editorial scoring. Keep these two lines together immediately after the minimum fact; do not derive audiences from category, source type, rank, or title, and do not use them to imply an outcome has been verified. The rank marker remains a reading order, while `展开评分与原文依赖` stays the optional editorial-detail layer. At narrow widths, both rows may stack their labels above the text, but neither may be hidden or converted into a color-only cue.
+以后任何内容优化或产品优化都**不要把这些标注加回 TOP3 卡片**，也不要换个名字加类似的提示行。`scripts/check-top3-cues.mjs` 和 `scripts/validate-site.mjs` 会在这些词出现在 TOP3 卡片里时报错；不要为了加标注去改这两个检查。
 
 ## Continuity Mobile Disclosure Rule
 
@@ -127,46 +123,3 @@ Before any expandable score detail, each TOP3 card must expose two distinct exis
 - 首次渲染宽度不超过 768px 且有两条及以上时默认折叠；桌面默认展开。使用原生 details/summary，读者可用键盘或触屏切换。
 - 折叠摘要保留卡片数量、主题/公司及状态，并提示重复出现不代表证据更强；展开后保留变化、读者用途和核验边界。
 - 不随窗口缩放重置读者的展开选择，不移动 DOM 或复制卡片；连续观察仍位于深度简报末尾，新闻流之前。
-
-## Day 7 TOP3 Visual Briefing Shape
-
-Use existing fields only. The eyebrow carries signal type (`label`); the card retains minimum fact, why-now rationale and reader use (`readerUse`). A shared left rule groups source role/status, proof boundary (`claimBoundary`) and next-check artifact (`nextCheck`) into one evidence path. Keep all three text labels visible on mobile; color alone must not convey certainty. Show `originalDependency` beside the source so media-backed full-fact dependency is visible without opening scoring details. Never infer confidence from rank or source type, truncate boundary sentences, or invent an artifact when the field is absent. This initial shape adds one explicit boundary row; Day 8 should review comparative cues without duplicating these sentences.
-
-## TOP3 Visual Cue Editorial Review (Day 11)
-
-逐张检查页面实际选出的同日 TOP3（包含同日历史批次），不要只检查当前 `items` 的前三条。视觉提示复用既有字段，不新增置信度字段，也不把排名当作事实证明。
-
-| 卡片位置 / 字段 | 编辑检查 | 不应出现的表达 |
-| --- | --- | --- |
-| 信号标签 `label` | 只说明既有新闻类别；与日期分开，保持简短中文。 | 把“安全”类别写成“已安全”，或用“第一名”暗示证据最充分。 |
-| 来源边界 `sourceType`、`sourceRole`、`claimStatus` | 保留来源角色和声明状态；官方来源不自动等于独立验证。 | 把厂商主张写成本站确认的效果。 |
-| 尚未证明 `claimBoundary` | 点名该来源尚未支持的结果；与最小事实区分，不重复整段摘要。 | 用“值得关注”等泛泛措辞替代具体证据缺口。 |
-| 读者用途 `readerUse` | 说明读者可据此核对的一个决定或清单。 | 把待验证性能写成采购或部署保证。 |
-| 下一步核验 `nextCheck` | 指向既有字段中的具体文件、测试或独立证据路径；保留未知状态。 | 虚构已存在的审计、客户结果或第三方复测。 |
-| 原文依赖 `originalDependency`、`originalUrl` / `sourceUrl` | `must-read` 在评分折叠前提供“完整事实请读原文”及上下文提示。 | 将本站简报描述为媒体全文的替代品。 |
-
-来源边界行必须把三件事拆成紧凑的文字标签：`来源角色`（材料在本站扮演什么角色）、`事实状态`（来源支持到哪一步）和`结论证据`（不能把发布或报道误读为独立成效）。只有 `sourceType: official`、`sourceRole: 厂商主张` 且 `claimStatus: confirmed` 同时满足，才可显示“发布事实已确认”；其相邻的结论证据必须仍写“独立成效仍待核验”。其他组合使用对应的事实状态，且不为统一外观强行升级。三个标签都不能替代具体的 `claimBoundary`。
-
-示例（仅说明写法，不是新增新闻）：厂商发布模型说明，可以确认“发布说明”这一动作；不能据此写成“模型效果已获独立验证”。媒体卡片则保留报道状态与必读原文入口，不因进入 TOP3 改成官方确认。
-
-发布前在 390px 与 768px 核对标签、来源、边界、下一步核验是否可读：不能只靠颜色表达状态，不能截断边界句子，不能把原文入口藏到评分详情中；避免新增与现有证据行重复的解释段落。原文链接只接受 HTTP(S)，新窗口说明、键盘焦点和长文本换行应保留；缺失有效链接时保留提醒并修正数据，不编造地址。
-
-本条是人工编辑规则。现有数据和页面检查不能证明来源事实、独立性或真实手机阅读负担；未实际检查浏览器时不得记录视觉验收通过。Day 12 再补最小确定性漂移校验，不把本条当作已实现的自动拦截。
-
-## TOP3 Certainty Regression Guard
-
-`node scripts/validate-site.mjs` invokes `scripts/check-top3-cues.mjs` against the real homepage renderer using isolated fixtures. It checks the pre-expansion vendor publication/outcome distinction, non-confirmed statuses, category cue, proof boundary and next check, missing-boundary fallback, and media must-read link/context reminder. Fixtures run even when today's TOP3 contains no media item.
-
-This is a rendering regression check, not a fact checker or browser layout test. It cannot establish whether a source supports a claim, catch every misleading phrase, or prove that CSS keeps a cue visible on a phone; retain editorial source review and mobile QA.
-
-## Day 8 Vendor-Backed Card Review
-
-When an official TOP3 source reports its own implementation or internal result, classify that existing `sourceRole` as `厂商主张` rather than leaving it under the broader `官方核对`. This does not downgrade the directly observable release fact: a confirmed official source may still show `发布事实已确认`. It does make the neighboring `结论证据` cue explicitly say `独立成效仍待核验`, so a reader cannot mistake the publisher's CPU, latency, reliability, cost, safety, or adoption result for outside proof.
-
-Use this only when the item itself presents the publisher's own outcome. Do not relabel an official filing, regulator record, changelog, or independently verifiable operating fact merely to obtain a uniform card shape. Keep `claimBoundary` and `nextCheck` specific to the missing independent artifact; this compact cue is a reading aid, not a replacement for the underlying evidence boundary.
-
-## Day 9 Media-Backed Card Review
-
-For `sourceType: reliable_media` or `media_report` with `originalDependency: must-read`, keep one compact source-dependency unit on the TOP3 card face before score details: the text label `媒体原文必读`, one 44px-or-taller action to `打开完整事实原文`, and one short reminder that this site is a briefing while interviews, figures, charts, and context remain in the original. The label makes the source boundary scannable; the single action makes the original reachable without scattering duplicate external links across the card.
-
-Do not treat the action as a confirmation badge, turn the briefing into a translation of the article, repeat the media facts beneath it, or add a second original-source action in the score disclosure. If the URL is unavailable, retain the plain `完整事实请读原文` warning and correct the data rather than inventing a link. The real-renderer fixture must keep testing the label, original URL action, and context reminder even when the current edition has no media TOP3 item.

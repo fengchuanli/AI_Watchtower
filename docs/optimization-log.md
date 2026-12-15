@@ -12285,3 +12285,11 @@ Use this file to record every automated or manual optimization. New entries go a
 - Verification：`node --check app.js`、`node scripts/validate-data.mjs`、`data/news.json` 与 `data/news-history.json` 的 JSON 解析、`git diff --check` 通过。`node scripts/validate-site.mjs` 以退出码 1 复现首页阅读路径、跨页导航文案和 feed metadata 三项既有基线断言；本轮未修改页面实现或掩盖问题。
 - Commit note：【新闻更新】发布17点AI新闻：0条RSS抓取失败。
 
+
+## 2026-12-15 11:30 JST｜首页 TOP3 去掉标注 + 首屏背景图（用户要求）
+
+- Focus：用户反馈 TOP3 卡片下的「适合谁先看 / 现在怎么用 / 为什么现在 / 来源边界 / 尚未证明 / 下一步核验 / 展开评分」没有用，要求全部删除，**以后优化也不要加回来**；首页首屏背景太单调，要求加一张酷炫的图。
+- Changes：TOP3 卡片只保留排名、信号标签与时间、标题、一句摘要和「阅读全文 →」。首屏原深色照片在浅色主题下一直被隐藏，换成新的浅色系信号网络图 `assets/hero-signal.svg`（金色轨道 + 节点网络，带缓慢动画，尊重 prefers-reduced-motion；手机端降低透明度不挡文字），并去掉不再使用的旧图预加载。
+- Rule：`docs/homepage-edition-preflight.md` 新增「TOP3 卡片简洁规则」，删除要求卡片显示这些标注的旧规则；`docs/visionhub-briefing-scorecard.md` 的 `top3ReaderUse` 改为「卡片上没有标注才算通过」；`docs/optimization-decision-index.md` 标注旧决定已作废。`scripts/check-top3-cues.mjs` 与 `scripts/validate-site.mjs` 改为禁止这些标注出现在 TOP3 卡片里。
+- Changed files：`app.js`、`styles.css`、`index.html`、`assets/hero-signal.svg`、`scripts/check-top3-cues.mjs`、`scripts/validate-site.mjs`、上述 3 份 docs、本日志。
+- Verification：`node --check app.js`；`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs` 通过；`validate-site.mjs` 只剩既有基线提示（含今天 11:00 优化引入的首屏来源库数字检查）；本地浏览器 1440px 与窄屏看过首屏和 TOP3，无控制台报错、无横向溢出。
