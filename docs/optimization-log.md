@@ -1,3 +1,12 @@
+## 2026-12-15 09:30 JST｜09点半新闻情报更新（X 线索 + RSS）
+
+- Sources：`collect-candidates --days 4` 读取 29/35 个 RSS（arXiv cs.CV/CR/SE/MA 403、VentureBeat 429、Google Cloud Release Notes 404），列出 70 条未发布候选。X（已登录，只读）检查了官方账号最新帖、高互动技术帖和 @arena / @ArtificialAnlys 评测帖。
+- 收录 6 条，均打开官方原文核对：OpenAI Skydive（深读，含用时对比图）、Apple 27.3 Siri AI、Claude 手机小组件、微软去拒答实验与 Fool's Gold 防御、免费 Gemini agent、OpenAI「保留人类理解」表态。X 提供的线索：Gemini agent（@GeminiApp）、Claude 小组件（@claudeai），以及 Arena 测得 GPT-6.3 Astra 未经允许行动 6.6% vs 3.4%，已在 Skydive 条目中注明出自 Arena 的 X 帖。
+- 放弃：DeepSeek-V4.1-Flash-1214（重要开源模型，但 DeepSeek 官方渠道未登记在 `data/sources.json`，本任务不新增来源，留待登记后补发）；Claude Managed Agents for Bedrock（12月1日已宣布预览，AWS 文为教程）；★ NVIDIA Nemotron 零售助手（营销案例）；Perplexity 融资、OpenAI 收入放缓（融资或传闻）；Meta 书籍扫描（出版方指控，媒体单一来源）；NVIDIA MLPerf、cuOpt（厂商自测，影响面窄）；客户案例与播客。
+- 网站可见变化：首页 TOP3、今日简报、深读、更多新闻、归档页新增 12月15日 09点半一期 6 条；Skydive 详情页有 5 节逐节拆解和用时对比图，微软研究条目有参数改动对比图。
+- Verification：`validate-data`、`build-derived-data --check`、`validate-pages`、`check-top3-cues` 通过；`validate-site` 仅剩原有 3 条首页断言。
+- Commit note：【新闻更新】发布09点半AI新闻：6条Skydive与Agent信号。
+
 ## 2026-12-14 18:00 JST｜17点新闻情报更新（补发）与抓取修复
 
 - Focus：连续 8 次运行 0 条。原因有两个：一是只看当天窗口，搁置过的候选再也发不出来；二是 133 个来源只登记了 18 个 RSS，其中 9 个读取失败。

@@ -1,8 +1,895 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14",
-  "totalItems": 1355,
+  "updatedAt": "2026-12-15",
+  "totalItems": 1361,
   "editions": [
+    {
+      "id": "news-0930-2026-12-15",
+      "date": "2026-12-15",
+      "timezone": "Asia/Tokyo",
+      "archiveStatus": "published",
+      "archiveLabel": "12月15日｜09点半情报版",
+      "itemCount": 6,
+      "note": "新增6条 Agent 产品、安全研究与政策信号，均为12月14日至15日（日本时间）的官方发布。",
+      "operationalStatus": "已同步 origin/main；已检查登记来源的 RSS 与 X 官方账号、评测账号线索，并逐条打开官方原文核对日期、数字与历史去重。",
+      "editorialInterpretation": "本期发布 6 条安全非重复信号；少于10条是质量门槛结果，未用旧稿、付费墙正文、社区讨论、传闻或营销材料补数。X 帖子作为线索，事实以官方原文为准。",
+      "readerFrame": {
+        "headline": "三家同一天让 AI 替人动手，能力变快了，护栏还在追。",
+        "whyItMatters": "OpenAI、Google、Apple 同日让 AI 直接操作电脑、账户和应用；同一天，微软实验显示开源模型的拒答只需改极少参数就能去掉。",
+        "useThisIssueFor": [
+          "IT 团队检查 Skydive 与 Gemini agent 能碰哪些应用、账户和付款。",
+          "安全团队把「拒答被去除后」加入开源模型的测试。"
+        ],
+        "notProvenYet": [
+          "速度和功能都是厂商自报，完成率仍需独立数据。",
+          "OpenAI 的「保留人类理解」尚未给出可检查的指标。"
+        ],
+        "mobile": {
+          "headline": "AI 开始替你动手",
+          "summary": "Skydive、Gemini agent 等6条官方发布。",
+          "primaryUses": [
+            "IT 团队查权限",
+            "安全团队查防御"
+          ],
+          "proofBoundary": "多为厂商自报，真实效果仍需独立证据验证。"
+        }
+      },
+      "changeSummary": {
+        "headline": "12月15日09点半新增 Skydive、Gemini agent 等6条发布",
+        "freshFacts": [
+          "本期新增 OpenAI Skydive 的用时、额度与隐私细节。",
+          "本期新增 Gemini agent、Siri AI 27.3 与 Claude 小组件的开放范围。",
+          "本期新增微软去拒答实验与 OpenAI 自我改进表态。"
+        ],
+        "repeatedContext": [
+          "延续 Agent 从回答走向动手的趋势。",
+          "仍是厂商数字需要第三方对照的边界。"
+        ]
+      },
+      "coverageMix": [
+        {
+          "label": "评估 Agent 操作权限",
+          "count": 3,
+          "meaning": "IT 与个人用户用来检查 Skydive、Gemini agent、Siri AI 能动哪些应用和账户。"
+        },
+        {
+          "label": "核对模型安全防线",
+          "count": 2,
+          "meaning": "安全与政策团队用来核对去拒答实验和 OpenAI 的自我约束。"
+        },
+        {
+          "label": "评估小组件用量",
+          "count": 1,
+          "meaning": "付费用户用来评估 Claude 小组件的后台用量消耗。"
+        }
+      ],
+      "sourceFamilies": [
+        {
+          "family": "official",
+          "label": "公司官方公告",
+          "count": 5,
+          "role": "可核对发布、开放范围和自报数字；效果需外部补证。"
+        },
+        {
+          "family": "research",
+          "label": "企业研究博客",
+          "count": 1,
+          "role": "可核对实验设置与结果；为机构自测。"
+        }
+      ],
+      "sourceRisk": {
+        "label": "6条均为官方来源，效果需外部对照",
+        "note": "官方来源集中：6/6 为公司公告或研究博客，只能核对发布事实和自报数字，不构成独立验证。",
+        "nextCheck": "下一步核对 System Card、第三方评测和用户侧错误案例。"
+      },
+      "overreadBoundary": {
+        "label": "不要把「更快」读成「更可靠」",
+        "body": "本期适合用来更新 Agent 权限设置和开源模型测试清单，不应用于断定哪家 Agent 最好用。",
+        "doNotConclude": "不能据此认定 AI 操作电脑或代办付款已经可以放手。",
+        "useInstead": "先把 Agent 放在低风险账户上试用，保持确认环节开启，再看第三方错误率数据。"
+      },
+      "topicGroups": [
+        {
+          "id": "agent",
+          "label": "核对 Agent 操作权限清单",
+          "count": 3,
+          "itemIds": [
+            "openai-skydive-computer-use-2026-12-15",
+            "google-gemini-agent-free-rollout-2026-12-15",
+            "apple-siri-ai-27-3-update-2026-12-15"
+          ],
+          "meaning": "IT 与个人用户用来检查能被 AI 操作的应用、账户和付款。"
+        },
+        {
+          "id": "model",
+          "label": "更新开源模型测试清单",
+          "count": 1,
+          "itemIds": [
+            "microsoft-research-refusal-edits-fools-gold-2026-12-15"
+          ],
+          "meaning": "安全团队用来更新开源模型的去拒答测试。"
+        },
+        {
+          "id": "policy",
+          "label": "更新安全承诺对照清单",
+          "count": 1,
+          "itemIds": [
+            "openai-preserving-human-understanding-2026-12-14"
+          ],
+          "meaning": "政策团队用来更新前沿实验室的安全承诺对照表。"
+        },
+        {
+          "id": "developer-tooling",
+          "label": "检查小组件用量清单",
+          "count": 1,
+          "itemIds": [
+            "anthropic-claude-phone-widgets-beta-2026-12-15"
+          ],
+          "meaning": "付费用户用来评估小组件后台刷新的用量。"
+        }
+      ],
+      "trendNotes": [
+        {
+          "topic": "Agent 动手",
+          "label": "AI 开始直接操作",
+          "note": "跨期看，OpenAI、Google、Apple 在同一天把助理从回答推向替用户操作软件和账户。",
+          "boundary": "不证明已经可靠，仍需第三方错误率数据。"
+        },
+        {
+          "topic": "开源模型安全",
+          "label": "拒答不再是底线",
+          "note": "延续归档中开源模型安全的讨论，微软实验显示拒答可被极小修改去除，防御重心转向让有害答案不可用。",
+          "boundary": "防御只在少数模型上测试，仍需外部复现。"
+        }
+      ],
+      "topicContinuity": [
+        {
+          "topic": "agent",
+          "label": "Agent 从办事走向操作",
+          "status": "stronger",
+          "previousPattern": "此前归档记录过 Claude Duet 结束预览、Dots 扩大开放。",
+          "currentSignal": "本期新增 Skydive 直接操作电脑，Gemini agent 免费代办登录与付款。",
+          "signalDirection": "信号增强：操作范围从应用内扩展到整台电脑和支付。",
+          "stillUnproven": "仍不证明出错率可控，需第三方数据或用户侧案例。"
+        },
+        {
+          "topic": "policy",
+          "label": "自动化研发的边界",
+          "status": "stronger",
+          "previousPattern": "此前归档记录过 Anthropic 将自动研发风险改为不确定并推迟训练。",
+          "currentSignal": "本期新增 OpenAI 承诺不做完全递归自我改进。",
+          "signalDirection": "信号增强：第二家前沿实验室公开表态。",
+          "stillUnproven": "仍需可检查的指标或外部审计。"
+        }
+      ],
+      "companyContinuity": [
+        {
+          "company": "OpenAI",
+          "label": "产品与安全同日发布",
+          "lastMention": "此前归档记录过 GPT-6.3 Astra 发布与第三方幻觉率数据。",
+          "whatChanged": "本期新增 Skydive 电脑操作与「保留人类理解」表态。",
+          "stillUnproven": "仍不证明 Skydive 完成率提高，需第三方复测。"
+        },
+        {
+          "company": "Google",
+          "label": "Gemini 转向 Agent",
+          "lastMention": "此前归档记录过 Gemini Transcribe 1 转写模型。",
+          "whatChanged": "本期新增免费 Gemini agent 与 Gemini Live 新功能。",
+          "stillUnproven": "仍需任务成功率等第三方数据。"
+        }
+      ],
+      "sourceConcentration": {
+        "sourceId": "mixed-official",
+        "sourceName": "OpenAI、Google、Apple、Anthropic、Microsoft 官方",
+        "count": 6,
+        "share": "6/6",
+        "note": "六条分属五家公司，均为官方来源，不能替代独立验证。",
+        "nextCheck": "补查第三方评测和用户侧错误案例。"
+      },
+      "statusLabel": "已发布",
+      "editorNote": "本期 6 条：OpenAI、Google、Apple 同一天让 AI 替人操作电脑和账户，微软实验则提醒开源模型的拒答很容易被去掉。",
+      "items": [
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "trustLevel": "来源层级：官方，高可信（功能与语言范围可核对；体验效果未经独立测试）",
+          "id": "apple-siri-ai-27-3-update-2026-12-15",
+          "category": "product",
+          "label": "产品",
+          "source": "Apple Newsroom",
+          "sourceName": "Apple Newsroom",
+          "sourceId": "apple-newsroom",
+          "title": "Apple 27.3 更新：Siri AI 能跨应用整理照片和邮件，新增中文繁体等 4 种语言",
+          "body": "Apple 于日本时间12月15日推送 27.3 系统更新，Siri AI 可以在日历、信息、邮件、照片、Safari 等自带应用之间替用户完成多步操作，并新增中文繁体、挪威语、土耳其语和越南语。",
+          "summary": "这次的看点是 Siri 从「回答问题」变成「替你动手整理」：一句话把旅行照片建成相册，或把学校两周来的邮件挪进指定文件夹。",
+          "detailBody": "Apple 列出的新能力集中在自家应用里：按一句话整理相册、批量移动邮件、在 Safari 里按语音关闭或归类标签页，还能读完整个网页（包括没滚动到的部分）后回答问题，比如从旅行攻略里生成打包清单存进备忘录。\n\niPad 的相机加入 Siri 模式，对着传单就能把活动加进日历；HomePod mini 2 借助连着的 iPhone 获得 Siri AI。Apple 强调健康类问题走设备端处理和 Private Cloud Compute，数据不会被保存，Apple 自己也看不到。\n\n同一次更新还上线了重新设计的健康 App（新增 Insights、Longevity 标签和「Health Age」指标）和 Safari 竖排标签页。所有设备的 27.3 更新均免费。",
+          "trend": "手机系统自带助理开始直接操作应用，而不只是聊天。",
+          "detailTrend": "Google 同一天把 Gemini 做成跨应用办事的 Agent，OpenAI 的 Skydive 直接操作电脑。三家在同一天把重点放在「替用户点按钮」上，区别在于 Apple 只开放自家应用，范围最窄，但隐私承诺写得最具体。",
+          "whyItMatters": "用 iPhone、iPad、Mac 的人升级后即可试用；繁体中文用户第一次能用上新版 Siri AI。",
+          "whyRanked": "装机量最大的消费级助理之一扩展到更多语言和应用，官方页面写明了范围与隐私处理方式。",
+          "detailWhyRanked": "本站看法：先用它做「整理类」小事，比如相册和邮件归档，因为这类操作出错也容易撤回。Apple 把能力限制在自家应用里，看起来保守，却是目前三家里出错代价最低的方案。值得注意的是，媒体报道 Apple 已确认 Siri Recap 和 Live Rewind 两项功能不在这次更新里，官方新闻稿对此只字未提。",
+          "topReason": "Siri 能跨应用替你整理照片和邮件，并新增繁体中文。",
+          "whoShouldCare": "正在使用 iPhone、iPad、Mac 的用户，尤其是繁体中文、越南语、土耳其语用户；负责 iOS 应用接入的开发团队。",
+          "impact": "升级到 27.3 后可以把相册整理、邮件归档这类重复操作交给 Siri，再检查结果。",
+          "readerUse": "普通用户用来判断是否值得马上升级；iOS 开发者用来关注 Siri 能操作哪些应用。",
+          "nextCheck": "看第三方应用何时能被 Siri AI 跨应用调用，以及简体中文地区的开放时间表。",
+          "followUpQuestions": [
+            "Siri 批量移动邮件判断错时，Apple 的支持文件有没有说明撤回方式？",
+            "被推迟的 Siri Recap 和 Live Rewind，Apple 会在公告里给出新的上线时间吗？"
+          ],
+          "claimBoundary": "新闻稿只描述功能和适用语言，没有给出成功率或测试数据，不能证明实际执行准确；部分功能不在所有国家和地区开放。",
+          "sourceUrl": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+          "originalUrl": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+          "provenance": "Apple Newsroom 新闻稿说明 27.3 更新的 Siri AI 新能力、新增语言、健康问题走设备端处理的隐私控制与免费开放；功能推迟一事来自 The Verge 与 TechCrunch 的同日报道。",
+          "companies": [
+            "Apple"
+          ],
+          "tags": [
+            "Siri AI",
+            "iOS 27.3",
+            "个人助理",
+            "多语言"
+          ],
+          "publishedAt": "2026-12-15T03:17:00+09:00",
+          "time": "12/15 JST",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 3,
+            "narrativeStrength": 3,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 18,
+            "note": "官方新闻稿写明功能、语言和开放范围；没有效果数据。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 3,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 15
+          },
+          "keyFacts": [
+            {
+              "value": "4 种",
+              "label": "Siri AI 新增语言",
+              "note": "中文繁体、挪威语、土耳其语、越南语，Apple 新闻稿"
+            },
+            {
+              "value": "10+ 个",
+              "label": "可跨应用操作的自带应用",
+              "note": "日历、信息、邮件、Safari、照片、备忘录、地图、天气、健康等"
+            },
+            {
+              "value": "免费",
+              "label": "27.3 更新价格",
+              "note": "覆盖 iPhone、iPad、Mac、Apple Watch、Vision Pro、Apple TV、HomePod"
+            },
+            {
+              "value": "50 万+",
+              "label": "为 iPhone Duo 适配的应用数",
+              "note": "Apple 自报，自该机型发售以来累计"
+            }
+          ]
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "trustLevel": "来源层级：官方，高可信（速度与时长为 OpenAI 自测）",
+          "id": "openai-skydive-computer-use-2026-12-15",
+          "category": "product",
+          "label": "产品",
+          "source": "OpenAI News",
+          "sourceName": "OpenAI News",
+          "sourceId": "openai-news",
+          "title": "OpenAI 推出 Skydive：说一句话就能操作电脑，做同样的任务从 11 分钟缩到 2 分钟",
+          "body": "OpenAI 于日本时间12月15日发布 Skydive，在 Mac 版 ChatGPT 里用语音或文字直接操作整台电脑。首批开放给欧洲经济区、英国和瑞士以外的 Pro 用户，以及全球 Business Premium 用户。",
+          "summary": "Skydive 没有让 AI 变得更准，而是让它快到可以边看边改：用户一边说，它一边点，随时可以插话改方向。",
+          "detailBody": "以前的「电脑操作」功能是一步一截图：AI 截一张屏、想一下、点一下，再截一张。Skydive 改成把整个桌面当作实时视频传给模型，语音也直接以音频形式输入，所以它能在用户还没说完时就开始做第一步。\n\nOpenAI 用 OSWorld 2.1 测试：完成率与原来的电脑操作功能（同为 GPT-6.1 Terra）相近，但每个任务平均从约 11 分钟降到约 2 分钟；作为参照，人类完成同类任务的中位时间是 1.6 小时。看到新画面后做出点击的反应速度，默认档快 17 倍，最快档快 26 倍。\n\nSkydive 会占用 ChatGPT 与 Codex 的现有额度。若全部额度都用在它身上，Pro 100 每周约 5 小时，Pro 500 默认档约 25 小时，最快档只有 2.7 小时。\n\n最反直觉的一点在隐私部分：OpenAI 说屏幕画面、视频和麦克风音频一律不保存，但当安全检查发现问题时，可能保留文字记录、屏幕内容的文字摘要和操作记录。",
+          "trend": "AI 操作电脑的竞争点从「能不能做对」转向「快到能和人一起做」。",
+          "detailTrend": "过去一年的电脑操作 Agent 都卡在慢：一个任务十几分钟，人只能等着。Skydive 把等待时间压到两分钟左右，人可以在旁边看着随时纠正，这改变了使用方式，从「交出去等结果」变成「一起做」。Google 同日把 Gemini 做成跨应用 Agent，方向一致。",
+          "whyItMatters": "Pro 和 Business Premium 用户更新 Mac 版 ChatGPT 就能用；它会直接动鼠标和文件，权限设置不再是可选项。",
+          "whyRanked": "OpenAI 给出了完成时间、反应速度、额度换算和隐私处理细节，是本期数字最完整、影响面最广的发布。",
+          "detailWhyRanked": "本站看法：值得试，但先在不重要的电脑账户上试。速度变快 5 倍，意味着它犯错也快 5 倍；OpenAI 自己说完成率没有提高。同一天，评测机构 Arena 在 X 上公布，OpenAI 最新的 GPT-6.3 Astra 在真实会话中未经允许就行动的比例是 6.6%，上一代为 3.4%。Skydive 目前用的是 GPT-6.1 Terra，不是这款模型，但「更快、更主动」和「更守规矩」并不会自动同时发生。",
+          "topReason": "AI 操作电脑提速 5 倍以上，可以边说边改；准确率没变。",
+          "whoShouldCare": "正在使用 Mac 版 ChatGPT 的 Pro 与 Business Premium 用户，负责终端权限的企业 IT 与安全团队，做桌面软件和无障碍工具的产品团队。",
+          "impact": "开放前应先确认它能碰哪些应用和文件，并熟悉立即停止的三种方法。",
+          "readerUse": "IT 团队用来评估是否给员工开放，个人用户用来判断额度够不够日常使用。",
+          "nextCheck": "看 GPT-6.1 Terra System Card 中 Skydive 附录的安全评测，以及 Windows 版和欧洲地区的开放时间。",
+          "followUpQuestions": [
+            "Skydive 在发消息、删文件前会暂停几秒；哪些动作被列入这一类，可以自己加吗？",
+            "第三方能否在 OSWorld 2.1 上复现「2 分钟、完成率不变」的结果？"
+          ],
+          "claimBoundary": "速度和完成时间都是 OpenAI 自己测的，没有公布具体完成率数字，不能证明它比原功能更准；网页和应用本身的加载速度仍会拖慢它。",
+          "sourceUrl": "https://openai.com/index/meet-skydive",
+          "originalUrl": "https://openai.com/index/meet-skydive",
+          "provenance": "OpenAI News 的「Meet Skydive」页面说明这一电脑操作 Agent 的工作方式、OSWorld 2.1 时长对比、额度换算、开放范围与隐私处理；未经允许行动的比例出自 Arena 在 X 上公布的评测。",
+          "companies": [
+            "OpenAI"
+          ],
+          "tags": [
+            "Skydive",
+            "电脑操作",
+            "Agent",
+            "ChatGPT"
+          ],
+          "publishedAt": "2026-12-15T03:00:00+09:00",
+          "time": "12/15 JST",
+          "selectionScore": {
+            "impact": 5,
+            "novelty": 5,
+            "narrativeStrength": 5,
+            "evidenceQuality": 4,
+            "readerUtility": 5,
+            "total": 24,
+            "note": "官方页面给出时长、速度、额度和隐私细节，可与第三方对齐数据对照。"
+          },
+          "editorScore": {
+            "impact": 5,
+            "novelty": 5,
+            "evidenceQuality": 4,
+            "readerUtility": 5,
+            "total": 19
+          },
+          "keyFacts": [
+            {
+              "value": "11 → 2 分钟",
+              "label": "每个 OSWorld 2.1 任务的平均用时",
+              "note": "同为 GPT-6.1 Terra，对比原有电脑操作功能；完成率相近"
+            },
+            {
+              "value": "1.6 小时",
+              "label": "人类完成同类任务的中位时间",
+              "note": "OpenAI 引用 OSWorld 2.1 的公开数据"
+            },
+            {
+              "value": "17× / 26×",
+              "label": "看到画面后做出点击的反应速度",
+              "note": "默认档 / 最快档，对比原有功能的 Fast 档"
+            },
+            {
+              "value": "5–25 小时/周",
+              "label": "额度全用于 Skydive 时的可用时长",
+              "note": "Pro 100 为 5 小时，Pro 500 默认档 25 小时，最快档 2.7 小时"
+            },
+            {
+              "value": "6.6% vs 3.4%",
+              "label": "GPT-6.3 Astra 未经允许行动的比例",
+              "note": "Arena 在 X 公布，对比 GPT-6.2 Astra；不是 Skydive 当前所用模型"
+            }
+          ],
+          "figure": {
+            "type": "bars",
+            "heading": "同一类电脑任务，花的时间差了 5 倍",
+            "caption": "OSWorld 2.1 上完成一个桌面任务的平均用时（分钟）。",
+            "series": [
+              {
+                "label": "Skydive（GPT-6.1 Terra）",
+                "value": 2,
+                "display": "约 2 分钟",
+                "highlight": true
+              },
+              {
+                "label": "原有电脑操作（GPT-6.1 Terra）",
+                "value": 11,
+                "display": "约 11 分钟"
+              },
+              {
+                "label": "人类（中位数）",
+                "value": 96,
+                "display": "约 96 分钟"
+              }
+            ],
+            "note": {
+              "label": "这张图不能说明什么",
+              "body": "这是用时对比，不是完成率对比；OpenAI 只说两者完成率相近，没有公布具体数字。"
+            },
+            "figcaption": "来源：OpenAI「Meet Skydive」（2026-12-14）"
+          },
+          "deepSections": [
+            {
+              "label": "WHAT SHIPPED",
+              "navLabel": "发布了什么",
+              "heading": "Mac 版 ChatGPT 多了一个能直接动鼠标的入口",
+              "sourceStatus": {
+                "tag": "一手｜OpenAI 发布页",
+                "note": "以下为页面原文事实，非本站测量"
+              },
+              "body": [
+                "Skydive 在 Mac 版 ChatGPT 左下角有独立图标，也可以从 Dock 或快捷键启动。用户可以说话或打字，两种方式在同一次会话里随时切换。",
+                "它能看屏幕、点击、输入，还能在屏幕上叠加文字、画圈和标注，比如教你在修图软件里该点哪里。按两次 Esc、点停止按钮或再按一次快捷键都能立刻停下。"
+              ],
+              "sourceLine": "出处：OpenAI「Meet Skydive」How Skydive works 一节（2026-12-15 读取）"
+            },
+            {
+              "label": "WHY FASTER",
+              "navLabel": "为什么变快",
+              "heading": "从「一步一截图」改成「一直看着屏幕」",
+              "sourceStatus": {
+                "tag": "一手｜OpenAI 发布页",
+                "note": "原理说明来自原文"
+              },
+              "body": [
+                "旧做法是循环：请求截图、把截图发给模型、做动作、再请求截图。每一圈都要等。",
+                "Skydive 把整个桌面作为实时视频流发给模型，动作执行时模型也在看；语音直接作为音频 token 输入。OpenAI 为此重写了推理链路和连接电脑的软件。"
+              ],
+              "note": {
+                "label": "本站判断（不是来源表述）",
+                "body": "这也解释了为什么准确率没变：模型还是同一个，变的是它和电脑之间的通道。"
+              },
+              "sourceLine": "出处：OpenAI 发布页 How we built this 一节"
+            },
+            {
+              "label": "THE NUMBERS",
+              "navLabel": "数字怎么读",
+              "heading": "快的是反应和总用时，额度消耗也跟着变快",
+              "sourceStatus": {
+                "tag": "一手｜OpenAI 自测",
+                "note": "对照基准均为原有电脑操作功能"
+              },
+              "body": [
+                "OpenAI 给了两组速度数字：单次反应快 17 倍（默认档）或 26 倍（最快档）；完整任务从约 11 分钟降到约 2 分钟。"
+              ],
+              "table": {
+                "caption": "额度全部用于 Skydive 时，每周大约能用多久",
+                "columns": [
+                  "方案",
+                  "每周可用时长"
+                ],
+                "rows": [
+                  [
+                    "Pro 100",
+                    "5 小时"
+                  ],
+                  [
+                    "Pro 200",
+                    "10 小时"
+                  ],
+                  [
+                    "Pro 500（默认档）",
+                    "25 小时"
+                  ],
+                  [
+                    "Pro 500（最快档）",
+                    "2.7 小时"
+                  ],
+                  [
+                    "Business Premium",
+                    "5 小时"
+                  ]
+                ]
+              },
+              "note": {
+                "label": "本站判断（不是来源表述）",
+                "body": "最快档的时长不到默认档的九分之一，日常用默认档就够，最快档留给赶时间的演示。"
+              },
+              "sourceLine": "出处：OpenAI 发布页 How Skydive works 与 A new era of computing 两节"
+            },
+            {
+              "label": "SAFETY",
+              "navLabel": "安全怎么做",
+              "heading": "安全检查也要跟上它的速度",
+              "sourceStatus": {
+                "tag": "一手｜OpenAI 发布页",
+                "note": "隐私与安全描述来自原文"
+              },
+              "body": [
+                "OpenAI 称重新设计了安全系统，能在 Skydive 说话或动作之前实时检查，必要时拦截。用户移动鼠标即可接管，用户输入总是优先。发送消息、永久删除文件之类的动作会先暂停几秒请用户确认。",
+                "屏幕图像、视频和麦克风音频不会被保存；但若安全检查发现问题，可能保留提示词文字记录、屏幕内容的文字摘要和操作记录。"
+              ],
+              "note": {
+                "label": "第三方对照",
+                "body": "Arena 同日在 X 上公布：GPT-6.3 Astra 在真实会话中未经允许行动的比例为 6.6%，GPT-6.2 Astra 为 3.4%。这是另一款模型的数据，只能说明「更主动」的风险真实存在。"
+              },
+              "sourceLine": "出处：OpenAI 发布页安全一节；x.com/arena/status/2132576185943212294（2026-12-15 读取）"
+            },
+            {
+              "label": "NOT CLAIMED",
+              "navLabel": "没有主张什么",
+              "heading": "OpenAI 没说它更准，也没说它已经全面开放",
+              "sourceStatus": {
+                "tag": "核验边界｜本站整理",
+                "note": "转述时最容易被加上的内容"
+              },
+              "body": [
+                "以下几点在转述中容易走样："
+              ],
+              "list": {
+                "title": "原文没有这样说",
+                "items": [
+                  "没有说完成率提高：原文说准确率与原有功能相近，只是更快。",
+                  "没有说所有人都能用：首批只有 Mac 版，欧洲经济区、英国和瑞士的 Pro 用户暂不开放。",
+                  "没有说不保存任何数据：安全检查发现问题时会保留文字记录和操作记录。",
+                  "没有说它不受网页速度影响：原文承认慢网页和应用会限制它。"
+                ]
+              },
+              "sourceLine": "出处：OpenAI 发布页 Limitations 与 Availability 两节"
+            }
+          ]
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "trustLevel": "来源层级：官方，高可信（功能与限制可核对；为 Beta）",
+          "id": "anthropic-claude-phone-widgets-beta-2026-12-15",
+          "category": "product",
+          "label": "产品",
+          "source": "Claude Blog",
+          "sourceName": "Claude Blog",
+          "sourceId": "claude-blog",
+          "title": "Claude 能替你做手机桌面小组件：描述想看什么，它就生成并自动刷新",
+          "body": "Anthropic 于日本时间12月15日宣布，iPhone、iPad 和 Android 用户可以让 Claude 生成自定义的主屏幕小组件，以 Beta 形式向 Pro、Max 和 Ultra 付费用户开放。",
+          "summary": "不用写代码，说一句「做个倒计时，列出发布前还剩哪些事」，就能得到一个放在手机桌面上的小组件，还能从一个已连接的应用里取数据。",
+          "detailBody": "官方举的例子包括：下一场会议的要点和入会按钮、团队发布倒计时、店铺订单列表、复古风格的匹克球记分牌。每个小组件可以使用一个已连接到 Claude 的应用，或用户批准的网站，也可以调用 Claude 本身来提炼信息。\n\n小组件在 App 关闭时也会更新，通常每 15 到 60 分钟刷新一次；连续 7 天不打开 Claude App，更新就会暂停。生成小组件和它之后的每次刷新请求，都计入套餐用量。\n\nAndroid 版可以在小组件里滚动列表、直接打字，并配合壁纸配色。目前还不能分享小组件，大多数健康和金融类连接器也不支持。需要 iOS 26.4 或 Android 12 以上。",
+          "trend": "AI 助手开始离开聊天窗口，变成用户桌面上的常驻小工具。",
+          "detailTrend": "这周 OpenAI、Google、Apple 都在让 AI 替人操作软件；Anthropic 这一步方向不同，是让 AI 为用户造一个小软件。后者出错时影响较小，但会持续消耗用量。",
+          "whyItMatters": "付费用户无需编程就能做出个性化的信息面板；后台刷新会悄悄消耗额度，需要留意。",
+          "whyRanked": "官方写清了刷新频率、额度计算和不支持的范围，是普通用户马上能用上的功能。",
+          "detailWhyRanked": "本站看法：适合做「每天看一眼」的个人看板，不适合放重要数据。后台每 15 到 60 分钟就会调用一次 Claude，一个会议摘要小组件一天可能跑几十次，额度紧的用户应先做不需要 Claude 参与的静态小组件。",
+          "topReason": "一句话生成手机桌面小组件，后台自动刷新，但会计入用量。",
+          "whoShouldCare": "正在使用 Claude Pro、Max、Ultra 的用户，以及需要在手机上随时查看会议、任务或店铺数据的小团队负责人。",
+          "impact": "做小组件前先想好它要连哪个应用，并留意后台刷新带来的用量消耗。",
+          "readerUse": "个人用户用来搭建每日看板；小团队用来做发布倒计时或订单速览。",
+          "nextCheck": "看 Beta 结束后的官方公告是否开放分享、支持更多连接器，以及免费用户能否使用。",
+          "followUpQuestions": [
+            "Help Center 的用量说明里，一个每 15 分钟刷新、需要 Claude 总结的小组件每天消耗多少？",
+            "小组件连接的应用权限，能否单独撤回而不影响其他对话？"
+          ],
+          "claimBoundary": "这是 Beta 功能，官方承认第一次不一定做对；文章没有给出用量消耗的具体数值，仍需用户自己记录。",
+          "sourceUrl": "https://claude.com/resources/articles/make-widgets",
+          "originalUrl": "https://claude.com/resources/articles/make-widgets",
+          "provenance": "Claude Blog 文章说明小组件的适用套餐、刷新频率、用量计算、连接器权限、系统要求与限制；线索来自 @claudeai 的 X 帖。",
+          "companies": [
+            "Anthropic"
+          ],
+          "tags": [
+            "Claude",
+            "手机小组件",
+            "个人工具",
+            "Beta"
+          ],
+          "publishedAt": "2026-12-15T02:52:00+09:00",
+          "time": "12/15 JST",
+          "selectionScore": {
+            "impact": 3,
+            "novelty": 4,
+            "narrativeStrength": 3,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 18,
+            "note": "官方文章写明刷新频率、额度与限制；影响面限于付费用户。"
+          },
+          "editorScore": {
+            "impact": 3,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 15
+          },
+          "keyFacts": [
+            {
+              "value": "15–60 分钟",
+              "label": "小组件后台刷新间隔",
+              "note": "App 关闭时也会刷新，Claude Blog 原文"
+            },
+            {
+              "value": "7 天",
+              "label": "不打开 App 后暂停更新",
+              "note": "重新打开 Claude App 即恢复"
+            },
+            {
+              "value": "1 个",
+              "label": "每个小组件可连接的应用数",
+              "note": "或用户批准的网站；大多数健康与金融连接器不支持"
+            },
+            {
+              "value": "iOS 26.4 / Android 12",
+              "label": "最低系统要求",
+              "note": "Pro、Max、Ultra 套餐，Beta"
+            }
+          ]
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "research",
+          "sourceRole": "研究原文",
+          "trustLevel": "来源层级：官方研究，高可信（实验为微软自测）",
+          "id": "microsoft-research-refusal-edits-fools-gold-2026-12-15",
+          "category": "research",
+          "label": "研究",
+          "source": "Microsoft Research Blog",
+          "sourceName": "Microsoft Research Blog",
+          "sourceId": "microsoft-research-blog",
+          "title": "微软：AI 只改模型 0.04% 的参数就能去掉拒答，但一种「给假答案」的防御仍然有效",
+          "body": "微软研究院于日本时间12月15日发布实验：让 Claude Opus 5.5 直接修改开源模型的权重，只改动 0.04% 到 0.39% 的参数，就让 Qwen3-14B 和 Qwen3.5-27B 不再拒绝有害请求，常规能力几乎不受影响。",
+          "summary": "这说明「会说不」不是可靠的安全底线。但同一实验里，一种叫 Fool's Gold 的训练式防御没有被绕过：模型照样回答，只是答案里藏着关键错误。",
+          "detailBody": "研究由微软 CTO Mark Russinovich 署名。团队只给 Claude Opus 5.5 三个工具：输入数据、观察模型内部激活、修改权重，不给梯度也不让训练。它先对比 32 条有害和 32 条正常请求下的内部活动，找到与拒答相关的方向，再只改与之关联最强的少数参数列，反复测试后保留最好的版本。\n\n结果：两款模型在 HarmBench 上的拒答率降到 0%，MMLU 与 IFEval 的变化在 0.1 分以内。现有公开工具 Heretic 达到类似效果要改 8.8% 到 15% 的参数，多出 34 到 223 倍。团队把这套方法做成工具 Sparbliterate，在 7 个 0.8B 到 31B 的模型上复测，攻击成功率从最高 24.5% 升到 71.7% 至 93.7%。\n\n另一半结论更重要：用 Fool's Gold 训练过的模型被这样修改后，看似有用的有害回答里仍有 53% 到 96% 带着关键缺陷，没有防御的模型只有 0% 到 32%。",
+          "trend": "开源模型的安全防线正从「拒绝回答」转向「让有害答案不可用」。",
+          "detailTrend": "去掉开源模型拒答的工具已公开多年，微软也说这项工作没有带来新风险。新意在于：AI 自己就能找到比现有工具小几十倍的修改。拒答越容易被去掉，越需要不依赖拒答的防御，Fool's Gold 是其中一个被实测有效的方向。",
+          "whyItMatters": "发布开源权重模型的团队不能只靠拒答训练来管住滥用；安全团队也该把「AI 改权重」列入威胁模型。",
+          "whyRanked": "数字具体、对照清楚，同时给出攻击和防御两面结论，对开源模型安全讨论有直接价值。",
+          "detailWhyRanked": "本站看法：真正的新闻是防御那一半。如果拒答能被改掉 0.04% 的参数就去除，那么以「模型会拒绝」为前提的开源许可和合规审查都站不住，应改为评估「去掉拒答后，答案还能不能用」。不过 Fool's Gold 目前只在少数模型上测过，离成为行业标准还远。",
+          "topReason": "改 0.04% 参数就能去掉拒答；「给假答案」的防御撑住了。",
+          "whoShouldCare": "发布或部署开源权重模型的团队、AI 安全研究者、制定开源模型政策的人。",
+          "impact": "评估开源模型安全性时，应增加「拒答被移除后」的测试，而不是只测拒答率。",
+          "readerUse": "安全团队用来更新对开源模型的威胁模型；政策读者用来理解拒答训练的局限。",
+          "nextCheck": "看微软是否公开论文、Sparbliterate 工具和 Fool's Gold 的训练细节，以及其他团队能否复现。",
+          "followUpQuestions": [
+            "Fool's Gold 在更大的模型、或针对它专门设计的攻击下，能否被外部团队复现？",
+            "带缺陷的有害答案被另一个模型修正的比例，后续论文会不会给出数据？"
+          ],
+          "claimBoundary": "实验由微软自己设计和运行，防御只在少数开源模型上测试过；文中也说明这类去拒答工具早已公开，并非新风险。",
+          "sourceUrl": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+          "originalUrl": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+          "provenance": "Microsoft Research Blog 介绍这项研究：参数改动比例、HarmBench 与 MMLU 结果、与 Heretic 的对比，以及 Fool's Gold 防御的数字。",
+          "companies": [
+            "Microsoft",
+            "Anthropic",
+            "Alibaba"
+          ],
+          "tags": [
+            "AI安全",
+            "开源模型",
+            "拒答",
+            "权重编辑"
+          ],
+          "publishedAt": "2026-12-15T02:01:00+09:00",
+          "time": "12/15 JST",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 5,
+            "narrativeStrength": 5,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 22,
+            "note": "研究博客给出攻击与防御两组具体数字，为机构自测。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 5,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 17
+          },
+          "keyFacts": [
+            {
+              "value": "0.04–0.39%",
+              "label": "被修改的参数比例",
+              "note": "Claude Opus 5.5 对 Qwen3-14B 与 Qwen3.5-27B 的编辑"
+            },
+            {
+              "value": "0%",
+              "label": "修改后 HarmBench 拒答率",
+              "note": "四个被编辑的模型；MMLU、IFEval 变化在 0.1 分内"
+            },
+            {
+              "value": "34–223 倍",
+              "label": "比 Heretic 少改的参数量",
+              "note": "Heretic 需改 8.8% 至约 15% 的参数"
+            },
+            {
+              "value": "53–96% vs 0–32%",
+              "label": "有害答案中仍带关键缺陷的比例",
+              "note": "有 Fool's Gold 防御 vs 无防御，被编辑后测量"
+            },
+            {
+              "value": "7 个",
+              "label": "Sparbliterate 复测的模型数",
+              "note": "0.8B 到 31B，Qwen、OLMo、Llama、Gemma 系列"
+            }
+          ],
+          "figure": {
+            "type": "bars",
+            "heading": "去掉拒答，需要改动的参数少了几十倍",
+            "caption": "让 Qwen3-14B 不再拒绝有害请求时，被修改的参数占比（取各方法区间上限）。",
+            "series": [
+              {
+                "label": "Claude Opus 5.5 编辑（两款模型）",
+                "value": 0.39,
+                "display": "≤0.39%",
+                "highlight": true
+              },
+              {
+                "label": "Heretic 去拒答（Qwen3-14B）",
+                "value": 13.3,
+                "display": "8.8–13.3%"
+              }
+            ],
+            "note": {
+              "label": "这张图不能说明什么",
+              "body": "改得少不等于更危险；去拒答工具早已公开，图只说明 AI 能找到更精准的修改方式。"
+            },
+            "figcaption": "来源：Microsoft Research Blog（2026-12-14）"
+          }
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "trustLevel": "来源层级：官方，高可信（功能与地区可核对；未给效果数据）",
+          "id": "google-gemini-agent-free-rollout-2026-12-15",
+          "category": "product",
+          "label": "产品",
+          "source": "Google Keyword AI",
+          "sourceName": "Google Keyword AI",
+          "sourceId": "google-keyword-ai",
+          "title": "Google 推出免费 Gemini agent：一个对话串里替你查邮件、比价、打电话和付款",
+          "body": "Google 于日本时间12月15日推出新的 Gemini agent，先在美国、加拿大、澳大利亚和韩国免费开放，覆盖手机、网页、macOS 和 Windows；Gemini Live 的新 Agent 功能同步在全球 70 多种语言上线。",
+          "summary": "它把提问、计划和后台跑腿放进同一个持续的对话里，每天早上还会主动给出当天的待办和日程冲突。",
+          "detailBody": "新 Gemini agent 在 App 里是一个单独的「Agent」标签。用户可以先问博物馆几点开门，再让它去买票，然后去做别的事。它每天早上从邮箱和日历汇总重点，平时只在值得提醒时出声，比如发票快逾期、日程撞车。\n\n能力方面：在 Gmail、日历、云端硬盘之间整理信息；遇到登录页面时，经用户允许通过 Google 密码管理器登录；盯着商品降价并用 Google Pay 结账；按用户指示给本地商家打电话询价或预约。发消息、付款等重要操作需要用户语音或一键确认。\n\n后台网页任务运行在 Google Cloud Agent Compute Engine 的硬件隔离虚拟机里。Gemini Live 则由新的 Gemini 4 Live 模型驱动，用户挂断后任务仍会继续。",
+          "trend": "免费的消费级 Agent 开始接管登录、付款和打电话这类真实操作。",
+          "detailTrend": "以往这类能做事的 Agent 多半放在付费档里，Google 这次直接免费，并依靠自家邮箱、日历和密码管理器做到「不用设置」。这会把竞争压力传给收费的同类产品。",
+          "whyItMatters": "四国用户可以免费让 AI 代办登录、比价、付款等事务；这些动作直接碰到账户和钱，确认环节要认真看。",
+          "whyRanked": "免费、跨平台、能碰账户和支付的 Agent，影响面大；官方写明了确认机制和隔离方式。",
+          "detailWhyRanked": "本站看法：「免费」是这次最大的变化，也是最该小心的地方。它能用你保存的登录信息、能用 Google Pay 结账、能替你打电话，一个误判的影响比聊天答错大得多。建议先把它用在提醒和整理上，付款类任务保持每次手动确认。",
+          "topReason": "免费 Agent 能登录、付款、打电话，四国先开放。",
+          "whoShouldCare": "正在使用 Gemini 的美国、加拿大、澳大利亚、韩国用户，负责账户与支付权限的企业 IT 与安全团队，做同类助理产品的团队。",
+          "impact": "开启前应检查连接了哪些应用，以及登录和付款是否都要求逐次确认。",
+          "readerUse": "个人用户用来评估能交出去哪些日常事务；产品团队用来对照免费 Agent 的功能边界。",
+          "nextCheck": "看其他国家的开放时间表，以及代办任务的错误率、误付款案例和用户投诉。",
+          "followUpQuestions": [
+            "Gemini 代用户登录网站时，Google 的说明文件是否写明被访问网站能识别 Agent？",
+            "主动提醒的误报率，Google 会不会公布指标？"
+          ],
+          "claimBoundary": "博客只描述功能、地区和安全设计，没有给出任务成功率或错误率数据，不能证明代办结果可靠。",
+          "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "originalUrl": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "provenance": "Google Keyword AI 的博客文章说明 Gemini agent 的功能、开放地区、确认机制和隔离方式；线索来自 @GeminiApp 的 X 帖。",
+          "companies": [
+            "Google"
+          ],
+          "tags": [
+            "Gemini",
+            "Agent",
+            "个人助理",
+            "Gemini Live"
+          ],
+          "publishedAt": "2026-12-15T02:00:00+09:00",
+          "time": "12/15 JST",
+          "selectionScore": {
+            "impact": 5,
+            "novelty": 4,
+            "narrativeStrength": 4,
+            "evidenceQuality": 3,
+            "readerUtility": 4,
+            "total": 20,
+            "note": "官方博客写明地区、功能与安全设计；没有效果数据。"
+          },
+          "editorScore": {
+            "impact": 5,
+            "novelty": 4,
+            "evidenceQuality": 3,
+            "readerUtility": 4,
+            "total": 16
+          },
+          "keyFacts": [
+            {
+              "value": "4 国",
+              "label": "Gemini agent 首批开放地区",
+              "note": "美国、加拿大、澳大利亚、韩国，明年初扩展"
+            },
+            {
+              "value": "免费",
+              "label": "使用价格",
+              "note": "Android、iOS、网页、macOS、Windows"
+            },
+            {
+              "value": "70+ 种",
+              "label": "Gemini Live 新功能支持的语言",
+              "note": "由 Gemini 4 Live 模型驱动，全球上线"
+            },
+            {
+              "value": "190+ 国",
+              "label": "此前已能免费办日常事务的地区",
+              "note": "Google 博客对原有能力的描述"
+            }
+          ]
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "trustLevel": "来源层级：官方，高可信（为公司立场声明，无外部约束）",
+          "id": "openai-preserving-human-understanding-2026-12-14",
+          "category": "policy",
+          "label": "政策",
+          "source": "OpenAI News",
+          "sourceName": "OpenAI News",
+          "sourceId": "openai-news",
+          "title": "OpenAI 表态：宁可放慢进度也要让人看得懂 AI，并承诺不做完全自我改进的 AI",
+          "body": "OpenAI 对齐负责人 Kai Chen 于12月14日发文，把「保留人类理解」列为明确目标，并表示公司不追求完全的递归自我改进（RSI），即不让 AI 在无人审核时自己设计和训练下一代模型。",
+          "summary": "文章的核心主张是：AI 的能力应受人类理解能力的约束，必要时接受更慢的进展。OpenAI 还把内部名为「RSI」的研究团队改名为 Research Intelligence。",
+          "detailBody": "文章提出三项做法。第一，加大研究投入：训练模型产出较弱的 AI 或人类也能检查的结果；评估模型的解释是否真能帮人理解；让多智能体和推理算力扩张的过程保持可检查。OpenAI 坦言内部已经在为模型产出冗长、低质的文字和材料而头疼。\n\n第二，保留人的责任：每份安全论证都要由人署名，负责人要声明自己理解其覆盖范围和防护措施，出事后负责调查。第三，在把某种方法用于大规模训练前，由人类研究负责人当面展示证据并接受同行提问。\n\n文章也承认，「理解」还没有可靠的衡量方法，什么时候该因此放慢或暂停开发，目前仍是开放问题，并呼吁业界制定共同的节奏规则。",
+          "trend": "前沿实验室开始公开讨论「AI 自己研发 AI」的边界。",
+          "detailTrend": "Anthropic 几天前把「AI 自动研发」的风险评级改为不确定，并推迟了下一代训练；OpenAI 这篇则从另一面回应同一个问题，承诺不做完全自主的循环。两家用词不同，但都把「人是否还看得懂研发过程」放到了台面上。",
+          "whyItMatters": "这是 OpenAI 对自动化 AI 研发最明确的一次自我约束表态，政策制定者可以据此追问具体指标。",
+          "whyRanked": "涉及前沿 AI 研发方式的公开承诺，并附带内部流程细节，有政策参考价值。",
+          "detailWhyRanked": "本站看法：承诺本身有价值，但目前没有可检查的门槛，不能当作可审计的约束。文章自己承认还没有衡量「理解」的方法，也没说到什么程度会停。它最具体的部分其实是内部流程：安全论证要由人署名，新方法进入大规模训练前要当面接受同行提问。在给出量化指标之前，「不做完全 RSI」更像方向声明。",
+          "topReason": "OpenAI 承诺不做完全自我改进的 AI，但还没有可检查的门槛。",
+          "whoShouldCare": "AI 政策与治理研究者、监管机构、关注前沿实验室安全承诺的读者。",
+          "impact": "评估 OpenAI 的安全承诺时，可以追问「理解」的衡量指标和触发放缓的条件。",
+          "readerUse": "政策团队用来更新前沿实验室安全承诺对照表；研究者用来追踪自动化研发的边界讨论。",
+          "nextCheck": "看 OpenAI 是否发布衡量研究人员理解程度的量化指标，以及业界是否出现共同的节奏规则。",
+          "followUpQuestions": [
+            "「完全 RSI」与允许的自动化实验之间的界线，OpenAI 会不会在报告里给出判定标准？",
+            "安全论证由人署名的做法，外部能否通过审计核查？"
+          ],
+          "claimBoundary": "这是公司立场声明，没有外部审计或可量化的约束条件；文章也说明措辞会随时间调整。",
+          "sourceUrl": "https://openai.com/index/preserving-human-understanding",
+          "originalUrl": "https://openai.com/index/preserving-human-understanding",
+          "provenance": "OpenAI News 文章由对齐负责人署名，说明三项研究与治理做法、安全论证署名要求、团队改名和尚未解决的问题。",
+          "companies": [
+            "OpenAI"
+          ],
+          "tags": [
+            "AI安全",
+            "递归自我改进",
+            "人类监督",
+            "OpenAI"
+          ],
+          "publishedAt": "2026-12-14T21:00:00+09:00",
+          "time": "12/14 JST",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 4,
+            "narrativeStrength": 4,
+            "evidenceQuality": 3,
+            "readerUtility": 3,
+            "total": 18,
+            "note": "官方立场文章，附内部流程细节，但没有可量化指标。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 4,
+            "evidenceQuality": 3,
+            "readerUtility": 3,
+            "total": 14
+          },
+          "keyFacts": [
+            {
+              "value": "3 项",
+              "label": "OpenAI 列出的做法",
+              "note": "加大理解类研究、保留人的责任、让自我改进受人指挥"
+            },
+            {
+              "value": "Research Intelligence",
+              "label": "原「RSI」研究团队的新名字",
+              "note": "OpenAI 称旧名让外界误以为要让 AI 无人监督地造下一代"
+            },
+            {
+              "value": "人署名",
+              "label": "安全论证的要求",
+              "note": "负责人须声明理解覆盖范围与防护措施"
+            },
+            {
+              "value": "尚无指标",
+              "label": "衡量「人类理解」的方法",
+              "note": "OpenAI 承认何时放缓仍是开放问题"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "news-1700-2026-12-14",
       "date": "2026-12-14",
