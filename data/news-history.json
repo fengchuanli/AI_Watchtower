@@ -1,8 +1,441 @@
 {
   "version": 1,
   "updatedAt": "2026-12-15",
-  "totalItems": 1361,
+  "totalItems": 1364,
   "editions": [
+    {
+      "id": "news-0800-2026-12-15",
+      "date": "2026-12-15",
+      "timezone": "Asia/Tokyo",
+      "archiveStatus": "published",
+      "archiveLabel": "12月15日｜08点情报版",
+      "itemCount": 3,
+      "note": "新增3条 Agent 运行时、强化学习基础设施与可验证推理信号。",
+      "operationalStatus": "已拉取 origin/main；已检查登记 RSS，并逐条核读 AWS、NVIDIA、Hugging Face 的公开来源原文与归档去重。",
+      "editorialInterpretation": "本期发布 3 条安全非重复信号；少于10条是质量门槛结果，未用旧稿、付费墙、登录墙、社区讨论或营销材料补数。性能和研究结论仅限原文指定的基准与实验边界。",
+      "readerFrame": {
+        "headline": "Agent 不只换模型，运行时、训练和校验层一起在变。",
+        "whyItMatters": "AWS 把 Agent 循环托管化；NVIDIA 把 RL rollout 的慢尾量化；IBM 试验把一部分约束检查移出模型。",
+        "useThisIssueFor": [
+          "平台团队检查 Agent 的 IAM、会话删除与工具审批。",
+          "基础设施团队把 rollout 慢尾和端到端训练时间纳入验收。"
+        ],
+        "notProvenYet": [
+          "尚未证明预览服务已具备生产成功率、成本或 SLA。",
+          "不能证明指定基准与研究结果可推广到所有模型、任务或部署。"
+        ],
+        "mobile": {
+          "headline": "Agent 的控制面在变",
+          "summary": "3条运行时、RL 训练与可验证推理信号。",
+          "primaryUses": [
+            "平台团队查治理",
+            "工程团队查基准"
+          ],
+          "proofBoundary": "不能把一手实验读成生产收益；仍需独立复现与日志。"
+        }
+      },
+      "changeSummary": {
+        "headline": "12月15日08点新增 AWS 托管 Agent、MLPerf RL 与 IBM 自检推理",
+        "freshFacts": [
+          "本期新增 AWS 对 Claude Managed Agents 预览、会话与工具控制的官方说明。",
+          "本期新增 MLPerf v6.1 中 Qwen3.5 397B GRPO 的公开提交时间与配置线索。",
+          "本期新增 IBM ProgInf 在 Granite 4.1 十项基准的分数及反向结果。"
+        ],
+        "repeatedContext": [
+          "延续 Agent 从模型能力转向运行时治理和基础设施的趋势。",
+          "仍是性能和研究结果需要外部复现与生产记录的边界。"
+        ]
+      },
+      "coverageMix": [
+        {
+          "label": "核对 Agent 治理与训练验收",
+          "count": 2,
+          "meaning": "平台与基础设施团队用来检查 IAM、会话删除和 rollout 端到端时间。"
+        },
+        {
+          "label": "评估可验证推理实验",
+          "count": 1,
+          "meaning": "应用工程团队用来评估程序检查、局部修复与直接调用的成本。"
+        }
+      ],
+      "sourceFamilies": [
+        {
+          "family": "official",
+          "label": "公司官方与技术原文",
+          "count": 3,
+          "role": "官方来源可核对发布、基准引用与实验事实；不替代独立生产证据。"
+        }
+      ],
+      "sourceRisk": {
+        "label": "3条均为发布方来源，需独立对照",
+        "note": "官方与技术来源集中：3/3 来自发布方或研究团队，可核对原文事实，不能替代独立验证。",
+        "nextCheck": "下一步核对 MLCommons 原始结果、AWS 官方文档与第三方复现报告。"
+      },
+      "overreadBoundary": {
+        "label": "不要把可复述的技术细节读成已验证的生产收益",
+        "body": "本期可用于更新治理和验收清单，不用于断定某一云、GPU 或推理方案已在所有任务中更优。",
+        "doNotConclude": "不能据此认定托管 Agent 已可放心交付高风险任务，或小模型已经普遍替代大模型。",
+        "useInstead": "适合先把 MLCommons 原始提交、AWS 官方文档和独立复现数据纳入验收。"
+      },
+      "topicGroups": [
+        {
+          "id": "agent",
+          "label": "核对 Agent 运行时治理",
+          "count": 1,
+          "itemIds": [
+            "aws-claude-managed-agents-bedrock-preview-2026-12-12"
+          ],
+          "meaning": "平台与安全团队用来检查 IAM、工具审批、日志和删除。"
+        },
+        {
+          "id": "infrastructure",
+          "label": "评估 RL 训练慢尾",
+          "count": 1,
+          "itemIds": [
+            "nvidia-tensorrt-llm-mlperf-v61-rl-2026-12-15"
+          ],
+          "meaning": "基础设施团队用来评估 rollout 完成时间与集群验收。"
+        },
+        {
+          "id": "model",
+          "label": "验证可检查推理",
+          "count": 1,
+          "itemIds": [
+            "ibm-proginf-self-verifying-programs-2026-12-15"
+          ],
+          "meaning": "应用工程团队用来评估程序检查与局部修复的成本。"
+        }
+      ],
+      "trendNotes": [
+        {
+          "topic": "Agent 运行时",
+          "label": "能力竞争转向控制面",
+          "note": "跨期看，归档中的电脑操作 Agent 扩展了行动范围；本期 AWS 再次把会话、权限和工具运行时做成托管层。",
+          "boundary": "不证明权限与删除默认值适合每个组织，仍需官方 SLA、审计样本和客户侧事故数据。"
+        },
+        {
+          "topic": "推理与训练",
+          "label": "速度必须回到任务结果",
+          "note": "延续归档里对模型安全和 Agent 操作的关注，本期 NVIDIA 与 IBM 用端到端训练时间和受检查约束的基准分数补充过程指标。",
+          "boundary": "不能以指定基准推断真实业务，仍需第三方复现、公开原文配置与客户侧延迟/错误数据。"
+        }
+      ],
+      "topicContinuity": [
+        {
+          "topic": "agent",
+          "label": "Agent 从操作扩展到治理",
+          "status": "stronger",
+          "previousPattern": "此前归档记录 Skydive、Gemini 和 Siri 把 Agent 推向直接操作软件。",
+          "currentSignal": "本期新增 AWS 对托管 Agent 循环、会话、记忆与 IAM 工具控制的预览说明。",
+          "signalDirection": "信号增强：关注点从「能否点按钮」延伸到「谁能运行、记录和删除」。",
+          "stillUnproven": "仍需正式 SLA、审计样本、客户侧任务成功率和事故记录。"
+        },
+        {
+          "topic": "model",
+          "label": "可靠性改由可检查流程补强",
+          "status": "stronger",
+          "previousPattern": "此前归档关注模型拒答和操作安全的边界。",
+          "currentSignal": "本期新增 IBM 以程序检查和局部修复测试 Granite 指令遵循的十项对照。",
+          "signalDirection": "信号增强：研究开始暴露可观察的检查与修复过程指标。",
+          "stillUnproven": "仍需独立复现、公开代码和真实部署的延迟/错误日志。"
+        }
+      ],
+      "companyContinuity": [
+        {
+          "company": "AWS",
+          "label": "Agent 运行时进入托管层",
+          "lastMention": "此前归档将云端 Agent 权限作为部署边界讨论。",
+          "whatChanged": "本期新增 AWS 对 Claude Managed Agents 的会话、记忆、工具和 IAM 控制说明。",
+          "stillUnproven": "尚未证明预览版的生产成功率与 SLA，仍需官方文档和客户运行日志。"
+        },
+        {
+          "company": "NVIDIA",
+          "label": "RL 训练强调慢尾",
+          "lastMention": "此前归档持续记录 AI 基础设施与模型训练信号。",
+          "whatChanged": "本期新增 NVIDIA 对 MLPerf v6.1 GRPO rollout 用时与复现配置的解读。",
+          "stillUnproven": "不能代表所有集群的成本和能耗，仍需 MLCommons 原始结果、完整日志与独立复跑报告。"
+        }
+      ],
+      "sourceConcentration": {
+        "sourceId": "mixed-official",
+        "sourceName": "OpenAI、Google、Apple、Anthropic、Microsoft 官方",
+        "count": 3,
+        "share": "3/3",
+        "note": "全部来源均为官方技术发布，来源集中于发布方，不能替代独立验证。",
+        "nextCheck": "检查其他独立论文、第三方复现和官方原始结果。"
+      },
+      "statusLabel": "已发布",
+      "editorNote": "本期3条：Agent 的竞争从模型接口延伸到运行时治理、RL 训练慢尾与可验证推理。",
+      "items": [
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "research",
+          "sourceRole": "研究原文",
+          "trustLevel": "来源层级：研究原文，高可信（IBM 自测；预印本与外部复现待补）",
+          "id": "ibm-proginf-self-verifying-programs-2026-12-15",
+          "category": "research",
+          "label": "研究",
+          "source": "Hugging Face Blog",
+          "sourceName": "Hugging Face Blog",
+          "sourceId": "huggingface-blog",
+          "title": "IBM 把提示词编成可自检程序：3B Granite 在 10 项测试中接近直接回答的 8B 模型",
+          "body": "IBM Research 在 Hugging Face 发布 Programmatic Inference（ProgInf）实验：让 Granite 4.1 先写可检查、可局部重试的程序，再由程序调用模型完成任务。",
+          "summary": "把「答案」换成会自己检查约束、只修失败步骤的小程序，IBM 报告称 3B Granite 的十项平均分从 42.8 提至 47.2，距直接回答的 8B 模型 48.4 分只差 1.2。",
+          "detailBody": "ProgInf 让模型把请求编译成 Mellea 程序：能交给 Python 的计数、长度、格式等约束先由程序检查，需要语言能力的部分再调用模型。检查失败时可只重试局部步骤，而不是重做整段回答。\n\nIBM 在 Granite 4.1 的 3B 与 8B 模型、七项指令遵循测试和三项能力探针上比较直接回答与 ProgInf。十项平均中，3B 从 42.8 到 47.2，8B 从 48.4 到 53.4；但 TreB 的 LLM judge 指标分别下降 0.3 和 2.4 分，说明「可验证」并不等于每种评测都更好。",
+          "trend": "推理阶段开始把一部分可靠性工作交给可执行检查，而不是只要求模型多想一次。",
+          "detailTrend": "当任务包含格式、数量和多重约束时，外置程序能把可判定的错误从语言模型手里拿走。这个方向的价值不在于宣称小模型普遍替代大模型，而在于把「答案对不对」拆成可观察的检查与局部修复。",
+          "whyItMatters": "做结构化输出、表格或流程自动化的团队，可以把它当作「模型外加校验层」的实验依据，而不是直接把分数当生产承诺。",
+          "whyRanked": "原文给出 10 项逐项分数、失败案例和额外 token 成本，能够清楚区分实验收益与未证实的生产价值。",
+          "detailWhyRanked": "IBM 原文逐项列出十项分数、局部修复和 Best-of-N 的额外 token 对照；TreB 的 LLM judge 在 3B/8B 上还分别下降 0.3/2.4 分，读者能据此判断平均分的边界。 IBM 原文还报告未训练程序的运行失败率为 74%（3B）和 68%（8B），训练后才使程序可用。",
+          "topReason": "3B + 自检程序接近 8B 直接回答，但有评测反向，不能把均分当通用替代结论。",
+          "whoShouldCare": "需要让模型生成表格、规则化文案或多步骤工作流的应用工程团队，尤其是能把格式、计数和权限约束写成自动检查的场景。",
+          "impact": "可先在低风险结构化任务中比较「局部修复」与直接重试的 token、错误率和延迟。",
+          "readerUse": "工程团队用来设计输出校验与重试策略；采购团队不要据此直接下调模型规格。",
+          "nextCheck": "看 IBM 是否发布 ProgInf adapter、训练数据与可复跑脚本，并由第三方在非 IBM 基准和真实工作流上复测成本、延迟与错误率。",
+          "followUpQuestions": [
+            "ProgInf adapter 与训练数据发布后，外部团队能否复现十项基准的 3B/8B 差值？",
+            "真实业务的 token、延迟和失败重试日志，是否仍优于直接调用或 Best-of-N？"
+          ],
+          "claimBoundary": "这是 IBM 在 Granite 4.1 与指定十项基准上的实验；不能证明所有模型、开放式任务或生产环境都会获得同样收益。",
+          "provenance": "Hugging Face Blog 托管的 IBM Research 原文，支持 ProgInf 的程序结构、Granite 4.1 十项基准分数、TreB 计分差异和额外 token 的实验描述。",
+          "sourceUrl": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+          "originalUrl": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+          "companies": [
+            "IBM",
+            "Hugging Face"
+          ],
+          "tags": [
+            "Granite",
+            "ProgInf",
+            "可验证推理",
+            "指令遵循"
+          ],
+          "publishedAt": "2026-12-15T05:46:00+09:00",
+          "time": "12/15 JST",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 4,
+            "narrativeStrength": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 20,
+            "note": "研究原文给出完整对照、反向结果与成本线索；尚未独立复现。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 16
+          },
+          "keyFacts": [
+            {
+              "value": "42.8 → 47.2",
+              "label": "3B 十项平均分",
+              "note": "Granite 4.1 3B，IBM 在十项基准上的直接回答 / ProgInf 对比"
+            },
+            {
+              "value": "48.4 → 53.4",
+              "label": "8B 十项平均分",
+              "note": "Granite 4.1 8B，同一实验设置"
+            },
+            {
+              "value": "1.2 分",
+              "label": "3B ProgInf 距 8B 直接回答",
+              "note": "47.2 对 48.4，IBM 报告的十项平均分"
+            },
+            {
+              "value": "-0.3 / -2.4",
+              "label": "TreB LLM judge 变化",
+              "note": "3B / 8B；该指标与 exact match 方向不同"
+            }
+          ],
+          "evidenceThreshold": "至少需要独立证据：独立团队以公开 adapter、数据和非 IBM 任务复现，并报告 token、延迟与错误率后，才能升级为可复现的应用工程证据。",
+          "counterEvidence": "若独立复现实验的公开报告未能重现分数收益，或真实任务日志显示 token/延迟显著上升，则应收窄为指定基准实验。"
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "厂商主张",
+          "trustLevel": "来源层级：厂商技术博客，高可信（MLPerf 结果可核对；性能解读仍属 NVIDIA 叙述）",
+          "id": "nvidia-tensorrt-llm-mlperf-v61-rl-2026-12-15",
+          "category": "tool",
+          "label": "工具",
+          "source": "NVIDIA Technical Blog",
+          "sourceName": "NVIDIA Technical Blog",
+          "sourceId": "nvidia-technical-blog",
+          "title": "NVIDIA 报告 MLPerf RL 训练：56 张 Vera Rubin GPU 跑完 Qwen3.5 397B GRPO 用时 28.47 分钟",
+          "body": "NVIDIA 技术博客解读 MLPerf Training v6.1 的 Qwen3.5 397B GRPO 项目：其 Vera Rubin、NeMo RL 与 TensorRT LLM 组合在 56、64、1,024 GPU 规模取得最快提交时间。",
+          "summary": "这不是聊天模型跑分，而是 Agent 式强化学习的训练流水线：56 张 GPU 用时 28.47 分钟，64 张的 Nebius 提交为 24.82 分钟；瓶颈主要在 rollout 的推理延迟。",
+          "detailBody": "MLPerf Training v6.1 新增 Qwen3.5 397B GRPO 基准，测量约十个训练步骤达到目标准确率所需时间。NVIDIA 称，56 张 Vera Rubin GPU 的提交用时 28.47 分钟；64 张 GPU 的 Nebius 提交为 24.82 分钟，且 56、64、1,024 GPU 三个规模的 TensorRT LLM rollout 提交最快。\n\n该基准中每个训练步骤需要收齐 512 条轨迹，单条 rollout 在 NVIDIA 的 64 GPU 配置约 140 秒，解码占一半以上，工具执行约占 5%。文中同时给出复现仓库、提交编号与固定的 NeMo RL/TensorRT LLM commit。",
+          "trend": "Agent 强化学习的基础设施竞争，正在从纯吞吐转向「把一批轨迹按时交齐」的端到端延迟。",
+          "detailTrend": "训练 rollout 不是在线服务：慢的那条轨迹会拖住整个 512 条批次。NVIDIA 的细节说明，AI 基础设施的关键优化将更常围绕推理、训练和工具环境的协同，而不能只用 tokens/s 判断。",
+          "whyItMatters": "训练 Agent 或采购 RL 集群的团队，应以 MLCommons 原始提交和独立复跑为依据，把 rollout 延迟、权重回灌和工具沙箱一起纳入容量模型。",
+          "whyRanked": "有公开基准、提交编号和复现配置可查，比单一厂商的「更快」口号更接近可审计的基础设施信号。",
+          "detailWhyRanked": "NVIDIA Technical Blog 给出 MLPerf v6.1 条目、56/64/1,024 GPU 的提交编号、512 条轨迹设置及固定 commit；这些可回到 MLCommons 原始记录逐项复核。",
+          "topReason": "公开 MLPerf 提交把 Agent RL 的瓶颈量化为 rollout 延迟，但仅覆盖指定模型、硬件与基准。",
+          "whoShouldCare": "负责大模型强化学习训练、GPU 集群调度和 Agent 工具沙箱的基础设施工程团队，以及评估训练集群采购方案的技术负责人。",
+          "impact": "应把端到端 time-to-train、轨迹慢尾和权重更新开销放入集群验收，而不是只比单卡推理吞吐。",
+          "readerUse": "工程团队可用提交编号复跑或对照自己的 rollout 时间；采购决策须等独立成本与能耗数据。",
+          "nextCheck": "查看 MLCommons 的原始提交、完整日志和规则文件，并由第三方用相同 benchmark、配置及成本/能耗数据复跑。",
+          "followUpQuestions": [
+            "MLCommons 原始提交详情与规则文件，是否确认 56、64、1,024 GPU 比较使用相同目标准确率？",
+            "在不同 Agent 环境与真实工具调用比例下，rollout 的 140 秒中解码占比会怎样变化？"
+          ],
+          "claimBoundary": "结果只说明特定 MLPerf 配置中的训练用时，不能证明 Vera Rubin 在所有模型、RL 框架、成本或能耗维度都更优。",
+          "provenance": "NVIDIA Technical Blog 的厂商主张引用 MLPerf Training v6.1：其内容说明 Qwen3.5 397B 模型的 GRPO 推理训练中，56 GPU 提交为 28.47 分钟、64 GPU Nebius 提交为 24.82 分钟，并列出提交编号；须以 MLCommons 原始提交独立核对。",
+          "sourceUrl": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+          "originalUrl": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+          "companies": [
+            "NVIDIA",
+            "MLCommons"
+          ],
+          "tags": [
+            "MLPerf",
+            "强化学习",
+            "TensorRT LLM",
+            "Vera Rubin"
+          ],
+          "publishedAt": "2026-12-15T02:00:00+09:00",
+          "time": "12/15 JST",
+          "selectionScore": {
+            "impact": 5,
+            "novelty": 4,
+            "narrativeStrength": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 21,
+            "note": "有可外查的 MLPerf 提交与复现线索，但技术解读由厂商撰写。"
+          },
+          "editorScore": {
+            "impact": 5,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 17
+          },
+          "keyFacts": [
+            {
+              "value": "28.47 分钟",
+              "label": "56 GPU 训练用时",
+              "note": "Vera Rubin、NeMo RL、TensorRT LLM；NVIDIA 引用 MLPerf v6.1"
+            },
+            {
+              "value": "24.82 分钟",
+              "label": "64 GPU 训练用时",
+              "note": "Nebius 提交，NVIDIA 引用 MLPerf v6.1"
+            },
+            {
+              "value": "512 条",
+              "label": "每训练步骤轨迹数",
+              "note": "Qwen3.5 397B GRPO 基准设置"
+            },
+            {
+              "value": "约 140 秒",
+              "label": "64 GPU 单条 rollout",
+              "note": "NVIDIA 该配置的中位 rollout；解码占一半以上"
+            }
+          ],
+          "evidenceThreshold": "至少需要独立证据：第三方依据 MLCommons 原始提交和公开配置复跑，并给出成本、能耗与端到端训练记录后，才能升级为已独立验证的基础设施性能结论。",
+          "counterEvidence": "若 MLCommons 原始提交、完整日志或第三方复跑报告与 NVIDIA 转述不符，则应下调为厂商技术线索。"
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "trustLevel": "来源层级：AWS 官方技术博客，高可信（预览发布、架构与区域限制可核对）",
+          "id": "aws-claude-managed-agents-bedrock-preview-2026-12-12",
+          "category": "product",
+          "label": "产品",
+          "source": "AWS Machine Learning Blog",
+          "sourceName": "AWS Machine Learning Blog",
+          "sourceId": "aws-machine-learning-blog",
+          "title": "AWS 预览 Claude Managed Agents：把 Agent 循环、会话与记忆交给 Bedrock 托管",
+          "body": "AWS 说明 Claude Managed Agents for Amazon Bedrock 已进入预览：AWS 运行长时 Agent 的循环和会话状态，工具仍在客户控制的环境中执行。",
+          "summary": "它把每个团队都要维护的 Agent 循环、沙箱衔接与会话状态做成托管服务，但也意味着会话记录和记忆默认保留到用户删除。",
+          "detailBody": "AWS 的预览服务将 Claude 的多步 Agent 循环、会话事件、进度流和记忆存储托管在 Bedrock；客户的工具运行器可以在 AgentCore Runtime 或自管计算上执行。应用通过 AWS 凭证调用兼容 Claude API 的接口，Agent 的 IAM 角色决定模型调用和工具访问。\n\n原文列出内置命令/文件工具、客户自定义工具和经 AgentCore gateway 暴露的 MCP 工具三类。默认 Auto 会先由 Claude 检查工具调用，也可改为 Always ask、Always allow 或 Always deny；预览仅在部分区域开放，模型需使用相应 Bedrock inference profile。",
+          "trend": "云厂商正在把 Agent 的运行时治理做成产品，竞争点从模型接入延伸到会话、权限、审计与工具隔离。",
+          "detailTrend": "把循环交给托管服务能减少工程样板代码，却不会替企业决定工具权限和数据保存期限。Agent 规模化后，真正的控制面是 IAM、每次工具调用的审批策略和会话记录，而不只是选哪一个模型。",
+          "whyItMatters": "已有 Bedrock 与 IAM 治理体系的团队，可以少维护一层 Agent 编排；但要先决定工具运行位置、记录保存和审批默认值。",
+          "whyRanked": "官方给出了部署边界、工具类型、权限选项和数据保留行为，能直接进入企业 Agent 的架构评审。",
+          "detailWhyRanked": "原文列出 Auto、Always ask、Always allow、Always deny 四档调用策略，也说明会话、事件和记忆会保存到用户删除；这些控制点可直接进入架构评审。 这项事实用于判断企业是否应把运行时治理纳入托管服务选型，而非只比较模型接口。",
+          "topReason": "AWS 把 Claude Agent 的运行时托管化，但工具权限和记录删除责任仍在客户。",
+          "whoShouldCare": "已在 AWS 上让 Agent 读取文件、执行命令或调用内部 API 的平台、安全与合规团队，尤其是需要把 IAM 与审计记录接入现有流程的组织。",
+          "impact": "架构评审应把会话/记忆删除策略、工具运行环境和 Auto 工具调用的审批规则一起签字确认。",
+          "readerUse": "平台团队用来比对自建编排成本；安全团队用来检查 IAM、PrivateLink、CloudTrail 和数据保留。",
+          "nextCheck": "看 AWS 文档的支持区域、定价、服务配额与数据保留删除 API，并等正式可用后的 SLA、审计样本和客户侧运行指标。",
+          "followUpQuestions": [
+            "AWS Bedrock 官方支持区域、服务配额与 inference profile 配置文档，是否覆盖计划部署的账户和区域？",
+            "会话历史、事件和 memory store 的删除 API 与 CloudTrail 审计记录能否满足组织的留存政策？"
+          ],
+          "claimBoundary": "这是预览版技术发布，不能证明长时任务成功率、成本、隔离强度或企业生产可用性；可用区域也有限。",
+          "provenance": "AWS Machine Learning Blog 说明 Claude Managed Agents 的预览状态，以及由 AWS 运行的 Agent 循环、会话状态、工具运行位置、IAM 控制与记录保存行为。",
+          "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+          "originalUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+          "companies": [
+            "AWS",
+            "Anthropic"
+          ],
+          "tags": [
+            "Amazon Bedrock",
+            "Claude",
+            "AgentCore",
+            "MCP"
+          ],
+          "publishedAt": "2026-12-12T01:12:00+09:00",
+          "time": "12/12 JST",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 4,
+            "narrativeStrength": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 5,
+            "total": 21,
+            "note": "官方说明覆盖部署、权限与数据边界；仍是预览，未给生产指标。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 5,
+            "total": 17
+          },
+          "keyFacts": [
+            {
+              "value": "预览",
+              "label": "Claude Managed Agents 状态",
+              "note": "AWS 说 12 月 1 日宣布预览，文章于 12 月 12 日发布"
+            },
+            {
+              "value": "3 类",
+              "label": "支持的工具类型",
+              "note": "内置、客户自定义、经 AgentCore gateway 的 MCP 工具"
+            },
+            {
+              "value": "4 档",
+              "label": "工具调用策略",
+              "note": "Auto、Always ask、Always allow、Always deny"
+            },
+            {
+              "value": "部分区域",
+              "label": "预览可用范围",
+              "note": "AWS 指向 Bedrock 文档的 supported Regions 清单"
+            }
+          ],
+          "evidenceThreshold": "至少需要独立证据：AWS 正式文档、SLA、审计样本与客户侧任务日志齐备后，才能升级为已验证的企业部署能力。",
+          "counterEvidence": "正式区域、权限或数据保留规则与预览说明不符，或客户日志显示高失败率，则应下调为有限预览能力。"
+        }
+      ]
+    },
     {
       "id": "news-0930-2026-12-15",
       "date": "2026-12-15",

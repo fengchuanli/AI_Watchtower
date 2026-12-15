@@ -2,8 +2,67 @@
   "version": 1,
   "generatedFrom": "data/news-history.json",
   "updatedAt": "2026-12-15",
-  "totalItems": 1361,
+  "totalItems": 1364,
   "editions": [
+    {
+      "id": "news-0800-2026-12-15",
+      "date": "2026-12-15",
+      "timezone": "Asia/Tokyo",
+      "archiveLabel": "12月15日｜08点情报版",
+      "archiveStatus": "published",
+      "itemCount": 3,
+      "statusLabel": "已发布",
+      "items": [
+        {
+          "id": "ibm-proginf-self-verifying-programs-2026-12-15",
+          "title": "IBM 把提示词编成可自检程序：3B Granite 在 10 项测试中接近直接回答的 8B 模型",
+          "category": "research",
+          "label": "研究",
+          "time": "12/15 JST",
+          "publishedAt": "2026-12-15T05:46:00+09:00",
+          "body": "IBM Research 在 Hugging Face 发布 Programmatic Inference（ProgInf）实验：让 Granite 4.1 先写可检查、可局部重试的程序，再由程序调用模型完成任务。",
+          "impact": "可先在低风险结构化任务中比较「局部修复」与直接重试的 token、错误率和延迟。",
+          "source": "Hugging Face Blog",
+          "sourceId": "huggingface-blog",
+          "sourceUrl": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+          "sourceRole": "研究原文",
+          "trustLevel": "来源层级：研究原文，高可信（IBM 自测；预印本与外部复现待补）",
+          "sourceCaveat": "这是 IBM 在 Granite 4.1 与指定十项基准上的实验；不能证明所有模型、开放式任务或生产环境都会获得同样收益。"
+        },
+        {
+          "id": "nvidia-tensorrt-llm-mlperf-v61-rl-2026-12-15",
+          "title": "NVIDIA 报告 MLPerf RL 训练：56 张 Vera Rubin GPU 跑完 Qwen3.5 397B GRPO 用时 28.47 分钟",
+          "category": "tool",
+          "label": "工具",
+          "time": "12/15 JST",
+          "publishedAt": "2026-12-15T02:00:00+09:00",
+          "body": "NVIDIA 技术博客解读 MLPerf Training v6.1 的 Qwen3.5 397B GRPO 项目：其 Vera Rubin、NeMo RL 与 TensorRT LLM 组合在 56、64、1,024 GPU 规模取得最快提交时间。",
+          "impact": "应把端到端 time-to-train、轨迹慢尾和权重更新开销放入集群验收，而不是只比单卡推理吞吐。",
+          "source": "NVIDIA Technical Blog",
+          "sourceId": "nvidia-technical-blog",
+          "sourceUrl": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+          "sourceRole": "厂商主张",
+          "trustLevel": "来源层级：厂商技术博客，高可信（MLPerf 结果可核对；性能解读仍属 NVIDIA 叙述）",
+          "sourceCaveat": "结果只说明特定 MLPerf 配置中的训练用时，不能证明 Vera Rubin 在所有模型、RL 框架、成本或能耗维度都更优。"
+        },
+        {
+          "id": "aws-claude-managed-agents-bedrock-preview-2026-12-12",
+          "title": "AWS 预览 Claude Managed Agents：把 Agent 循环、会话与记忆交给 Bedrock 托管",
+          "category": "product",
+          "label": "产品",
+          "time": "12/12 JST",
+          "publishedAt": "2026-12-12T01:12:00+09:00",
+          "body": "AWS 说明 Claude Managed Agents for Amazon Bedrock 已进入预览：AWS 运行长时 Agent 的循环和会话状态，工具仍在客户控制的环境中执行。",
+          "impact": "架构评审应把会话/记忆删除策略、工具运行环境和 Auto 工具调用的审批规则一起签字确认。",
+          "source": "AWS Machine Learning Blog",
+          "sourceId": "aws-machine-learning-blog",
+          "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+          "sourceRole": "官方核对",
+          "trustLevel": "来源层级：AWS 官方技术博客，高可信（预览发布、架构与区域限制可核对）",
+          "sourceCaveat": "这是预览版技术发布，不能证明长时任务成功率、成本、隔离强度或企业生产可用性；可用区域也有限。"
+        }
+      ]
+    },
     {
       "id": "news-0930-2026-12-15",
       "date": "2026-12-15",

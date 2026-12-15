@@ -12293,3 +12293,15 @@ Use this file to record every automated or manual optimization. New entries go a
 - Rule：`docs/homepage-edition-preflight.md` 新增「TOP3 卡片简洁规则」，删除要求卡片显示这些标注的旧规则；`docs/visionhub-briefing-scorecard.md` 的 `top3ReaderUse` 改为「卡片上没有标注才算通过」；`docs/optimization-decision-index.md` 标注旧决定已作废。`scripts/check-top3-cues.mjs` 与 `scripts/validate-site.mjs` 改为禁止这些标注出现在 TOP3 卡片里。
 - Changed files：`app.js`、`styles.css`、`index.html`、`assets/hero-signal.svg`、`scripts/check-top3-cues.mjs`、`scripts/validate-site.mjs`、上述 3 份 docs、本日志。
 - Verification：`node --check app.js`；`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs` 通过；`validate-site.mjs` 只剩既有基线提示（含今天 11:00 优化引入的首屏来源库数字检查）；本地浏览器 1440px 与窄屏看过首屏和 TOP3，无控制台报错、无横向溢出。
+
+## 2026-12-15 23:06 JST｜08点新闻情报更新（延迟执行）
+
+- Focus：编辑前在授权网络下执行 `git pull --ff-only origin main`，确认已同步；随后按 Collection window 运行 `node scripts/collect-candidates.mjs --days 4`，读取 27/35 个登记 RSS，得到 60 条未归档候选。完整核读 AWS、NVIDIA 与 Hugging Face/IBM 的公开原文，并按历史 URL 与标题去重。
+- Sources & boundary：发布 AWS Claude Managed Agents for Bedrock 预览、MLPerf Training v6.1 的 NVIDIA 技术解读、IBM ProgInf 实验三条。AWS 条目仅确认预览、权限、会话与保存边界；NVIDIA 数字仅限引用的 MLPerf 提交；IBM 分数仅限 Granite 4.1 与指定基准。未使用付费/登录墙正文、随机页面、社区讨论、传闻或营销教程补数。
+- Changed files：`data/news.json`、`data/news-history.json`、`data/news-index.json`、`data/news-today.json`、`data/trends.json`、`docs/optimization-log.md`。
+- 网站可见变化：首页 TOP3 与更多新闻流现在显示本期 3 条运行时治理、RL 训练与可验证推理信号；全部 AI 新闻列表、归档页和详情页均可查看对应站内解读与原始来源参考。
+- Archive mirror：done - `data/news.json` ↔ `data/news-history.json`；edition ID、读者/来源框架、条目数与顺序一致。
+- Derived data：done - `data/news-index.json`、`data/news-today.json`、`data/trends.json` 已重建；`node scripts/build-derived-data.mjs --check` 通过。
+- Verification：`node --check app.js`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、JSON 解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍以退出码 1 报告既有首页阅读顺序、首屏统计和跨页导航说明断言，本轮未修改页面实现或掩盖这些基线问题。
+- Publication readiness：ready - 数据、归档镜像和派生文件一致；仅有未触及的站点基线断言。
+- Commit note：【新闻更新】发布08点AI新闻：3条Agent运行时与推理基础设施信号。
