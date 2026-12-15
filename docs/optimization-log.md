@@ -8666,6 +8666,15 @@
 
 # AI Watchtower Optimization Log
 
+## 2026-12-15 20:00 JST｜20点内容优化
+
+- Focus：完成当前 30 天计划 Day 5。首页 Hero 继续把本期信号与来源库分开显示，并在来源库标签下明确补充“站点登记总数”；辅助技术会同时读到该数字不是本期来源数，避免把长期参考规模误作本版的独立佐证。
+- Changed files：`index.html`、`app.js`、`styles.css`、`scripts/validate-site.mjs`、`docs/optimization-plan.md`、`docs/optimization-log.md`。
+- 网站可见变化：首页 Hero 的“可核对来源库”数字下方现在显示“站点登记总数”；读者可立即区分本期信号数量与网站长期登记的来源规模。
+- Boundary：未改新闻事实、本期来源、来源角色、排名、趋势判断、来源 URL 或任何证据结论；来源库仍只表示可核对的参考来源，不能代表本期独立确认数量。
+- Verification：`node --check app.js`、`node --check scripts/validate-site.mjs`、`node scripts/validate-data.mjs`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-pages.mjs` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 继续只报告既有的首页阅读顺序、Hero 动态统计、跨页导航文案与首页 feed metadata 四项断言（退出码 1）；本轮新增的来源库区分守卫未报告问题，也未修改或掩盖这些基线提示。
+- Sync：编辑前 `git pull --ff-only origin main` 因 `github.com` DNS 无法解析失败；以本地 `main` 为基线。
+
 ## 2026-12-07 18:35 JST｜20点内容优化（提前执行）
 
 - Focus：完成当前 30 天计划 Day 17。为详情页“精炼重复句、保留核对信息”的取舍补上四项人工审读交接：明确删去哪一句、来源/证据边界仍由哪里承接、读者能更快完成什么动作，以及何时必须停止精简并改为拆分或换位。

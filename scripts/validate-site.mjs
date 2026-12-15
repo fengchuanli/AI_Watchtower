@@ -175,6 +175,18 @@ function hasChineseText(value) {
 
 validateVisionhubBriefingRuntimeData();
 
+if (
+  !/<dt id="heroSignalCount">[\s\S]*?<dd>本期信号<\/dd>[\s\S]*?<dt id="heroSourceCount">[\s\S]*?<dd>可核对来源库 <span class="hero-stat-context">站点登记总数<\/span><\/dd>/.test(
+    html,
+  ) ||
+  !/可核对来源库：站点登记总数 \$\{sourceCount\} 个，不是本期来源数/.test(appJs) ||
+  !/\.hero-stat-context\s*\{[\s\S]*?display:\s*block;[\s\S]*?font-size:\s*11px;/m.test(styles)
+) {
+  errors.push(
+    "Hero stats must distinguish current-edition signals from the registered source-library total in both visible and assistive copy.",
+  );
+}
+
 const requiredMetaTags = [
   ["name", "description"],
   ["name", "application-name"],

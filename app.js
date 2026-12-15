@@ -1348,11 +1348,21 @@ function renderReaderFrame(frame) {
 function updateHeroStats(data = {}) {
   if (heroSignalCount) {
     heroSignalCount.textContent = Array.isArray(data.items) ? String(data.items.length) : "--";
+    heroSignalCount.parentElement?.setAttribute(
+      "aria-label",
+      Array.isArray(data.items) ? `本期信号：${data.items.length} 条` : "本期信号：暂未读取",
+    );
   }
 
   if (heroSourceCount) {
-    heroSourceCount.textContent =
-      Number.isInteger(data.sourceCount) && data.sourceCount > 0 ? String(data.sourceCount) : "--";
+    const sourceCount = Number.isInteger(data.sourceCount) && data.sourceCount > 0 ? data.sourceCount : null;
+    heroSourceCount.textContent = sourceCount ? String(sourceCount) : "--";
+    heroSourceCount.parentElement?.setAttribute(
+      "aria-label",
+      sourceCount
+        ? `可核对来源库：站点登记总数 ${sourceCount} 个，不是本期来源数`
+        : "可核对来源库：站点登记总数暂未读取，不是本期来源数",
+    );
   }
 
 }
