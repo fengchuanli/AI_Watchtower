@@ -8674,6 +8674,7 @@
 - Boundary：未改新闻事实、本期来源、来源角色、排名、趋势判断、来源 URL 或任何证据结论；来源库仍只表示可核对的参考来源，不能代表本期独立确认数量。
 - Verification：`node --check app.js`、`node --check scripts/validate-site.mjs`、`node scripts/validate-data.mjs`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-pages.mjs` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 继续只报告既有的首页阅读顺序、Hero 动态统计、跨页导航文案与首页 feed metadata 四项断言（退出码 1）；本轮新增的来源库区分守卫未报告问题，也未修改或掩盖这些基线提示。
 - Sync：编辑前 `git pull --ff-only origin main` 因 `github.com` DNS 无法解析失败；以本地 `main` 为基线。
+- Commit：`579c501`（【VisionHub网站风格优化】明确首屏来源库范围）。
 
 ## 2026-12-07 18:35 JST｜20点内容优化（提前执行）
 
