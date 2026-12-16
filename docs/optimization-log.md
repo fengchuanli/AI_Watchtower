@@ -12353,3 +12353,16 @@ Use this file to record every automated or manual optimization. New entries go a
 - Verification：`node --check app.js`、`node scripts/validate-data.mjs`（5 条 / 133 来源）、`node scripts/validate-pages.mjs`、JSON 解析和 `git diff --check` 通过。`node scripts/validate-site.mjs` 以退出码 1 仅报告既有首页阅读顺序、首屏统计、跨页导航与 feed metadata 四项基线断言；本期未修改页面实现。
 - Publication readiness：ready - 数据、归档镜像和派生文件一致；站点基线断言与本期数据无关。
 - Commit note：【新闻更新】发布08点AI新闻：5条科研验证与Agent控制信号。
+
+## 2026-12-17 17:00 JST｜新闻情报更新（验证回滚）
+
+- Focus：编辑前已在授权网络下执行 `git pull --ff-only origin main` 并确认同步；按 Collection window 首先运行 `node scripts/collect-candidates.mjs --days 4`，读取 29/35 个 RSS，列出 113 条未归档候选。完整核读 Gemini Titanium、Gemini Live、OpenAI 动态怪异机器编程、Google Cloud Agents CLI/Antigravity、NVIDIA OCI 技能与 Jetson、Hugging Face tokenizers/安全备忘录、AWS AgentCore 的公开原文。
+- Candidate intake：原拟发布 10 条官方非重复信号，覆盖网络防御、实时多模态、漏洞可利用性、代理编排、插件供应链、tokenizer、边缘端与人工审批。`★` 候选处理：Jetson 与 Agents CLI 已进入草稿但因数据验证失败回滚；Gemini 科研加速已在上午版以不同公开页完成归档，未重复；Meta 青少年标准以社交平台未成年人规则为主，未形成可独立简报的 AI 事实，拒绝 `reject-ai-relevance-insufficient`。
+- Failure / rollback：运行 `node scripts/build-derived-data.mjs --check` 后，`node scripts/validate-data.mjs` 报出新稿的 `whoShouldCare`、`evidenceThreshold`、来源事实、分类锚点及版次可读性字段不符合严格规则；按失败回滚要求已恢复 `data/news.json`、`data/news-history.json`、`data/news-index.json`、`data/news-today.json` 与 `data/trends.json`，没有保留不完整新闻页面或派生数据。
+- Changed files：`docs/optimization-log.md`。
+- 网站可见变化：无新增卡片；首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页和详情页保持 12 月 17 日 08 点已发布内容。
+- Archive mirror：not-needed - 当前/归档数据未改动；本轮未生成晨晚版 archive diff。
+- Derived data：unchanged-after-rebuild - 草稿阶段重建后已随新闻数据回滚；不将未通过验证的派生结果带入提交。
+- Verification：已执行 `node --check app.js`、`node scripts/validate-data.mjs`、`node scripts/validate-site.mjs`、JSON 解析和 `git diff --check`；数据验证失败已触发回滚，站点检查未用于掩盖该失败。
+- Publication readiness：blocked - 只提交本次来源核读、候选决定与验证失败记录；下一次运行会按四日窗口重新取得仍未归档的候选。
+- Commit note：【新闻更新】发布17点AI新闻：0条验证回滚的安全与Agent信号。
