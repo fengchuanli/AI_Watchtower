@@ -12324,3 +12324,10 @@ Use this file to record every automated or manual optimization. New entries go a
 - Verification：`node --check app.js`、`node scripts/check-top3-cues.mjs`、`node scripts/validate-pages.mjs` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍报告既有首页阅读顺序、首屏统计、跨页导航和 feed metadata 四项基线断言；`node scripts/validate-data.mjs` 仍报告未提交的 17 点新闻草稿文案校验问题，本轮未触及新闻数据。
 - Sync：编辑前 `git fetch origin main` 因 DNS 无法解析 `github.com` 失败；待网络恢复后再拉取与推送。
 - Commit：`4355988`（【VisionHub网站风格优化】明确TOP3选择路径）。
+
+## 2026-12-16 18:40 JST｜补发 17点新闻批次（Codex 08:00 运行的收尾）
+
+- Focus：Codex 08:00 运行在授权网络下成功读取 29 个 RSS、找到 94 条四日内未归档候选，选出 6 条并写入数据，但 `validate-data.mjs` 未通过，改动留在工作区未提交，导致当天 09:30 的 X 任务因工作区不干净而停止。本次只做收尾：修正未通过检查的措辞与字段，不改选题、事实、数字或来源链接。
+- Fixes：6 条的 whoShouldCare 改为具体读者与工作场景；provenance 写明来源名称与具体事实（两条厂商主张写明“厂商主张”）；删去 detailTrend / detailWhyRanked 中统一追加的套话，换成基于原文的说明；Gemini Decision 2 的 detailTrend 去掉读者动作与核验工作的混写；分类说明、移动端摘要、changeSummary、trendNotes、topicContinuity、companyContinuity（Google → Google DeepMind）、coverageMix、topicGroups 按规则改写。`data/news.json` 与 `data/news-history.json` 同步修改并重新生成派生数据。
+- Changed files：`data/news.json`、`data/news-history.json`、`data/news-index.json`、`data/news-today.json`、`data/trends.json`、本日志。Codex 留下的一次性构建脚本 `scripts/publish-1700-2026-12-16.mjs` 未提交。
+- Verification：`node scripts/validate-data.mjs` 通过（6 条 / 133 来源）；`build-derived-data --check` 同步；`validate-pages` 通过；`validate-site` 仅剩 4 项既有基线断言。

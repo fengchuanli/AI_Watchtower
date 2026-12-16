@@ -1,8 +1,707 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15",
-  "totalItems": 1364,
+  "updatedAt": "2026-12-16",
+  "totalItems": 1370,
   "editions": [
+    {
+      "id": "news-1700-2026-12-16",
+      "date": "2026-12-16",
+      "timezone": "Asia/Tokyo",
+      "archiveStatus": "published",
+      "archiveLabel": "12月16日｜17点情报版",
+      "itemCount": 6,
+      "note": "新增6条决策模型、科研 Agent、浏览器端生成、治理与 RL 基础设施信号。",
+      "operationalStatus": "已拉取 origin/main；近4日 RSS 采集成功，逐条核读 AWS、Google、Hugging Face、NVIDIA 的公开来源并完成归档去重。",
+      "editorialInterpretation": "本期发布6条安全非重复信号；少于10条是质量门槛结果，未用旧稿、付费墙、登录墙、社区讨论、未经核实传闻或薄弱营销材料补数。厂商效果仅限原文范围。",
+      "readerFrame": {
+        "headline": "Agent 的“判断层”开始拆出，科研与运行时要回到可复核工件。",
+        "whyItMatters": "决策模型压低控制链延迟；科研 Agent 的价值取决于合入补丁与实验；策略层和 RL 流水线暴露新控制点。",
+        "useThisIssueFor": [
+          "平台与安全团队核对 Agent 阈值、策略和人工升级。",
+          "科研与基础设施团队复做补丁、测试和受控基准。"
+        ],
+        "notProvenYet": [
+          "不能把厂商延迟、排行榜或案例直接读成跨场景生产收益。",
+          "不能以本地浏览器生成或策略 effect 推断默认合规。"
+        ],
+        "mobile": {
+          "headline": "Agent 的判断层正在独立",
+          "summary": "本期 6 条：Agent 安全策略、决策模型、浏览器本地生成与 RL 工程。",
+          "primaryUses": [
+            "工程团队测阈值",
+            "平台团队查控制面"
+          ],
+          "proofBoundary": "发布方给出的速度与分数，尚未经过独立基准和生产日志复核。"
+        }
+      },
+      "changeSummary": {
+        "headline": "12月16日17点新增决策模型、科研 Agent 与运行时治理信号",
+        "freshFacts": [
+          "AWS 官方新增四种 AgentCore Guardrails 处置效果。",
+          "本期新增：Google 官方发布 Gemini Decision 2 并公布 79 分与 120–170ms。",
+          "本期新增：Hugging Face、NVIDIA 与 Google Cloud 发布本地生成、8B 决策模型和 8×H100 RL 对照材料。"
+        ],
+        "repeatedContext": [
+          "延续 Agent 从能力展示转向路由、数据流控制和可审计工程工件的趋势。",
+          "旧问题仍是：发布方性能和采用效果需由独立基准、代码或生产日志验证。"
+        ]
+      },
+      "coverageMix": [
+        {
+          "label": "评估 Agent 判断与治理",
+          "count": 3,
+          "meaning": "团队可用来检查路由、低置信度升级、输入输出处置与安全阈值。"
+        },
+        {
+          "label": "核对科研与基础设施工件",
+          "count": 2,
+          "meaning": "团队可用来检查合入补丁、受控 benchmark 与质量等价性。"
+        },
+        {
+          "label": "评估本地生成部署",
+          "count": 1,
+          "meaning": "团队可用来检查浏览器设备、缓存、许可证与隐私边界。"
+        }
+      ],
+      "sourceFamilies": [
+        {
+          "family": "official",
+          "label": "公司官方与技术原文",
+          "count": 6,
+          "role": "可核对产品发布、案例数字与工程描述；不替代独立生产证据。"
+        }
+      ],
+      "sourceRisk": {
+        "label": "官方来源集中，案例与性能需外部对照",
+        "note": "来源家族全部为官方/技术原文，且 Google 相关来源占3条；发布事实可核对，性能与案例仍需独立证据。",
+        "nextCheck": "优先核对模型/代码原始仓库、上游 PR、第三方基准和真实运行日志。"
+      },
+      "overreadBoundary": {
+        "label": "不要把可复述的技术细节读成已验证的生产收益",
+        "body": "本期可用于更新治理和验收清单，不用于断定某一云、GPU 或推理方案已在所有任务中更优。",
+        "doNotConclude": "不能据此认定托管 Agent 已可放心交付高风险任务，或小模型已经普遍替代大模型。",
+        "useInstead": "适合先把 MLCommons 原始提交、AWS 官方文档和独立复现数据纳入验收。"
+      },
+      "topicGroups": [
+        {
+          "id": "agent",
+          "label": "核对 Agent 判断与策略控制",
+          "count": 3,
+          "itemIds": [
+            "aws-agentcore-guardrails-effects-2026-12-15",
+            "google-antigravity-science-workflows-2026-12-15",
+            "google-gemini-decision-2-2026-12-15"
+          ],
+          "meaning": "读者可用来核对：安全与平台团队检查策略 effect、置信度和人工升级。"
+        },
+        {
+          "id": "model",
+          "label": "审阅科研 Agent 工件",
+          "count": 1,
+          "itemIds": [
+            "snap-gke-rl-efficiency-2026-12-16"
+          ],
+          "meaning": "读者可用来核对：研究软件团队检查合入代码、测试和实验边界。"
+        },
+        {
+          "id": "developer-tooling",
+          "label": "评估本地生成工具",
+          "count": 1,
+          "itemIds": [
+            "nvidia-nemotron-35-decision-2026-12-15"
+          ],
+          "meaning": "读者可用来核对：前端团队检查设备覆盖、下载和许可。"
+        },
+        {
+          "id": "infrastructure",
+          "label": "复核 RL 流水线瓶颈",
+          "count": 1,
+          "itemIds": [
+            "huggingface-diffusersjs-preview-2026-12-15"
+          ],
+          "meaning": "读者可用来核对：基础设施团队复做 paired benchmark。"
+        }
+      ],
+      "trendNotes": [
+        {
+          "topic": "Agent 控制面",
+          "label": "从生成转向判断与处置",
+          "note": "跨期看，归档已记录电脑操作 Agent 扩大行动范围；本期新增两类 decision model 与四种策略 effect，把关键步骤拆成可配置控制点。",
+          "boundary": "仍需独立安全评测、阈值校准报告和真实调用日志数据。"
+        },
+        {
+          "topic": "可审计工程",
+          "label": "科研与训练优化回到工件",
+          "note": "延续归档对 Agent 工程化的关注，本期新增合入 PR 与同硬件 paired benchmark 两类可复核工件。",
+          "boundary": "尚未证明可推广，仍需上游仓库回归测试、独立复现与跨规模成本数据。"
+        }
+      ],
+      "topicContinuity": [
+        {
+          "topic": "agent",
+          "label": "Agent 从行动转向控制",
+          "status": "stronger",
+          "previousPattern": "此前归档记录 Agent 操作软件与工具调用。",
+          "currentSignal": "本期新增 decision model 和 Guardrails effect 的具体控制材料。",
+          "signalDirection": "信号增强：控制点进入路由、置信度与内容处置。",
+          "stillUnproven": "仍需第三方安全评测与生产事故记录数据。"
+        },
+        {
+          "topic": "infrastructure",
+          "label": "优化先找协调瓶颈",
+          "status": "stronger",
+          "previousPattern": "此前归档关注 RL rollout 的端到端慢尾。",
+          "currentSignal": "本期新增同硬件的前缀复用与 CPU 调度对照。",
+          "signalDirection": "信号增强：工程工件给出可复做的瓶颈解释。",
+          "stillUnproven": "仍需跨模型、跨规模的质量与成本复现数据。"
+        }
+      ],
+      "companyContinuity": [
+        {
+          "company": "Google DeepMind",
+          "label": "从模型发布延伸到科研工作流",
+          "lastMention": "此前归档记录 Google 的模型与 Agent 产品信号。",
+          "whatChanged": "本期新增 Decision 2、科研 Agent 和 GKE RL 的具体数字与工件。",
+          "stillUnproven": "仍需第三方评测和生产数据。"
+        },
+        {
+          "company": "NVIDIA",
+          "label": "Agent 专用判断模型入场",
+          "lastMention": "此前归档关注 NVIDIA 的 RL 基础设施信号。",
+          "whatChanged": "本期新增 8B Nemotron Decision 的速度与模式说明。",
+          "stillUnproven": "仍需第三方多语言和安全任务测试数据。"
+        }
+      ],
+      "sourceConcentration": {
+        "sourceId": "mixed-official",
+        "sourceName": "Google、AWS、Hugging Face、NVIDIA 官方",
+        "count": 3,
+        "share": "3/6",
+        "note": "Google 相关来源占3条，已用 AWS、Hugging Face、NVIDIA 平衡，但不能替代独立材料。",
+        "nextCheck": "补查独立评测、上游维护者记录与客户侧生产数据。"
+      },
+      "items": [
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "trustLevel": "来源层级：发布方公开原文，高可信（发布事实可核对；性能与采用效果仍待独立验证）",
+          "id": "aws-agentcore-guardrails-effects-2026-12-15",
+          "category": "policy",
+          "label": "政策",
+          "source": "AWS Machine Learning Blog",
+          "sourceName": "AWS Machine Learning Blog",
+          "sourceId": "aws-machine-learning-blog",
+          "title": "AWS 为 AgentCore 策略新增 4 种输出与输入处置动作",
+          "body": "AWS 宣布 Bedrock Guardrails 的 AgentCore Policy authoring 新增对输入、输出和工具结果的四种处置效果。",
+          "summary": "策略不再只会允许或拒绝：AgentCore 可按自然语言规则脱敏输入、脱敏/抑制输出或中断输出，把敏感内容处置前移到 Agent 的调用链。",
+          "detailBody": "AWS 表示，Bedrock Guardrails 的 AgentCore Policy authoring 增加 redactInput、redactOutput、suppressOutput 和 interruptOutput 四种 effect。前两种可对模型输入或输出做局部遮蔽，后两种分别不返回输出或停止输出流。\n\n原文示例把自然语言要求翻译为 Dogwood policy，并可把规则作用于工具输出及模型输入输出。这使团队能把号码、PII 或不符合业务条件的结果放在策略层处置，而不是只依赖应用代码逐处过滤。",
+          "trend": "Agent 治理正从“能否调用工具”细化到“调用链中哪一段内容能被保留、替换或截断”。",
+          "detailTrend": "新的 effect 让策略表达的粒度更接近数据流控制，但规则质量、误拦截率和与现有审计系统的协作仍决定实际安全性。 团队还应把模型或规则的阈值、失败样本和回退路径写入可审计日志，再用独立基准或生产回放决定是否推广。",
+          "whyItMatters": "使用 AgentCore 的团队可把高风险字段、输出中断和用户可见内容的控制点纳入策略评审。",
+          "whyRanked": "四种动作明确了可执行的处置范围，适合直接映射到企业 Agent 的数据分类与审批规则。",
+          "detailWhyRanked": "“脱敏、抑制、中断”不是同一个后果：前者保留可用结果，后两者改变用户可见行为。先把每种 effect 映射到具体数据等级，才不会把策略写成不可调试的总开关。 原文把四种动作分别对应到输入和工具回传数据，因此可以直接用来检查现有策略里哪些数据只做了脱敏、哪些应该中断。",
+          "impact": "安全团队应为四种 effect 建立测试样本、审计事件与人工复核路径。",
+          "readerUse": "平台团队可检查现有 Guardrails 是否覆盖工具回传数据，以及中断后是否保留正确的告警记录。",
+          "nextCheck": "核对 AgentCore Policy 文档、可用区域、日志字段及对复杂流式工具调用的实际行为。",
+          "claimBoundary": "这是 AWS 对产品能力的官方说明，不能证明规则在所有提示注入、PII 或业务场景下都能准确识别和处置。",
+          "provenance": "AWS Machine Learning Blog 官方发布说明：AgentCore Guardrails 新增四种 effect（处置动作）、各自的作用对象，以及 Dogwood policy 示例。",
+          "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
+          "publishedAt": "2026-12-16T04:38:00+09:00",
+          "time": "12/16 JST",
+          "companies": [
+            "AWS"
+          ],
+          "tags": [
+            "Bedrock Guardrails",
+            "AgentCore",
+            "策略治理"
+          ],
+          "keyFacts": [
+            {
+              "value": "4 种",
+              "label": "新增策略效果",
+              "note": "redactInput、redactOutput、suppressOutput、interruptOutput；AWS 官方说明"
+            },
+            {
+              "value": "2 类",
+              "label": "可处置内容路径",
+              "note": "模型输入/输出及工具输出可纳入规则作用范围"
+            },
+            {
+              "value": "Dogwood",
+              "label": "策略表示",
+              "note": "AWS 用其将自然语言策略翻译为可执行规则"
+            }
+          ],
+          "originalUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 4,
+            "narrativeStrength": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 20,
+            "note": "公开一手来源提供发布事实与具体指标；结论限于原文范围。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 16
+          },
+          "followUpQuestions": [
+            "独立基准、上游仓库或真实运行日志能否复核 AWS 为 AgentCore 策略新增 4 种输出与输入处置动作 的关键性能？",
+            "实际使用的成本、延迟、错误率与适用边界如何？"
+          ],
+          "whoShouldCare": "在企业里搭建 Agent 平台的工程团队、负责数据分级与审批规则的安全和合规团队。",
+          "topReason": "有公开一手来源和可量化工件，但仍需独立复核。"
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "trustLevel": "来源层级：发布方公开原文，高可信（发布事实可核对；性能与采用效果仍待独立验证）",
+          "id": "google-antigravity-science-workflows-2026-12-15",
+          "category": "research",
+          "label": "研究",
+          "source": "Google DeepMind Blog",
+          "sourceName": "Google DeepMind Blog",
+          "sourceId": "google-deepmind-blog",
+          "title": "Google 称 Antigravity 科研 Agent 已合入 63 个模拟软件 PR",
+          "body": "Google DeepMind 发布 Gemini 4 与 Antigravity 科研案例，包括量子证明、蛋白结构和开源模拟器优化。",
+          "summary": "Google 报告 63 个补丁已合入 8 个科学软件家族，代表性工作流平均最多快 54%；这把“科研 Agent”从演示推进到可审阅代码，但效果仍主要是 Google 与合作方材料。",
+          "detailBody": "Google 表示，Gemini in Antigravity 与维护者合作，为 10 个高被引开源模拟器中的 9 个优化，其中 63 个 pull request 已合入 CP2K、GROMACS、LAMMPS 等 8 个软件家族。其代表性工作流平均最多减少 54% 时间，个别案例最多减少 96%。\n\n同页还列出蛋白结构、酶设计和形式化量子证明案例；其中 15 个 CASP17 目标的 AlphaFold 3 TM-score 据称从 0.66 升至 0.84。Google 也强调湿实验、上游合并和可验证证明仍是信任前提。",
+          "trend": "科研 Agent 的可信度开始依赖可合入补丁、回归测试和实验验证，而不是单次模型回答。",
+          "detailTrend": "将代理产出压缩为小补丁并交由维护者合并，是比“自主发现”更可审计的协作路径；但不同项目的收益不能汇总成普适生产率。 团队还应把模型或规则的阈值、失败样本和回退路径写入可审计日志，再用独立基准或生产回放决定是否推广。",
+          "whyItMatters": "研究软件维护者和实验团队可把补丁合并率、回归测试和实验复现设为采用 Agent 的准入指标。",
+          "whyRanked": "原文同时给出上游合入数量、时间指标和实验边界，能把科研叙事转化为可检查的工程信号。",
+          "detailWhyRanked": "63 个已合入 PR 比“模型能写科学代码”更接近外部工件，但它仍不等于所有模拟器都安全提速。应先在可回滚、基准稳定的模块试验。 原文列出的是已被上游维护者合入的 PR，而不是实验室内部演示，这让外部团队可以逐个打开代码和测试记录来判断质量。",
+          "impact": "实验室应把性能提升、数值一致性和维护者审核记录共同纳入评估，而非只看生成速度。",
+          "readerUse": "科研工程团队可从已合入项目选择一个小型 benchmark，测量测试通过率与可维护性。",
+          "nextCheck": "核对各上游仓库的 PR、独立基准、CASP17 完整报告及湿实验数据的同行复查。",
+          "claimBoundary": "这是 Google 对自家模型、合作流程和案例的汇总，不能证明所有科研领域或未审阅代码都会有同等收益。",
+          "provenance": "Google DeepMind Blog 官方文章介绍：Antigravity 科研 Agent 已向 8 个软件家族合入 63 个 PR，并列出性能提升区间和案例范围。",
+          "sourceUrl": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+          "publishedAt": "2026-12-16T02:53:00+09:00",
+          "time": "12/16 JST",
+          "companies": [
+            "Google DeepMind"
+          ],
+          "tags": [
+            "Gemini 4",
+            "Antigravity",
+            "科研 Agent"
+          ],
+          "keyFacts": [
+            {
+              "value": "63 个",
+              "label": "已合入 pull request",
+              "note": "Google 称跨 8 个开源模拟软件家族"
+            },
+            {
+              "value": "最多 54%",
+              "label": "代表性工作流平均省时",
+              "note": "Google 表述为 representative workflows 的最高平均值"
+            },
+            {
+              "value": "0.66 → 0.84",
+              "label": "CASP17 平均 TM-score",
+              "note": "Google 对 15 个目标的 AlphaFold 3 工作流报告"
+            },
+            {
+              "value": "10,000+",
+              "label": "试点研究人员",
+              "note": "Google 称覆盖 100 多个国家/地区"
+            }
+          ],
+          "originalUrl": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 4,
+            "narrativeStrength": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 20,
+            "note": "公开一手来源提供发布事实与具体指标；结论限于原文范围。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 16
+          },
+          "followUpQuestions": [
+            "独立基准、上游仓库或真实运行日志能否复核 Google 称 Antigravity 科研 Agent 已合入 63 个模拟软件 PR 的关键性能？",
+            "实际使用的成本、延迟、错误率与适用边界如何？"
+          ],
+          "whoShouldCare": "维护科学计算或模拟软件的研发团队、评估科研 Agent 的实验室工程负责人。",
+          "topReason": "有公开一手来源和可量化工件，但仍需独立复核。"
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "厂商主张",
+          "trustLevel": "来源层级：发布方公开原文，高可信（发布事实可核对；性能与采用效果仍待独立验证）",
+          "id": "snap-gke-rl-efficiency-2026-12-16",
+          "category": "tool",
+          "label": "工具",
+          "source": "Google Cloud AI & Machine Learning Blog",
+          "sourceName": "Google Cloud AI & Machine Learning Blog",
+          "sourceId": "google-cloud-ai-blog",
+          "title": "Snap 与 Google Cloud 称同一 8×H100 节点把推荐 RL 步耗从 53.4 秒降至 19.9 秒",
+          "body": "Google Cloud 介绍 Snap 在 GKE 上优化视频推荐强化学习训练的案例。",
+          "summary": "在受控的单节点对照中，两项调优把 RL step 加速 2.68 倍、估算 GPU-hour 降 63%；瓶颈不是 GPU 算力，而是重复前缀计算和 Ray 头节点的 CPU 调度。",
+          "detailBody": "Google Cloud 表示，Snap 在同一 8-GPU H100 GKE 节点、约 800-token 输入与匹配批量下，把 RL step 从 53.4 秒缩短到 19.9 秒。500 steps 的估算从 7.4 小时降到 2.8 小时，GPU-hours 从 59.3 降至 22.1。\n\n方案包括用 PrefixGrouper 复用 32 个候选共享的输入计算，并让 Ray head pod 不再调度工作。文中强调该 benchmark 不证明推荐质量、安全结果或生产表现等价，历史 16-GPU 参考也并非受控比较。",
+          "trend": "RL 训练优化的收益可能先来自删掉重复计算与协调瓶颈，而非继续堆 GPU。",
+          "detailTrend": "当长输入配很短输出时，token 形状和调度策略比“每张卡更快”更关键；这仍只是特定工作负载的工程案例。 团队还应把模型或规则的阈值、失败样本和回退路径写入可审计日志，再用独立基准或生产回放决定是否推广。",
+          "whyItMatters": "运营推荐或分类式 RL 的团队可审查 prefix 复用、CPU 调度和生成阶段慢尾，再决定是否扩容。",
+          "whyRanked": "给出了相同硬件的 paired 基准、分阶段时间和明确的不等价边界，便于复核而非只接受“快 2.7 倍”。",
+          "detailWhyRanked": "这个案例最有用的反直觉点是 GPU 没吃满不是因为卡不够，而是 CPU 与重复前缀拖住了流水线。先 profile 再采购，通常比先加卡更稳。 原文同时给出分阶段耗时和 GPU-hours，读者可以看出节省主要来自推理阶段的前缀复用，而不是换了更快的硬件。",
+          "impact": "基础设施验收应同时记录训练、生成、CPU 调度和质量等价性，而不只看整体 wall-clock。",
+          "readerUse": "工程团队可用自己的长输入/短输出任务复做 paired A/B，并验证 reward、数值一致性与成本。",
+          "nextCheck": "检查 veRL 配置、补丁可复现性、更多节点规模和推荐质量/安全指标的独立报告。",
+          "claimBoundary": "这是 Google Cloud 与 Snap 的单一案例；不能证明优化能迁移到其他模型、RL 框架、数据分布或生产 SLA。",
+          "provenance": "Google Cloud AI & Machine Learning Blog 官方案例中的厂商主张：Snap 称同一 8×H100 节点上推荐 RL 步耗从 53.4 秒降到 19.9 秒（2.68 倍），GPU-hours 从 59.3 降到 22.1，并说明两项推理优化。",
+          "sourceUrl": "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/",
+          "publishedAt": "2026-12-16T02:00:00+09:00",
+          "time": "12/16 JST",
+          "companies": [
+            "Snap",
+            "Google Cloud"
+          ],
+          "tags": [
+            "GKE",
+            "强化学习",
+            "H100"
+          ],
+          "keyFacts": [
+            {
+              "value": "53.4 → 19.9 秒",
+              "label": "单步训练时间",
+              "note": "同一 8×H100 节点的 paired 基准"
+            },
+            {
+              "value": "2.68×",
+              "label": "端到端 step 加速",
+              "note": "Google Cloud 与 Snap 对受控配置的报告"
+            },
+            {
+              "value": "63%",
+              "label": "估算 GPU-hour 减少",
+              "note": "500 steps 从 59.3 降至 22.1 GPU-hours"
+            },
+            {
+              "value": "32 个",
+              "label": "每输入候选数",
+              "note": "共享前缀计算的 beam-search 设置"
+            }
+          ],
+          "originalUrl": "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 4,
+            "narrativeStrength": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 20,
+            "note": "公开一手来源提供发布事实与具体指标；结论限于原文范围。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 16
+          },
+          "followUpQuestions": [
+            "独立基准、上游仓库或真实运行日志能否复核 Snap 与 Google Cloud 称同一 8×H100 节点把推荐 RL 步耗从 53.4 秒降至 19.9 秒 的关键性能？",
+            "实际使用的成本、延迟、错误率与适用边界如何？"
+          ],
+          "whoShouldCare": "负责推荐系统或强化学习训练的工程团队、管理 GPU 预算和集群采购的基础设施负责人。",
+          "topReason": "有公开一手来源和可量化工件，但仍需独立复核。"
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "厂商主张",
+          "trustLevel": "来源层级：发布方公开原文，高可信（发布事实可核对；性能与采用效果仍待独立验证）",
+          "id": "nvidia-nemotron-35-decision-2026-12-15",
+          "category": "model",
+          "label": "模型",
+          "source": "NVIDIA Technical Blog",
+          "sourceName": "NVIDIA Technical Blog",
+          "sourceId": "nvidia-technical-blog",
+          "title": "NVIDIA 推出开源 8B Nemotron 3.5 Decision，主打 Agent 的低延迟判断",
+          "body": "NVIDIA 发布 Nemotron 3.5 Decision，用于 Agent 的工具选择、安全检查和重排等有限选项判断。",
+          "summary": "该 8B 模型直接返回选项概率而非生成文字；NVIDIA 称在 RTX PRO 6000 上单次决策中位延迟约 18 毫秒，但排行榜和客户效果仍需独立复核。",
+          "detailBody": "NVIDIA 将 Nemotron 3.5 Decision 定义为可自定义的 8B decision model，输入状态、问题和选项后返回每个选项的概率。其 fast mode 可在同一次输入读取中回答多题，accurate mode 则把每题与状态一起处理。\n\nNVIDIA 称它在 Hugging Face Decision Index 的 5B–10B 规模中延迟最低，RTX PRO 6000 上中位单项约 18ms；文章还引用 EXO Labs local.ai 基准，并转述 CrowdStrike 的特定数据集结果。",
+          "trend": "低成本的判定模型正在成为 Agent 控制链上的专用组件，而不是由通用 LLM 处理每一个二元问题。",
+          "detailTrend": "判定模型正在从通用 LLM 中拆出来，成为 Agent 控制链上的专用组件：概率输出便于按置信度把样本升级给大模型或人工，但安全分类的漏检成本无法从单个排行榜推断。 原文的两种运行模式本身就是速度与准确度的取舍，选哪一种取决于漏检的代价。",
+          "whyItMatters": "搭建 Agent 工具调用、提示注入预筛或检索重排的团队，可把它加入小模型候选并实测误报与漏报。",
+          "whyRanked": "模型大小、模式和延迟数字具体，且连接了安全检查这一高频 Agent 控制点。",
+          "detailWhyRanked": "18ms 的价值取决于阈值校准：若将不确定样本静默放行，速度会损害安全；若全部升级人工，速度又不产生业务价值。 原文给出 8B 参数、两种模式和约 18ms 延迟，因为数字具体，团队可以用自己的调用日志直接比对。",
+          "impact": "安全团队应按攻击类型单独测 ROC、误报率和人工升级率。",
+          "readerUse": "工程团队可用回放的工具调用日志，比较 fast/accurate mode 的端到端延迟与判定质量。",
+          "nextCheck": "核对模型权重、许可证、Decision Index 原始条目及独立的安全和多语言测试。",
+          "claimBoundary": "延迟、排行榜位置和客户案例由 NVIDIA 转述，不能证明模型在所有硬件、语言或安全任务中同样准确。",
+          "provenance": "NVIDIA Technical Blog 发布的厂商主张：8B 的 Nemotron 3.5 Decision 模型提供 fast 与 accurate 两种运行模式，延迟约 18ms，并引用了排行榜来源。",
+          "sourceUrl": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+          "publishedAt": "2026-12-16T01:00:00+09:00",
+          "time": "12/16 JST",
+          "companies": [
+            "NVIDIA"
+          ],
+          "tags": [
+            "Nemotron",
+            "Decision model",
+            "Agent 安全"
+          ],
+          "keyFacts": [
+            {
+              "value": "8B",
+              "label": "模型规模",
+              "note": "NVIDIA 对 Nemotron 3.5 Decision 的官方描述"
+            },
+            {
+              "value": "约 18 ms",
+              "label": "单次决策中位延迟",
+              "note": "NVIDIA 称在一张 RTX PRO 6000 上测得"
+            },
+            {
+              "value": "2 种",
+              "label": "运行模式",
+              "note": "fast 共享一次输入读取；accurate 为每题结合状态"
+            }
+          ],
+          "originalUrl": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 4,
+            "narrativeStrength": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 20,
+            "note": "公开一手来源提供发布事实与具体指标；结论限于原文范围。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 16
+          },
+          "followUpQuestions": [
+            "独立基准、上游仓库或真实运行日志能否复核 NVIDIA 推出开源 8B Nemotron 3.5 Decision，主打 Agent 的低延迟判断 的关键性能？",
+            "实际使用的成本、延迟、错误率与适用边界如何？"
+          ],
+          "whoShouldCare": "在 Agent 里做安全检查和工具调用判定的工程团队、关注推理延迟与成本的平台负责人。",
+          "topReason": "有公开一手来源和可量化工件，但仍需独立复核。"
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "trustLevel": "来源层级：发布方公开原文，高可信（发布事实可核对；性能与采用效果仍待独立验证）",
+          "id": "google-gemini-decision-2-2026-12-15",
+          "category": "model",
+          "label": "模型",
+          "source": "Google DeepMind Blog",
+          "sourceName": "Google DeepMind Blog",
+          "sourceId": "google-deepmind-blog",
+          "title": "Google 发布 Gemini Decision 2：把多模态判定压到 120–170 毫秒",
+          "body": "Google DeepMind 发布 Gemini Decision 2，用一次前向计算返回多项选择、是非或量表问题的概率。",
+          "summary": "它不是生成长回答，而是对同一份文本、图像、音频、视频或 PDF 并行打分；Google 称延迟降至 120–170 毫秒，并维持每百万输入 token 0.10 美元、输出免费。",
+          "detailBody": "Google 称 Gemini Decision 2 以输入材料、固定问题和选项为单位直接返回概率，不产生逐词输出。可用于长文档合规检查、视频状态验证、Agent 工具选择和检索重排；支持最长 256K 上下文。\n\nGoogle 报告 Artificial Analysis Decision Index 得分 79，并称已有团队经 Decisions API 累计评分超过 300 亿次；该模型现可在 AI Studio 使用，并在 Gemini for business 公测。",
+          "trend": "Agent 栈可能把大量“小判断”从通用生成模型中拆出，形成单独的低延迟判定层。",
+          "detailTrend": "当一个输入要回答数十个固定问题时，共享输入计算会改变成本结构；判断正在从生成模型里拆成可返回概率的独立接口，概率校准、阈值设定和错判责任随之转到业务方手里。 原文给出的 120–170 毫秒和 256K 上下文，说明它面向的是长输入、多判定的批量场景。",
+          "whyItMatters": "做路由、审核或屏幕状态检查的团队可以比较判定模型与生成式调用的成本、延迟和人工升级率。",
+          "whyRanked": "价格、延迟、上下文长度和部署状态同时明确，是可落到架构选型表的官方模型发布。",
+          "detailWhyRanked": "真正的变化不是又多一个聊天模型，而是把“是否调用工具、是否升级人工”变成可返回置信度的独立接口。若阈值设计错误，毫秒级决策只会更快地放大误判。 原文同时公布了定价、79 分和延迟区间，因为这些数字都来自发布方，它们适合用来做初步选型，而不是最终结论。",
+          "impact": "需要为低置信度、冲突问题与高风险动作保留升级到更强模型或人工的回退。",
+          "readerUse": "工程团队可用同一批真实工单或文档测量判定准确率、p95 延迟和人工复核节省。",
+          "nextCheck": "查看 API 速率限制、区域、数据使用条款及第三方在真实审核任务上的校准测试。",
+          "claimBoundary": "Google 的指数分数、延迟和 300 亿次用量均来自发布方；不能证明其在所有语言、业务规则或高风险决策中更准确。",
+          "provenance": "Google DeepMind Blog 官方发布页说明：Gemini Decision 2 模型的上线状态、定价、79 分、120–170 毫秒延迟和 256K 上下文。",
+          "sourceUrl": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+          "publishedAt": "2026-12-15T18:55:00+09:00",
+          "time": "12/15 JST",
+          "companies": [
+            "Google DeepMind"
+          ],
+          "tags": [
+            "Gemini",
+            "Decision model",
+            "Agent 路由"
+          ],
+          "keyFacts": [
+            {
+              "value": "79",
+              "label": "Decision Index 得分",
+              "note": "Google 引述 Artificial Analysis 指数"
+            },
+            {
+              "value": "120–170 ms",
+              "label": "端到端 API 延迟",
+              "note": "Google 对 Gemini Decision 2 的发布方测量"
+            },
+            {
+              "value": "256K",
+              "label": "最长上下文",
+              "note": "Google 所述单次请求的长文档判定范围"
+            },
+            {
+              "value": "$0.10 / 1M",
+              "label": "输入 token 定价",
+              "note": "Google 公布；输出 token 不收费"
+            }
+          ],
+          "deepSections": [
+            {
+              "heading": "变化",
+              "body": "Decision 2 将固定问题的概率判断从生成式回答中单独抽出。"
+            },
+            {
+              "heading": "数字",
+              "body": "Google 公布 79 分、120–170 毫秒和 256K 上下文。"
+            },
+            {
+              "heading": "场景",
+              "body": "可先用于工具路由、文档审核和多模态状态检查。"
+            },
+            {
+              "heading": "边界",
+              "body": "性能和用量来自发布方，阈值与校准需由使用者实测。"
+            }
+          ],
+          "originalUrl": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 4,
+            "narrativeStrength": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 20,
+            "note": "公开一手来源提供发布事实与具体指标；结论限于原文范围。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 16
+          },
+          "followUpQuestions": [
+            "独立基准、上游仓库或真实运行日志能否复核 Google 发布 Gemini Decision 2：把多模态判定压到 120–170 毫秒 的关键性能？",
+            "实际使用的成本、延迟、错误率与适用边界如何？"
+          ],
+          "whoShouldCare": "设计 Agent 架构、需要做工具调用与人工升级判定的产品和工程团队。",
+          "topReason": "有公开一手来源和可量化工件，但仍需独立复核。"
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "trustLevel": "来源层级：发布方公开原文，高可信（发布事实可核对；性能与采用效果仍待独立验证）",
+          "id": "huggingface-diffusersjs-preview-2026-12-15",
+          "category": "tool",
+          "label": "工具",
+          "source": "Hugging Face Blog",
+          "sourceName": "Hugging Face Blog",
+          "sourceId": "huggingface-blog",
+          "title": "Hugging Face 发布 Diffusers.js 预览版：浏览器本地跑图像、视频与音乐生成",
+          "body": "Hugging Face 发布 Diffusers.js，利用 WebGPU 在浏览器本地运行扩散模型。",
+          "summary": "新库让图像、短视频和音乐生成可留在设备 GPU 上执行，不必发送提示词到服务端；代价是首次下载通常为数 GB，且 API 仍在预览期。",
+          "detailBody": "Diffusers.js 直接读取 Hub 上的 safetensors、GGUF、MLX 与 bitsandbytes NF4 等原始格式，覆盖 8 个模型家族：图像、Wan 2.1 视频与 ACE-Step 1.5 音乐。Hugging Face 表示其基于 257 个 WebGPU kernels。\n\n官方说明推荐 Chrome 或 Edge 等 Chromium 浏览器；模型权重首次下载通常数 GB并缓存到本地，预览 API 可能变更。示例模型下载量从 3.6GB 到 13.1GB，浏览器端隐私收益必须与终端能力和许可证限制一起评估。",
+          "trend": "生成式多媒体工具正把“云端 API 调用”扩展为“本地浏览器推理”的开发选项。",
+          "detailTrend": "本地执行降低提示词和输出离开设备的需要，却把显存、下载、浏览器兼容性和模型许可交给终端治理。 团队还应把模型或规则的阈值、失败样本和回退路径写入可审计日志，再用独立基准或生产回放决定是否推广。",
+          "whyItMatters": "有隐私或离线需求的前端团队可评估 WebGPU 推理，但须先测目标设备与模型权重分发成本。",
+          "whyRanked": "它给出支持模型、权重体积、浏览器限制与预览状态，足以做一次具体可行性评估。",
+          "detailWhyRanked": "“无服务器、无 API key”并不自动等于可部署：9–13GB 权重、设备差异和受限许可证会先决定产品覆盖面。 因为原文写明了 8 个模型家族、257 个 kernels 和各自的下载体积，读者可以先按目标设备筛掉跑不动的模型再评估。",
+          "impact": "前端架构需新增设备能力检查、缓存清理、版本锁定及模型许可证告知。",
+          "readerUse": "前端与开发者团队可在一台目标机上测冷启动、缓存后延迟、显存占用和离线行为。",
+          "nextCheck": "跟踪稳定版 API、跨浏览器兼容性、模型权重签名和真实设备基准。",
+          "claimBoundary": "本地运行、模型支持和性能描述来自 Hugging Face；不能证明所有浏览器、GPU 或模型许可证均适合生产。",
+          "provenance": "Hugging Face Blog 官方博客发布 Diffusers.js 预览版：支持 8 个模型家族、257 个 WebGPU kernels，并说明了各模型的下载体积。",
+          "sourceUrl": "https://huggingface.co/blog/diffusersjs",
+          "publishedAt": "2026-12-15T09:00:00+09:00",
+          "time": "12/15 JST",
+          "companies": [
+            "Hugging Face"
+          ],
+          "tags": [
+            "Diffusers.js",
+            "WebGPU",
+            "本地生成"
+          ],
+          "keyFacts": [
+            {
+              "value": "8 个",
+              "label": "支持模型家族",
+              "note": "Hugging Face 列举图像、视频和音乐模型"
+            },
+            {
+              "value": "257 个",
+              "label": "WebGPU kernels",
+              "note": "官方称发布时可用于 Diffusers.js"
+            },
+            {
+              "value": "3.6–13.1 GB",
+              "label": "示例模型下载量",
+              "note": "官方表格中不同图像模型的权重体积"
+            },
+            {
+              "value": "预览",
+              "label": "发布状态",
+              "note": "API 可能随版本变动，官方建议固定精确版本"
+            }
+          ],
+          "originalUrl": "https://huggingface.co/blog/diffusersjs",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 4,
+            "narrativeStrength": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 20,
+            "note": "公开一手来源提供发布事实与具体指标；结论限于原文范围。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 16
+          },
+          "followUpQuestions": [
+            "独立基准、上游仓库或真实运行日志能否复核 Hugging Face 发布 Diffusers.js 预览版：浏览器本地跑图像、视频与音乐生成 的关键性能？",
+            "实际使用的成本、延迟、错误率与适用边界如何？"
+          ],
+          "whoShouldCare": "正在评估在浏览器里本地运行图像或视频生成的前端团队、关心隐私和推理成本的产品团队。",
+          "topReason": "有公开一手来源和可量化工件，但仍需独立复核。"
+        }
+      ]
+    },
     {
       "id": "news-0800-2026-12-15",
       "date": "2026-12-15",
