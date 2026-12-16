@@ -1,3 +1,12 @@
+## 2026-12-16 18:55 JST｜09点半新闻情报更新（仅 RSS，延迟运行）
+
+- Sources：`collect-candidates --days 4` 读取 26/35 个 RSS（arXiv 多个分类 403/超时、VentureBeat 429、Google Cloud Release Notes 404），列出 89 条未发布候选。X 打开后跳转登录页（登录失效），按规则未尝试登录，本期没有使用 X 线索。
+- 收录 5 条，均打开原文核对：OpenAI 企业 AI 用量报告（深读，含用量对比图）、英国 CMA 要求 Meta 让第三方 AI 助手继续接入 WhatsApp（TechCrunch，已对照 gov.uk 上的 CMA 新闻稿）、Google Lyria 4 音乐模型、Goodfire 2 亿美元 C 轮（TechCrunch，估值为 Semafor 转引）、Allstate 在 SEC 文件中披露疑似 AI 驱动攻击（TechCrunch）。
+- 放弃：★ Gemini 4 科研（已在 17点版收录）；★ Google Cloud Agents CLI（教程类）；Meta Muse 进入印度（区域扩张，和 CMA 条目重复主题）；NVIDIA 暂停对华出货（"reportedly"，未见官方确认）；METR 隐藏任务研究、NYT 与 Google 授权、Gemini Mac 电脑操作免费（The Verge 无法打开，未找到其他已登记原文）；OpenAI/AWS/Google Cloud 客户案例、OpenAI 观点文章、Wikimedia 成本、编码 Agent 攻击（媒体单一来源，细节不足）。
+- 网站可见变化：首页、归档和详情页新增 12月16日 09点半一期 5 条；OpenAI 企业数据详情页有 5 节逐节拆解和用量对比图。
+- Verification：`validate-data`、`build-derived-data --check`、`validate-pages`、`check-top3-cues` 通过；`validate-site` 报 4 条首页断言，与运行前 HEAD 完全相同（含 Hero stats 一条，非本次新增）。
+- Commit note：【新闻更新】发布09点半AI新闻：5条企业Agent与监管安全信号。
+
 ## 2026-12-15 09:30 JST｜09点半新闻情报更新（X 线索 + RSS）
 
 - Sources：`collect-candidates --days 4` 读取 29/35 个 RSS（arXiv cs.CV/CR/SE/MA 403、VentureBeat 429、Google Cloud Release Notes 404），列出 70 条未发布候选。X（已登录，只读）检查了官方账号最新帖、高互动技术帖和 @arena / @ArtificialAnlys 评测帖。

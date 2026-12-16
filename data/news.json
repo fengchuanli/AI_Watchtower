@@ -5,274 +5,535 @@
   "sourceCount": 133,
   "categories": [
     {
+      "id": "research",
+      "label": "研究",
+      "description": "本期用于核对 OpenAI 企业用量数据；数字只覆盖其企业客户，仍需独立调查验证。"
+    },
+    {
       "id": "policy",
       "label": "政策",
-      "description": "本期用于核对 AWS AgentCore 策略控制的四种处置动作；仍需第三方安全评测。"
-    },
-    {
-      "id": "tool",
-      "label": "工具",
-      "description": "本期用于检查 Diffusers.js 浏览器本地生成与 GKE 上的 RL 工程优化；仍需独立复现。"
-    },
-    {
-      "id": "product",
-      "label": "产品",
-      "description": "本期用于核对 AWS 托管 Agent 的工具权限、会话保存与删除责任；仍需正式 SLA 和审计记录。"
+      "description": "本期用于检查英国 CMA 对 WhatsApp 助手准入的临时措施与 Allstate 攻击披露；最终认定仍需监管文件。"
     },
     {
       "id": "model",
       "label": "模型",
-      "description": "本期用于核对 Gemini Decision 2 与 Nemotron 3.5 Decision 的延迟和判定质量；仍需独立基准验证。"
-    },
-    {
-      "id": "research",
-      "label": "研究",
-      "description": "本期用于评估 Google Antigravity 科研 Agent 合入代码的测试与可维护性；仍不证明生产收益，需外部复现。"
+      "description": "本期用于核对 Lyria 4 的编辑能力与上线渠道；效果仍需独立评测。"
     },
     {
       "id": "funding",
       "label": "融资",
-      "description": "本期用于筛选融资信号，读者可用来检查待补证的线索；当前无独立新事实，仍需官方原文或第三方验证。"
+      "description": "本期用于筛选 AI 安全审计融资信号；Goodfire 估值为媒体转引，仍需公司确认。"
+    },
+    {
+      "id": "product",
+      "label": "产品",
+      "description": "本期无新增产品条目，可用于筛选归档；新信号仍需官方原文确认。"
+    },
+    {
+      "id": "tool",
+      "label": "工具",
+      "description": "本期无新增工具条目，可用于筛选归档；新信号仍需官方原文确认。"
     }
   ],
   "updatedAt": "2026-12-16",
-  "editorNote": "17点版收录6条公开一手信号：以可执行策略、决策模型、合入代码和受控基准说明 Agent 进入控制面与工程化阶段。",
+  "editorNote": "09点半版收录5条：OpenAI 企业数据显示 Agent 已成企业 AI 主力，监管、融资与安全事件同时围绕 Agent 展开。",
   "edition": {
-    "id": "news-1700-2026-12-16",
+    "id": "news-0930-2026-12-16",
     "date": "2026-12-16",
     "timezone": "Asia/Tokyo",
     "archiveStatus": "published",
-    "archiveLabel": "12月16日｜17点情报版",
-    "itemCount": 6,
-    "note": "新增6条决策模型、科研 Agent、浏览器端生成、治理与 RL 基础设施信号。",
-    "operationalStatus": "已拉取 origin/main；近4日 RSS 采集成功，逐条核读 AWS、Google、Hugging Face、NVIDIA 的公开来源并完成归档去重。",
-    "editorialInterpretation": "本期发布6条安全非重复信号；少于10条是质量门槛结果，未用旧稿、付费墙、登录墙、社区讨论、未经核实传闻或薄弱营销材料补数。厂商效果仅限原文范围。",
+    "archiveLabel": "12月16日｜09点半情报版",
+    "itemCount": 5,
+    "note": "新增5条：企业 AI 差距数据、英国监管 WhatsApp AI 助手准入、Lyria 4 音乐模型、AI 安全审计融资与 AI 网络攻击披露。",
+    "operationalStatus": "已拉取 origin/main；近4日 RSS 读取 26/35 个源；X 登录失效，本期未使用 X 线索；逐条核读官方原文或媒体公开页并完成归档去重。",
+    "editorialInterpretation": "本期发布5条安全非重复信号；少于10条是质量门槛结果，未用客户案例、传闻、付费墙或无法打开的页面补数。厂商数字仅限原文口径。",
     "readerFrame": {
-      "headline": "Agent 的“判断层”开始拆出，科研与运行时要回到可复核工件。",
-      "whyItMatters": "决策模型压低控制链延迟；科研 Agent 的价值取决于合入补丁与实验；策略层和 RL 流水线暴露新控制点。",
+      "headline": "Agent 成了企业 AI 的主力，入口之争和攻击风险一起到来。",
+      "whyItMatters": "OpenAI 数据显示 Agent 已占企业 token 的四分之三；英国监管抢在入口定型前介入；AI 驱动的攻击进入上市公司披露。",
       "useThisIssueFor": [
-        "平台与安全团队核对 Agent 阈值、策略和人工升级。",
-        "科研与基础设施团队复做补丁、测试和受控基准。"
+        "管理团队对照电脑操作、插件、技能三项使用率，判断自家处在哪一档。",
+        "安全与合规团队把 AI 驱动攻击写进演练和披露预案。"
       ],
       "notProvenYet": [
-        "不能把厂商延迟、排行榜或案例直接读成跨场景生产收益。",
-        "不能以本地浏览器生成或策略 effect 推断默认合规。"
+        "不能把 token 用量差距读成效率或利润差距。",
+        "不能把 CMA 临时措施读成 Meta 已被认定违法。"
       ],
       "mobile": {
-        "headline": "Agent 的判断层正在独立",
-        "summary": "本期 6 条：Agent 安全策略、决策模型、浏览器本地生成与 RL 工程。",
+        "headline": "企业 AI 差距在拉大",
+        "summary": "本期 5 条：企业 Agent 数据、助手准入、音乐模型、审计融资与 AI 攻击。",
         "primaryUses": [
-          "工程团队测阈值",
-          "平台团队查控制面"
+          "管理团队对照用量差距",
+          "安全团队更新演练假设"
         ],
-        "proofBoundary": "发布方给出的速度与分数，尚未经过独立基准和生产日志复核。"
+        "proofBoundary": "OpenAI 数据只含自家客户，不能代表全行业效率。"
       }
     },
     "changeSummary": {
-      "headline": "12月16日17点新增决策模型、科研 Agent 与运行时治理信号",
+      "headline": "12月16日09点半新增企业 Agent 数据、AI 助手准入与安全信号",
       "freshFacts": [
-        "AWS 官方新增四种 AgentCore Guardrails 处置效果。",
-        "本期新增：Google 官方发布 Gemini Decision 2 并公布 79 分与 120–170ms。",
-        "本期新增：Hugging Face、NVIDIA 与 Google Cloud 发布本地生成、8B 决策模型和 8×H100 RL 对照材料。"
+        "本期新增：OpenAI 公布前沿企业与普通企业的用量差距从 4.9 倍扩大到 8.1 倍。",
+        "本期新增：英国 CMA 对 Meta 采取临时措施，要求 WhatsApp 继续接入第三方 AI 助手。",
+        "本期新增：Google 发布 Lyria 4，Goodfire 融资 2 亿美元，Allstate 披露疑似 AI 驱动攻击。"
       ],
       "repeatedContext": [
-        "延续 Agent 从能力展示转向路由、数据流控制和可审计工程工件的趋势。",
-        "旧问题仍是：发布方性能和采用效果需由独立基准、代码或生产日志验证。"
+        "延续 Agent 从演示走向日常工作的趋势，本期补上了企业层面的用量数据。",
+        "旧问题仍是：厂商数字需要独立调查和客户侧数据验证。"
       ]
     },
     "coverageMix": [
       {
-        "label": "评估 Agent 判断与治理",
-        "count": 3,
-        "meaning": "团队可用来检查路由、低置信度升级、输入输出处置与安全阈值。"
-      },
-      {
-        "label": "核对科研与基础设施工件",
+        "label": "评估企业 Agent 与创作工具",
         "count": 2,
-        "meaning": "团队可用来检查合入补丁、受控 benchmark 与质量等价性。"
+        "meaning": "管理与创作团队可用来评估 Agent 用法深度和音乐模型能否进制作流程。"
       },
       {
-        "label": "评估本地生成部署",
-        "count": 1,
-        "meaning": "团队可用来检查浏览器设备、缓存、许可证与隐私边界。"
+        "label": "核对监管、融资与安全披露",
+        "count": 3,
+        "meaning": "合规与安全团队可用来更新分发渠道、外部审计和事件披露清单。"
       }
     ],
     "sourceFamilies": [
       {
         "family": "official",
-        "label": "公司官方与技术原文",
-        "count": 6,
-        "role": "可核对产品发布、案例数字与工程描述；不替代独立生产证据。"
+        "label": "公司官方原文",
+        "count": 2,
+        "role": "可核对数据口径、规格和上线范围；不替代独立评测。"
+      },
+      {
+        "family": "reliable_media",
+        "label": "可靠媒体报道",
+        "count": 3,
+        "role": "提供监管、融资和安全事件事实；完整内容请读原文。"
       }
     ],
     "sourceRisk": {
-      "label": "官方来源集中，案例与性能需外部对照",
-      "note": "来源家族全部为官方/技术原文，且 Google 相关来源占3条；发布事实可核对，性能与案例仍需独立证据。",
-      "nextCheck": "优先核对模型/代码原始仓库、上游 PR、第三方基准和真实运行日志。"
+      "label": "媒体来源占 3 条，其中 1 条已对照监管原文",
+      "note": "CMA 一条已对照 gov.uk 新闻稿；Goodfire 估值与 Allstate 攻击性质分别依赖 Semafor 报道和公司初步判断。",
+      "nextCheck": "补查 Allstate 的 SEC 8-K 原文、Goodfire 官方公告和 CMA 案件页。"
     },
     "overreadBoundary": {
-      "label": "不要把可复述的技术细节读成已验证的生产收益",
-      "body": "本期可用于更新治理和验收清单，不用于断定某一云、GPU 或推理方案已在所有任务中更优。",
-      "doNotConclude": "不能据此认定托管 Agent 已可放心交付高风险任务，或小模型已经普遍替代大模型。",
-      "useInstead": "适合先把 MLCommons 原始提交、AWS 官方文档和独立复现数据纳入验收。"
+      "label": "不要把用量读成成效",
+      "body": "本期可用于判断企业 AI 的走向和新风险，不用于断定哪家公司已经因 AI 更赚钱。",
+      "doNotConclude": "不能据此认定 token 消耗高就是领先，或 AI 攻击已有明确技术证据。",
+      "useInstead": "先对照独立调查和监管原文，再决定投入和预案。"
     },
     "topicGroups": [
       {
-        "id": "agent",
-        "label": "核对 Agent 判断与策略控制",
+        "id": "enterprise",
+        "label": "看清企业 Agent 采用差距",
+        "count": 1,
+        "itemIds": [
+          "openai-enterprise-ai-frontier-gap-2026-12-15"
+        ],
+        "meaning": "读者可用来核对：自家员工用了哪些 Agent 功能。"
+      },
+      {
+        "id": "policy",
+        "label": "跟踪助手准入、审计与安全披露",
         "count": 3,
         "itemIds": [
-          "aws-agentcore-guardrails-effects-2026-12-15",
-          "google-antigravity-science-workflows-2026-12-15",
-          "google-gemini-decision-2-2026-12-15"
+          "uk-cma-meta-whatsapp-rival-ai-agents-2026-12-15",
+          "goodfire-series-c-200m-2026-12-16",
+          "allstate-ai-driven-cyberattack-8k-2026-12-16"
         ],
-        "meaning": "读者可用来核对：安全与平台团队检查策略 effect、置信度和人工升级。"
+        "meaning": "读者可用来核对：分发渠道风险、外部审计与事件披露时限。"
       },
       {
         "id": "model",
-        "label": "审阅科研 Agent 工件",
+        "label": "试用可编辑音乐模型",
         "count": 1,
         "itemIds": [
-          "snap-gke-rl-efficiency-2026-12-16"
+          "google-lyria-4-music-model-2026-12-15"
         ],
-        "meaning": "读者可用来核对：研究软件团队检查合入代码、测试和实验边界。"
-      },
-      {
-        "id": "developer-tooling",
-        "label": "评估本地生成工具",
-        "count": 1,
-        "itemIds": [
-          "nvidia-nemotron-35-decision-2026-12-15"
-        ],
-        "meaning": "读者可用来核对：前端团队检查设备覆盖、下载和许可。"
-      },
-      {
-        "id": "infrastructure",
-        "label": "复核 RL 流水线瓶颈",
-        "count": 1,
-        "itemIds": [
-          "huggingface-diffusersjs-preview-2026-12-15"
-        ],
-        "meaning": "读者可用来核对：基础设施团队复做 paired benchmark。"
+        "meaning": "读者可用来核对：逐段修改是否适合自己的制作流程。"
       }
     ],
     "trendNotes": [
       {
-        "topic": "Agent 控制面",
-        "label": "从生成转向判断与处置",
-        "note": "跨期看，归档已记录电脑操作 Agent 扩大行动范围；本期新增两类 decision model 与四种策略 effect，把关键步骤拆成可配置控制点。",
-        "boundary": "仍需独立安全评测、阈值校准报告和真实调用日志数据。"
+        "topic": "企业 Agent",
+        "label": "从聊天转向托付任务",
+        "note": "跨期看，归档已记录 Skydive 等电脑操作 Agent；本期 OpenAI 数据显示 Agent 产品已占企业输出 token 的 76%。",
+        "boundary": "数据来自单一厂商自有客户，仍需独立调查交叉验证。"
       },
       {
-        "topic": "可审计工程",
-        "label": "科研与训练优化回到工件",
-        "note": "延续归档对 Agent 工程化的关注，本期新增合入 PR 与同硬件 paired benchmark 两类可复核工件。",
-        "boundary": "尚未证明可推广，仍需上游仓库回归测试、独立复现与跨规模成本数据。"
+        "topic": "AI 助手入口",
+        "label": "监管开始管分发渠道",
+        "note": "此前归档记录 Muse 与 Instinct 的产品竞争；本期 CMA 把 WhatsApp 准入当作竞争问题处理。",
+        "boundary": "临时措施不能预判结果，仍需 CMA 调查文件与最终认定。"
       }
     ],
     "topicContinuity": [
       {
-        "topic": "agent",
-        "label": "Agent 从行动转向控制",
+        "topic": "enterprise",
+        "label": "Agent 进入企业日常",
         "status": "stronger",
-        "previousPattern": "此前归档记录 Agent 操作软件与工具调用。",
-        "currentSignal": "本期新增 decision model 和 Guardrails effect 的具体控制材料。",
-        "signalDirection": "信号增强：控制点进入路由、置信度与内容处置。",
-        "stillUnproven": "仍需第三方安全评测与生产事故记录数据。"
+        "previousPattern": "此前归档记录电脑操作 Agent 的产品发布。",
+        "currentSignal": "本期新增企业层面的 Agent 用量与功能使用率数据。",
+        "signalDirection": "信号增强：从产品能力走到组织采用。",
+        "stillUnproven": "仍需独立的效率与收益数据。"
       },
       {
-        "topic": "infrastructure",
-        "label": "优化先找协调瓶颈",
+        "topic": "policy",
+        "label": "AI 助手竞争受监管",
         "status": "stronger",
-        "previousPattern": "此前归档关注 RL rollout 的端到端慢尾。",
-        "currentSignal": "本期新增同硬件的前缀复用与 CPU 调度对照。",
-        "signalDirection": "信号增强：工程工件给出可复做的瓶颈解释。",
-        "stillUnproven": "仍需跨模型、跨规模的质量与成本复现数据。"
+        "previousPattern": "此前归档记录 Instinct 与 Meta Muse 的产品动态。",
+        "currentSignal": "本期新增英国 CMA 的临时措施文件。",
+        "signalDirection": "信号增强：监管开始介入 AI 助手入口之争。",
+        "stillUnproven": "仍需 CMA 最终认定文件与其他监管机构动作。"
       }
     ],
     "companyContinuity": [
       {
-        "company": "Google DeepMind",
-        "label": "从模型发布延伸到科研工作流",
-        "lastMention": "此前归档记录 Google 的模型与 Agent 产品信号。",
-        "whatChanged": "本期新增 Decision 2、科研 Agent 和 GKE RL 的具体数字与工件。",
-        "stillUnproven": "仍需第三方评测和生产数据。"
+        "company": "OpenAI",
+        "label": "从发布产品到公布采用数据",
+        "lastMention": "此前归档记录 Skydive 与「保留人类理解」表态。",
+        "whatChanged": "本期新增企业用量差距与 Agent 占比数据。",
+        "stillUnproven": "仍需非 OpenAI 客户的对照数据。"
       },
       {
-        "company": "NVIDIA",
-        "label": "Agent 专用判断模型入场",
-        "lastMention": "此前归档关注 NVIDIA 的 RL 基础设施信号。",
-        "whatChanged": "本期新增 8B Nemotron Decision 的速度与模式说明。",
-        "stillUnproven": "仍需第三方多语言和安全任务测试数据。"
+        "company": "Meta",
+        "label": "Muse 的入口优势受挑战",
+        "lastMention": "此前归档记录 Muse 系列发布与小企业推广。",
+        "whatChanged": "本期英国 CMA 要求 WhatsApp 继续接入竞品助手。",
+        "stillUnproven": "仍需 CMA 调查文件与最终认定。"
       }
     ],
     "sourceConcentration": {
-      "sourceId": "mixed-official",
-      "sourceName": "Google、AWS、Hugging Face、NVIDIA 官方",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
       "count": 3,
-      "share": "3/6",
-      "note": "Google 相关来源占3条，已用 AWS、Hugging Face、NVIDIA 平衡，但不能替代独立材料。",
-      "nextCheck": "补查独立评测、上游维护者记录与客户侧生产数据。"
+      "share": "3/5",
+      "note": "TechCrunch 占3条，其中 CMA 一条已对照监管原文；其余两条依赖公司公告与 SEC 文件，尚未逐一核对原件。",
+      "nextCheck": "补查 SEC EDGAR 原件、Goodfire 官方公告和 CMA 案件页。"
     }
   },
   "items": [
     {
       "sourceReliability": "high",
       "verificationStatus": "已核验",
-      "claimStatus": "confirmed",
-      "originalDependency": "recommended",
-      "sourceType": "official",
-      "sourceRole": "官方核对",
-      "trustLevel": "来源层级：发布方公开原文，高可信（发布事实可核对；性能与采用效果仍待独立验证）",
-      "id": "aws-agentcore-guardrails-effects-2026-12-15",
+      "claimStatus": "reported",
+      "originalDependency": "must-read",
+      "sourceType": "reliable_media",
+      "sourceRole": "媒体背景",
+      "trustLevel": "media",
+      "source": "TechCrunch AI",
+      "sourceName": "TechCrunch AI",
+      "sourceId": "techcrunch-ai",
+      "id": "allstate-ai-driven-cyberattack-8k-2026-12-16",
       "category": "policy",
       "label": "政策",
-      "source": "AWS Machine Learning Blog",
-      "sourceName": "AWS Machine Learning Blog",
-      "sourceId": "aws-machine-learning-blog",
-      "title": "AWS 为 AgentCore 策略新增 4 种输出与输入处置动作",
-      "body": "AWS 宣布 Bedrock Guardrails 的 AgentCore Policy authoring 新增对输入、输出和工具结果的四种处置效果。",
-      "summary": "策略不再只会允许或拒绝：AgentCore 可按自然语言规则脱敏输入、脱敏/抑制输出或中断输出，把敏感内容处置前移到 Agent 的调用链。",
-      "detailBody": "AWS 表示，Bedrock Guardrails 的 AgentCore Policy authoring 增加 redactInput、redactOutput、suppressOutput 和 interruptOutput 四种 effect。前两种可对模型输入或输出做局部遮蔽，后两种分别不返回输出或停止输出流。\n\n原文示例把自然语言要求翻译为 Dogwood policy，并可把规则作用于工具输出及模型输入输出。这使团队能把号码、PII 或不符合业务条件的结果放在策略层处置，而不是只依赖应用代码逐处过滤。",
-      "trend": "Agent 治理正从“能否调用工具”细化到“调用链中哪一段内容能被保留、替换或截断”。",
-      "detailTrend": "新的 effect 让策略表达的粒度更接近数据流控制，但规则质量、误拦截率和与现有审计系统的协作仍决定实际安全性。 团队还应把模型或规则的阈值、失败样本和回退路径写入可审计日志，再用独立基准或生产回放决定是否推广。",
-      "whyItMatters": "使用 AgentCore 的团队可把高风险字段、输出中断和用户可见内容的控制点纳入策略评审。",
-      "whyRanked": "四种动作明确了可执行的处置范围，适合直接映射到企业 Agent 的数据分类与审批规则。",
-      "detailWhyRanked": "“脱敏、抑制、中断”不是同一个后果：前者保留可用结果，后两者改变用户可见行为。先把每种 effect 映射到具体数据等级，才不会把策略写成不可调试的总开关。 原文把四种动作分别对应到输入和工具回传数据，因此可以直接用来检查现有策略里哪些数据只做了脱敏、哪些应该中断。",
-      "impact": "安全团队应为四种 effect 建立测试样本、审计事件与人工复核路径。",
-      "readerUse": "平台团队可检查现有 Guardrails 是否覆盖工具回传数据，以及中断后是否保留正确的告警记录。",
-      "nextCheck": "核对 AgentCore Policy 文档、可用区域、日志字段及对复杂流式工具调用的实际行为。",
-      "claimBoundary": "这是 AWS 对产品能力的官方说明，不能证明规则在所有提示注入、PII 或业务场景下都能准确识别和处置。",
-      "provenance": "AWS Machine Learning Blog 官方发布说明：AgentCore Guardrails 新增四种 effect（处置动作）、各自的作用对象，以及 Dogwood policy 示例。",
-      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
-      "publishedAt": "2026-12-16T04:38:00+09:00",
+      "title": "Allstate 向 SEC 披露：11 月起的系统大停摆源于疑似 AI 驱动的网络攻击",
+      "body": "据 TechCrunch 报道，美国保险公司 Allstate 在新的 SEC 文件中首次承认，11 月下旬的大范围停摆是网络攻击所致，并称攻击疑似由 AI 驱动。",
+      "summary": "Allstate 称 11 月 18 日起发现可疑活动，被迫下线应用、暂停部分系统访问；事件范围仍在调查，但公司认为不会对财务造成重大影响。",
+      "detailBody": "TechCrunch 援引 Allstate 新提交的 SEC 文件：公司自 2026 年 11 月 18 日起在技术环境中发现多段可疑活动，目前认为是 AI 驱动的网络攻击，因此下线应用并暂停其他系统访问。停摆在美国感恩节前被公众注意到，当时官网无法为客户服务。\n\n文件称事件的完整范围、性质和影响尚不清楚，公司正与执法部门合作并回应监管问询，同时判断事件对财务状况没有重大影响。报道还列出同期遭遇网络攻击的 Athene、MetLife、Principal Financial 等多家保险公司。",
+      "trend": "「AI 驱动的攻击」开始出现在上市公司的正式监管披露里，而不只是安全厂商的报告。",
+      "detailTrend": "过去 AI 攻击多出现在安全厂商的演示和威胁报告里，这次是受害企业自己在正式披露中使用这个说法。保险业一个月内连续出事，说明攻击者正在挑数据多、系统旧的行业下手。",
+      "whyItMatters": "金融、保险等持有大量个人数据的行业，需要按「攻击速度更快、频率更高」重新估算响应和停机预案。",
+      "whyRanked": "它是少见的受害方在法定披露文件里承认 AI 攻击的案例，且波及真实客户服务。",
+      "detailWhyRanked": "本站看法：Allstate 一边说「没有重大影响」，一边让官网停摆、承诺补偿受影响客户，这两个说法很难同时让人放心。TechCrunch 指出它此前迟迟没有提交 8-K。AI 攻击真正改变的可能不是单次破坏力，而是企业从发现到判定、再到披露的时间压力；判定标准越模糊，投资者和客户越晚知道真相。",
+      "impact": "安全团队要把「对方用 AI 批量找漏洞」写进演练假设，旧系统和外部入口优先排查。",
+      "readerUse": "企业风控和合规团队可对照自家的事件分级与 8-K 披露时限，检查一次多周停摆该怎么判定。",
+      "nextCheck": "查阅 Allstate 在 SEC EDGAR 上的 8-K 原文，以及后续调查报告是否说明「AI 驱动」的具体依据。",
+      "claimBoundary": "「AI 驱动」是 Allstate 的初步判断，报道没有给出攻击手法或技术证据；也不能证明同期其他保险公司的事件与此相关。",
+      "provenance": "TechCrunch AI 报道 Allstate 在 SEC 文件中披露的发现日期、系统下线等控制动作和财务影响判断；完整事实与文件措辞以原文为准。",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "originalUrl": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "publishedAt": "2026-12-16T08:48:00+09:00",
       "time": "12/16 JST",
       "companies": [
-        "AWS"
+        "Allstate"
       ],
       "tags": [
-        "Bedrock Guardrails",
-        "AgentCore",
-        "策略治理"
+        "网络安全",
+        "AI 攻击",
+        "SEC 披露",
+        "保险"
       ],
       "keyFacts": [
         {
-          "value": "4 种",
-          "label": "新增策略效果",
-          "note": "redactInput、redactOutput、suppressOutput、interruptOutput；AWS 官方说明"
+          "value": "11 月 18 日",
+          "label": "首次发现可疑活动",
+          "note": "Allstate SEC 文件所述，据 TechCrunch 报道"
         },
         {
-          "value": "2 类",
-          "label": "可处置内容路径",
-          "note": "模型输入/输出及工具输出可纳入规则作用范围"
+          "value": "AI 驱动",
+          "label": "公司对攻击性质的判断",
+          "note": "Allstate 称「目前认为」，未公开技术依据"
         },
         {
-          "value": "Dogwood",
-          "label": "策略表示",
-          "note": "AWS 用其将自然语言策略翻译为可执行规则"
+          "value": "无重大影响",
+          "label": "公司对财务影响的判断",
+          "note": "文件称范围与影响仍在调查"
+        },
+        {
+          "value": "4 个工作日",
+          "label": "重大网络事件的 8-K 披露时限",
+          "note": "美国 SEC 规则，TechCrunch 指出 Allstate 此前未提交"
         }
       ],
-      "originalUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
+      "selectionScore": {
+        "impact": 4,
+        "novelty": 4,
+        "narrativeStrength": 4,
+        "evidenceQuality": 3,
+        "readerUtility": 4,
+        "total": 19,
+        "note": "媒体报道引述监管文件；攻击手法未公开。"
+      },
+      "editorScore": {
+        "impact": 4,
+        "novelty": 4,
+        "evidenceQuality": 3,
+        "readerUtility": 4,
+        "total": 15
+      },
+      "followUpQuestions": [
+        "Allstate 后续披露或调查报告会说明「AI 驱动」的技术依据吗？",
+        "SEC 8-K 文件之外，监管问询记录是否显示客户数据外泄？"
+      ],
+      "whoShouldCare": "负责网络安全响应、合规披露和业务连续性规划的金融保险业团队，以及正在评估 AI 攻击风险的安全负责人。",
+      "topReason": "受害企业首次在监管文件里写下「AI 驱动的攻击」。"
+    },
+    {
+      "sourceReliability": "high",
+      "verificationStatus": "已核验",
+      "claimStatus": "reported",
+      "originalDependency": "must-read",
+      "sourceType": "reliable_media",
+      "sourceRole": "媒体背景",
+      "trustLevel": "media",
+      "source": "TechCrunch AI",
+      "sourceName": "TechCrunch AI",
+      "sourceId": "techcrunch-ai",
+      "id": "goodfire-series-c-200m-2026-12-16",
+      "category": "funding",
+      "label": "融资",
+      "title": "AI 可解释性公司 Goodfire 融资 2 亿美元，估值据报 21 亿美元",
+      "body": "据 TechCrunch 报道，帮 AI 实验室「看懂」模型内部的安全初创公司 Goodfire 完成 2 亿美元 C 轮融资，由 NEA 领投。",
+      "summary": "Goodfire 是 OpenAI 新安全流程聘用的外部审计方之一；Semafor 报道其估值为 21 亿美元。",
+      "detailBody": "TechCrunch 报道，Goodfire 宣布完成 2 亿美元 C 轮融资，NEA 领投，Zanbato、Battery Ventures、Sound Ventures 参投，Lightspeed、Salesforce 等老股东跟投；估值 21 亿美元来自 Semafor 的报道。\n\n这家公司 2024 年 6 月成立，做的是「可解释性」：嵌入实验室内部，审查模型的构成和行为，试图解释模型为什么这样做。11 月，OpenAI 宣布在新安全流程中引入几家外部审计方，Goodfire 是其中之一，另外还有 Apollo Research、METR 和 Transluce。",
+      "trend": "外部安全审计正在从研究项目变成能融到大钱的生意。",
+      "detailTrend": "前沿实验室把「嵌入式外部审计」写进安全流程后，审计方有了稳定客户和收入预期，资本随之进入。这意味着可解释性正从论文题目变成一门有合同的生意，与上月 OpenAI 聘请多家审计方是同一条线。",
+      "whyItMatters": "可解释性如果真能读出模型的「内部信号」，监管和企业采购就多了一种不靠跑分的检查手段。",
+      "whyRanked": "金额大、且直接连到 OpenAI 安全流程中的外部审计角色。",
+      "detailWhyRanked": "本站看法：审计方拿实验室的合同、又靠大额融资扩张，独立性一定会被追问。Goodfire 的投资方里有 Salesforce 这样的 AI 大用户，这本身不是问题，但估值越高，越需要公开它审计过什么、发现过什么，否则「外部审计」只是一块招牌。",
+      "impact": "采购前沿模型的企业可以开始询问供应商：是否有外部可解释性审计、结果是否公开。",
+      "readerUse": "关注 AI 安全的读者可把 Goodfire 与 Apollo、METR、Transluce 放在一起，比较谁公开过审计报告。",
+      "nextCheck": "查 Goodfire 官方公告和 CEO 原文，以及 OpenAI 是否公布审计方的报告或发现。",
+      "claimBoundary": "21 亿美元估值来自 Semafor 报道，不是公司公布；融资也不能证明可解释性方法已能可靠发现模型的问题行为。",
+      "provenance": "TechCrunch AI 报道 Goodfire C 轮融资金额、投资方与其作为 OpenAI 安全审计方的身份；估值引自 Semafor，完整事实以原文为准。",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "originalUrl": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "publishedAt": "2026-12-16T08:35:00+09:00",
+      "time": "12/16 JST",
+      "companies": [
+        "Goodfire",
+        "OpenAI"
+      ],
+      "tags": [
+        "可解释性",
+        "AI 安全",
+        "融资"
+      ],
+      "keyFacts": [
+        {
+          "value": "2 亿美元",
+          "label": "C 轮融资额",
+          "note": "Goodfire 宣布，NEA 领投"
+        },
+        {
+          "value": "21 亿美元",
+          "label": "估值",
+          "note": "Semafor 报道，TechCrunch 转引"
+        },
+        {
+          "value": "2024 年 6 月",
+          "label": "公司成立时间",
+          "note": "TechCrunch 报道"
+        },
+        {
+          "value": "4 家",
+          "label": "OpenAI 新安全流程的外部审计方",
+          "note": "Goodfire、Apollo Research、METR、Transluce"
+        }
+      ],
+      "selectionScore": {
+        "impact": 3,
+        "novelty": 3,
+        "narrativeStrength": 3,
+        "evidenceQuality": 3,
+        "readerUtility": 3,
+        "total": 15,
+        "note": "媒体简讯，金额来自公司宣布，估值为转引。"
+      },
+      "editorScore": {
+        "impact": 3,
+        "novelty": 3,
+        "evidenceQuality": 3,
+        "readerUtility": 3,
+        "total": 12
+      },
+      "followUpQuestions": [
+        "Goodfire 会公开为 OpenAI 做审计的报告或发现吗？",
+        "OpenAI 是否披露外部审计方的职责与访问权限说明？"
+      ],
+      "whoShouldCare": "负责模型采购与安全评估的企业团队、正在规划 AI 治理的政策读者，以及关注 AI 安全赛道的投资读者。",
+      "topReason": "外部安全审计开始获得大额资本。"
+    },
+    {
+      "sourceReliability": "high",
+      "verificationStatus": "已核验",
+      "claimStatus": "confirmed",
+      "originalDependency": "recommended",
+      "sourceType": "official",
+      "sourceRole": "官方核对",
+      "trustLevel": "来源层级：发布方公开原文，高可信（发布事实可核对；音质与效果仍待独立评测）",
+      "source": "Google DeepMind Blog",
+      "sourceName": "Google DeepMind Blog",
+      "sourceId": "google-deepmind-blog",
+      "id": "google-lyria-4-music-model-2026-12-15",
+      "category": "model",
+      "label": "模型",
+      "title": "Google 发布音乐模型 Lyria 4：先排好歌曲结构再生成，可只改某一段或某件乐器",
+      "body": "Google DeepMind 发布 Lyria 4，生成前先列出带时间戳的歌曲大纲，用户可以用自己的录音起步，再逐段、逐乐器修改。",
+      "summary": "Lyria 4 支持 45 秒到 5 分钟、48kHz 的歌曲，已在 Google Flow Music、Gemini API、AI Studio 上线，Gemini 应用向部分 Ultra 订阅者预览。",
+      "detailBody": "Google 称，Lyria 4 在生成任何音符之前，先拟出一份带时间戳的歌曲方案：前奏、主歌、副歌、桥段、尾奏，以及每段的速度、配器和歌词。用户听完后可以只重写某一段歌词、替换某一件乐器，或把整首歌换成另一种曲风，其余部分保持不变。\n\n用户还可以上传自己的鼓点、吉他片段、哼唱旋律，或 5 到 20 秒的风格片段作为起点。歌词可在英、西、法、意、葡、日等语言间翻译并保留原唱音色。所有生成或修改的音轨都带 SynthID 隐形水印；提示词里点名某位歌手时，模型只把它当成宽泛参考。",
+      "trend": "AI 音乐从「打一句话出一首歌」转向「可以逐段修改的协作工具」。",
+      "detailTrend": "早期音乐模型每次重来都要整首重新生成，满意的部分也保不住。Lyria 4 把编辑做进模型本身，能按段落、按乐器改，这让它更接近音乐人日常用的编曲工作站，而不是一次性的生成玩具；同时 YouTube Dream Track 也接入，分发和制作开始连在一起。",
+      "whyItMatters": "做视频、广告配乐的创作者可以保留满意的部分只改问题段落，返工成本会明显下降。",
+      "whyRanked": "主流厂商新一代音乐模型，同时开放 API 和面向创作者的工具。",
+      "detailWhyRanked": "本站看法：「可编辑」比「更好听」更重要。能只换一件乐器、只改一段歌词，才可能进入专业制作流程，Google 也自己承认密集混音里的细小修改和复杂拍号还不够好。版权问题并没有因为 SynthID 水印而消失，训练素材至今只有 Google 的一句「有权使用」，唱片公司的背书也来自其合作伙伴。",
+      "impact": "开发者可通过 Gemini API 调用生成与编辑能力，人声上传功能尚未开放。",
+      "readerUse": "创作者团队可先在 Flow Music 试用逐段修改，确认导出到自家编曲软件的流程是否顺畅。",
+      "nextCheck": "查 Gemini API 官方价格页的计费与用量限制，以及独立音乐人对复杂拍号、多语言咬字的第三方评测。",
+      "claimBoundary": "音质与可控性的说法来自 Google 和受邀测试者，不能证明它在专业制作中稳定可用；Google 称训练使用「有权使用」的素材，但未公开素材清单。",
+      "provenance": "Google DeepMind Blog 官方发布页说明 Lyria 4 音乐模型的歌曲规划、编辑功能、时长与音质规格、上线渠道和水印做法。",
+      "sourceUrl": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "originalUrl": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "publishedAt": "2026-12-16T03:01:00+09:00",
+      "time": "12/16 JST",
+      "companies": [
+        "Google DeepMind"
+      ],
+      "tags": [
+        "Lyria",
+        "音乐生成",
+        "SynthID"
+      ],
+      "keyFacts": [
+        {
+          "value": "45 秒–5 分钟",
+          "label": "单首歌曲长度",
+          "note": "Google 公布的生成范围"
+        },
+        {
+          "value": "48kHz",
+          "label": "输出音频采样率",
+          "note": "Google 公布"
+        },
+        {
+          "value": "5–20 秒",
+          "label": "可作风格参考的音频片段",
+          "note": "也可上传单轨录音或哼唱"
+        },
+        {
+          "value": "6 种语言",
+          "label": "歌词翻译并保留音色",
+          "note": "英、西、法、意、葡、日，Google 所列"
+        },
+        {
+          "value": "SynthID",
+          "label": "所有生成音轨带隐形水印",
+          "note": "可在 Gemini 应用或检测门户核验"
+        }
+      ],
+      "selectionScore": {
+        "impact": 3,
+        "novelty": 4,
+        "narrativeStrength": 4,
+        "evidenceQuality": 4,
+        "readerUtility": 4,
+        "total": 19,
+        "note": "官方发布，规格与渠道明确；效果待独立评测。"
+      },
+      "editorScore": {
+        "impact": 3,
+        "novelty": 4,
+        "evidenceQuality": 4,
+        "readerUtility": 4,
+        "total": 15
+      },
+      "followUpQuestions": [
+        "Gemini API 价格页会给出 Lyria 4 的计费与用量限制吗？",
+        "独立音乐人对复杂拍号和多语言咬字的复测结果如何？"
+      ],
+      "whoShouldCare": "正在为视频、广告做配乐的创作者团队，负责音频应用接入 Gemini API 的开发团队，以及评估 AI 音乐版权风险的法务读者。",
+      "topReason": "音乐模型首次把逐段、逐乐器编辑做进模型本身。"
+    },
+    {
+      "sourceReliability": "high",
+      "verificationStatus": "已核验",
+      "claimStatus": "reported",
+      "originalDependency": "must-read",
+      "sourceType": "reliable_media",
+      "sourceRole": "媒体背景",
+      "trustLevel": "media",
+      "source": "TechCrunch AI",
+      "sourceName": "TechCrunch AI",
+      "sourceId": "techcrunch-ai",
+      "id": "uk-cma-meta-whatsapp-rival-ai-agents-2026-12-15",
+      "category": "policy",
+      "label": "政策",
+      "title": "英国竞争监管机构下令：Meta 必须让其他公司的 AI 助手继续用 WhatsApp",
+      "body": "英国 CMA 对 Meta 采取临时措施，要求 WhatsApp 按调查开始前的条件继续接入第三方 AI 助手，同时调查 Meta 是否滥用市场支配地位。",
+      "summary": "此前 AI 助手 Instinct 表示 12 月 14 日后被迫停止在 WhatsApp 上服务；Meta 回应称没有理由干预。",
+      "detailBody": "据 TechCrunch 报道和 CMA 12 月 14 日的官方新闻稿，CMA 于 12 月 9 日立案，调查 Meta 是否在阻止第三方 AI 助手通过 WhatsApp 服务用户的同时，让自家助手 Muse 在 WhatsApp 里显眼可用。临时措施要求 Meta 让其他 AI 助手按立案前的条件继续运行，直到调查结束。\n\nMeta 的政策禁止企业用 WhatsApp Business API 提供通用聊天机器人，Luzia、Zapia、Twin 和 Instinct 都受到影响。Meta 回应说用户可以从应用商店等渠道使用 AI 助手，Muse 本身也不走 Business API。CMA 说明，违反临时措施最高可罚全球营业额的 5%。",
+      "trend": "监管机构开始在 AI 助手市场刚成形时就出手，而不是等格局固定再拆。",
+      "detailTrend": "聊天软件是 AI 助手离用户最近的入口，谁能进 WhatsApp、能做什么，决定了第三方助手能否和平台自家产品竞争。CMA 这次把入口问题当作竞争问题处理，而不是等市场定型后再拆。",
+      "whyItMatters": "在 WhatsApp 上做 AI 助手的公司暂时不必搬走用户，其他国家的监管机构可能参考这一做法。",
+      "whyRanked": "监管文件明确、处罚上限明确，直接影响 AI 助手的分发渠道。",
+      "detailWhyRanked": "本站看法：Meta 说「用户可以去应用商店」，但正是 WhatsApp 里的显眼位置让 Muse 占了先机。CMA 赶在禁令生效当天出手，说明监管者认为等调查结果出来，市场已经定型。",
+      "impact": "依赖 WhatsApp 的 AI 助手在英国可暂时维持服务，但其他市场仍受 Meta 政策约束。",
+      "readerUse": "做消息平台分发的团队可跟踪 CMA 案件页，评估在英国维持 WhatsApp 渠道的可行性。",
+      "nextCheck": "跟踪 CMA 案件页的后续文件，以及欧盟等其他监管机构是否对同一政策跟进。",
+      "claimBoundary": "临时措施不能说明 CMA 已认定 Meta 违法，CMA 自己也说明不预判结果；措施只适用于英国用户。",
+      "provenance": "TechCrunch AI 报道 CMA 要求 Meta 让第三方 Agent 继续接入 WhatsApp 的命令与 Meta 回应；立案日期和罚款上限已对照 gov.uk 上的 CMA 新闻稿，完整事实以原文为准。",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "originalUrl": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "publishedAt": "2026-12-15T21:41:00+09:00",
+      "time": "12/15 JST",
+      "companies": [
+        "Meta",
+        "Instinct"
+      ],
+      "tags": [
+        "反垄断",
+        "WhatsApp",
+        "AI 助手",
+        "英国 CMA"
+      ],
+      "keyFacts": [
+        {
+          "value": "12 月 9 日",
+          "label": "CMA 立案调查",
+          "note": "CMA 新闻稿"
+        },
+        {
+          "value": "12 月 14 日",
+          "label": "临时措施发布",
+          "note": "也是 Instinct 被要求停止服务的日期"
+        },
+        {
+          "value": "5%",
+          "label": "违反临时措施的最高罚款",
+          "note": "按全球营业额计，CMA 新闻稿引《1998 年竞争法》"
+        },
+        {
+          "value": "5 个",
+          "label": "个人可接入 WhatsApp 的 AI 助手上限",
+          "note": "Meta 现行 API 密钥方式，只能在单个对话里用，据 TechCrunch"
+        }
+      ],
       "selectionScore": {
         "impact": 4,
         "novelty": 4,
@@ -280,7 +541,7 @@
         "evidenceQuality": 4,
         "readerUtility": 4,
         "total": 20,
-        "note": "公开一手来源提供发布事实与具体指标；结论限于原文范围。"
+        "note": "媒体报道，核心事实已对照监管机构原文。"
       },
       "editorScore": {
         "impact": 4,
@@ -290,11 +551,11 @@
         "total": 16
       },
       "followUpQuestions": [
-        "独立基准、上游仓库或真实运行日志能否复核 AWS 为 AgentCore 策略新增 4 种输出与输入处置动作 的关键性能？",
-        "实际使用的成本、延迟、错误率与适用边界如何？"
+        "CMA 案件页后续文件会认定 Meta 滥用支配地位吗？",
+        "欧盟等监管机构是否会对同一 WhatsApp 政策发出类似裁定？"
       ],
-      "whoShouldCare": "在企业里搭建 Agent 平台的工程团队、负责数据分级与审批规则的安全和合规团队。",
-      "topReason": "有公开一手来源和可量化工件，但仍需独立复核。"
+      "whoShouldCare": "正在通过 WhatsApp 等消息平台分发 AI 助手的产品团队、负责平台政策的合规团队，以及跟踪 AI 竞争监管的政策读者。",
+      "topReason": "监管者在 AI 助手入口之争刚开始时就介入。"
     },
     {
       "sourceReliability": "high",
@@ -303,580 +564,379 @@
       "originalDependency": "recommended",
       "sourceType": "official",
       "sourceRole": "官方核对",
-      "trustLevel": "来源层级：发布方公开原文，高可信（发布事实可核对；性能与采用效果仍待独立验证）",
-      "id": "google-antigravity-science-workflows-2026-12-15",
+      "trustLevel": "来源层级：发布方公开原文，高可信（数据来自 OpenAI 自家企业客户，不代表全行业）",
+      "source": "OpenAI News",
+      "sourceName": "OpenAI News",
+      "sourceId": "openai-news",
+      "id": "openai-enterprise-ai-frontier-gap-2026-12-15",
       "category": "research",
       "label": "研究",
-      "source": "Google DeepMind Blog",
-      "sourceName": "Google DeepMind Blog",
-      "sourceId": "google-deepmind-blog",
-      "title": "Google 称 Antigravity 科研 Agent 已合入 63 个模拟软件 PR",
-      "body": "Google DeepMind 发布 Gemini 4 与 Antigravity 科研案例，包括量子证明、蛋白结构和开源模拟器优化。",
-      "summary": "Google 报告 63 个补丁已合入 8 个科学软件家族，代表性工作流平均最多快 54%；这把“科研 Agent”从演示推进到可审阅代码，但效果仍主要是 Google 与合作方材料。",
-      "detailBody": "Google 表示，Gemini in Antigravity 与维护者合作，为 10 个高被引开源模拟器中的 9 个优化，其中 63 个 pull request 已合入 CP2K、GROMACS、LAMMPS 等 8 个软件家族。其代表性工作流平均最多减少 54% 时间，个别案例最多减少 96%。\n\n同页还列出蛋白结构、酶设计和形式化量子证明案例；其中 15 个 CASP17 目标的 AlphaFold 3 TM-score 据称从 0.66 升至 0.84。Google 也强调湿实验、上游合并和可验证证明仍是信任前提。",
-      "trend": "科研 Agent 的可信度开始依赖可合入补丁、回归测试和实验验证，而不是单次模型回答。",
-      "detailTrend": "将代理产出压缩为小补丁并交由维护者合并，是比“自主发现”更可审计的协作路径；但不同项目的收益不能汇总成普适生产率。 团队还应把模型或规则的阈值、失败样本和回退路径写入可审计日志，再用独立基准或生产回放决定是否推广。",
-      "whyItMatters": "研究软件维护者和实验团队可把补丁合并率、回归测试和实验复现设为采用 Agent 的准入指标。",
-      "whyRanked": "原文同时给出上游合入数量、时间指标和实验边界，能把科研叙事转化为可检查的工程信号。",
-      "detailWhyRanked": "63 个已合入 PR 比“模型能写科学代码”更接近外部工件，但它仍不等于所有模拟器都安全提速。应先在可回滚、基准稳定的模块试验。 原文列出的是已被上游维护者合入的 PR，而不是实验室内部演示，这让外部团队可以逐个打开代码和测试记录来判断质量。",
-      "impact": "实验室应把性能提升、数值一致性和维护者审核记录共同纳入评估，而非只看生成速度。",
-      "readerUse": "科研工程团队可从已合入项目选择一个小型 benchmark，测量测试通过率与可维护性。",
-      "nextCheck": "核对各上游仓库的 PR、独立基准、CASP17 完整报告及湿实验数据的同行复查。",
-      "claimBoundary": "这是 Google 对自家模型、合作流程和案例的汇总，不能证明所有科研领域或未审阅代码都会有同等收益。",
-      "provenance": "Google DeepMind Blog 官方文章介绍：Antigravity 科研 Agent 已向 8 个软件家族合入 63 个 PR，并列出性能提升区间和案例范围。",
-      "sourceUrl": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "publishedAt": "2026-12-16T02:53:00+09:00",
-      "time": "12/16 JST",
-      "companies": [
-        "Google DeepMind"
-      ],
-      "tags": [
-        "Gemini 4",
-        "Antigravity",
-        "科研 Agent"
-      ],
-      "keyFacts": [
-        {
-          "value": "63 个",
-          "label": "已合入 pull request",
-          "note": "Google 称跨 8 个开源模拟软件家族"
-        },
-        {
-          "value": "最多 54%",
-          "label": "代表性工作流平均省时",
-          "note": "Google 表述为 representative workflows 的最高平均值"
-        },
-        {
-          "value": "0.66 → 0.84",
-          "label": "CASP17 平均 TM-score",
-          "note": "Google 对 15 个目标的 AlphaFold 3 工作流报告"
-        },
-        {
-          "value": "10,000+",
-          "label": "试点研究人员",
-          "note": "Google 称覆盖 100 多个国家/地区"
-        }
-      ],
-      "originalUrl": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "selectionScore": {
-        "impact": 4,
-        "novelty": 4,
-        "narrativeStrength": 4,
-        "evidenceQuality": 4,
-        "readerUtility": 4,
-        "total": 20,
-        "note": "公开一手来源提供发布事实与具体指标；结论限于原文范围。"
-      },
-      "editorScore": {
-        "impact": 4,
-        "novelty": 4,
-        "evidenceQuality": 4,
-        "readerUtility": 4,
-        "total": 16
-      },
-      "followUpQuestions": [
-        "独立基准、上游仓库或真实运行日志能否复核 Google 称 Antigravity 科研 Agent 已合入 63 个模拟软件 PR 的关键性能？",
-        "实际使用的成本、延迟、错误率与适用边界如何？"
-      ],
-      "whoShouldCare": "维护科学计算或模拟软件的研发团队、评估科研 Agent 的实验室工程负责人。",
-      "topReason": "有公开一手来源和可量化工件，但仍需独立复核。"
-    },
-    {
-      "sourceReliability": "high",
-      "verificationStatus": "已核验",
-      "claimStatus": "confirmed",
-      "originalDependency": "recommended",
-      "sourceType": "official",
-      "sourceRole": "厂商主张",
-      "trustLevel": "来源层级：发布方公开原文，高可信（发布事实可核对；性能与采用效果仍待独立验证）",
-      "id": "snap-gke-rl-efficiency-2026-12-16",
-      "category": "tool",
-      "label": "工具",
-      "source": "Google Cloud AI & Machine Learning Blog",
-      "sourceName": "Google Cloud AI & Machine Learning Blog",
-      "sourceId": "google-cloud-ai-blog",
-      "title": "Snap 与 Google Cloud 称同一 8×H100 节点把推荐 RL 步耗从 53.4 秒降至 19.9 秒",
-      "body": "Google Cloud 介绍 Snap 在 GKE 上优化视频推荐强化学习训练的案例。",
-      "summary": "在受控的单节点对照中，两项调优把 RL step 加速 2.68 倍、估算 GPU-hour 降 63%；瓶颈不是 GPU 算力，而是重复前缀计算和 Ray 头节点的 CPU 调度。",
-      "detailBody": "Google Cloud 表示，Snap 在同一 8-GPU H100 GKE 节点、约 800-token 输入与匹配批量下，把 RL step 从 53.4 秒缩短到 19.9 秒。500 steps 的估算从 7.4 小时降到 2.8 小时，GPU-hours 从 59.3 降至 22.1。\n\n方案包括用 PrefixGrouper 复用 32 个候选共享的输入计算，并让 Ray head pod 不再调度工作。文中强调该 benchmark 不证明推荐质量、安全结果或生产表现等价，历史 16-GPU 参考也并非受控比较。",
-      "trend": "RL 训练优化的收益可能先来自删掉重复计算与协调瓶颈，而非继续堆 GPU。",
-      "detailTrend": "当长输入配很短输出时，token 形状和调度策略比“每张卡更快”更关键；这仍只是特定工作负载的工程案例。 团队还应把模型或规则的阈值、失败样本和回退路径写入可审计日志，再用独立基准或生产回放决定是否推广。",
-      "whyItMatters": "运营推荐或分类式 RL 的团队可审查 prefix 复用、CPU 调度和生成阶段慢尾，再决定是否扩容。",
-      "whyRanked": "给出了相同硬件的 paired 基准、分阶段时间和明确的不等价边界，便于复核而非只接受“快 2.7 倍”。",
-      "detailWhyRanked": "这个案例最有用的反直觉点是 GPU 没吃满不是因为卡不够，而是 CPU 与重复前缀拖住了流水线。先 profile 再采购，通常比先加卡更稳。 原文同时给出分阶段耗时和 GPU-hours，读者可以看出节省主要来自推理阶段的前缀复用，而不是换了更快的硬件。",
-      "impact": "基础设施验收应同时记录训练、生成、CPU 调度和质量等价性，而不只看整体 wall-clock。",
-      "readerUse": "工程团队可用自己的长输入/短输出任务复做 paired A/B，并验证 reward、数值一致性与成本。",
-      "nextCheck": "检查 veRL 配置、补丁可复现性、更多节点规模和推荐质量/安全指标的独立报告。",
-      "claimBoundary": "这是 Google Cloud 与 Snap 的单一案例；不能证明优化能迁移到其他模型、RL 框架、数据分布或生产 SLA。",
-      "provenance": "Google Cloud AI & Machine Learning Blog 官方案例中的厂商主张：Snap 称同一 8×H100 节点上推荐 RL 步耗从 53.4 秒降到 19.9 秒（2.68 倍），GPU-hours 从 59.3 降到 22.1，并说明两项推理优化。",
-      "sourceUrl": "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/",
-      "publishedAt": "2026-12-16T02:00:00+09:00",
-      "time": "12/16 JST",
-      "companies": [
-        "Snap",
-        "Google Cloud"
-      ],
-      "tags": [
-        "GKE",
-        "强化学习",
-        "H100"
-      ],
-      "keyFacts": [
-        {
-          "value": "53.4 → 19.9 秒",
-          "label": "单步训练时间",
-          "note": "同一 8×H100 节点的 paired 基准"
-        },
-        {
-          "value": "2.68×",
-          "label": "端到端 step 加速",
-          "note": "Google Cloud 与 Snap 对受控配置的报告"
-        },
-        {
-          "value": "63%",
-          "label": "估算 GPU-hour 减少",
-          "note": "500 steps 从 59.3 降至 22.1 GPU-hours"
-        },
-        {
-          "value": "32 个",
-          "label": "每输入候选数",
-          "note": "共享前缀计算的 beam-search 设置"
-        }
-      ],
-      "originalUrl": "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/",
-      "selectionScore": {
-        "impact": 4,
-        "novelty": 4,
-        "narrativeStrength": 4,
-        "evidenceQuality": 4,
-        "readerUtility": 4,
-        "total": 20,
-        "note": "公开一手来源提供发布事实与具体指标；结论限于原文范围。"
-      },
-      "editorScore": {
-        "impact": 4,
-        "novelty": 4,
-        "evidenceQuality": 4,
-        "readerUtility": 4,
-        "total": 16
-      },
-      "followUpQuestions": [
-        "独立基准、上游仓库或真实运行日志能否复核 Snap 与 Google Cloud 称同一 8×H100 节点把推荐 RL 步耗从 53.4 秒降至 19.9 秒 的关键性能？",
-        "实际使用的成本、延迟、错误率与适用边界如何？"
-      ],
-      "whoShouldCare": "负责推荐系统或强化学习训练的工程团队、管理 GPU 预算和集群采购的基础设施负责人。",
-      "topReason": "有公开一手来源和可量化工件，但仍需独立复核。"
-    },
-    {
-      "sourceReliability": "high",
-      "verificationStatus": "已核验",
-      "claimStatus": "confirmed",
-      "originalDependency": "recommended",
-      "sourceType": "official",
-      "sourceRole": "厂商主张",
-      "trustLevel": "来源层级：发布方公开原文，高可信（发布事实可核对；性能与采用效果仍待独立验证）",
-      "id": "nvidia-nemotron-35-decision-2026-12-15",
-      "category": "model",
-      "label": "模型",
-      "source": "NVIDIA Technical Blog",
-      "sourceName": "NVIDIA Technical Blog",
-      "sourceId": "nvidia-technical-blog",
-      "title": "NVIDIA 推出开源 8B Nemotron 3.5 Decision，主打 Agent 的低延迟判断",
-      "body": "NVIDIA 发布 Nemotron 3.5 Decision，用于 Agent 的工具选择、安全检查和重排等有限选项判断。",
-      "summary": "该 8B 模型直接返回选项概率而非生成文字；NVIDIA 称在 RTX PRO 6000 上单次决策中位延迟约 18 毫秒，但排行榜和客户效果仍需独立复核。",
-      "detailBody": "NVIDIA 将 Nemotron 3.5 Decision 定义为可自定义的 8B decision model，输入状态、问题和选项后返回每个选项的概率。其 fast mode 可在同一次输入读取中回答多题，accurate mode 则把每题与状态一起处理。\n\nNVIDIA 称它在 Hugging Face Decision Index 的 5B–10B 规模中延迟最低，RTX PRO 6000 上中位单项约 18ms；文章还引用 EXO Labs local.ai 基准，并转述 CrowdStrike 的特定数据集结果。",
-      "trend": "低成本的判定模型正在成为 Agent 控制链上的专用组件，而不是由通用 LLM 处理每一个二元问题。",
-      "detailTrend": "判定模型正在从通用 LLM 中拆出来，成为 Agent 控制链上的专用组件：概率输出便于按置信度把样本升级给大模型或人工，但安全分类的漏检成本无法从单个排行榜推断。 原文的两种运行模式本身就是速度与准确度的取舍，选哪一种取决于漏检的代价。",
-      "whyItMatters": "搭建 Agent 工具调用、提示注入预筛或检索重排的团队，可把它加入小模型候选并实测误报与漏报。",
-      "whyRanked": "模型大小、模式和延迟数字具体，且连接了安全检查这一高频 Agent 控制点。",
-      "detailWhyRanked": "18ms 的价值取决于阈值校准：若将不确定样本静默放行，速度会损害安全；若全部升级人工，速度又不产生业务价值。 原文给出 8B 参数、两种模式和约 18ms 延迟，因为数字具体，团队可以用自己的调用日志直接比对。",
-      "impact": "安全团队应按攻击类型单独测 ROC、误报率和人工升级率。",
-      "readerUse": "工程团队可用回放的工具调用日志，比较 fast/accurate mode 的端到端延迟与判定质量。",
-      "nextCheck": "核对模型权重、许可证、Decision Index 原始条目及独立的安全和多语言测试。",
-      "claimBoundary": "延迟、排行榜位置和客户案例由 NVIDIA 转述，不能证明模型在所有硬件、语言或安全任务中同样准确。",
-      "provenance": "NVIDIA Technical Blog 发布的厂商主张：8B 的 Nemotron 3.5 Decision 模型提供 fast 与 accurate 两种运行模式，延迟约 18ms，并引用了排行榜来源。",
-      "sourceUrl": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
-      "publishedAt": "2026-12-16T01:00:00+09:00",
-      "time": "12/16 JST",
-      "companies": [
-        "NVIDIA"
-      ],
-      "tags": [
-        "Nemotron",
-        "Decision model",
-        "Agent 安全"
-      ],
-      "keyFacts": [
-        {
-          "value": "8B",
-          "label": "模型规模",
-          "note": "NVIDIA 对 Nemotron 3.5 Decision 的官方描述"
-        },
-        {
-          "value": "约 18 ms",
-          "label": "单次决策中位延迟",
-          "note": "NVIDIA 称在一张 RTX PRO 6000 上测得"
-        },
-        {
-          "value": "2 种",
-          "label": "运行模式",
-          "note": "fast 共享一次输入读取；accurate 为每题结合状态"
-        }
-      ],
-      "originalUrl": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
-      "selectionScore": {
-        "impact": 4,
-        "novelty": 4,
-        "narrativeStrength": 4,
-        "evidenceQuality": 4,
-        "readerUtility": 4,
-        "total": 20,
-        "note": "公开一手来源提供发布事实与具体指标；结论限于原文范围。"
-      },
-      "editorScore": {
-        "impact": 4,
-        "novelty": 4,
-        "evidenceQuality": 4,
-        "readerUtility": 4,
-        "total": 16
-      },
-      "followUpQuestions": [
-        "独立基准、上游仓库或真实运行日志能否复核 NVIDIA 推出开源 8B Nemotron 3.5 Decision，主打 Agent 的低延迟判断 的关键性能？",
-        "实际使用的成本、延迟、错误率与适用边界如何？"
-      ],
-      "whoShouldCare": "在 Agent 里做安全检查和工具调用判定的工程团队、关注推理延迟与成本的平台负责人。",
-      "topReason": "有公开一手来源和可量化工件，但仍需独立复核。"
-    },
-    {
-      "sourceReliability": "high",
-      "verificationStatus": "已核验",
-      "claimStatus": "confirmed",
-      "originalDependency": "recommended",
-      "sourceType": "official",
-      "sourceRole": "官方核对",
-      "trustLevel": "来源层级：发布方公开原文，高可信（发布事实可核对；性能与采用效果仍待独立验证）",
-      "id": "google-gemini-decision-2-2026-12-15",
-      "category": "model",
-      "label": "模型",
-      "source": "Google DeepMind Blog",
-      "sourceName": "Google DeepMind Blog",
-      "sourceId": "google-deepmind-blog",
-      "title": "Google 发布 Gemini Decision 2：把多模态判定压到 120–170 毫秒",
-      "body": "Google DeepMind 发布 Gemini Decision 2，用一次前向计算返回多项选择、是非或量表问题的概率。",
-      "summary": "它不是生成长回答，而是对同一份文本、图像、音频、视频或 PDF 并行打分；Google 称延迟降至 120–170 毫秒，并维持每百万输入 token 0.10 美元、输出免费。",
-      "detailBody": "Google 称 Gemini Decision 2 以输入材料、固定问题和选项为单位直接返回概率，不产生逐词输出。可用于长文档合规检查、视频状态验证、Agent 工具选择和检索重排；支持最长 256K 上下文。\n\nGoogle 报告 Artificial Analysis Decision Index 得分 79，并称已有团队经 Decisions API 累计评分超过 300 亿次；该模型现可在 AI Studio 使用，并在 Gemini for business 公测。",
-      "trend": "Agent 栈可能把大量“小判断”从通用生成模型中拆出，形成单独的低延迟判定层。",
-      "detailTrend": "当一个输入要回答数十个固定问题时，共享输入计算会改变成本结构；判断正在从生成模型里拆成可返回概率的独立接口，概率校准、阈值设定和错判责任随之转到业务方手里。 原文给出的 120–170 毫秒和 256K 上下文，说明它面向的是长输入、多判定的批量场景。",
-      "whyItMatters": "做路由、审核或屏幕状态检查的团队可以比较判定模型与生成式调用的成本、延迟和人工升级率。",
-      "whyRanked": "价格、延迟、上下文长度和部署状态同时明确，是可落到架构选型表的官方模型发布。",
-      "detailWhyRanked": "真正的变化不是又多一个聊天模型，而是把“是否调用工具、是否升级人工”变成可返回置信度的独立接口。若阈值设计错误，毫秒级决策只会更快地放大误判。 原文同时公布了定价、79 分和延迟区间，因为这些数字都来自发布方，它们适合用来做初步选型，而不是最终结论。",
-      "impact": "需要为低置信度、冲突问题与高风险动作保留升级到更强模型或人工的回退。",
-      "readerUse": "工程团队可用同一批真实工单或文档测量判定准确率、p95 延迟和人工复核节省。",
-      "nextCheck": "查看 API 速率限制、区域、数据使用条款及第三方在真实审核任务上的校准测试。",
-      "claimBoundary": "Google 的指数分数、延迟和 300 亿次用量均来自发布方；不能证明其在所有语言、业务规则或高风险决策中更准确。",
-      "provenance": "Google DeepMind Blog 官方发布页说明：Gemini Decision 2 模型的上线状态、定价、79 分、120–170 毫秒延迟和 256K 上下文。",
-      "sourceUrl": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "publishedAt": "2026-12-15T18:55:00+09:00",
+      "title": "OpenAI 企业数据：头部公司用 AI 的强度是普通公司的 8.1 倍，差距半年扩大约三分之二",
+      "body": "OpenAI 根据 ChatGPT Enterprise 客户数据发布年终报告：普通企业一年里用量翻了一倍多，但头部 10% 企业跑得更快。",
+      "summary": "到 11 月，Agent 类产品已占企业输出 token 的 76%，半年前是 38%，一年前只有 3%。",
+      "detailBody": "OpenAI 按「每个活跃用户每天生成多少输出 token」给企业客户排名：前 10% 叫「前沿企业」，中间 10%（第 45 至 55 百分位）叫「普通企业」。两者的差距从 5 月的 4.9 倍扩大到 11 月的 8.1 倍。以 2025 年 9 月的普通企业为基准，如今前沿企业是 19.9 倍，普通企业是 2.5 倍。\n\n用法差别更明显：前沿企业让 AI 操作网页和软件的比例是普通企业的 7 倍；在 OpenAI 内部，超过 75% 的员工经常用浏览器或电脑操作工具，前沿企业是 15%，普通企业只有 2%。报告举例称 Asana 用最多 4 个并行 Codex Agent，把原估 5 年的测试系统迁移在约两周内完成；BNY 法务每年用 Agent 审 3000 多份供应商合同，审阅时间减少 75%。",
+      "trend": "企业之间的 AI 差距不在「用不用」，而在「把多少工作交给 Agent」。",
+      "detailTrend": "Agent 类产品的 token 占比一年从 3% 涨到 76%，意味着企业 AI 的主要用法已经从聊天问答转向让 AI 自己完成任务。差距扩大的地方，正是电脑操作、插件和技能这些需要改流程的功能。",
+      "whyItMatters": "企业如果只给员工开了聊天账号，按这份数据看会离头部公司越来越远；真正拉开差距的是让 Agent 接入内部系统。",
+      "whyRanked": "数字多、口径清楚，有时间序列和行业对比，是理解企业 AI 现状的少见一手数据。",
+      "detailWhyRanked": "本站看法：「8.1 倍」量的是 token 消耗，不是产出或利润。OpenAI 是卖 token 的一方，用 token 定义「领先」天然对自己有利；但 Agent 占比从 3% 到 76% 这个结构变化，比倍数本身更值得信。",
+      "impact": "IT 和业务负责人可以拿「电脑操作、插件、技能」三项的员工使用率，粗略对照自家所处位置。",
+      "readerUse": "管理团队可先挑一个重复性流程，按报告建议给 Agent 设明确目标、权限上限和人工审批点再扩大。",
+      "nextCheck": "对照 Anthropic、Microsoft 等其他厂商的企业使用数据，以及独立调查中 AI 投入与业绩的关系。",
+      "claimBoundary": "数据只覆盖 ChatGPT Enterprise 客户，按 token 量排名；不能证明 token 多的公司效率更高或更赚钱，案例数字均为企业自述。",
+      "provenance": "OpenAI News 官方报告页显示前沿与普通企业的 Agent 用量差距、Agent 产品 token 占比、功能使用率和客户案例数字。",
+      "sourceUrl": "https://openai.com/index/enterprise-ai-in-2027",
+      "originalUrl": "https://openai.com/index/enterprise-ai-in-2027",
+      "publishedAt": "2026-12-15T15:00:00+09:00",
       "time": "12/15 JST",
       "companies": [
-        "Google DeepMind"
+        "OpenAI",
+        "Asana",
+        "BNY",
+        "Amplitude"
       ],
       "tags": [
-        "Gemini",
-        "Decision model",
-        "Agent 路由"
+        "企业 AI",
+        "Agent",
+        "Codex",
+        "生产力"
       ],
       "keyFacts": [
         {
-          "value": "79",
-          "label": "Decision Index 得分",
-          "note": "Google 引述 Artificial Analysis 指数"
+          "value": "4.9× → 8.1×",
+          "label": "头部与普通企业的用量差距",
+          "note": "5 月到 11 月；按每活跃用户输出 token，OpenAI 统计"
         },
         {
-          "value": "120–170 ms",
-          "label": "端到端 API 延迟",
-          "note": "Google 对 Gemini Decision 2 的发布方测量"
+          "value": "3% → 76%",
+          "label": "Agent 产品占企业输出 token",
+          "note": "一年前到 2026 年 11 月；半年前为 38%"
         },
         {
-          "value": "256K",
-          "label": "最长上下文",
-          "note": "Google 所述单次请求的长文档判定范围"
+          "value": "62%–82%",
+          "label": "各行业 Agent 产品 token 占比",
+          "note": "金融保险最低、制造业最高，11 月"
         },
         {
-          "value": "$0.10 / 1M",
-          "label": "输入 token 定价",
-          "note": "Google 公布；输出 token 不收费"
+          "value": "75% / 15% / 2%",
+          "label": "常用电脑操作工具的员工比例",
+          "note": "依次为 OpenAI 内部、前沿企业、普通企业"
+        },
+        {
+          "value": "5 年 → 约 2 周",
+          "label": "Asana 测试系统迁移用时",
+          "note": "企业自述，使用最多 4 个并行 Codex Agent"
         }
       ],
+      "figure": {
+        "type": "bars",
+        "heading": "同样是 ChatGPT 企业客户，头部公司的用量是普通公司的 8 倍",
+        "caption": "2026 年 11 月每个活跃用户的输出 token 量（以 2025 年 9 月普通企业为 1 倍）。",
+        "series": [
+          {
+            "label": "前沿企业（前 10%）",
+            "value": 19.9,
+            "display": "19.9 倍",
+            "highlight": true
+          },
+          {
+            "label": "普通企业（中间 10%）",
+            "value": 2.5,
+            "display": "2.5 倍"
+          },
+          {
+            "label": "基准：2025 年 9 月普通企业",
+            "value": 1,
+            "display": "1 倍"
+          }
+        ],
+        "note": {
+          "label": "这张图不能说明什么",
+          "body": "这是 token 消耗量，不是工作产出或收益；只统计 OpenAI 自家企业客户，且 OpenAI 称本期修订了计算方法。"
+        },
+        "figcaption": "来源：OpenAI「AI use is accelerating. So is the gap between companies.」（2026-12-15）"
+      },
       "deepSections": [
         {
-          "heading": "变化",
-          "body": "Decision 2 将固定问题的概率判断从生成式回答中单独抽出。"
+          "label": "THE GAP",
+          "navLabel": "差距多大",
+          "heading": "普通企业用量翻倍，头部企业跑得更快，差距反而拉大",
+          "sourceStatus": {
+            "tag": "一手｜OpenAI 报告页",
+            "note": "以下为原文数字，非本站测量"
+          },
+          "body": [
+            "OpenAI 按每个活跃用户的日均输出 token 给 ChatGPT Enterprise 客户排名。前 10% 是「前沿企业」，第 45 到 55 百分位是「普通企业」。",
+            "差距从 5 月的 4.9 倍扩大到 11 月的 8.1 倍，OpenAI 称这一趋势在不同行业、地区和公司规模中都成立。以 2025 年 9 月的普通企业为 1 倍，如今前沿企业是 19.9 倍，普通企业是 2.5 倍。"
+          ],
+          "note": {
+            "label": "本站判断（不是来源表述）",
+            "body": "普通企业一年多翻了一倍多，并不慢；问题是头部企业在同一时间涨了近 8 倍，「跟上」的标准在不断后移。"
+          },
+          "sourceLine": "出处：OpenAI 报告页开头与 Frontier firms 一节（2026-12-16 读取）"
         },
         {
-          "heading": "数字",
-          "body": "Google 公布 79 分、120–170 毫秒和 256K 上下文。"
+          "label": "AGENTS",
+          "navLabel": "Agent 占比",
+          "heading": "一年之内，企业 AI 的主要用法从聊天变成了让 Agent 干活",
+          "sourceStatus": {
+            "tag": "一手｜OpenAI 报告页",
+            "note": "Agent 产品指 ChatGPT Work、Codex 与 Dots"
+          },
+          "body": [
+            "Agent 类产品占企业输出 token 的比例：一年前 3%（全部来自 Codex），半年前 38%，2026 年 11 月达到 76%。",
+            "11 月，在 OpenAI 统计的每个行业里，Agent 产品都贡献了一半以上的输出 token，从金融保险的 62% 到制造业的 82%。按职业看差距更大，相差 43 个百分点：计算机、数学和工程岗位高度依赖 Agent，商务、行政和法律岗位近一半 token 仍来自普通聊天。"
+          ],
+          "sourceLine": "出处：OpenAI 报告页 In 2026, agents became mainstream 一节"
         },
         {
-          "heading": "场景",
-          "body": "可先用于工具路由、文档审核和多模态状态检查。"
+          "label": "WHAT DIFFERS",
+          "navLabel": "差在哪里",
+          "heading": "拉开差距的是电脑操作、插件和技能这些需要改流程的功能",
+          "sourceStatus": {
+            "tag": "一手｜OpenAI 报告页",
+            "note": "功能使用率为 OpenAI 统计"
+          },
+          "body": [
+            "OpenAI 把自己的员工也放进来对比，说明「还能用到多深」。"
+          ],
+          "table": {
+            "caption": "经常使用以下功能的员工比例",
+            "columns": [
+              "功能",
+              "OpenAI 内部",
+              "前沿企业",
+              "普通企业"
+            ],
+            "rows": [
+              [
+                "浏览器或电脑操作工具",
+                "超过 75%",
+                "15%",
+                "2%"
+              ],
+              [
+                "插件（接入公司信息与工具）",
+                "近 90%",
+                "23%",
+                "约 6%（原文称前沿企业是其 4 倍）"
+              ],
+              [
+                "技能（可复用的任务指令）",
+                "几乎全员",
+                "42%",
+                "约 14%（原文称前沿企业是其 3 倍）"
+              ]
+            ]
+          },
+          "note": {
+            "label": "本站判断（不是来源表述）",
+            "body": "这三项都要求把公司系统、文档和权限对 Agent 开放，单买账号做不到。差距本质上是组织改造的差距，不是工具采购的差距。"
+          },
+          "sourceLine": "出处：OpenAI 报告页 Frontier firms can go further with AI 一节；普通企业比例由本站按原文倍数换算"
         },
         {
-          "heading": "边界",
-          "body": "性能和用量来自发布方，阈值与校准需由使用者实测。"
+          "label": "CASES",
+          "navLabel": "案例",
+          "heading": "三个客户案例给出了具体的时间节省，但都是企业自述",
+          "sourceStatus": {
+            "tag": "一手｜OpenAI 引述客户",
+            "note": "案例数字未经第三方核实"
+          },
+          "body": [
+            "Asana：工程师用最多 4 个并行 Codex Agent 替换旧测试系统，原估按以前的速度需要约 5 年，实际约两周完成。",
+            "BNY：法务团队用 Agent 对照银行政策和监管要求审查合同，每年 3000 多份供应商协议，审阅时间减少 75%。Amplitude：原本一个月的产品改进，现在一到两天交付。"
+          ],
+          "note": {
+            "label": "本站判断（不是来源表述）",
+            "body": "「5 年变 2 周」比较的是旧速度的估算和新做法的实际用时，并非同一任务两次实测；读作方向性信号即可。"
+          },
+          "sourceLine": "出处：OpenAI 报告页中的 Asana、BNY、Amplitude 段落"
+        },
+        {
+          "label": "NOT CLAIMED",
+          "navLabel": "没有主张什么",
+          "heading": "OpenAI 没说用得多就做得好，也没说这代表所有企业",
+          "sourceStatus": {
+            "tag": "核验边界｜本站整理",
+            "note": "转述时最容易被加上的内容"
+          },
+          "body": [
+            "以下几点在转述中容易走样："
+          ],
+          "list": {
+            "title": "原文没有这样说",
+            "items": [
+              "没有说 token 用得多的公司效率或利润更高：排名只按 token 量。",
+              "没有说这代表全行业：样本只有 ChatGPT Enterprise 客户，不含用其他厂商的企业。",
+              "没有给出前后可比的旧口径：OpenAI 注明本期修订了差距的计算方法。",
+              "没有说案例数字经过第三方核实：Asana、BNY、Amplitude 的数字均为企业自述或估算。"
+            ]
+          },
+          "sourceLine": "出处：OpenAI 报告页图注与脚注"
         }
       ],
-      "originalUrl": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
       "selectionScore": {
-        "impact": 4,
+        "impact": 5,
         "novelty": 4,
-        "narrativeStrength": 4,
+        "narrativeStrength": 5,
         "evidenceQuality": 4,
-        "readerUtility": 4,
-        "total": 20,
-        "note": "公开一手来源提供发布事实与具体指标；结论限于原文范围。"
+        "readerUtility": 5,
+        "total": 23,
+        "note": "一手数据丰富、有时间序列；口径为厂商自有客户。"
       },
       "editorScore": {
-        "impact": 4,
+        "impact": 5,
         "novelty": 4,
         "evidenceQuality": 4,
-        "readerUtility": 4,
-        "total": 16
+        "readerUtility": 5,
+        "total": 18
       },
       "followUpQuestions": [
-        "独立基准、上游仓库或真实运行日志能否复核 Google 发布 Gemini Decision 2：把多模态判定压到 120–170 毫秒 的关键性能？",
-        "实际使用的成本、延迟、错误率与适用边界如何？"
+        "Anthropic、Microsoft 的企业用量报告是否也显示同样的差距扩大？",
+        "独立调查数据能否把 token 用量与企业收益或效率指标联系起来？"
       ],
-      "whoShouldCare": "设计 Agent 架构、需要做工具调用与人工升级判定的产品和工程团队。",
-      "topReason": "有公开一手来源和可量化工件，但仍需独立复核。"
-    },
-    {
-      "sourceReliability": "high",
-      "verificationStatus": "已核验",
-      "claimStatus": "confirmed",
-      "originalDependency": "recommended",
-      "sourceType": "official",
-      "sourceRole": "官方核对",
-      "trustLevel": "来源层级：发布方公开原文，高可信（发布事实可核对；性能与采用效果仍待独立验证）",
-      "id": "huggingface-diffusersjs-preview-2026-12-15",
-      "category": "tool",
-      "label": "工具",
-      "source": "Hugging Face Blog",
-      "sourceName": "Hugging Face Blog",
-      "sourceId": "huggingface-blog",
-      "title": "Hugging Face 发布 Diffusers.js 预览版：浏览器本地跑图像、视频与音乐生成",
-      "body": "Hugging Face 发布 Diffusers.js，利用 WebGPU 在浏览器本地运行扩散模型。",
-      "summary": "新库让图像、短视频和音乐生成可留在设备 GPU 上执行，不必发送提示词到服务端；代价是首次下载通常为数 GB，且 API 仍在预览期。",
-      "detailBody": "Diffusers.js 直接读取 Hub 上的 safetensors、GGUF、MLX 与 bitsandbytes NF4 等原始格式，覆盖 8 个模型家族：图像、Wan 2.1 视频与 ACE-Step 1.5 音乐。Hugging Face 表示其基于 257 个 WebGPU kernels。\n\n官方说明推荐 Chrome 或 Edge 等 Chromium 浏览器；模型权重首次下载通常数 GB并缓存到本地，预览 API 可能变更。示例模型下载量从 3.6GB 到 13.1GB，浏览器端隐私收益必须与终端能力和许可证限制一起评估。",
-      "trend": "生成式多媒体工具正把“云端 API 调用”扩展为“本地浏览器推理”的开发选项。",
-      "detailTrend": "本地执行降低提示词和输出离开设备的需要，却把显存、下载、浏览器兼容性和模型许可交给终端治理。 团队还应把模型或规则的阈值、失败样本和回退路径写入可审计日志，再用独立基准或生产回放决定是否推广。",
-      "whyItMatters": "有隐私或离线需求的前端团队可评估 WebGPU 推理，但须先测目标设备与模型权重分发成本。",
-      "whyRanked": "它给出支持模型、权重体积、浏览器限制与预览状态，足以做一次具体可行性评估。",
-      "detailWhyRanked": "“无服务器、无 API key”并不自动等于可部署：9–13GB 权重、设备差异和受限许可证会先决定产品覆盖面。 因为原文写明了 8 个模型家族、257 个 kernels 和各自的下载体积，读者可以先按目标设备筛掉跑不动的模型再评估。",
-      "impact": "前端架构需新增设备能力检查、缓存清理、版本锁定及模型许可证告知。",
-      "readerUse": "前端与开发者团队可在一台目标机上测冷启动、缓存后延迟、显存占用和离线行为。",
-      "nextCheck": "跟踪稳定版 API、跨浏览器兼容性、模型权重签名和真实设备基准。",
-      "claimBoundary": "本地运行、模型支持和性能描述来自 Hugging Face；不能证明所有浏览器、GPU 或模型许可证均适合生产。",
-      "provenance": "Hugging Face Blog 官方博客发布 Diffusers.js 预览版：支持 8 个模型家族、257 个 WebGPU kernels，并说明了各模型的下载体积。",
-      "sourceUrl": "https://huggingface.co/blog/diffusersjs",
-      "publishedAt": "2026-12-15T09:00:00+09:00",
-      "time": "12/15 JST",
-      "companies": [
-        "Hugging Face"
-      ],
-      "tags": [
-        "Diffusers.js",
-        "WebGPU",
-        "本地生成"
-      ],
-      "keyFacts": [
-        {
-          "value": "8 个",
-          "label": "支持模型家族",
-          "note": "Hugging Face 列举图像、视频和音乐模型"
-        },
-        {
-          "value": "257 个",
-          "label": "WebGPU kernels",
-          "note": "官方称发布时可用于 Diffusers.js"
-        },
-        {
-          "value": "3.6–13.1 GB",
-          "label": "示例模型下载量",
-          "note": "官方表格中不同图像模型的权重体积"
-        },
-        {
-          "value": "预览",
-          "label": "发布状态",
-          "note": "API 可能随版本变动，官方建议固定精确版本"
-        }
-      ],
-      "originalUrl": "https://huggingface.co/blog/diffusersjs",
-      "selectionScore": {
-        "impact": 4,
-        "novelty": 4,
-        "narrativeStrength": 4,
-        "evidenceQuality": 4,
-        "readerUtility": 4,
-        "total": 20,
-        "note": "公开一手来源提供发布事实与具体指标；结论限于原文范围。"
-      },
-      "editorScore": {
-        "impact": 4,
-        "novelty": 4,
-        "evidenceQuality": 4,
-        "readerUtility": 4,
-        "total": 16
-      },
-      "followUpQuestions": [
-        "独立基准、上游仓库或真实运行日志能否复核 Hugging Face 发布 Diffusers.js 预览版：浏览器本地跑图像、视频与音乐生成 的关键性能？",
-        "实际使用的成本、延迟、错误率与适用边界如何？"
-      ],
-      "whoShouldCare": "正在评估在浏览器里本地运行图像或视频生成的前端团队、关心隐私和推理成本的产品团队。",
-      "topReason": "有公开一手来源和可量化工件，但仍需独立复核。"
+      "whoShouldCare": "正在规划 2027 年 AI 投入的企业 IT 负责人、业务团队管理者，以及负责部署 Agent 与权限治理的平台团队。",
+      "topReason": "一手数据说明企业 AI 差距在扩大，且差在 Agent 用法。"
     }
   ],
   "briefing": {
     "label": "今日简报",
-    "headline": "AI 开始替你动手，先管好权限",
-    "summary": "若你打算试用 Skydive 或 Gemini agent，先确认它能碰哪些应用和账户，并保持付款、发消息的逐次确认。",
-    "cta": "查看已排序的 Skydive、Gemini agent 等 6 条重点 →",
+    "headline": "Agent 占了企业 AI 的四分之三",
+    "summary": "如果你的公司只给员工开了聊天账号，先看 OpenAI 这份数据：差距出在电脑操作、插件和技能这些要改流程的用法上。",
+    "cta": "查看已排序的企业 Agent 数据等 5 条重点 →",
     "destination": "top3",
     "watchPoints": [
       {
-        "title": "权限",
-        "body": "查 Agent 能碰什么。"
+        "title": "差距",
+        "body": "对照三项用法。"
       },
       {
-        "title": "确认",
-        "body": "付款逐次确认。"
+        "title": "入口",
+        "body": "跟踪 CMA 案件。"
       },
       {
-        "title": "防御",
-        "body": "测去拒答之后。"
+        "title": "攻击",
+        "body": "更新演练假设。"
       }
     ]
   },
   "deepBriefing": {
-    "kicker": "09点半情报版｜Agent 与安全",
-    "title": "三家同一天让 AI 替人动手，护栏还在追赶",
-    "subtitle": "Skydive、Gemini agent 与 Siri AI 把助理推向操作；微软实验和 OpenAI 表态说明安全边界还没定。",
-    "dateLabel": "2026年12月15日 09:30 JST",
-    "status": "已发布｜6条官方信号",
-    "overview": "本期把六项官方发布转成权限、防御和承诺三类检查。",
+    "kicker": "09点半情报版｜企业 Agent 与风险",
+    "title": "企业 AI 的差距在拉大，差在有没有让 Agent 干活",
+    "subtitle": "OpenAI 数据显示 Agent 产品已占企业 token 的 76%；英国监管和 AI 攻击披露说明入口与安全问题同时到来。",
+    "dateLabel": "2026年12月16日 09:30 JST",
+    "status": "已发布｜5条信号",
+    "overview": "本期把一份企业数据、一项监管命令和三条行业动态，整理成采用、入口和安全三类检查。",
     "timeline": [
       {
         "label": "1",
-        "title": "自我约束表态",
-        "body": "OpenAI 承诺不做完全自我改进的 AI。"
+        "title": "企业数据",
+        "body": "OpenAI 公布 8.1 倍用量差距。"
       },
       {
         "label": "2",
-        "title": "Agent 免费代办",
-        "body": "Gemini agent 在四国免费开放。"
+        "title": "监管介入",
+        "body": "CMA 要求 WhatsApp 继续接入竞品助手。"
       },
       {
         "label": "3",
-        "title": "AI 操作电脑",
-        "body": "Skydive 把任务用时从 11 分钟压到 2 分钟。"
+        "title": "攻击披露",
+        "body": "Allstate 在 SEC 文件中提到 AI 驱动攻击。"
       }
     ],
     "keyNumbers": [
       {
-        "value": "6",
+        "value": "5",
         "label": "本期信号"
       },
       {
-        "value": "2 分钟",
-        "label": "Skydive 单任务用时"
+        "value": "76%",
+        "label": "Agent 产品占企业输出 token"
       },
       {
-        "value": "0.04%",
-        "label": "去拒答所需最少参数改动"
+        "value": "8.1×",
+        "label": "头部与普通企业用量差距"
       }
     ],
     "sections": [
       {
         "number": "01",
-        "label": "速度",
-        "title": "更快，但不更准",
-        "body": "Skydive 用时缩短 5 倍以上，完成率与原功能相近。",
-        "soWhat": "先在低风险账户试。"
+        "label": "采用",
+        "title": "差距在 Agent 用法",
+        "body": "电脑操作工具的使用率，前沿企业 15%，普通企业 2%。",
+        "soWhat": "先挑一个流程交给 Agent。"
       },
       {
         "number": "02",
-        "label": "权限",
-        "title": "免费 Agent 能付款",
-        "body": "Gemini agent 可代登录、结账和打电话。",
-        "soWhat": "付款保持逐次确认。"
+        "label": "入口",
+        "title": "监管管到了分发渠道",
+        "body": "CMA 要求 Meta 按立案前条件继续接入第三方助手。",
+        "soWhat": "分发别只押一个平台。"
       },
       {
         "number": "03",
-        "label": "防御",
-        "title": "拒答不是底线",
-        "body": "改 0.04% 参数即可去拒答，「给假答案」的防御撑住了。",
-        "soWhat": "测去拒答之后的答案。"
+        "label": "安全",
+        "title": "AI 攻击写进了披露",
+        "body": "Allstate 称 11 月起的停摆疑似由 AI 驱动的攻击造成。",
+        "soWhat": "把披露时限纳入演练。"
       }
     ],
     "actions": [
       {
-        "title": "IT/安全",
-        "body": "检查 Agent 可访问的应用、账户与付款。"
+        "title": "管理者",
+        "body": "对照电脑操作、插件、技能三项的员工使用率。"
       },
       {
-        "title": "模型团队",
-        "body": "在开源模型测试中加入去拒答后的评估。"
+        "title": "安全/合规",
+        "body": "检查重大网络事件的判定标准与 8-K 时限。"
       }
     ],
     "coverageLimits": [
       {
         "label": "时间窗口",
-        "body": "覆盖12月14日至15日未发布过的官方信息。"
+        "body": "覆盖12月15日至16日未发布过的官方与媒体信息。"
       },
       {
         "label": "来源边界",
-        "body": "X 帖子用作线索，事实以官方原文为准。"
+        "body": "本期 X 登录失效，未使用 X 线索，全部来自 RSS 并逐条读原文。"
       }
     ],
     "sourceFrame": {
       "sourceFacts": [
-        "OpenAI 公布 Skydive 的用时、额度与隐私处理。",
-        "Google、Apple、Anthropic 公布 Agent 与小组件的开放范围。",
-        "微软公布去拒答实验与防御结果。"
+        "OpenAI 公布企业用量差距、Agent 占比和功能使用率。",
+        "CMA 新闻稿公布临时措施和罚款上限。",
+        "Google 公布 Lyria 4 规格与上线渠道。"
       ],
       "editorialJudgment": [
-        "Agent 竞争转向操作速度与范围。",
-        "开源模型安全应从拒答转向答案可用性。"
+        "企业 AI 的差距本质是组织改造的差距。",
+        "监管者开始在 AI 助手市场定型前介入。"
       ],
       "unknowns": [
-        "Skydive 与 Gemini agent 的真实出错率。",
-        "OpenAI 如何衡量「人类理解」。"
+        "token 用量与企业收益的关系。",
+        "Allstate 判断「AI 驱动」的依据。"
       ]
     },
     "references": [
       {
-        "label": "Apple 官方新闻稿：发布 27.3 更新与 Siri AI 新能力",
-        "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/"
+        "label": "TechCrunch 报道：Allstate 在 SEC 文件中披露网络攻击",
+        "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
       },
       {
-        "label": "OpenAI News：发布 Skydive 电脑操作功能",
-        "url": "https://openai.com/index/meet-skydive"
+        "label": "TechCrunch 报道：Goodfire 完成 2 亿美元 C 轮融资",
+        "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
       },
       {
-        "label": "Claude 官方博客：宣布手机小组件 Beta",
-        "url": "https://claude.com/resources/articles/make-widgets"
+        "label": "Google DeepMind 博客：发布 Lyria 4 音乐模型",
+        "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
       },
       {
-        "label": "Microsoft Research Blog：去拒答实验与防御结果",
-        "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+        "label": "TechCrunch 报道：英国 CMA 要求 WhatsApp 开放第三方助手",
+        "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
       },
       {
-        "label": "Google Keyword AI：发布免费 Gemini agent",
-        "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
-      },
-      {
-        "label": "OpenAI News：说明保留人类理解的三项做法",
-        "url": "https://openai.com/index/preserving-human-understanding"
+        "label": "OpenAI 官方研究：企业 AI 用量差距与 Agent 占比",
+        "url": "https://openai.com/index/enterprise-ai-in-2027"
       }
     ]
   }
