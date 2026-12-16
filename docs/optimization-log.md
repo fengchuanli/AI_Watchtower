@@ -12340,3 +12340,16 @@ Use this file to record every automated or manual optimization. New entries go a
 - Fixes：6 条的 whoShouldCare 改为具体读者与工作场景；provenance 写明来源名称与具体事实（两条厂商主张写明“厂商主张”）；删去 detailTrend / detailWhyRanked 中统一追加的套话，换成基于原文的说明；Gemini Decision 2 的 detailTrend 去掉读者动作与核验工作的混写；分类说明、移动端摘要、changeSummary、trendNotes、topicContinuity、companyContinuity（Google → Google DeepMind）、coverageMix、topicGroups 按规则改写。`data/news.json` 与 `data/news-history.json` 同步修改并重新生成派生数据。
 - Changed files：`data/news.json`、`data/news-history.json`、`data/news-index.json`、`data/news-today.json`、`data/trends.json`、本日志。Codex 留下的一次性构建脚本 `scripts/publish-1700-2026-12-16.mjs` 未提交。
 - Verification：`node scripts/validate-data.mjs` 通过（6 条 / 133 来源）；`build-derived-data --check` 同步；`validate-pages` 通过；`validate-site` 仅剩 4 项既有基线断言。
+
+## 2026-12-16 23:16 JST｜08点新闻情报更新
+
+- Focus：编辑前在授权网络下执行 `git pull --ff-only origin main` 并确认已同步；按 Collection window 首先运行 `node scripts/collect-candidates.mjs --days 4`，读取 28/35 个登记 RSS，得到 95 条未归档候选。对候选运行 URL/标题去重，并完整核读 Google、Meta、NVIDIA/Kumo Labs 的公开原文。
+- Sources & boundary：发布 5 条官方/联合研究信号：科研 AI 使用与验证瓶颈、ATLAS 的 6000 万次互动、Flow 视频 Agent、Kumo-Labs 表格预测模型和 Muse 印度上线。Google 占 3/5，已在版面 `sourceRisk`/`sourceConcentration` 中说明；厂商研究、产品范围和基准数字仅按原文口径呈现，未用付费/登录墙正文、随机页面、社区讨论、传闻或重复稿补数。
+- Candidate intake：5 条均为 `manual-clear`，已通过来源角色、公开全文、四日窗口、当前/历史去重与版权门槛；其余候选为同一事件的不同来源、例行营销、媒体/社区线索或无法支撑完整站内简报，未加入本期。
+- Changed files：`data/news.json`、`data/news-history.json`、`data/news-index.json`、`data/news-today.json`、`data/trends.json`、`docs/optimization-log.md`。
+- 网站可见变化：首页 TOP3 与更多新闻流、全部 AI 新闻列表、归档页和详情页现在可查看 5 条科研验证、全球采用、视频 Agent、表格模型和 Muse 印度上线信号。
+- Archive mirror：done - `data/news.json` ↔ `data/news-history.json`；edition ID、读者/来源框架、条目数与顺序一致。
+- Derived data：done - `data/news-index.json`、`data/news-today.json`、`data/trends.json` 已重建；`node scripts/build-derived-data.mjs --check` 通过。
+- Verification：`node --check app.js`、`node scripts/validate-data.mjs`（5 条 / 133 来源）、`node scripts/validate-pages.mjs`、JSON 解析和 `git diff --check` 通过。`node scripts/validate-site.mjs` 以退出码 1 仅报告既有首页阅读顺序、首屏统计、跨页导航与 feed metadata 四项基线断言；本期未修改页面实现。
+- Publication readiness：ready - 数据、归档镜像和派生文件一致；站点基线断言与本期数据无关。
+- Commit note：【新闻更新】发布08点AI新闻：5条科研验证与Agent控制信号。

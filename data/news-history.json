@@ -1,8 +1,670 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16",
-  "totalItems": 1375,
+  "updatedAt": "2026-12-17",
+  "totalItems": 1380,
   "editions": [
+    {
+      "id": "news-0800-2026-12-17",
+      "date": "2026-12-17",
+      "timezone": "Asia/Tokyo",
+      "archiveStatus": "published",
+      "archiveLabel": "12月17日｜08点情报版",
+      "itemCount": 5,
+      "note": "新增5条：科研 AI 使用与验证瓶颈、全球采用数据、视频创作 Agent、表格预测模型和 Meta Muse 印度上线。",
+      "operationalStatus": "已拉取 origin/main；近4日 RSS 读取 28/35 个源；逐条核读 Google、Meta 与 NVIDIA/Kumo Labs 的公开原文并完成当前与归档去重。",
+      "editorialInterpretation": "本期发布5条安全非重复信号；少于10条是质量门槛结果，未用付费墙正文、社区讨论、重复发布或例行营销补数。三条 Google 来源的结论仅限其公开口径。",
+      "readerFrame": {
+        "headline": "AI 把科研推得更快，也把验证、接入与治理推到台前。",
+        "whyItMatters": "科学家报告省时，但验证成了新瓶颈；大规模采用发生在学习和非工作时段；Agent 的产品竞争落到连接器与控制面。",
+        "useThisIssueFor": [
+          "科研与数据团队把总周期而非生成速度作为验收指标。",
+          "产品与合规团队检查 Agent 的连接器、确认与训练数据控制。"
+        ],
+        "notProvenYet": [
+          "Google 生态数据和自报调查不能代表全行业或证明科研产出提高。",
+          "尚未有独立评测证明这些产品的任务成功率、隐私控制或成本表现。"
+        ],
+        "mobile": {
+          "headline": "AI 的新瓶颈在验证与接入",
+          "summary": "本期5条：科研使用、全球采用、视频 Agent、表格模型、Muse 印度上线。",
+          "primaryUses": [
+            "科研团队测总验证周期",
+            "产品团队审连接器控制"
+          ],
+          "proofBoundary": "厂商口径不能证明产品可靠或科研产出提高。"
+        }
+      },
+      "changeSummary": {
+        "headline": "12月17日08点新增科研验证、采用扩散与 Agent 产品控制面信号",
+        "freshFacts": [
+          "本期新增：Google 联合研究称近八成 AI 使用科学家平均每周省约 8 小时，36% 说瓶颈转到验证。",
+          "本期新增：Google ATLAS 2.0 分析 6000 万次互动，学习占全球成人互动近 17%。",
+          "本期新增：Meta、Google 与 NVIDIA/Kumo Labs 分别公布个人 Agent、视频工作流和表格预测的新范围。"
+        ],
+        "repeatedContext": [
+          "延续归档中 Agent 从能力发布走向工作流的脉络，本期补上科研验证与消费者连接器控制。",
+          "旧问题仍是：厂商口径、基准性能和产品控制需要独立复核。"
+        ]
+      },
+      "coverageMix": [
+        {
+          "label": "核对科研 AI 的验证瓶颈",
+          "count": 2,
+          "meaning": "用来检查 AI 节省时间是否被验证与接入条件抵消。"
+        },
+        {
+          "label": "核对 Agent 与模型的控制边界",
+          "count": 3,
+          "meaning": "用来评估视频、表格和个人 Agent 的能力、权限与成本边界。"
+        }
+      ],
+      "sourceFamilies": [
+        {
+          "family": "official",
+          "label": "公司与联合研究公开原文",
+          "count": 5,
+          "role": "可核对发布范围、样本和产品规格；不替代独立效果、采用或安全评测。"
+        }
+      ],
+      "sourceRisk": {
+        "label": "5 条均为发布方或联合研究原文，Google 占 3 条",
+        "note": "来源集中：5 条均属官方/联合研究原文，Google 占 3 条，效果并非独立证据。",
+        "nextCheck": "核对官方原文方法、第三方复现数据和独立用户评测。"
+      },
+      "overreadBoundary": {
+        "label": "不要把使用量或发布当成成效",
+        "body": "本期可用于定位验证、接入和治理的检查点，不用于断定 AI 已提高科研产出或任何产品已可靠完成任务。",
+        "doNotConclude": "不能据此认定 AI 节省的时间已转为高质量发现，或连接器数量等于用户信任。",
+        "useInstead": "应该先把官方原文、第三方复现数据、真实项目日志和用户评测用来交叉核对，再决定扩展。"
+      },
+      "topicGroups": [
+        {
+          "id": "enterprise",
+          "label": "检查科研 AI 的验证清单",
+          "count": 2,
+          "itemIds": [
+            "google-ai-science-usage-data-2026-12-15",
+            "google-atlas-60m-ai-interactions-2026-12-15"
+          ],
+          "meaning": "研发团队用来检查验证等待、复现失败与总周期。"
+        },
+        {
+          "id": "agent",
+          "label": "核对 Agent 的权限与确认清单",
+          "count": 2,
+          "itemIds": [
+            "google-flow-creative-agent-preview-2026-12-15",
+            "meta-muse-india-launch-2026-12-15"
+          ],
+          "meaning": "产品团队用来核对连接器授权、行动确认与审计日志。"
+        },
+        {
+          "id": "model",
+          "label": "复核表格模型的低样本清单",
+          "count": 1,
+          "itemIds": [
+            "nvidia-kumo-labs-tabular-language-prediction-2026-12-15"
+          ],
+          "meaning": "数据团队用来检查留出集性能、速度与错误率。"
+        }
+      ],
+      "trendNotes": [
+        {
+          "topic": "科研 AI",
+          "label": "从生成速度转向验证吞吐",
+          "note": "延续归档中科研 Agent 与模型发布的脉络，Google 联合研究把科学家省时与实验/验证瓶颈并列。",
+          "boundary": "自报调查和 Google 生态数据不能直接测量科研产出。"
+        },
+        {
+          "topic": "Agent 控制",
+          "label": "连接器与确认成为产品差异",
+          "note": "Flow 强调项目级连续编辑，Muse 强调本地连接器和行动可见性；Agent 竞争进入权限和责任设计。",
+          "boundary": "官方公告尚未提供独立任务成功率、权限审计或用户隐私评测。"
+        }
+      ],
+      "topicContinuity": [
+        {
+          "topic": "agent",
+          "label": "Agent 从能力展示走向控制面",
+          "status": "stronger",
+          "previousPattern": "此前归档记录了企业与电脑操作 Agent 的产品动态。",
+          "currentSignal": "本期新增视频项目工作流和个人 Agent 的连接器、行动确认与训练选择。",
+          "signalDirection": "信号增强：竞争开始落在连续任务和用户控制。",
+          "stillUnproven": "仍需真实任务成功率、权限审计和用户信任数据。"
+        },
+        {
+          "topic": "enterprise",
+          "label": "科研 AI 的约束后移",
+          "status": "stronger",
+          "previousPattern": "此前归档多为模型与科研 Agent 的能力发布。",
+          "currentSignal": "本期新增科学家使用与验证瓶颈的数据。",
+          "signalDirection": "信号增强：采用后更需要看验证和复现吞吐。",
+          "stillUnproven": "仍需独立论文质量、复现率和产出数据。"
+        }
+      ],
+      "companyContinuity": [
+        {
+          "company": "Google",
+          "label": "从模型能力走到工作流与采用观察",
+          "lastMention": "此前归档记录 Gemini Decision、Antigravity 科研工作流和 Lyria 4。",
+          "whatChanged": "本期新增科研使用、全球采用和 Flow 连续视频工作流的公开口径。",
+          "stillUnproven": "仍需跨平台数据与独立效果评测。"
+        },
+        {
+          "company": "Meta",
+          "label": "Muse 扩展到印度连接器场景",
+          "lastMention": "此前归档记录 Meta Muse 与 AI 助手入口竞争。",
+          "whatChanged": "本期新增印度 iOS/WhatsApp 上线、近 20 个本地伙伴与训练选择。",
+          "stillUnproven": "仍需独立用户研究、隐私审计和任务成功率数据。"
+        }
+      ],
+      "sourceConcentration": {
+        "sourceId": "google-keyword-ai",
+        "sourceName": "Google Keyword AI",
+        "count": 3,
+        "share": "3/5",
+        "note": "Google 占 3 条，分别是科研使用、全球采用与 Flow 产品；发布事实可核对，但调查、使用数据和产品效果并非独立证据。",
+        "nextCheck": "补入论文方法、跨平台统计、独立视频测试与用户研究以降低单一来源依赖。"
+      },
+      "items": [
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "trustLevel": "来源层级：发布方公开原文，高可信（发布事实可核对；效果与采用仍待独立验证）",
+          "id": "google-flow-creative-agent-preview-2026-12-15",
+          "category": "product",
+          "label": "产品",
+          "source": "Google Keyword AI",
+          "sourceName": "Google Keyword AI",
+          "sourceId": "google-keyword-ai",
+          "title": "Google Flow 预览创意 Agent：在一条对话里规划、生成、评分和剪辑最长 60 秒的多镜头视频",
+          "body": "Google 为 Flow 推出重新设计的创意 Agent 预览，面向符合条件的 AI Ultra 桌面网页订阅者。",
+          "summary": "该 Agent 可在同一项目线程中处理分镜、视觉、旁白、音乐与定向修改；预览期的规划和代码执行不另收费，但生成仍消耗常规 Flow 积分。",
+          "detailBody": "Google 宣布 Flow 的新 Agent 进入早期访问，符合条件的 Google AI Ultra 用户可在桌面网页使用。官方称它能在一条对话中规划、生成、评分和编辑最长 60 秒的多镜头视频，并允许上传参考图和 Logo，使用网页研究与 Google Maps 补充上下文。\n\n产品提供 Standard 与 Deep Thinking 两种模式，用户可随时切回经典 Flow。Google 表示 Agent 的规划与代码执行在预览期间不额外收费，但图像和视频生成仍按标准 Flow 积分计费，且功能、地区与订阅层级会影响可用性。",
+          "trend": "生成视频产品在把“单次出片”包装成可跨镜头维护上下文的项目工作流。",
+          "detailTrend": "这类 Agent 的价值不只在一次生成效果，而在修改一处后能否保持人物、品牌和叙事连续。把分镜、素材、音频和编辑放进同一线程，意味着版权、素材来源和人工审批也应随项目贯穿，而不能只在导出时检查。",
+          "whyItMatters": "创意团队可把它当成项目级协作工具测试，而不是再多一个文本转视频按钮。",
+          "whyRanked": "60 秒、多镜头、同线程编辑和明确的订阅/积分边界，给出了可实际试用的产品轮廓。",
+          "detailWhyRanked": "本站判断：把视频 Agent 做成“从分镜到修改”的连续工作区，比堆高单镜头画质更接近生产需求。但 60 秒并不等于可交付广告片：最容易出错的品牌一致性、肖像授权和多轮修改成本，恰好还需要在真实项目里验收。",
+          "impact": "品牌与内容团队应建立参考素材授权清单，并记录每次生成和编辑使用的积分成本。",
+          "readerUse": "视频制作团队可用同一份 30–60 秒脚本做试验，评估多轮改稿后人物、Logo、旁白和剪辑连续性。",
+          "nextCheck": "核对 Google Flow Help Center 的地区、年龄和订阅资格说明，并用项目日志记录积分消耗、版权控制与跨镜头一致性。",
+          "claimBoundary": "这是 Google 的产品预览说明，不能证明多镜头一致性、生成质量或版权风险已在真实商业制作中解决。",
+          "provenance": "Google Keyword AI 官方发布说明了 Flow Agent 的访问资格、60 秒多镜头范围、模式、积分与地区限制。",
+          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+          "publishedAt": "2026-12-15T18:00:00+09:00",
+          "time": "12/15 JST",
+          "companies": [
+            "Google"
+          ],
+          "tags": [
+            "Flow",
+            "视频生成",
+            "创意 Agent",
+            "Google AI Ultra"
+          ],
+          "keyFacts": [
+            {
+              "value": "最长 60 秒",
+              "label": "多镜头视频范围",
+              "note": "Google 官方预览说明"
+            },
+            {
+              "value": "2 种",
+              "label": "工作模式",
+              "note": "Standard 与 Deep Thinking"
+            },
+            {
+              "value": "桌面网页",
+              "label": "早期访问入口",
+              "note": "限符合条件的 Google AI Ultra 订阅者"
+            },
+            {
+              "value": "预览期",
+              "label": "Agent 规划与代码执行收费",
+              "note": "Google 称不另收费；生成仍消耗 Flow 积分"
+            }
+          ],
+          "whoShouldCare": "正在管理品牌视频生产、素材授权与生成成本的创意负责人、视频制作团队和内容合规团队。",
+          "topReason": "产品范围、资格和成本边界公开，适合用真实脚本做小规模验收。",
+          "originalUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 4,
+            "narrativeStrength": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 20,
+            "note": "公开一手来源提供发布事实与具体数字；结论限于原文范围。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 16
+          },
+          "followUpQuestions": [
+            "后续文档、代码或独立评测能否复核该发布的关键能力与适用范围？",
+            "实际使用中的成本、错误率、地区可用性和边界如何？"
+          ]
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "trustLevel": "来源层级：发布方公开原文，高可信（发布事实可核对；效果与采用仍待独立验证）",
+          "id": "nvidia-kumo-labs-tabular-language-prediction-2026-12-15",
+          "category": "model",
+          "label": "模型",
+          "source": "Hugging Face Blog",
+          "sourceName": "Hugging Face Blog",
+          "sourceId": "huggingface-blog",
+          "title": "NVIDIA 与 Kumo Labs 开源表格语言预测模型：2 行样本可达基础模型需 64–256 行的表现，最大可快 15 倍",
+          "body": "NVIDIA 与 Kumo Labs 在 Hugging Face 发布 Kumo-Labs TLP，将表格基础模型编码器接到语言模型以处理带说明的表格预测。",
+          "summary": "官方在 31 个分类数据集上评估，称文本描述能在少量标注行时补足样本；模型仅面向最多 10 个目标类别的分类任务，预训练数据为合成数据。",
+          "detailBody": "Kumo-Labs TLP 把 NVIDIA Kumo Tabular 编码器生成的表格表示接入 LLM，并把表格描述、列名、查询行和类别说明一同输入。NVIDIA 称，7.1 万行表若序列化为文本会超过 2100 万 token；其方案的表格表示占用固定 token 份额。\n\n官方在 TabArena、BeyondArena 与 STRABLE 汇集的 31 个数据集上评估，称在二元分类的低样本条件下，TLP 用 2 行上下文可达到组件 TFM 需 64–256 行的表现；在 LLM 还能运行的最大上下文下，推理可快 15 倍。模型训练 1 万步、超过 100 万个生成样本，但只支持最多 10 个目标类别的分类。",
+          "trend": "企业表格 AI 正尝试把领域文字知识与大表统计结构放进同一个模型，而不是把整张表硬塞进上下文。",
+          "detailTrend": "表格是企业支付、索赔、订单和病历的常见形态。若固定长度表示在真实数据上成立，模型的瓶颈会从上下文长度转向数据治理、标签质量与任务定义；低样本优势尤其需要跨行业外部数据验证。部署前还应针对仅限分类、合成预训练的边界，测量校准、漂移和高代价错误。",
+          "whyItMatters": "风控、运营和数据科学团队可以把它作为“少量标签+领域说明”的分类实验候选，而不必先把大表转成大量文本。",
+          "whyRanked": "它给出上下文规模、基准数、速度与明确限制，且权重和代码公开，便于复核。",
+          "detailWhyRanked": "本站判断：2 行对 64–256 行很抓眼球，但这恰恰是最该用自家留出集复核的数字。模型用合成数据预训练、提示词也为基准优化；如果把它直接搬进欺诈或医疗决策，领域漂移和错误成本会迅速压过基准上的速度优势。",
+          "impact": "数据团队应先在无高风险后果的留出集上比较 AUROC、校准度、延迟和人工复核负担，再决定是否接入生产分类。",
+          "readerUse": "负责结构化数据的团队可用一张已脱敏的表格，分别测试 2、64、256 行上下文，并记录文本说明对结果的敏感度。",
+          "nextCheck": "审阅代码、权重、许可与即将发布的生成训练样本；用独立真实业务数据复核低样本和 15 倍速度结果。",
+          "claimBoundary": "性能来自 NVIDIA 与 Kumo Labs 的基准和工程设置，模型只支持最多 10 类分类且用合成数据预训练；不能证明其适用于高风险或所有表格任务。",
+          "provenance": "Hugging Face Blog 上 NVIDIA/Kumo Labs 原文支持：模型架构、31 个数据集、2 对 64–256 行低样本对比、15 倍速度与最多 10 类限制。",
+          "sourceUrl": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+          "publishedAt": "2026-12-15T18:00:00+09:00",
+          "time": "12/15 JST",
+          "companies": [
+            "NVIDIA",
+            "Kumo Labs",
+            "Hugging Face"
+          ],
+          "tags": [
+            "表格数据",
+            "分类",
+            "开源模型",
+            "Kumo"
+          ],
+          "keyFacts": [
+            {
+              "value": "31 个",
+              "label": "评估数据集",
+              "note": "TabArena、BeyondArena 与 STRABLE 汇集；NVIDIA/Kumo Labs 口径"
+            },
+            {
+              "value": "2 vs 64–256 行",
+              "label": "低样本对比",
+              "note": "二元分类 AUROC；官方称组件 TFM 需更多上下文行"
+            },
+            {
+              "value": "15×",
+              "label": "最大上下文下的推理速度",
+              "note": "在 LLM 仍能运行的最大上下文，官方测试结果"
+            },
+            {
+              "value": "最多 10 类",
+              "label": "分类任务限制",
+              "note": "官方列出的模型限制；预训练为合成数据"
+            }
+          ],
+          "whoShouldCare": "负责风控、运营、医疗数据或其他结构化数据建模的数据科学与平台团队。",
+          "topReason": "代码和权重公开，并披露了可复核的性能数字与任务限制。",
+          "originalUrl": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 4,
+            "narrativeStrength": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 20,
+            "note": "公开一手来源提供发布事实与具体数字；结论限于原文范围。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 16
+          },
+          "followUpQuestions": [
+            "后续文档、代码或独立评测能否复核该发布的关键能力与适用范围？",
+            "实际使用中的成本、错误率、地区可用性和边界如何？"
+          ]
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "trustLevel": "来源层级：发布方公开原文，高可信（发布事实可核对；效果与采用仍待独立验证）",
+          "id": "google-ai-science-usage-data-2026-12-15",
+          "category": "research",
+          "label": "研究",
+          "source": "Google Keyword AI",
+          "sourceName": "Google Keyword AI",
+          "sourceId": "google-keyword-ai",
+          "title": "Google、DeepMind 与 MIT 调查科学家用 AI：近八成称每周省下约 8 小时，但 36% 的瓶颈转到实验验证",
+          "body": "Google、Google DeepMind 与 MIT FutureTech 发布 AI in Science 研究，用互动记录和科学家问卷观察科研工具使用。",
+          "summary": "受访 AI 使用者中近 4/5 称节省时间，平均每周约 8 小时；但 36% 表示瓶颈已转向实体实验、验证与复现。",
+          "detailBody": "这项联合研究分析了超过 100 万次 Gemini 科学相关互动、18.5 万个 Antigravity 科研 Agent 工作流、2.2 万个专业 AI 工具，并调查了 1600 多名活跃科学家。近 4/5 的 AI 使用者报告节省时间，平均每周约 8 小时；约三分之二称能处理此前认为不现实或不可能的问题。\n\n原文也给出更不方便的结果：36% 的科学家认为主要瓶颈转到实体实验、验证与复现；49% 担心低质量 AI 论文增加，38% 感到被推向更安全、基准化的问题。计算机科学与数学的 AI 使用可覆盖多达 8 成研究任务，药理与毒理等实验室密集领域则约 3 成。",
+          "trend": "科研 AI 的短板正从生成和分析，移到实验、验证与研究质量控制。",
+          "detailTrend": "当研究者把更多时间从检索、代码和写作移向实验验证，实验设施、数据质量和复现机制会成为下一段的约束。速度提升不自动等于发现更多可靠结论；低质量论文和保守选题的担忧说明评价体系也要同步更新。",
+          "whyItMatters": "研发负责人可把 AI 采购从“写得快不快”转向“验证环节有没有能力承接”的资源配置问题。",
+          "whyRanked": "它同时给出大规模使用痕迹、调查样本和反向指标，比单一模型发布更能说明科研工作流正在卡在哪里。",
+          "detailWhyRanked": "本站判断：每周省 8 小时不是科研效率的终点，而是把排队点从屏幕前推到实验台前。若实验、数据和同行评审的吞吐量没变，更多 AI 生成的假设只会制造更长的验证队列；把钱全投给模型，反而可能让真正的瓶颈更明显。研究同时给出超过 100 万次互动、18.5 万工作流和 1600 多名科学家三类样本，使“省时”和“验证变慢”能放在同一观察框架里。",
+          "impact": "研究机构应同时统计 AI 节省的桌面时间、验证等待时间和复现失败率，避免只看生成环节的提速。",
+          "readerUse": "科研平台主管团队可先选一个高频分析流程，比较 AI 前后从提出假设到验证结果的总周期，而非只测聊天或编码速度。",
+          "nextCheck": "查阅公开论文的方法、样本构成与问卷题项，并观察独立研究是否复现“8 小时”和“瓶颈转移”的结论。",
+          "claimBoundary": "这是 Google、DeepMind 与 MIT FutureTech 的联合研究及自报调查，不能证明 AI 已经提高论文质量、发现率或所有学科的真实产出。",
+          "provenance": "Google Keyword AI 公开页说明样本规模、科学家自报的时间节省、学科差异和验证/论文质量担忧。",
+          "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+          "publishedAt": "2026-12-15T15:00:00+09:00",
+          "time": "12/15 JST",
+          "companies": [
+            "Google",
+            "Google DeepMind",
+            "MIT FutureTech"
+          ],
+          "tags": [
+            "科研 AI",
+            "科学发现",
+            "验证",
+            "Gemini"
+          ],
+          "keyFacts": [
+            {
+              "value": "100 万+",
+              "label": "科学相关 AI 互动",
+              "note": "Google、DeepMind 与 MIT FutureTech 的去标识化样本"
+            },
+            {
+              "value": "近 4/5",
+              "label": "报告节省时间的 AI 使用者",
+              "note": "1600 多名活跃科学家调查；平均每周约 8 小时"
+            },
+            {
+              "value": "36%",
+              "label": "瓶颈转向实验与验证",
+              "note": "受访科学家的自报结果"
+            },
+            {
+              "value": "8 成 / 3 成",
+              "label": "任务使用率的学科差异",
+              "note": "计算/数学与部分实验室密集学科的原文比较"
+            }
+          ],
+          "deepSections": [
+            {
+              "label": "SCALE",
+              "navLabel": "样本",
+              "heading": "这不是一次小问卷：研究拼接了互动、工作流、工具和调查",
+              "sourceStatus": {
+                "tag": "一手｜Google 联合研究",
+                "note": "以下为发布方公开口径"
+              },
+              "body": [
+                "研究汇集超过 100 万次去标识化 Gemini 科学互动、18.5 万个 Antigravity 工作流、2.2 万个专业工具，并调查 1600 多名活跃科学家。",
+                "这些来源能看见不同层面的使用痕迹，但也主要围绕 Google 生态，不能自然外推到所有科研组织。"
+              ],
+              "sourceLine": "出处：Google Keyword AI《How scientists really use AI》（2026-12-15）"
+            },
+            {
+              "label": "TIME",
+              "navLabel": "省时",
+              "heading": "研究者说省下时间，但省下的时间主要会流向更多研究",
+              "sourceStatus": {
+                "tag": "一手｜科学家调查",
+                "note": "为自报结果"
+              },
+              "body": [
+                "近 4/5 的 AI 使用者称节省时间，平均每周约 8 小时；约三分之二称能追问过去难以触及的问题。",
+                "原文称跨学科洞见、目标野心和研究广度也有提升，但没有用独立实验测量发现质量。"
+              ],
+              "sourceLine": "出处：Google 页面 Answering tougher questions 一节"
+            },
+            {
+              "label": "BOTTLENECK",
+              "navLabel": "新瓶颈",
+              "heading": "真正的堵点落在验证：生成得越快，实验台越忙",
+              "sourceStatus": {
+                "tag": "一手｜科学家调查",
+                "note": "为感受和担忧，不是产出测量"
+              },
+              "body": [
+                "36% 称主要瓶颈已转到实体实验、验证和复现；49% 担忧低质量 AI 论文增加，38% 感到更易被推向安全的基准化问题。"
+              ],
+              "note": {
+                "label": "本站判断",
+                "body": "科研机构需要给验证能力扩容；否则 AI 会增加待验证的候选项，而不是缩短发现周期。"
+              },
+              "sourceLine": "出处：Google 页面 Optimizing for real-world results 一节"
+            },
+            {
+              "label": "NOT CLAIMED",
+              "navLabel": "边界",
+              "heading": "这份研究没有证明 AI 已提高科学产出",
+              "sourceStatus": {
+                "tag": "核验边界｜本站整理",
+                "note": "避免把相关性写成因果"
+              },
+              "body": [
+                "报告主要是去标识化互动分析和科学家自报。",
+                "它没有独立衡量论文质量、复现率、专利或实际发现，也不能代表未使用 Google 工具的科研群体。"
+              ],
+              "sourceLine": "出处：研究方法描述与本站边界整理"
+            }
+          ],
+          "selectionScore": {
+            "impact": 5,
+            "novelty": 4,
+            "narrativeStrength": 5,
+            "evidenceQuality": 4,
+            "readerUtility": 5,
+            "total": 23,
+            "note": "联合研究有规模和反向指标；采用与省时仍主要来自自报和 Google 生态数据。"
+          },
+          "editorScore": {
+            "impact": 5,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 5,
+            "total": 18
+          },
+          "whoShouldCare": "科研机构负责人、实验室管理者、科学计算与 AI 平台团队，以及资助方。",
+          "topReason": "用具体样本和反向指标指出科研 AI 的新瓶颈在验证，不在生成。",
+          "originalUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+          "followUpQuestions": [
+            "后续文档、代码或独立评测能否复核该发布的关键能力与适用范围？",
+            "实际使用中的成本、错误率、地区可用性和边界如何？"
+          ]
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "trustLevel": "来源层级：发布方公开原文，高可信（发布事实可核对；效果与采用仍待独立验证）",
+          "id": "meta-muse-india-launch-2026-12-15",
+          "category": "product",
+          "label": "产品",
+          "source": "Meta Newsroom",
+          "sourceName": "Meta Newsroom",
+          "sourceId": "meta-newsroom",
+          "title": "Meta 将个人 AI Agent Muse 推向印度：iOS 与 WhatsApp 首发，近 20 个本地品牌接入，Android“即将推出”",
+          "body": "Meta 宣布 Muse 在印度上线，定位为可代办任务的个人 AI Agent，并接入本地品牌与全球服务。",
+          "summary": "Meta 称 Muse 面向 18 岁以上用户，首发 iOS 和 WhatsApp；用户可查看 Agent 已执行动作，并可在设置中选择是否允许用交互训练 Meta AI。",
+          "detailBody": "Meta 宣布 Muse 已在印度面向 18 岁以上用户提供 iOS 和 WhatsApp 版本，Android 版称将很快推出。官方称首发会有近 20 个本地品牌作为连接器和网页体验合作方，同时可连接 Gmail、Google Calendar、Dropbox、Spotify 和 Todoist 等服务。\n\nMeta 表示用户可在 Agent 发送邮件或购买前查看其行动，并可决定是否允许 Meta 使用与 Muse 的互动来训练和改进 AI。大多数基本功能免费，更多用量将通过订阅计划提供；具体可用能力仍会取决于连接器与地区。",
+          "trend": "个人 Agent 的竞争正在从模型对话转向本地服务连接器、行动前确认和跨应用入口。",
+          "detailTrend": "连接器数量和覆盖服务会决定 Agent 能否从建议变成完成任务。印度首发把品牌合作放在产品能力旁边，说明渠道和支付/服务接入同样是护城河；隐私控制和操作可见性会成为用户是否授权行动的基本条件。",
+          "whyItMatters": "产品和合规团队可观察个人 Agent 在高频消费与通信场景中如何把连接器、确认和训练数据选择组合成默认体验。",
+          "whyRanked": "这是已发布产品进入新市场的明确范围变化，且公开了平台、年龄、连接器数量和隐私控制。",
+          "detailWhyRanked": "本站判断：近 20 个合作连接器比“个人 Agent”这个口号更重要。没有本地服务能可靠执行，Agent 只是聊天；但一旦能代办，用户真正需要的是可撤销、可追踪、可拒绝训练的控制面。Meta 说提供这些控制，是否足够清晰还要靠真实用户测试。",
+          "impact": "进入印度市场的服务商应评估连接器授权、购买/发信确认、日志保留和训练数据选择是否符合自身合规要求。",
+          "readerUse": "产品团队可逐项测试：Agent 能否说明使用哪个连接器、在行动前给出确认、以及关闭训练后行为是否变化。",
+          "nextCheck": "核对 Android 上线时间、可用城市/语言、订阅价格、连接器权限粒度与用户投诉或独立隐私评测。",
+          "claimBoundary": "这是 Meta 的产品公告，不能证明连接器的任务成功率、用户信任、隐私控制实际效果或印度市场的采用规模。",
+          "provenance": "Meta Newsroom 官方原文说明 Muse 个人 Agent 在印度 iOS/WhatsApp 上线、近 20 个本地伙伴、18 岁门槛、行动可见性和训练选择。",
+          "sourceUrl": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+          "publishedAt": "2026-12-15T14:16:00+09:00",
+          "time": "12/15 JST",
+          "companies": [
+            "Meta",
+            "Muse"
+          ],
+          "tags": [
+            "个人 Agent",
+            "印度",
+            "WhatsApp",
+            "连接器"
+          ],
+          "keyFacts": [
+            {
+              "value": "近 20 个",
+              "label": "本地品牌合作方",
+              "note": "Meta 称首发提供连接器和网页体验"
+            },
+            {
+              "value": "18 岁+",
+              "label": "公开可用年龄门槛",
+              "note": "Meta 官方产品说明"
+            },
+            {
+              "value": "iOS + WhatsApp",
+              "label": "印度首发平台",
+              "note": "Android 被标注为即将推出"
+            },
+            {
+              "value": "可选择关闭",
+              "label": "交互训练设置",
+              "note": "Meta 称用户可在设置中决定是否用于训练改进"
+            }
+          ],
+          "whoShouldCare": "正在印度部署消费服务、通信或跨应用 Agent 的产品负责人、合作生态团队与数据合规负责人。",
+          "topReason": "个人 Agent 进入新市场，公开了连接器、确认与数据控制的具体产品边界。",
+          "originalUrl": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 4,
+            "narrativeStrength": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 20,
+            "note": "公开一手来源提供发布事实与具体数字；结论限于原文范围。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 16
+          },
+          "followUpQuestions": [
+            "后续文档、代码或独立评测能否复核该发布的关键能力与适用范围？",
+            "实际使用中的成本、错误率、地区可用性和边界如何？"
+          ]
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "trustLevel": "来源层级：发布方公开原文，高可信（发布事实可核对；效果与采用仍待独立验证）",
+          "id": "google-atlas-60m-ai-interactions-2026-12-15",
+          "category": "research",
+          "label": "研究",
+          "source": "Google Keyword AI",
+          "sourceName": "Google Keyword AI",
+          "sourceId": "google-keyword-ai",
+          "title": "Google 分析 6000 万次 AI 交互：学习占全球成人互动近 17%，医疗法律金融问题约六成在工作时间外发生",
+          "body": "Google 发布 AI & Economy ATLAS 2.0，分析 Gemini、搜索 AI Mode 与 Gemini API 的 6000 万次去标识化全球互动。",
+          "summary": "数据覆盖 151 个国家，规模为 ATLAS 1.0 的 4 倍；Google 观察到学习用途超过工作用途，且专业问题的提问时段并不等于传统上班时间。",
+          "detailBody": "Google 称 ATLAS 2.0 使用了 Gemini app、搜索 AI Mode 和 Gemini API 的 6000 万次去标识化互动，覆盖 151 个国家，是上一版规模的 4 倍。全球成人互动中，学习约占近 17%，超过工作；美国成人学习对话中 70% 由兴趣驱动。\n\n原文称医疗、法律、金融和公共事务对话约 60% 发生在工作日的工作时间之外。国家间的使用量仍相差很大：顶端与底部五分位相差 20 倍；若只看活跃互联网用户，差距为 7 倍；已采用 AI 的人群中，每周对话深度仅差 1.3 倍。",
+          "trend": "AI 的扩散不只看工作场景；移动端、学习和非工作时段正在成为更大的使用面。",
+          "detailTrend": "把 AI 使用等同于办公室生产力会漏掉大量需求。基础网络、终端和本地语言支持决定能否采用，而一旦开始采用，不同收入国家用户的对话深度差距远小于总量差距；这是接入条件而非单纯意愿的信号。",
+          "whyItMatters": "产品团队和公共部门应把学习、移动端和非工作时段的支持纳入设计与风险治理，而不是只围绕企业工位。",
+          "whyRanked": "6000 万次、151 国的样本让“谁在何时为何使用 AI”有了比产品案例更广的观察窗口。",
+          "detailWhyRanked": "本站判断：最值得注意的不是“学习 17%”，而是专业领域约六成问题在下班后出现。AI 正在填补服务可得性的时间空白；这同时放大了错误建议、隐私和弱势用户缺少人工复核的风险。把它只当办公软件，会看错监管和产品责任。",
+          "impact": "面向公众的 AI 产品应检查夜间高风险查询的升级、免责声明与人工服务入口。",
+          "readerUse": "负责国际化的团队可按“总使用量、活跃网民使用量、采用者深度”三层指标拆开看市场，而不要只用总量判断需求。",
+          "nextCheck": "查阅 ATLAS 2.0 完整方法、抽样和隐私处理说明，并与独立数字鸿沟和服务可及性研究交叉验证。",
+          "claimBoundary": "数据来自 Google 自家产品的去标识化互动，不能代表所有 AI 服务或证明 AI 在医疗、法律、金融场景的回答安全可靠。",
+          "provenance": "Google Keyword AI 公开原文显示 ATLAS 2.0 的采用指标：6000 万次样本、151 国覆盖、近 17% 学习占比与约 60% 非工作时间专业对话。",
+          "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+          "publishedAt": "2026-12-15T14:00:00+09:00",
+          "time": "12/15 JST",
+          "companies": [
+            "Google"
+          ],
+          "tags": [
+            "AI 采用",
+            "数字鸿沟",
+            "学习",
+            "Gemini"
+          ],
+          "keyFacts": [
+            {
+              "value": "6000 万次",
+              "label": "去标识化 AI 互动",
+              "note": "Google ATLAS 2.0；覆盖 Gemini、AI Mode 与 API"
+            },
+            {
+              "value": "151 国",
+              "label": "覆盖国家数量",
+              "note": "Google 称样本规模为 ATLAS 1.0 的 4 倍"
+            },
+            {
+              "value": "近 17%",
+              "label": "全球成人学习互动占比",
+              "note": "Google 对自家产品互动的分析"
+            },
+            {
+              "value": "约 60%",
+              "label": "专业问题在非工作时间发生",
+              "note": "医疗、法律、金融与公共事务对话；Google 口径"
+            }
+          ],
+          "whoShouldCare": "正在规划 AI 国际化、教育产品、公共服务或用户安全治理的产品负责人、运营团队与政策团队。",
+          "topReason": "大样本揭示了 AI 使用正跨出办公时段和企业场景。",
+          "originalUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 4,
+            "narrativeStrength": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 20,
+            "note": "公开一手来源提供发布事实与具体数字；结论限于原文范围。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 16
+          },
+          "followUpQuestions": [
+            "后续文档、代码或独立评测能否复核该发布的关键能力与适用范围？",
+            "实际使用中的成本、错误率、地区可用性和边界如何？"
+          ]
+        }
+      ]
+    },
     {
       "id": "news-0930-2026-12-16",
       "date": "2026-12-16",
