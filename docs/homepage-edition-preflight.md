@@ -9,7 +9,7 @@ This preflight sits after candidate intake, priority scoring, source-diversity t
 Answer these in Chinese before publication:
 
 1. `targetReaderQuestion`: What one question should this edition help a Chinese reader answer today?
-2. `top3ReaderUse`: Does each TOP3 item explain why it matters now and which reader decision or checklist it supports?
+2. `top3ReaderUse`: Does the TOP3 section first tell readers how to choose an item, while each card stays to rank, label/time, title, one-sentence summary, and read-more link?
 3. `sourceMixBoundary`: Is the batch dominated by one source family, source owner, vendor, country, or evidence mode, and does the homepage say what not to conclude?
 4. `coverageMixShape`: Does `coverageMix` merge tiny buckets so there is no more than one single-item bucket and no more than four total scan cues?
 5. `categoryRouteDecision`: Do homepage filters follow the current reader question, with category descriptions rewritten, categories reordered, or the first reading path collapsed into `coverageMix` when several tiny categories answer the same question?

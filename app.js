@@ -379,7 +379,7 @@ function updateTopBriefingPresentation(topItemCount) {
       ? "当前已发布数据中没有条目达到首页重点排序条件；这不等于没有新闻或停止更新。"
       : isShortEdition
         ? `本期仅 ${topItemCount} 条信号达到首页解读门槛；先看已入选重点，再按需浏览更多新闻。`
-        : "先看新闻本身，再按需展开编辑判断，帮助你快速知道今天最值得关注的三条。";
+        : "按标题与一句摘要先选最需要展开的一条；详情页再看影响、边界与下一步核对。";
   }
 
   if (top3FollowupTitle) {
