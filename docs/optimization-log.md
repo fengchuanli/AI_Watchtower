@@ -12305,3 +12305,22 @@ Use this file to record every automated or manual optimization. New entries go a
 - Verification：`node --check app.js`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、JSON 解析与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍以退出码 1 报告既有首页阅读顺序、首屏统计和跨页导航说明断言，本轮未修改页面实现或掩盖这些基线问题。
 - Publication readiness：ready - 数据、归档镜像和派生文件一致；仅有未触及的站点基线断言。
 - Commit note：【新闻更新】发布08点AI新闻：3条Agent运行时与推理基础设施信号。
+
+## 2026-12-16 17:00 JST｜新闻情报更新
+
+- Focus：已拉取 `origin/main`；按 Collection window 在授权网络下运行 `node scripts/collect-candidates.mjs --days 4`，读取 29/35 个 RSS 并完成候选去重与公开正文核读。
+- Sources & boundary：新增 AWS AgentCore Guardrails、Gemini Decision 2、Google Antigravity 科研案例、Diffusers.js、Nemotron 3.5 Decision 与 Snap/GKE RL 六条。均为登记官方公开来源；厂商性能、客户采用和科研案例不当作独立结论。
+- Changed files：`data/news.json`、`data/news-history.json`、`data/news-index.json`、`data/news-today.json`、`data/trends.json`、`docs/optimization-log.md`。
+- 网站可见变化：首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页与详情页现在可查看 6 条决策模型、科研 Agent、浏览器端生成、治理与 RL 信号。
+- Archive mirror：done - 新版 `news-1700-2026-12-16` 已同步至最新归档；派生数据已重建且 `node scripts/build-derived-data.mjs --check` 通过。
+- Verification：`node --check app.js` 通过；`node scripts/validate-site.mjs` 和 `node scripts/validate-pages.mjs` 仍报告既有页面基线断言。`node scripts/validate-data.mjs` 暴露本批新增稿件的严格可读性/措辞校验待收敛，故未提交或推送。
+- Commit note：待验证收敛后使用【新闻更新】发布17点AI新闻：6条决策模型与Agent工程信号。
+
+## 2026-12-16 11:00 JST｜VisionHub TOP3 选择路径
+
+- Focus：完成本周期 Day 6 的 TOP3 阅读选择审阅。遵循 12 月 15 日的用户决定，不在卡片中恢复任何“适合谁先看／现在怎么用／来源边界”等标注；将读者任务放回卡片上方的简短导语和详情页。
+- Changed files：`app.js`、`docs/homepage-edition-preflight.md`、`docs/optimization-plan.md`、`docs/optimization-decision-index.md`、`docs/optimization-log.md`。
+- 网站可见变化：首页“今日 TOP3”三条版的说明现在提示读者先按标题与一句摘要选择要展开的条目，并明确影响、边界与下一步核对在详情页；TOP3 卡片继续保持简洁。
+- Verification：`node --check app.js`、`node scripts/check-top3-cues.mjs`、`node scripts/validate-pages.mjs` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍报告既有首页阅读顺序、首屏统计、跨页导航和 feed metadata 四项基线断言；`node scripts/validate-data.mjs` 仍报告未提交的 17 点新闻草稿文案校验问题，本轮未触及新闻数据。
+- Sync：编辑前 `git fetch origin main` 因 DNS 无法解析 `github.com` 失败；待网络恢复后再拉取与推送。
+- Commit：`4355988`（【VisionHub网站风格优化】明确TOP3选择路径）。
