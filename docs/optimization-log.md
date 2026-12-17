@@ -12387,6 +12387,19 @@ Use this file to record every automated or manual optimization. New entries go a
 
 ## 2026-12-17 08:00 JST｜新闻情报更新（验证回滚）
 
+## 2026-12-18 17:00 JST｜新闻情报更新（验证回滚）
+
+- Focus：已在授权网络下同步 `origin/main`；按 Collection window 首先运行 `node scripts/collect-candidates.mjs --days 4`，读取 28/35 个登记 RSS，列出 138 条未归档候选。完整核读 Mistral 5、EmbeddingGemma for Biomedicine、PyTorch 2.16、OpenAI 全球选后报告、Hugging Face 评测目录与 Meta Muse Image/Video 2 的公开原文。
+- Candidate intake：六条均来自登记的官方或研究公开页，覆盖开放权重模型、医疗检索、工程框架、选举完整性、评测准入与生成媒体；未使用付费/登录墙、随机页面、社区讨论或传闻。`★` 候选中，Mistral 5、EmbeddingGemma、PyTorch 2.16、Gemini 科研案例与 Agents CLI 已核读；后两条本轮未进入草稿以避免把厂商案例当作独立采用结论。
+- Failure / rollback：草稿通过派生数据重建后，`node scripts/validate-data.mjs` 报出新版次跨期叙事、移动端摘要、来源层级计数、排序，以及每条详情趋势/来源事实等严格可读性规则错误。按失败回滚要求已恢复 `data/news.json`、`data/news-history.json`、`data/news-index.json`、`data/news-today.json` 与 `data/trends.json`，未保留未验证新闻。
+- Changed files：`docs/optimization-log.md`。
+- 网站可见变化：首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页和详情页保持当前已发布内容；本轮无新增卡片。
+- Archive mirror：not-needed - 当前/归档数据未改动；本轮未生成晨晚版 archive diff。
+- Derived data：unchanged-after-rebuild - 草稿阶段重建结果已随新闻数据回滚，不进入提交。
+- Verification：回滚后将执行 `node --check app.js`、`node scripts/validate-data.mjs`、JSON 解析、`git diff --check`；`validate-site.mjs` 的既有页面基线断言不用于掩盖数据校验失败。
+- Publication readiness：blocked - 仅提交本次来源核读、候选决定与验证失败记录；下一次运行按四日窗口重新处理仍未归档候选。
+- Commit note：【新闻更新】发布17点AI新闻：0条验证回滚的模型与评测信号。
+
 - Focus：编辑前已在授权网络下执行 `git pull --ff-only origin main` 并确认同步；按 Collection window 首先运行 `node scripts/collect-candidates.mjs --days 4`，读取 27/35 个 RSS，列出 114 条未归档候选。完整核读 Google、Meta、NVIDIA、AWS、PyTorch 与 Hugging Face 的 11 个注册公开页。
 - Candidate intake：候选均来自登记源且无付费/登录墙依赖；拟选题覆盖 Muse 图像/视频、Gemini 科研案例、Agents CLI、OCI Skills、Jetson、SageMaker 线上监控、PyTorch profiling、机器人、表格模型与小型 TTS。`★` Jetson、Gemini 科研与 Agents CLI 已完成公开原文核读；不以媒体正文、社区讨论或传闻补数。
 - Failure / rollback：草稿在首次 `node scripts/validate-data.mjs` 前发现生成字段序列错位，导致发布时间被标签数组覆盖；立即恢复 `data/news.json`、`data/news-history.json`、`data/news-index.json`、`data/news-today.json` 与 `data/trends.json`，没有保留任何不完整新闻或派生数据。此问题不影响已发布版本。
