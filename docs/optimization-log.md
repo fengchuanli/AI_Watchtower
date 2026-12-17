@@ -12384,3 +12384,16 @@ Use this file to record every automated or manual optimization. New entries go a
 - Verification：已执行 `node --check app.js`、`node scripts/validate-data.mjs`、`node scripts/validate-site.mjs`、JSON 解析和 `git diff --check`；数据验证失败已触发回滚，站点检查未用于掩盖该失败。
 - Publication readiness：blocked - 只提交本次来源核读、候选决定与验证失败记录；下一次运行会按四日窗口重新取得仍未归档的候选。
 - Commit note：【新闻更新】发布17点AI新闻：0条验证回滚的安全与Agent信号。
+
+## 2026-12-17 08:00 JST｜新闻情报更新（验证回滚）
+
+- Focus：编辑前已在授权网络下执行 `git pull --ff-only origin main` 并确认同步；按 Collection window 首先运行 `node scripts/collect-candidates.mjs --days 4`，读取 27/35 个 RSS，列出 114 条未归档候选。完整核读 Google、Meta、NVIDIA、AWS、PyTorch 与 Hugging Face 的 11 个注册公开页。
+- Candidate intake：候选均来自登记源且无付费/登录墙依赖；拟选题覆盖 Muse 图像/视频、Gemini 科研案例、Agents CLI、OCI Skills、Jetson、SageMaker 线上监控、PyTorch profiling、机器人、表格模型与小型 TTS。`★` Jetson、Gemini 科研与 Agents CLI 已完成公开原文核读；不以媒体正文、社区讨论或传闻补数。
+- Failure / rollback：草稿在首次 `node scripts/validate-data.mjs` 前发现生成字段序列错位，导致发布时间被标签数组覆盖；立即恢复 `data/news.json`、`data/news-history.json`、`data/news-index.json`、`data/news-today.json` 与 `data/trends.json`，没有保留任何不完整新闻或派生数据。此问题不影响已发布版本。
+- Changed files：`docs/optimization-log.md`。
+- 网站可见变化：无新增卡片；首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页和详情页保持当前已发布内容。
+- Archive mirror：not-needed - 当前/归档数据未改动；本轮未生成 archive diff。
+- Derived data：unchanged-after-rebuild - 草稿阶段重建结果已随数据回滚，不进入提交。
+- Verification：候选采集完成；草稿阶段 `node scripts/build-derived-data.mjs --check` 与 `node scripts/validate-data.mjs` 发现问题后触发回滚。回滚后 `node --check app.js`、JSON 解析、`node scripts/validate-data.mjs` 和 `git diff --check` 通过；`node scripts/validate-site.mjs` 仍仅复现首页阅读顺序、首屏统计、跨页导航与 feed metadata 的4项既有基线断言。
+- Publication readiness：blocked - 仅提交来源核读、候选决定与验证回滚记录；后续运行会按四日窗口重新处理仍未归档候选。
+- Commit note：【新闻更新】发布08点AI新闻：0条验证回滚的部署与端侧信号。
