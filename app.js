@@ -718,18 +718,21 @@ function renderSourceFrame(sourceFrame) {
     },
   ];
 
-  return groups
-    .map(
-      (group) => `
-        <article>
-          <span>${escapeHtml(group.label)}</span>
-          <ul>
-            ${group.items.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}
-          </ul>
-        </article>
-      `,
-    )
-    .join("");
+  return `
+    <p class="source-frame-cue"><strong>本期证据读法</strong><span>公开发布可确认“已发布”，媒体报道只确认“据报道”；两者都不等于“已独立验证”。</span></p>
+    ${groups
+      .map(
+        (group) => `
+          <article>
+            <span>${escapeHtml(group.label)}</span>
+            <ul>
+              ${group.items.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}
+            </ul>
+          </article>
+        `,
+      )
+      .join("")}
+  `;
 }
 
 function updateContinuityBrief(edition = {}) {

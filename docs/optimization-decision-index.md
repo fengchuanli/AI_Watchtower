@@ -5,10 +5,17 @@ This index is a short companion to `docs/optimization-log.md`. It helps daily op
 ## Current Plan Window
 
 - Plan: `docs/optimization-plan.md`
-- Window: 2026-11-17 through 2026-12-16
-- Current phase: Phase 3, Detail Pages That Read Like Briefings
-- Last indexed run: 2026-12-05 23:09 JST
-- Network status: authorized retry confirmed `origin/main` is current before this run.
+- Window: 2026-12-10 through 2027-01-08
+- Current phase: Phase 2, Make TOP3 Useful Before Details
+- Last indexed run: 2026-12-17 10:59 JST
+- Network status: `git pull --ff-only origin main` confirmed the local branch is current before this run.
+
+## Current Cycle Day 7 Completion
+
+- Complete: The homepage deep briefing now leads its three-column source frame with one compact evidence-reading cue: a public release confirms that it was released; a media report confirms that it was reported; neither is independent validation. Readers then see the existing separation of source-supported facts, AI Watchtower editorial judgment, and evidence still missing.
+- Boundary: This is explanatory UI only. It changes no headline, source fact, source URL, source role, claim status, ranking, original-source dependency, claim boundary, or next check; TOP3 card annotations remain absent by design.
+- Guard: `scripts/validate-site.mjs` requires the cue and the source-frame styling alongside the existing facts/judgment/unknowns structure.
+- Next useful task: Day 8 — review the current source-concentrated edition and make its batch-level caveat useful without repeating card boundaries.
 
 ## Current Cycle Day 15 Completion
 

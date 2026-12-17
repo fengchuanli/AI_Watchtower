@@ -1953,9 +1953,12 @@ if (
   !/sourceFrame\.sourceFacts/.test(appJs) ||
   !/sourceFrame\.editorialJudgment/.test(appJs) ||
   !/sourceFrame\.unknowns/.test(appJs) ||
+  !/本期证据读法/.test(appJs) ||
+  !/公开发布可确认“已发布”，媒体报道只确认“据报道”；两者都不等于“已独立验证”/.test(appJs) ||
+  !/\.source-frame-cue/.test(styles) ||
   !/\.deep-source-frame/.test(styles)
 ) {
-  errors.push("Homepage deep briefing must render an explicit source frame for facts, judgment, and unknowns.");
+  errors.push("Homepage deep briefing must distinguish publication, reported, and independently verified evidence before its facts, judgment, and unknowns frame.");
 }
 
 if (

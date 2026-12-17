@@ -34,7 +34,7 @@ Before content, source framing, detail-page copy, continuity, or visual-briefing
 ## Phase 2: Make TOP3 Useful Before Details (Day 6-11)
 
 - Day 6: ✅ Audit the TOP3 reader choice without restoring card annotations: the section framing tells readers to choose by title and one-sentence summary, then use the detail page for impact, boundaries, and next checks.
-- Day 7: Refine one compact source cue so publication facts, reported claims, and independently verified outcomes remain distinct.
+- Day 7: ✅ Refine one compact source cue so publication facts, reported claims, and independently verified outcomes remain distinct.
 - Day 8: Review a source-concentrated edition; make the batch-level caveat useful without repeating every card's boundary.
 - Day 9: Review a media-backed card; preserve the original-article dependency while keeping the card's Chinese briefing useful on its own.
 - Day 10: Test the no-TOP3 state against the compact feed so it neither promises a ranking nor hides published signals.
