@@ -8684,6 +8684,15 @@
 
 # AI Watchtower Optimization Log
 
+## 2026-12-17 10:59 JST｜20点内容优化（提前执行）
+
+- Focus：完成当前 30 天计划 Day 7。首页深度简报的来源框架原本直接列出“来源能直接支持／本站编辑判断／仍需等待证据”，但读者仍可能把公开发布、媒体报道和独立结果混作同一层证据。现于三栏前新增一行“本期证据读法”：公开发布只能确认已发布，媒体报道只能确认据报道，两者都不等于已独立验证。
+- Changed files：`app.js`、`styles.css`、`scripts/validate-site.mjs`、`docs/optimization-plan.md`、`docs/optimization-decision-index.md`、`docs/optimization-log.md`。
+- 网站可见变化：首页「深度简报」标题下方的来源与判断边界区域，现先显示一行证据读法；读者可在阅读本期事实、本站解读和待补证项前，快速区分发布、报道与独立验证的证据层级。
+- Boundary：仅添加通用编辑说明与布局样式；未改新闻事实、来源 URL、来源角色、声明状态、原文依赖、排名、趋势判断、证据边界或下一步核验，也未恢复已移除的 TOP3 卡片标注。
+- Verification：`node --check app.js`、`node --check scripts/validate-site.mjs`、`node scripts/validate-data.mjs`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-pages.mjs` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 未触发本轮来源框架守卫，仍报告既有的首页阅读顺序、Hero 动态统计、跨页导航文案与首页 feed metadata 四项基线断言（退出码 1）；本轮未修改或掩盖这些提示。
+- Commit：`8ea3734`（【VisionHub网站风格优化】区分深度简报证据层级）。
+
 ## 2026-12-15 20:00 JST｜20点内容优化
 
 - Focus：完成当前 30 天计划 Day 5。首页 Hero 继续把本期信号与来源库分开显示，并在来源库标签下明确补充“站点登记总数”；辅助技术会同时读到该数字不是本期来源数，避免把长期参考规模误作本版的独立佐证。
