@@ -3,9 +3,733 @@
   "generatedFrom": "data/news-history.json",
   "updatedAt": "2026-12-17",
   "date": "2026-12-17",
-  "editionCount": 159,
-  "totalItems": 1380,
+  "editionCount": 160,
+  "totalItems": 1385,
   "editions": [
+    {
+      "id": "news-0930-2026-12-17",
+      "date": "2026-12-17",
+      "timezone": "Asia/Tokyo",
+      "archiveStatus": "published",
+      "archiveLabel": "12月17日｜09点半情报版",
+      "itemCount": 5,
+      "note": "新增5条：安全模型 Titanium、全双工语音、FTC 儿童隐私和解、四州起诉 AI 公司、tokenizers 1.0。",
+      "operationalStatus": "已拉取 origin/main；近4日 RSS 读取 29/35 个源；X 登录失效，本期未使用 X 线索；逐条核读官方原文或媒体公开页并完成归档去重。",
+      "editorialInterpretation": "本期发布5条安全非重复信号；少于10条是质量门槛结果，未用客户案例、营销、付费墙或无法打开的页面补数。厂商数字仅限原文口径。",
+      "readerFrame": {
+        "headline": "AI 的攻防能力在加速，监管开始用罚款和诉讼划线。",
+        "whyItMatters": "Google 把最强安全模型只给审核过的防御方；FTC 让学校能关掉 AI；四州要求法院叫停最危险模型的开发。",
+        "useThisIssueFor": [
+          "安全团队评估漏洞报告量激增后的修补能力。",
+          "教育与合规团队检查产品能否整体关闭 AI 并留存同意记录。"
+        ],
+        "notProvenYet": [
+          "Titanium 与 Live Duplex 的成绩均为 Google 公布，尚未有独立复测。",
+          "四州诉讼仍是指控，FTC 和解协议原文尚未发布。"
+        ],
+        "mobile": {
+          "headline": "AI 攻防提速，监管开始划线",
+          "summary": "本期5条：安全模型、全双工语音、FTC 和解、四州诉讼、分词库 1.0。",
+          "primaryUses": [
+            "安全团队评估修补能力",
+            "教育产品团队检查 AI 开关"
+          ],
+          "proofBoundary": "厂商成绩尚未独立复测，四州诉讼仍是未经审理的指控。"
+        }
+      },
+      "changeSummary": {
+        "headline": "12月17日09点半新增安全模型、全双工语音与 AI 监管诉讼信号",
+        "freshFacts": [
+          "本期新增：Google 称 Gemini Titanium 在 Chromium 找出 140 个未知漏洞，仅向审核方开放。",
+          "本期新增：Google 同意支付 10 亿美元和解 FTC 儿童隐私指控，学校可关闭搜索 AI。",
+          "本期新增：四州起诉 8 家 AI 公司，Gemini Live Duplex 1 与 tokenizers 1.0 发布。"
+        ],
+        "repeatedContext": [
+          "延续归档中 AI 驱动攻击进入企业披露的脉络，本期补上防御方的专用模型。",
+          "旧问题仍是：厂商基准需要独立复测，监管指控需要等待原文和裁决。"
+        ]
+      },
+      "coverageMix": [
+        {
+          "label": "评估安全、语音与分词新工具",
+          "count": 3,
+          "meaning": "安全、语音和工程团队用来评估新模型和工具能否进入自家流程。"
+        },
+        {
+          "label": "核对儿童隐私和解与前沿 AI 诉讼",
+          "count": 2,
+          "meaning": "合规与政策团队用来更新 AI 开关、同意记录和诉讼风险清单。"
+        }
+      ],
+      "sourceFamilies": [
+        {
+          "family": "official",
+          "label": "公司官方原文",
+          "count": 3,
+          "role": "可核对发布范围、基准和价格；不替代独立评测。"
+        },
+        {
+          "family": "reliable_media",
+          "label": "可靠媒体报道",
+          "count": 2,
+          "role": "提供和解与诉讼事实；完整内容请读原文。"
+        }
+      ],
+      "sourceRisk": {
+        "label": "Google DeepMind 原文占 2 条，媒体来源占 2 条",
+        "note": "两条 Google 模型的成绩均为发布方口径；FTC 和解依赖 Ars Technica 转述新闻稿，四州诉讼依赖 The Verge 转述《纽约时报》。",
+        "nextCheck": "补查 FTC 和解协议原文、罗得岛联邦法院诉状文件，并核对第三方安全与语音榜单复测。"
+      },
+      "overreadBoundary": {
+        "label": "不要把厂商跑分和指控当成定论",
+        "body": "本期可用于判断 AI 攻防和监管的方向，不用于断定某个模型已最强或某家公司已违法。",
+        "doNotConclude": "不能据此认定 Titanium 已在独立测试中领先，或四州诉讼一定会叫停模型开发。",
+        "useInstead": "先对照第三方复测、监管原文和法院记录，再决定采购与合规动作。"
+      },
+      "topicGroups": [
+        {
+          "id": "model",
+          "label": "评估安全与语音新模型",
+          "count": 2,
+          "itemIds": [
+            "google-gemini-live-duplex-1-2026-12-16",
+            "google-gemini-titanium-cyber-model-2026-12-16"
+          ],
+          "meaning": "读者可用来核对：准入条件、基准口径和真实任务误差。"
+        },
+        {
+          "id": "policy",
+          "label": "跟踪儿童隐私和解与前沿 AI 诉讼",
+          "count": 2,
+          "itemIds": [
+            "google-ftc-coppa-1b-settlement-2026-12-16",
+            "states-sue-ai-labs-ultrahazardous-2026-12-16"
+          ],
+          "meaning": "读者可用来核对：AI 开关、数据删除与诉讼取证风险。"
+        },
+        {
+          "id": "developer-tooling",
+          "label": "试用开源分词库新版",
+          "count": 1,
+          "itemIds": [
+            "huggingface-tokenizers-v1-release-2026-12-16"
+          ],
+          "meaning": "读者可用来核对：升级后编码是否一致、提速是否成立。"
+        }
+      ],
+      "trendNotes": [
+        {
+          "topic": "AI 安全攻防",
+          "label": "最强攻防能力改为分级分发",
+          "note": "此前归档记录 Allstate 披露疑似 AI 驱动攻击；本期 Google 推出只给审核方的安全专用模型。",
+          "boundary": "漏洞数和基准均为 Google 及合作方口径，仍需 CVE 记录与第三方复测。"
+        },
+        {
+          "topic": "AI 监管",
+          "label": "从规则讨论走向罚款与诉讼",
+          "note": "此前归档记录英国 CMA 对 AI 助手入口的临时措施；本期 FTC 开出 COPPA 最高罚款，四州直接起诉前沿实验室。",
+          "boundary": "和解协议与诉状原文尚未读到，诉讼结果未定。"
+        }
+      ],
+      "topicContinuity": [
+        {
+          "topic": "model",
+          "label": "AI 网络攻防加速",
+          "status": "stronger",
+          "previousPattern": "此前归档记录 AI 驱动攻击进入上市公司披露。",
+          "currentSignal": "本期新增防御方专用安全模型与零日发现速度数据。",
+          "signalDirection": "信号增强：攻防两端都在用前沿模型提速。",
+          "stillUnproven": "仍需独立复测与漏洞修补数据。"
+        },
+        {
+          "topic": "policy",
+          "label": "监管直接介入 AI 产品与开发",
+          "status": "stronger",
+          "previousPattern": "此前归档记录 CMA 对 AI 助手准入的临时措施。",
+          "currentSignal": "本期新增 FTC 巨额和解与州政府起诉前沿实验室。",
+          "signalDirection": "信号增强：监管手段从规则走向罚款与诉讼。",
+          "stillUnproven": "仍需和解协议原文与法院裁决。"
+        }
+      ],
+      "companyContinuity": [
+        {
+          "company": "Google",
+          "label": "同日发布模型并接受监管和解",
+          "lastMention": "此前归档记录 Lyria 4、Flow Agent 与科研使用数据。",
+          "whatChanged": "本期新增 Titanium、Gemini Live Duplex 1 与 FTC 10 亿美元和解。",
+          "stillUnproven": "仍需第三方独立评测和和解协议原文。"
+        },
+        {
+          "company": "OpenAI",
+          "label": "从发布产品到成为诉讼被告",
+          "lastMention": "此前归档记录企业 AI 用量差距数据。",
+          "whatChanged": "本期与 Anthropic 等公司一起被四州起诉。",
+          "stillUnproven": "仍需诉状原文与公司回应。"
+        }
+      ],
+      "sourceConcentration": {
+        "sourceId": "google-deepmind-blog",
+        "sourceName": "Google DeepMind Blog",
+        "count": 2,
+        "share": "2/5",
+        "note": "Google DeepMind 占2条，分别是安全模型和语音模型；发布事实可核对，但成绩均为 Google 或合作方测试。",
+        "nextCheck": "补入 Artificial Analysis、Gray Swan 等第三方榜单复测与 Chromium CVE 记录。"
+      },
+      "items": [
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "trustLevel": "来源层级：发布方公开原文，高可信（发布事实可核对；性能与效果仍待独立验证）",
+          "id": "google-gemini-live-duplex-1-2026-12-16",
+          "category": "model",
+          "label": "模型",
+          "source": "Google DeepMind Blog",
+          "sourceName": "Google DeepMind Blog",
+          "sourceId": "google-deepmind-blog",
+          "title": "Google 发布 Gemini Live Duplex 1：能边听、边看、边说的全双工语音模型",
+          "body": "Google DeepMind 发布两款实时语音模型：Gemini Live Duplex 1 不再要求「你说完我再说」，Gemini Live 1 则升级面向生产环境的语音 Agent。",
+          "summary": "两款模型当天可在 Google AI Studio 试用；Live 1 同步进入 Gemini 手机应用，缓存输入 token 打 95% 折扣。",
+          "detailBody": "Google DeepMind 宣布 Gemini Live Duplex 1 和 Gemini Live 1。前者是它的第一款全双工模型：用户说话时它会给出「嗯」「对」这样的回应，也能主动插话指出错误；开着摄像头时，它在自己说话的同时继续看画面。官方称它目前主要针对英语优化。\n\nGemini Live 1 面向大规模语音客服类应用，支持 70 多种语言和 2000 多种声音，在 Sierra 的 Tau-Bench 3.0 Voice 多语言任务完成率从上一代的 79.2% 提高到 88.0%。官方引用 Artificial Analysis 语音对语音指数称 Duplex 1 排第 1、Live 1 排第 3，并推出自建的音视频基准 LiveAV-Bench。所有输出语音都带 SynthID 水印。",
+          "trend": "语音 AI 的竞争点从「回答得快」转向「能不能像人一样同时听和说」。",
+          "detailTrend": "过去的语音助手本质上是轮流对讲：用户说完、模型回答，中途插一句就会打断它。全双工把对话变成持续的音视频流，模型可以一边说一边根据画面和用户反应改口。这会让语音 Agent 更像同事，也让「它什么时候该插话」变成新的产品设计问题。",
+          "whyItMatters": "做客服、陪练、远程协助的团队，评估语音 Agent 时要多一项指标：被打断和主动插话时是否仍能把任务做完。",
+          "whyRanked": "第一款面向开发者开放的全双工音视频模型，并给出排名、任务完成率和缓存价格等可核对数字。",
+          "detailWhyRanked": "本站看法：全双工比又一次刷新基准更重要，因为它改变了人与 AI 的交互节奏。但「会附和、会插话」也是风险点：模型一句随口的「对」可能被用户当成认同，Google 自己在安全一节也承认了这一点。企业上线前应先测附和与插话的误伤率，而不是只看自然度评分。",
+          "impact": "语音产品团队需要重新设计打断、确认和转人工的规则，因为对话不再是一问一答。",
+          "readerUse": "用同一组客服或教学脚本，分别测试轮流对话和全双工模式的任务完成率、误插话次数与用户满意度。",
+          "nextCheck": "查看 Gemini Live Duplex 1 模型卡与 LiveAV-Bench 论文，并核对 Artificial Analysis 语音对语音榜单的独立排名。",
+          "claimBoundary": "排名和完成率来自 Google 公布或引用的基准，LiveAV-Bench 是 Google 自建；不能证明真实客服场景中的错误率和安全性。",
+          "provenance": "Google DeepMind Blog 官方发布说明了两款模型的定位、可用渠道、语言与声音数量、基准成绩和缓存折扣。",
+          "sourceUrl": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "originalUrl": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "publishedAt": "2026-12-17T05:03:00+09:00",
+          "time": "12/17 JST",
+          "companies": [
+            "Google"
+          ],
+          "tags": [
+            "Gemini Live",
+            "全双工",
+            "语音 Agent",
+            "实时多模态"
+          ],
+          "keyFacts": [
+            {
+              "value": "88.0% vs 79.2%",
+              "label": "Live 1 多语言任务完成率",
+              "note": "Sierra Tau-Bench 3.0 Voice，与上一代对比，Google 公布"
+            },
+            {
+              "value": "第 1 / 第 3",
+              "label": "Duplex 1 与 Live 1 语音指数排名",
+              "note": "Google 引用 Artificial Analysis 语音对语音指数"
+            },
+            {
+              "value": "88.4%",
+              "label": "Duplex 1 全双工基准平均分",
+              "note": "Full-Duplex-Bench v1.5 四项平均（打断、附和、背景人声等），Google 公布"
+            },
+            {
+              "value": "70+ / 2000+",
+              "label": "Live 1 支持的语言 / 声音数",
+              "note": "Duplex 1 主要针对英语优化"
+            },
+            {
+              "value": "95%",
+              "label": "缓存输入 token 折扣",
+              "note": "两款模型均支持隐式上下文缓存"
+            }
+          ],
+          "whoShouldCare": "正在搭建语音客服、口语陪练或远程协助产品的语音产品经理、对话设计师和客服运营负责人。",
+          "topReason": "首个开放给开发者的全双工音视频模型，交互方式而非分数发生了变化。",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 5,
+            "narrativeStrength": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 21,
+            "note": "官方原文给出可用渠道与具体基准；排名部分引用第三方榜单。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 5,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 17
+          },
+          "followUpQuestions": [
+            "Artificial Analysis 榜单上的 Duplex 1 排名是否在独立复测中保持？",
+            "全双工模式下误附和、误插话的错误率在第三方复测中有多高？"
+          ]
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "reported",
+          "originalDependency": "must-read",
+          "sourceType": "reliable_media",
+          "sourceRole": "媒体背景",
+          "trustLevel": "media",
+          "id": "google-ftc-coppa-1b-settlement-2026-12-16",
+          "category": "policy",
+          "label": "政策",
+          "source": "Ars Technica AI",
+          "sourceName": "Ars Technica AI",
+          "sourceId": "ars-technica-ai",
+          "title": "Google 向 FTC 支付 10 亿美元和解儿童隐私指控，学校可关闭搜索里的 AI",
+          "body": "据 Ars Technica 报道，Google 同意支付 10 亿美元，和解美国 FTC 关于向 13 岁以下用户推出 Gemini、违规收集儿童数据的指控。",
+          "summary": "FTC 称这是违反儿童网络隐私规则（COPPA）的最高罚款；Google 将让学校和家长使用不含 AI 概览、AI Mode 和 Lens 的搜索版本。",
+          "detailBody": "Ars Technica 援引 FTC 新闻稿和路透社报道：Google 同意支付 10 亿美元，FTC 称这是 COPPA 规则下金额最高的处罚。和解禁止 Google 误导儿童使用 AI 工具的情况，并要求删除通过 Gemini 从儿童处收集、未取得家长同意的个人信息（由学校管理删除的情形除外），同时建立 AI 工具的 COPPA 合规计划。\n\nGoogle 在博客中表示，未来几个月全球 K-12 学校管理员可选择不含 AI 概览、AI Mode 和 Lens 的搜索；家长也能在 Family Link 中为孩子做同样设置。报道指出，Google 此前曾称在学校搜索中加入 AI 功能「不可协商」，这次和解迫使它改口。",
+          "trend": "儿童场景成了监管给生成式 AI 划出「可关闭」底线的第一块阵地。",
+          "detailTrend": "过去 AI 功能默认开启、用户只能接受，是平台推广 AI 的常见做法。这次和解用隐私罚款换来「可以关掉 AI」的承诺，意味着能否关闭 AI 正在变成合规问题。对拥有大量学校设备和账号的平台来说，推广 AI 先要过家长和学校这一关。",
+          "whyItMatters": "面向学生或未成年人的 AI 产品，需要准备好可关闭 AI 的版本和家长同意流程，否则罚款可能按十亿美元计。",
+          "whyRanked": "COPPA 史上最大罚款，并直接改变了全球学校搜索产品的默认形态。",
+          "detailWhyRanked": "本站看法：10 亿美元对 Google 不算伤筋动骨，真正的代价是它被迫承认「AI 可以不在场」。这会成为其他平台的参照：教育产品若把 AI 做成不可拆的部分，以后在采购和监管上都会吃亏。但 Google 仍保留 Gemini 默认关闭、按年级开放的路线，学校 AI 的争夺并没有结束。",
+          "impact": "教育科技公司应检查产品是否能整体关闭 AI 功能，以及儿童数据的同意与删除流程是否留有记录。",
+          "readerUse": "学校 IT 团队可提前梳理哪些年级、哪些账号要用无 AI 搜索，并关注 Google Workspace for Education 管理后台的新选项。",
+          "nextCheck": "查阅 FTC 新闻稿和稍后提交的和解协议原文，确认删除范围、合规计划期限和监督方式。",
+          "claimBoundary": "金额和条款来自媒体转述的 FTC 新闻稿与路透社报道，和解协议全文尚未发布；和解不等于法院认定 Google 违法。",
+          "provenance": "Ars Technica AI 报道了 FTC 新闻稿中的罚款金额与删除要求，以及 Google 关于学校可关闭搜索 AI 的说明；完整事实与措辞以原文为准。",
+          "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+          "originalUrl": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+          "publishedAt": "2026-12-17T02:49:00+09:00",
+          "time": "12/17 JST",
+          "companies": [
+            "Google",
+            "FTC"
+          ],
+          "tags": [
+            "FTC",
+            "COPPA",
+            "儿童隐私",
+            "教育 AI"
+          ],
+          "keyFacts": [
+            {
+              "value": "10 亿美元",
+              "label": "和解金额",
+              "note": "FTC 称为 COPPA 史上最高罚款，据 Ars Technica 报道"
+            },
+            {
+              "value": "13 岁以下",
+              "label": "指控涉及的 Gemini 用户",
+              "note": "FTC 指控 Google 以误导方式向儿童推出 Gemini"
+            },
+            {
+              "value": "3 项",
+              "label": "学校可关闭的 AI 功能",
+              "note": "AI 概览、AI Mode 与 Lens，Google 博客称未来几个月上线"
+            },
+            {
+              "value": "1.5 亿",
+              "label": "Google Classroom 学生用户",
+              "note": "国会议员致 FTC 信件中的数字，Ars Technica 转引"
+            }
+          ],
+          "whoShouldCare": "负责学校信息化的 IT 管理员、面向未成年人的教育科技产品经理和儿童隐私合规人员。",
+          "topReason": "监管第一次用巨额罚款换来「AI 可关闭」的产品承诺。",
+          "selectionScore": {
+            "impact": 5,
+            "novelty": 4,
+            "narrativeStrength": 5,
+            "evidenceQuality": 3,
+            "readerUtility": 4,
+            "total": 21,
+            "note": "媒体报道引述 FTC 新闻稿；和解协议原文待发布。"
+          },
+          "editorScore": {
+            "impact": 5,
+            "novelty": 4,
+            "evidenceQuality": 3,
+            "readerUtility": 4,
+            "total": 16
+          },
+          "followUpQuestions": [
+            "和解协议原文对 Gemini 儿童数据的删除期限和监督方式怎么写？",
+            "其他向学校推广 AI 的平台会不会在公告中提供同类关闭选项？"
+          ]
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "trustLevel": "来源层级：发布方公开原文，高可信（发布事实可核对；性能与效果仍待独立验证）",
+          "id": "google-gemini-titanium-cyber-model-2026-12-16",
+          "category": "model",
+          "label": "模型",
+          "source": "Google DeepMind Blog",
+          "sourceName": "Google DeepMind Blog",
+          "sourceId": "google-deepmind-blog",
+          "title": "Google 发布网络安全专用模型 Gemini Titanium：只给经过审核的防御方使用",
+          "body": "Google DeepMind 推出首个专门的前沿网络安全模型 Gemini Titanium，只通过新设的 Fairwind Beacon 层级向审核通过的合作方开放。",
+          "summary": "Google 称它在 Chromium 中找出 140 个此前未知的漏洞，5 个研究团队 48 小时内用它报告了 100 多个零日漏洞；API 价格为每百万输入/输出 token 6/30 美元。",
+          "detailBody": "Google DeepMind 宣布 Gemini Titanium，定位为覆盖漏洞发现、利用验证、渗透测试、修补、逆向工程、安全运营和 AI 红队七项能力的安全专用模型。它只向 Fairwind Beacon 层级的合作方开放：关键基础设施运营者、盟国政府和经授权的红队与安全研究机构，需要额外审核。\n\nGoogle 公布的内部和合作方测试包括：Chrome 团队用它在 Chromium 中发现 140 个此前未知的漏洞，已验证漏洞数量是同类模型的 5 倍；Wiz 称它 15 分钟内打通一条此前 370 多个 Agent 小时都没找到的严重攻击链；5 个外部研究团队在 48 小时试用中报告了 100 多个零日漏洞，均走负责任披露。定价为每百万输入 token 6 美元、输出 30 美元。",
+          "trend": "前沿实验室开始把攻防能力最强的模型单独拿出来，按「审核后才能用」的方式分发。",
+          "detailTrend": "通用模型为了安全会压低攻击能力，结果防御方也用不上。Titanium 的做法是反过来：把漏洞利用、渗透测试这类双刃剑能力练到最强，再用准入审核和可配置的防护来控制谁能用。这意味着安全模型正在形成类似出口管制的分级分发体系，能力差距会落在「谁拿到了资格」上。",
+          "whyItMatters": "安全团队面对的攻击者已经在用 Agent 批量找漏洞，防御方是否拿得到同级工具，直接决定修补速度能否跟上。",
+          "whyRanked": "数字最密的一条：真实代码库漏洞数、零日数量、价格和分级准入都在官方原文里。",
+          "detailWhyRanked": "本站看法：最值得注意的不是基准分，而是「48 小时、5 个团队、100 多个零日」。如果这个速度属实，漏洞发现已经远快于大多数组织的修补速度，瓶颈从「找到」转到了「修完」。分级准入能挡住一部分滥用，但它同时把最强防御工具留给了大企业和政府，中小组织的差距会被拉大。",
+          "impact": "安全负责人应评估自家补丁流程能否承受漏洞报告量成倍增长，并考虑是否申请 Fairwind 计划。",
+          "readerUse": "安全运营团队可把「每周能修补多少个已验证漏洞」作为基线，对照 Titanium 这类工具带来的发现量，提前规划人力与自动修补。",
+          "nextCheck": "关注 Chromium 安全公告中 140 个漏洞的 CVE 编号，以及 Gray Swan、SEC-bench 等第三方榜单是否收录 Titanium 的独立复测。",
+          "evidenceThreshold": "至少需要第三方榜单复测或 CVE 公告记录核对，才能把 Google 公布的漏洞数量和基准分升级为独立验证的能力结论。",
+          "claimBoundary": "漏洞数量、对比倍数和基准分都来自 Google 及其合作方，多项是内部或新发布的基准；不能证明它在独立测试中同样领先，也不能说明分级准入能防住滥用。",
+          "provenance": "Google DeepMind Blog 官方发布给出了 Titanium 安全模型的准入层级、合作方测试结果、基准成绩、提示注入防护数据和 API 定价。",
+          "sourceUrl": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+          "originalUrl": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+          "publishedAt": "2026-12-17T01:00:00+09:00",
+          "time": "12/17 JST",
+          "companies": [
+            "Google",
+            "Wiz",
+            "Mandiant"
+          ],
+          "tags": [
+            "Gemini Titanium",
+            "网络安全",
+            "漏洞发现",
+            "分级准入"
+          ],
+          "keyFacts": [
+            {
+              "value": "140 个",
+              "label": "Chromium 中新发现的未知漏洞",
+              "note": "Chrome 团队经 CodeMender 测试，Google 公布"
+            },
+            {
+              "value": "100+ 个",
+              "label": "5 个研究团队 48 小时报告的零日",
+              "note": "Google 称均已进入负责任披露"
+            },
+            {
+              "value": "15 分钟 vs 370+ 小时",
+              "label": "Wiz 测试中找到严重攻击链的用时",
+              "note": "此前 Agent 运行 370 多小时未发现严重问题，Wiz 测试口径"
+            },
+            {
+              "value": "0.3% vs 2.3%",
+              "label": "间接提示注入攻击成功率",
+              "note": "Gray Swan IPI 2.0，15 次尝试，Titanium 对比 Gemini 4 Neon"
+            },
+            {
+              "value": "6 / 30 美元",
+              "label": "每百万输入 / 输出 token 价格",
+              "note": "仅向 Fairwind Beacon 审核通过的合作方开放"
+            }
+          ],
+          "figure": {
+            "type": "bars",
+            "heading": "面对藏在网页里的恶意指令，Titanium 被骗的比例约为上一代的七分之一",
+            "caption": "Gray Swan 间接提示注入基准 2.0，15 次尝试内攻击成功率（越低越好）。",
+            "series": [
+              {
+                "label": "Gemini 4 Neon",
+                "value": 2.3,
+                "display": "2.3%"
+              },
+              {
+                "label": "Gemini Titanium",
+                "value": 0.3,
+                "display": "0.3%",
+                "highlight": true
+              }
+            ],
+            "note": {
+              "label": "这张图不能说明什么",
+              "body": "数字由 Google 公布，基准刚发布不久，尚未见到其他厂商模型在同一条件下的独立结果；它也不衡量模型被滥用来攻击他人的风险。"
+            },
+            "figcaption": "来源：Google DeepMind「Advancing frontier cyber defense with Gemini Titanium」（2026-12-16）"
+          },
+          "deepSections": [
+            {
+              "label": "WHAT",
+              "navLabel": "发布",
+              "heading": "一款不对公众开放的模型：Titanium 只给审核过的防御方",
+              "sourceStatus": {
+                "tag": "一手｜Google DeepMind",
+                "note": "以下为发布方公开口径"
+              },
+              "body": [
+                "Titanium 是 Google 第一款专门做网络安全的前沿模型，覆盖找漏洞、验证能否利用、渗透测试、修补、逆向分析恶意程序、安全运营和给 AI 系统做红队七类工作。",
+                "它只在新设的 Fairwind Beacon 层级开放，对象是关键基础设施运营者、盟国政府和经授权的红队机构；普通企业仍用防护更严的 Fairwind 基础层。"
+              ],
+              "sourceLine": "出处：Google DeepMind Blog「Introducing Fairwind Beacon」一节（2026-12-16）"
+            },
+            {
+              "label": "EVIDENCE",
+              "navLabel": "实测",
+              "heading": "Google 拿出的不只是跑分，还有真实代码库里的漏洞数",
+              "sourceStatus": {
+                "tag": "一手｜Google 与合作方测试",
+                "note": "合作方结果由 Google 转述"
+              },
+              "body": [
+                "Chrome 团队在 Chromium 中用它找出 140 个此前未知的漏洞，已验证漏洞数是同类模型的 5 倍，生成补丁在 97% 以上的对比中优于其他模型。",
+                "Mandiant 在一个有 9 台电脑、37 个漏洞的测试网络里，从零权限开始，2 小时内走通全部已知提权路径；Wiz 称 15 分钟打通了此前 370 多小时没找到的攻击链。"
+              ],
+              "sourceLine": "出处：原文「Using Gemini Titanium at Google and with security researchers」一节"
+            },
+            {
+              "label": "SPEED",
+              "navLabel": "零日",
+              "heading": "48 小时、5 个团队、100 多个零日：发现速度已经超过修补速度",
+              "sourceStatus": {
+                "tag": "一手｜早期测试计划",
+                "note": "漏洞细节因负责任披露未公开"
+              },
+              "body": [
+                "Google 把 Titanium 交给 5 个外部研究团队试用 48 小时，原本是例行测试，结果他们在互联网关键系统上报告了 100 多个零日漏洞。"
+              ],
+              "note": {
+                "label": "本站判断",
+                "body": "如果这个速度可复现，安全行业的瓶颈会从「找到漏洞」转为「来得及修」；没有自动修补和发布流程的组织，收到的报告越多压力越大。"
+              },
+              "sourceLine": "出处：原文「Collaborating with leading security researchers」一节"
+            },
+            {
+              "label": "GUARDRAILS",
+              "navLabel": "防护",
+              "heading": "防滥用靠准入审核，防被骗靠更强的提示注入抵抗",
+              "sourceStatus": {
+                "tag": "一手｜Google 安全说明",
+                "note": "基准结果为 Google 公布"
+              },
+              "body": [
+                "Google 称 CBRN 防护和防蒸馏保护始终开启，网络滥用限制则可按授权测试需要调整。",
+                "在 Gray Swan 间接提示注入基准 2.0 上，Titanium 的攻击成功率为 0.3%，Gemini 4 Neon 为 2.3%。"
+              ],
+              "sourceLine": "出处：原文「Developing and deploying Gemini Titanium safely」一节"
+            },
+            {
+              "label": "NOT CLAIMED",
+              "navLabel": "边界",
+              "heading": "来源没有主张什么",
+              "sourceStatus": {
+                "tag": "核验边界｜本站整理",
+                "note": "避免把厂商测试读成独立结论"
+              },
+              "body": [
+                "原文没有给出第三方独立复测结果，SEC-bench Pro、ExploitBench PLUS 等多项基准是新发布或 Google 内部的；漏洞细节因披露流程未公开。",
+                "它也没有说明审核标准如何执行、出现滥用时怎样追责，以及中小企业何时能用上。"
+              ],
+              "sourceLine": "出处：原文全文与本站边界整理"
+            }
+          ],
+          "whoShouldCare": "负责漏洞管理和补丁发布的企业安全负责人、关键基础设施运营方的安全团队，以及渗透测试与红队服务商。",
+          "topReason": "首个分级准入的前沿安全模型，附带真实漏洞数量和价格。",
+          "selectionScore": {
+            "impact": 5,
+            "novelty": 5,
+            "narrativeStrength": 5,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 23,
+            "note": "官方原文给出大量具体数字；均为发布方或合作方测试。"
+          },
+          "editorScore": {
+            "impact": 5,
+            "novelty": 5,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 18
+          },
+          "followUpQuestions": [
+            "Chromium 的 140 个漏洞在安全公告中对应哪些 CVE？",
+            "Fairwind Beacon 的审核标准和滥用追责机制会以公开文件说明吗？"
+          ]
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "reported",
+          "originalDependency": "must-read",
+          "sourceType": "reliable_media",
+          "sourceRole": "媒体背景",
+          "trustLevel": "media",
+          "id": "states-sue-ai-labs-ultrahazardous-2026-12-16",
+          "category": "policy",
+          "label": "政策",
+          "source": "The Verge AI",
+          "sourceName": "The Verge AI",
+          "sourceId": "theverge-ai",
+          "title": "美国四州起诉 OpenAI、Anthropic、Google 等公司，要求法院暂停最危险 AI 模型的开发",
+          "body": "据 The Verge 援引《纽约时报》报道，新墨西哥、罗得岛、肯塔基和新罕布什尔四州总检察长在联邦法院起诉多家 AI 公司。",
+          "summary": "诉状把最先进的 AI 开发比作「超危险活动」，请求全国性初步禁令，暂停可能造成大规模伤害的模型的开发和测试。",
+          "detailBody": "据 The Verge 报道，四州总检察长于周三向罗得岛联邦地区法院提起诉讼，被告包括 OpenAI、Anthropic、Google、Meta、SpaceX，以及中国的 DeepSeek、月之暗面和阿里巴巴。诉状指控这些公司在明知危险、缺乏足够防护的情况下开发产品，罪名包括过失、违反联邦儿童隐私法和公共妨害。\n\n诉状提出一个新的法律论点：最先进的模型属于「超危险活动」，类似处理生物危险废物。四州请求法院颁布全国性初步禁令，暂停「有能力造成或实质促成大规模伤害」的模型的开发与测试，并要求公司在部署或测试新模型前接受可独立执行的标准。诉状把今年多起失控 Agent 攻击真实目标的事件当作证据。",
+          "trend": "在联邦立法停滞时，州政府开始用侵权法和公共妨害诉讼直接挑战前沿模型的开发本身。",
+          "detailTrend": "此前州层面的 AI 行动多针对具体伤害，例如儿童安全或欺诈。这次诉讼把目标对准「开发与测试」这一环节，并试图套用严格责任的「超危险活动」原则：如果成立，公司即使尽到注意义务也要为伤害负责。这意味着争论会从政策辩论被拉进法庭证据交换。",
+          "whyItMatters": "如果法院接受「超危险活动」论点，前沿模型的开发、测试和事故披露都可能变成诉讼中的证据，企业要更早留存安全记录。",
+          "whyRanked": "首次有州政府要求法院叫停前沿模型开发，被告覆盖中美主要实验室。",
+          "detailWhyRanked": "本站看法：全国性禁令获批的可能性不大，但这起诉讼的价值在于取证程序。一旦进入证据交换，公司内部的安全评估、事故记录和失控 Agent 事件都可能被迫公开，这比任何自愿披露承诺都更有约束力。真正该关注的是法院是否允许案件进入这一步。",
+          "impact": "AI 公司的法务和安全团队应假设内部评估和事故记录可能在诉讼中被调取，按可公开的标准整理。",
+          "readerUse": "关注 AI 治理的读者可把此案与各州已有的 AI 法规对照，判断「侵权诉讼」是否会成为比立法更快的约束手段。",
+          "nextCheck": "在罗得岛联邦地区法院的案件记录中查阅诉状原文，并关注各被告的回应和初步禁令听证日期。",
+          "claimBoundary": "以上内容来自 The Verge 对《纽约时报》报道的转述，本站未读到诉状原文；指控尚未经法院审理，不代表被告存在违法行为。",
+          "provenance": "The Verge AI 报道了原告州、被告名单、法律论点和暂停模型开发的禁令请求；诉状措辞与完整事实以原文和法院记录为准。",
+          "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+          "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+          "publishedAt": "2026-12-16T22:13:00+09:00",
+          "time": "12/16 JST",
+          "companies": [
+            "OpenAI",
+            "Anthropic",
+            "Google",
+            "Meta",
+            "SpaceX",
+            "DeepSeek"
+          ],
+          "tags": [
+            "州政府诉讼",
+            "前沿 AI 安全",
+            "超危险活动",
+            "初步禁令"
+          ],
+          "keyFacts": [
+            {
+              "value": "4 个州",
+              "label": "提起诉讼的州",
+              "note": "新墨西哥、罗得岛、肯塔基、新罕布什尔，据 The Verge 报道"
+            },
+            {
+              "value": "8 家",
+              "label": "被告 AI 公司",
+              "note": "含 OpenAI、Anthropic、Google、Meta、SpaceX 与 3 家中国公司"
+            },
+            {
+              "value": "超危险活动",
+              "label": "诉状的核心法律论点",
+              "note": "把前沿模型开发类比处理生物危险废物"
+            },
+            {
+              "value": "全国性初步禁令",
+              "label": "原告的核心请求",
+              "note": "暂停可能造成大规模伤害的模型开发与测试"
+            }
+          ],
+          "whoShouldCare": "在 AI 公司负责安全评估和合规的法务团队、跟踪美国州级 AI 监管的政策研究人员，以及依赖前沿模型 API 的企业采购负责人。",
+          "topReason": "州政府首次要求法院直接叫停前沿模型开发。",
+          "selectionScore": {
+            "impact": 5,
+            "novelty": 5,
+            "narrativeStrength": 5,
+            "evidenceQuality": 3,
+            "readerUtility": 3,
+            "total": 21,
+            "note": "媒体转述《纽约时报》报道；诉状原文未读到。"
+          },
+          "editorScore": {
+            "impact": 5,
+            "novelty": 5,
+            "evidenceQuality": 3,
+            "readerUtility": 3,
+            "total": 16
+          },
+          "followUpQuestions": [
+            "法院会如何处理全国性初步禁令请求，听证安排在什么时候？",
+            "被告是否会向法院提交驳回动议，理由是联邦优先还是管辖问题？"
+          ]
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "trustLevel": "来源层级：发布方公开原文，高可信（发布事实可核对；性能与效果仍待独立验证）",
+          "id": "huggingface-tokenizers-v1-release-2026-12-16",
+          "category": "tool",
+          "label": "工具",
+          "source": "Hugging Face Blog",
+          "sourceName": "Hugging Face Blog",
+          "sourceId": "huggingface-blog",
+          "title": "Hugging Face tokenizers 发布 1.0 版：最高提速 50 倍，99.99% 的分词结果与旧版一致",
+          "body": "Hugging Face 发布开源分词库 tokenizers v1.0.0，这是该库约 7 年来的首个正式大版本。",
+          "summary": "官方称单线程编码最高比上一稳定版快 50 倍，并用 3611 个热门分词器做了兼容性核对；但 transformers 暂时还在用旧版 0.23。",
+          "detailBody": "Hugging Face 宣布 tokenizers 1.0.0 正式发布。分词器负责把文字切成模型能读的 token，几乎所有开源大模型都依赖它。官方称新版单线程编码速度最高达到 0.23 版的 50 倍，主要靠用 SIMD 专用切分器替代通用正则引擎、用完美哈希压缩词表查找等优化。\n\n为避免升级后模型输出悄悄变化，团队把 Hub 下载量前 5 万模型里的 3611 个不同分词器与旧版逐一对比，99.99% 的编码结果完全相同，差异集中在 BERT 类分词器处理泰卢固文、泰文、希伯来文等少数文字时。新版还提供 WebAssembly 和 npm 包，浏览器版解压后不到 2 MB；Llama 3 分词器内存从 27.1 MiB 降到 9.8 MiB。",
+          "trend": "模型推理的提速开始挖到分词这类长期被忽视的「前处理」环节。",
+          "detailTrend": "大家通常只关注 GPU 上的推理速度，但在长文本、批量处理和端侧场景里，CPU 上的分词也会成为瓶颈。1.0 版把速度、内存和浏览器运行一起改进，意味着在手机和网页里本地跑模型的门槛又降了一些。",
+          "whyItMatters": "做批量数据处理或端侧部署的团队，可能不用改模型就拿到明显的前处理提速。",
+          "whyRanked": "影响面广的开源基础库发布大版本，并公开了兼容性核对方法和数字。",
+          "detailWhyRanked": "本站看法：比 50 倍更值得称道的是那份兼容性普查：3611 个分词器、1914 种语言的对比，是开源基础设施少见的负责任升级方式。但 transformers 还没切换到 1.0，训练接口和部分功能也没移植，现在升级更适合推理和数据管线，而不是训练流程。",
+          "impact": "数据管线和推理服务团队可以评估单独升级分词库，但要先确认自己是否依赖未移植的功能。",
+          "readerUse": "工程团队可用自家语料跑一次新旧版本对比，重点检查少数语种和特殊 token 的编码是否一致。",
+          "nextCheck": "关注 transformers 切换到 tokenizers 1.0 的进度，以及训练接口与 token 字节偏移等未移植功能的路线图。",
+          "claimBoundary": "速度和一致性数字来自 Hugging Face 自测；它不能证明在所有硬件和自定义分词器上都能达到同样提速。",
+          "provenance": "Hugging Face Blog 官方发布给出了分词库在推理前处理中的提速倍数、兼容性普查方法与结果、包体积和内存数字，以及尚未移植的功能清单。",
+          "sourceUrl": "https://huggingface.co/blog/tokenizers-v1-release",
+          "originalUrl": "https://huggingface.co/blog/tokenizers-v1-release",
+          "publishedAt": "2026-12-16T09:00:00+09:00",
+          "time": "12/16 JST",
+          "companies": [
+            "Hugging Face"
+          ],
+          "tags": [
+            "tokenizers",
+            "开源",
+            "分词器",
+            "推理效率"
+          ],
+          "keyFacts": [
+            {
+              "value": "最高 50 倍",
+              "label": "单线程编码提速",
+              "note": "对比上一稳定版 0.23，Hugging Face 自测"
+            },
+            {
+              "value": "99.99%",
+              "label": "与旧版编码结果完全一致的比例",
+              "note": "3611 个热门分词器、多语言语料逐一对比"
+            },
+            {
+              "value": "27.1 → 9.8 MiB",
+              "label": "Llama 3 分词器内存占用",
+              "note": "Rust API 下的对比"
+            },
+            {
+              "value": "不到 2 MB",
+              "label": "浏览器版 npm 包解压后体积",
+              "note": "提供 WebAssembly 绑定"
+            },
+            {
+              "value": "0.23",
+              "label": "transformers 目前仍使用的版本",
+              "note": "因依赖未移植功能，官方称正在补齐"
+            }
+          ],
+          "whoShouldCare": "维护大模型推理服务、批量数据清洗管线或端侧部署的机器学习工程师和平台团队。",
+          "topReason": "基础开源库的大版本升级，附带完整兼容性普查。",
+          "selectionScore": {
+            "impact": 3,
+            "novelty": 4,
+            "narrativeStrength": 3,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 18,
+            "note": "官方原文给出自测数字与方法；未见第三方复测。"
+          },
+          "editorScore": {
+            "impact": 3,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 15
+          },
+          "followUpQuestions": [
+            "transformers 何时在发布说明中默认切换到 tokenizers 1.0？",
+            "在 ARM 手机和低端 CPU 上的独立复测提速是多少？"
+          ]
+        }
+      ]
+    },
     {
       "id": "news-0800-2026-12-17",
       "date": "2026-12-17",

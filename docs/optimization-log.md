@@ -1,3 +1,12 @@
+## 2026-12-17 09:30 JST｜09点半新闻情报更新（仅 RSS）
+
+- Sources：`collect-candidates --days 4` 读取 29/35 个 RSS（arXiv 多个分类 403、VentureBeat 429、Google Cloud Release Notes 404），列出 113 条未发布候选。X 打开后跳转登录页（登录失效），按规则未尝试登录，本期没有使用 X 线索。
+- 收录 5 条，均打开原文核对：Google Gemini Titanium 安全模型（深读，含提示注入成功率对比图）、Gemini Live Duplex 1 / Live 1、Google 与 FTC 10 亿美元 COPPA 和解（Ars Technica，引述 FTC 新闻稿）、四州起诉 8 家 AI 公司（The Verge，转述《纽约时报》，诉状原文未读到）、Hugging Face tokenizers 1.0。
+- 放弃：★ NVIDIA Jetson 开放模型（教程类）；★ Meta 青少年标准（社交平台规则，AI 事实不足）；★ Gemini 4 科研（已在 08点版以另一页面收录）；★ Google Cloud Agents CLI（教程类）；TechCrunch 前研究员指控、州检察长表态、Cognition 收购 Zellic、Cyera 融资（TechCrunch 对抓取返回 403，未能读原文，或影响面较窄）；Meta Muse 眼镜/图片视频、OpenAI/AWS 客户案例与观点文章（营销或例行更新）；Jensen Huang 丑闻（人物新闻，无直接 AI 产品或算力事实）。
+- 网站可见变化：首页 TOP3、今日简报、深读、更多新闻、归档页新增 12月17日 09点半一期 5 条；Titanium 详情页有 5 节逐节拆解和对比图。
+- Verification：`validate-data`、`build-derived-data --check`、`validate-pages`、`check-top3-cues` 通过；`validate-site` 报 4 条首页断言，与运行前 HEAD 完全相同（含 Hero stats 一条，非本次新增）。
+- Commit note：【新闻更新】发布09点半AI新闻：5条安全模型与AI监管信号。
+
 ## 2026-12-16 18:55 JST｜09点半新闻情报更新（仅 RSS，延迟运行）
 
 - Sources：`collect-candidates --days 4` 读取 26/35 个 RSS（arXiv 多个分类 403/超时、VentureBeat 429、Google Cloud Release Notes 404），列出 89 条未发布候选。X 打开后跳转登录页（登录失效），按规则未尝试登录，本期没有使用 X 线索。
