@@ -12441,3 +12441,15 @@ Use this file to record every automated or manual optimization. New entries go a
 - Validation：done - `node --check app.js`、`node scripts/validate-data.mjs`（6 条 / 133 来源）、`node scripts/validate-pages.mjs`、JSON 解析与 `git diff --check` 通过；`node scripts/validate-site.mjs` 仍只复现首页阅读顺序、首屏统计、跨页导航与 feed metadata 的 4 项既有基线断言。
 - Publication readiness：ready - 当前已发布数据与归档/派生数据一致；本轮安全持有候选决定已记录。
 - Commit note：【新闻更新】发布08点AI新闻：0条安全持有的官方候选。
+
+## 2026-12-19 17:00 JST｜新闻情报更新（验证回滚）
+
+- Focus：编辑前已在授权网络下执行 `git pull --ff-only origin main` 并确认同步；按 Collection window 首先运行 `node scripts/collect-candidates.mjs --days 4`，读取 28/35 个登记 RSS，列出 128 条未归档候选。完整核读 OpenAI GPT-Live-1.2、OpenAI 研究型 Agent 人类监督与 AWS GLM 5.4 on Bedrock 的登记公开页面。
+- Candidate intake：三条候选均为官方公开发布，且未依赖付费/登录墙正文、随机页面、社区讨论或传闻；拟发布范围为实时全双工视频、可测量的人类监督与企业模型托管。其余候选主要为教程、客户叙事、媒体线索或缺少独立事件边界，未用来补数。
+- Failure / rollback：草稿阶段在 `node scripts/validate-data.mjs` 发现新版次与最新归档镜像的版次结构、排序、分类锚点、移动端文案及历史重复保护规则不一致。按运行规则已恢复 `data/news.json`、`data/news-history.json`、`data/news-index.json`、`data/news-today.json` 与 `data/trends.json`；未保留未验证的新闻数据或派生文件。
+- Changed files：`docs/optimization-log.md`。
+- 网站可见变化：无；首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页与详情页保持 12 月18日已发布内容，本次没有新增卡片。
+- Archive mirror：not-needed - 当前/归档数据未改动；草稿派生文件已随数据回滚。
+- Verification：回滚后 `node --check app.js`、`node scripts/validate-data.mjs`（6 条 / 133 来源）、JSON 解析与 `git diff --check` 通过；`node scripts/validate-site.mjs` 仍只复现首页阅读顺序、首屏统计、跨页导航与 feed metadata 的 4 项既有基线断言。
+- Publication readiness：blocked - 候选与来源核读结果已记录；下次运行将按四日窗口重新处理仍未归档的公开候选。
+- Commit note：【新闻更新】发布17点AI新闻：0条验证回滚的实时交互与Agent治理信号。
