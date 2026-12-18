@@ -12428,3 +12428,4 @@ Use this file to record every automated or manual optimization. New entries go a
 - Archive mirror：done - 当前版的 `batchCaveat` 已同步至 `data/news-history.json` 与派生的 `data/news-today.json`。
 - Verification：`node scripts/build-derived-data.mjs`、`node --check app.js`、`node scripts/validate-data.mjs`（6 条 / 133 来源）、`node scripts/validate-pages.mjs`、`git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告 4 项既有首页阅读顺序、首屏统计、跨页导航与 feed metadata 基线断言。
 - Sync：编辑前 `git pull --ff-only origin main` 因 DNS 无法解析 `github.com` 失败；提交后将尝试推送。
+- Commit：`e538475`（【VisionHub网站风格优化】明确批次来源阅读边界）。
