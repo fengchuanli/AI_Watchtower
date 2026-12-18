@@ -12429,3 +12429,15 @@ Use this file to record every automated or manual optimization. New entries go a
 - Verification：`node scripts/build-derived-data.mjs`、`node --check app.js`、`node scripts/validate-data.mjs`（6 条 / 133 来源）、`node scripts/validate-pages.mjs`、`git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告 4 项既有首页阅读顺序、首屏统计、跨页导航与 feed metadata 基线断言。
 - Sync：编辑前 `git pull --ff-only origin main` 因 DNS 无法解析 `github.com` 失败；提交后将尝试推送。
 - Commit：`e538475`（【VisionHub网站风格优化】明确批次来源阅读边界）。
+
+## 2026-12-18 23:03 JST｜08点新闻情报更新（安全持有）
+
+- Focus：编辑前已在授权网络下执行 `git pull --ff-only origin main` 并确认同步；按 Collection window 首先运行 `node scripts/collect-candidates.mjs --days 4`，读取 29/35 个 RSS，列出 129 条未归档候选。完整核读 Google Gemini 科研、Google Cloud Agents CLI、Meta Muse Image/Video 2、NVIDIA OCI Skills 与 Jetson、Hugging Face Qwen4 harness 的公开页面。
+- Candidate intake：未发布新条目。`★` 候选逐项决定：Gemini 科研页与已归档的同日 Google 科研信号重叠（`reject-repeated-source-fact`）；Agents CLI、Jetson 与 NVIDIA OCI Skills 属教程/技术实施文章，未形成独立发布事件（`reject-routine-marketing`）；Meta 青少年标准的 AI 关联不足（`reject-ai-relevance-insufficient`）；Arabic ASR 与 Qwen4 harness 为单一模型/提示或适配器实验，缺少足以支撑本站独立事件简报的原始评测/发布边界（`hold-proof-boundary-missing`）。未以媒体正文、登录/付费内容、社区讨论或传闻补数。
+- Changed files：`docs/optimization-log.md`。
+- 网站可见变化：首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页和详情页保持当前 12 月18日已发布的 6 条信号；本轮没有新增卡片。
+- Archive mirror：not-needed - 当前 `data/news.json` 未改动，`data/news-history.json` 保持同步。
+- Derived data：unchanged-after-rebuild - `data/news-index.json`、`data/news-today.json`、`data/trends.json` 无需重建；`node scripts/build-derived-data.mjs --check` 通过。
+- Validation：done - `node --check app.js`、`node scripts/validate-data.mjs`（6 条 / 133 来源）、`node scripts/validate-pages.mjs`、JSON 解析与 `git diff --check` 通过；`node scripts/validate-site.mjs` 仍只复现首页阅读顺序、首屏统计、跨页导航与 feed metadata 的 4 项既有基线断言。
+- Publication readiness：ready - 当前已发布数据与归档/派生数据一致；本轮安全持有候选决定已记录。
+- Commit note：【新闻更新】发布08点AI新闻：0条安全持有的官方候选。
