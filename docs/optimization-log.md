@@ -12419,3 +12419,12 @@ Use this file to record every automated or manual optimization. New entries go a
 - Verification：候选采集完成；草稿阶段 `node scripts/build-derived-data.mjs --check` 与 `node scripts/validate-data.mjs` 发现问题后触发回滚。回滚后 `node --check app.js`、JSON 解析、`node scripts/validate-data.mjs` 和 `git diff --check` 通过；`node scripts/validate-site.mjs` 仍仅复现首页阅读顺序、首屏统计、跨页导航与 feed metadata 的4项既有基线断言。
 - Publication readiness：blocked - 仅提交来源核读、候选决定与验证回滚记录；后续运行会按四日窗口重新处理仍未归档候选。
 - Commit note：【新闻更新】发布08点AI新闻：0条验证回滚的部署与端侧信号。
+
+## 2026-12-18 11:01 JST｜VisionHub 批次级来源阅读提醒
+
+- Focus：完成本周期 Phase 2 Day 8。审阅当前 6 条版次：5 条为公司官方原文、1 条为媒体听证会记录；把这类来源集中的解释放在版次级首屏信任速记，而不在 TOP3 卡片恢复任何“来源边界”等标注。
+- Changed files：`app.js`、`data/news.json`、`data/news-history.json`、`data/news-today.json`、`docs/optimization-plan.md`、`docs/optimization-log.md`。
+- 网站可见变化：首页「更多新闻流」的首屏信任速记现在以「本版怎么读」明确说明：该版用于核对发布与规则动态，发布方自报成绩不可横向排位，听证会表态不等于规则生效；卡片仍保持简洁，完整边界记录仍按需展开。
+- Archive mirror：done - 当前版的 `batchCaveat` 已同步至 `data/news-history.json` 与派生的 `data/news-today.json`。
+- Verification：`node scripts/build-derived-data.mjs`、`node --check app.js`、`node scripts/validate-data.mjs`（6 条 / 133 来源）、`node scripts/validate-pages.mjs`、`git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告 4 项既有首页阅读顺序、首屏统计、跨页导航与 feed metadata 基线断言。
+- Sync：编辑前 `git pull --ff-only origin main` 因 DNS 无法解析 `github.com` 失败；提交后将尝试推送。

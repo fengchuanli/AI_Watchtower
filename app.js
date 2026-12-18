@@ -958,7 +958,10 @@ function renderBoundaryDigest(edition = {}) {
 function renderFirstScanTrustCue(edition = {}) {
   const cues = [
     { label: "来源角色", body: edition.sourceRisk?.label },
-    { label: "不要误读", body: edition.overreadBoundary?.label },
+    {
+      label: "本版怎么读",
+      body: edition.sourceRisk?.batchCaveat || edition.overreadBoundary?.body || edition.overreadBoundary?.label,
+    },
     { label: "下一步查", body: edition.sourceRisk?.nextCheck || edition.overreadBoundary?.useInstead },
   ].filter((cue) => cue.body);
 
