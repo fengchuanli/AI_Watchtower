@@ -1,8 +1,834 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17",
-  "totalItems": 1385,
+  "updatedAt": "2026-12-18",
+  "totalItems": 1391,
   "editions": [
+    {
+      "id": "news-0930-2026-12-18",
+      "date": "2026-12-18",
+      "timezone": "Asia/Tokyo",
+      "archiveStatus": "published",
+      "archiveLabel": "12月18日｜09点半情报版",
+      "itemCount": 6,
+      "note": "新增6条：Mistral 5、芯片停机规则表态、Claude quick write、PyTorch 2.16、医疗嵌入模型、选举复盘。",
+      "operationalStatus": "已拉取 origin/main；近4日 RSS 读取 28/35 个源；X 登录失效，本期未使用 X 线索；逐条核读官方原文或媒体公开页并完成归档去重。",
+      "editorialInterpretation": "本期发布6条安全非重复信号；少于10条是质量门槛结果，未用客户案例、营销或无法打开的页面补数。厂商数字仅限原文口径。",
+      "readerFrame": {
+        "headline": "开放模型拼体积和成本，美国考虑让芯片自己执行出口管制。",
+        "whyItMatters": "Mistral 用更小的模型追近中国开放模型；美国商务部长称将要求受限芯片进入中国即停机；AI 助手开始进入任意应用的光标位置。",
+        "useThisIssueFor": [
+          "私有化部署团队按每美元效果重新比较开放模型。",
+          "海外算力采购团队提前评估 GPU 定位与远程停用条款。"
+        ],
+        "notProvenYet": [
+          "Mistral 5 多项成绩为内部基准，尚未独立复测。",
+          "芯片停机规则只是听证会表态，规则文本尚未发布。"
+        ],
+        "mobile": {
+          "headline": "开放模型拼性价比，芯片或被远程停机",
+          "summary": "本期6条：开放模型、芯片停机规则、AI 听写、训练框架、医疗模型、选举防护。",
+          "primaryUses": [
+            "模型团队按每美元效果选型",
+            "采购团队检查 GPU 停用条款"
+          ],
+          "proofBoundary": "厂商成绩多为自测，芯片停机规则文本尚未发布。"
+        }
+      },
+      "changeSummary": {
+        "headline": "12月18日09点半新增开放模型、芯片管制与 AI 输入入口信号",
+        "freshFacts": [
+          "本期新增：Mistral 5 Flash 智能指数 40.4，Nano 950 亿参数可单卡运行。",
+          "本期新增：Lutnick 称约一个月内出台芯片「进入中国即停机」规则。",
+          "本期新增：Claude quick write、PyTorch 2.16、EmbeddingGemma 医疗版与 OpenAI 选举复盘。"
+        ],
+        "repeatedContext": [
+          "延续归档中 NVIDIA Nemotron 3.5 与 DeepSeek 开放模型的脉络，本期 Mistral 与 NVIDIA 联合预训练。",
+          "旧问题仍是：厂商自测需要独立复测，口头政策需要等规则原文。"
+        ]
+      },
+      "coverageMix": [
+        {
+          "label": "评估开放模型与开发框架",
+          "count": 3,
+          "meaning": "模型、医疗与平台团队用来评估能否本地部署和升级。"
+        },
+        {
+          "label": "核对芯片管制与选举防护",
+          "count": 2,
+          "meaning": "合规与政策团队用来更新算力采购和内容治理清单。"
+        },
+        {
+          "label": "评估系统级 AI 输入",
+          "count": 1,
+          "meaning": "个人用户与企业 IT 用来评估跨应用听写的隐私边界。"
+        }
+      ],
+      "sourceFamilies": [
+        {
+          "family": "official",
+          "label": "公司官方原文",
+          "count": 5,
+          "role": "可核对发布范围、价格和自报数字；不替代独立评测。"
+        },
+        {
+          "family": "reliable_media",
+          "label": "可靠媒体报道",
+          "count": 1,
+          "role": "记录听证会证词；规则原文请等商务部发布。"
+        }
+      ],
+      "sourceRisk": {
+        "label": "官方原文占 5 条，媒体来源占 1 条",
+        "note": "来源集中在发布方自述：Mistral、Google、OpenAI 的数字均为发布方口径；芯片停机规则依赖 TechCrunch 对听证会的记录。",
+        "nextCheck": "核对 Artificial Analysis 官网对 Mistral 5 的独立结果，以及 BIS 在联邦公报发布的规则草案原文。"
+      },
+      "overreadBoundary": {
+        "label": "不要把预览版成绩和口头表态当成定论",
+        "body": "本期可用于判断开放模型和算力管制的方向，不用于断定某个模型已最强或规则已生效。",
+        "doNotConclude": "不能据此认定 Mistral 5 已超过中国开放模型，或受限芯片已经会自动停机。",
+        "useInstead": "应该先在自家任务上复测模型，再等规则原文确定采购合同条款。"
+      },
+      "topicGroups": [
+        {
+          "id": "model",
+          "label": "评估开放模型与医疗嵌入模型",
+          "count": 2,
+          "itemIds": [
+            "google-embeddinggemma-biomedicine-2026-12-17",
+            "mistral-5-nano-flash-open-weights-2026-12-17"
+          ],
+          "meaning": "读者可用来核对：参数规模、许可证和每美元效果。"
+        },
+        {
+          "id": "policy",
+          "label": "跟踪芯片管制与选举防护",
+          "count": 2,
+          "itemIds": [
+            "lutnick-chip-brick-rule-china-2026-12-17",
+            "openai-global-post-election-report-2026-12-17"
+          ],
+          "meaning": "读者可用来核对：规则草案、停用触发条件和防护效果。"
+        },
+        {
+          "id": "developer-tooling",
+          "label": "升级框架与试用系统级输入",
+          "count": 2,
+          "itemIds": [
+            "claude-quick-write-dictation-translation-2026-12-17",
+            "pytorch-2-16-release-2026-12-17"
+          ],
+          "meaning": "读者可用来核对：升级兼容性、加密开关与读屏权限。"
+        }
+      ],
+      "trendNotes": [
+        {
+          "topic": "开放模型",
+          "label": "竞争从总分转向体积与成本",
+          "note": "此前归档记录 NVIDIA Nemotron 3.5 Decision 与 DeepSeek 开放模型；本期 Mistral 联手 NVIDIA 用更小体积追近。",
+          "boundary": "多项成绩为 Mistral 内部基准，仍需第三方复测。"
+        },
+        {
+          "topic": "算力管制",
+          "label": "执法可能写进芯片软件",
+          "note": "此前归档记录 NVIDIA 对华芯片出口审查；本期商务部长提出受限芯片进入中国即停机。",
+          "boundary": "规则尚未发布，仍需商务部官方原文。"
+        }
+      ],
+      "topicContinuity": [
+        {
+          "topic": "model",
+          "label": "开放权重模型竞争",
+          "status": "stronger",
+          "previousPattern": "此前归档记录 NVIDIA 开源 Nemotron 3.5 Decision 等小模型。",
+          "currentSignal": "本期新增 Mistral 5 与 EmbeddingGemma 医疗版两款开放模型。",
+          "signalDirection": "信号增强：开放模型主打单卡、本地和每美元效果。",
+          "stillUnproven": "仍需第三方在真实任务上的独立复测。"
+        },
+        {
+          "topic": "policy",
+          "label": "AI 芯片出口管制",
+          "status": "stronger",
+          "previousPattern": "此前归档记录 Jensen Huang 与 Lutnick 会面、对华出口审查。",
+          "currentSignal": "本期新增「受限芯片进入中国即停机」的规则表态。",
+          "signalDirection": "信号增强：管制手段从审批转向芯片内置控制。",
+          "stillUnproven": "仍需规则草案原文与芯片公司回应。"
+        }
+      ],
+      "companyContinuity": [
+        {
+          "company": "NVIDIA",
+          "label": "同时是开放模型合作方和管制对象",
+          "lastMention": "此前归档记录 Nemotron 3.5 Decision 开源与对华出口审查。",
+          "whatChanged": "本期与 Mistral 联合预训练 Mistral 5，并被商务部长点名承担芯片停机技术。",
+          "stillUnproven": "仍需 NVIDIA 对停机规则的官方回应。"
+        },
+        {
+          "company": "Google",
+          "label": "继续发布小体积开放模型",
+          "lastMention": "此前归档记录 Gemini Titanium 与 Live Duplex 1。",
+          "whatChanged": "本期新增可在医院内网运行的 EmbeddingGemma 医疗版。",
+          "stillUnproven": "仍需真实病历上的第三方复测数据。"
+        }
+      ],
+      "sourceConcentration": {
+        "sourceId": "mistral-news",
+        "sourceName": "Mistral AI News",
+        "count": 1,
+        "share": "1/6",
+        "note": "6 条来自 6 个不同来源，没有单一来源集中；Mistral 一条为深读，数字以发布方口径为主。",
+        "nextCheck": "补入 Artificial Analysis 官网对 Mistral 5 的独立指数与成本数据。"
+      },
+      "items": [
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "reported",
+          "originalDependency": "must-read",
+          "sourceType": "reliable_media",
+          "sourceRole": "媒体背景",
+          "trustLevel": "media",
+          "id": "lutnick-chip-brick-rule-china-2026-12-17",
+          "category": "policy",
+          "label": "政策",
+          "source": "TechCrunch AI",
+          "sourceName": "TechCrunch AI",
+          "sourceId": "techcrunch-ai",
+          "title": "美国商务部长称将要求出口管制芯片「进入中国就自动停机」，规则约一个月内出台",
+          "body": "据 TechCrunch 报道，美国商务部长 Lutnick 在参议院听证会上说，商务部正在起草规则，要求芯片公司在软件里加入定位功能，受限芯片一旦到了中国就停止工作。",
+          "summary": "他点名 NVIDIA 等公司应承担这项技术；规则尚未公布，目前只是听证会上的口头表态。",
+          "detailBody": "TechCrunch 记录了 12 月 17 日参议院银行委员会听证会：议员追问 NVIDIA 最强的出口管制芯片为何流入中国。Lutnick 回应称，商务部正在制定一条规则，要求芯片公司在软件里装上「相当于 GPS」的功能，芯片到了中国就会锁死，并说「大约下个月」能看到。几小时后他再次点名 NVIDIA，承认走私确实存在、商务部人手有限，需要把更多责任压给企业。\n\n报道对比了现状：NVIDIA 上个月才宣布要求美国以外的新兴云服务商安装它的 Fleet Intelligence 软件，这套软件能记录硬件位置，供政府审计时使用，但并不会让芯片停机。报道还指出，Intel 和 AMD 也销售受管制芯片，却从未公开讨论过类似的定位软件。",
+          "trend": "出口管制的执行方式，正在从海关和审计转向写进芯片软件里的远程开关。",
+          "detailTrend": "以往管制靠许可证、海关和事后检查，政府要自己去查芯片在哪。Lutnick 的设想是让芯片自己判断位置、自己停机，相当于把执法交给厂商的软件。「芯片可能被远程关掉」会变成所有海外买家都要考虑的风险，而不只是中国。",
+          "whyItMatters": "在美国以外采购或租用 NVIDIA 等高端 GPU 的云服务商和企业，可能要面对硬件被远程停用的条款和定位上报要求。",
+          "whyRanked": "商务部长在宣誓听证中给出了具体机制和时间表，直接影响全球 AI 算力的买卖条件。",
+          "detailWhyRanked": "本站看法：这条规则如果真按「自动停机」落地，最大的影响不在中国，而在所有非美国买家。一块随时可能被远程关掉的 GPU，会让中东、东南亚和欧洲的主权算力项目重新评估对美国芯片的依赖，也会给本土芯片厂商送上最好的销售理由。定位误判导致误停机的成本也很高，厂商大概率会游说把它降级为「定位上报」。",
+          "impact": "海外数据中心和新兴云服务商需要提前评估：合同里是否会出现定位上报、远程停用和审计配合条款。",
+          "readerUse": "正在签 GPU 采购或租赁合同的团队，可以先问供应商是否已安装 Fleet Intelligence 一类软件，以及停用触发条件由谁决定。",
+          "nextCheck": "关注美国商务部工业与安全局（BIS）在联邦公报发布的规则草案原文，以及 NVIDIA、AMD、Intel 的正式回应。",
+          "claimBoundary": "这是听证会上的口头表态，规则文本尚未发布；TechCrunch 也没有说明技术上如何判定芯片位置、误判如何处理。",
+          "provenance": "TechCrunch AI 报道了 Lutnick 在参议院银行委员会听证会上关于芯片出口控制的两段证词，以及 NVIDIA 现有定位软件的情况；完整事实与证词措辞以原文为准。",
+          "sourceUrl": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "originalUrl": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "publishedAt": "2026-12-18T04:55:00+09:00",
+          "time": "12/18 JST",
+          "companies": [
+            "美国商务部",
+            "NVIDIA"
+          ],
+          "tags": [
+            "出口管制",
+            "AI 芯片",
+            "芯片走私",
+            "远程停用"
+          ],
+          "keyFacts": [
+            {
+              "value": "约 1 个月",
+              "label": "Lutnick 给出的规则出台时间",
+              "note": "听证会原话为「over the next month」，据 TechCrunch 报道"
+            },
+            {
+              "value": "进入中国即停机",
+              "label": "设想中的规则要求",
+              "note": "芯片软件需内置定位，属于口头表态，规则文本未发布"
+            },
+            {
+              "value": "Fleet Intelligence",
+              "label": "NVIDIA 现有的定位软件",
+              "note": "上月起要求非美国新兴云服务商安装，只用于审计，不会停机"
+            },
+            {
+              "value": "NVIDIA、AMD、Intel",
+              "label": "可能受影响的芯片公司",
+              "note": "Lutnick 点名 NVIDIA；报道称规则面向所有芯片公司"
+            }
+          ],
+          "whoShouldCare": "负责海外 GPU 采购、算力租赁合同和出口合规的基础设施负责人与法务人员。",
+          "topReason": "官方给出了「芯片自动停机」的具体机制和一个月的时间表。",
+          "selectionScore": {
+            "impact": 5,
+            "novelty": 5,
+            "narrativeStrength": 4,
+            "evidenceQuality": 3,
+            "readerUtility": 4,
+            "total": 21,
+            "note": "媒体记录听证会证词；规则原文尚未发布。"
+          },
+          "editorScore": {
+            "impact": 5,
+            "novelty": 5,
+            "evidenceQuality": 3,
+            "readerUtility": 4,
+            "total": 17
+          },
+          "followUpQuestions": [
+            "BIS 规则草案文件是要求「定位上报」还是真正的「自动停机」？",
+            "NVIDIA 的正式回应是否说明已售出 GPU 的处理方式？"
+          ]
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "trustLevel": "来源层级：发布方公开原文，高可信（Claude Blog 发布事实可核对；效果仍待独立验证）",
+          "id": "claude-quick-write-dictation-translation-2026-12-17",
+          "category": "product",
+          "label": "产品",
+          "source": "Claude Blog",
+          "sourceName": "Claude Blog",
+          "sourceId": "claude-blog",
+          "title": "Claude 桌面版推出 quick write：在几乎任何应用里按住快捷键说话，Claude 直接写进去",
+          "body": "Anthropic 在 Claude 桌面版推出 quick write 测试版，用户在邮件、聊天等其他应用里按住快捷键说话，文字就直接出现在光标处。",
+          "summary": "同时上线手机端实时口译，听写语言从 23 种增至 60 种，语音模式语言从 15 种增至 50 种。",
+          "detailBody": "Claude Blog 宣布，quick write 测试版支持 Mac、Windows 和 Linux 桌面版。用户点到要写字的位置，按住快捷键说话即可；Claude 会顺手整理口误，例如把「3 点见，不对，改成 4 点」整理成「4 点见」。按第二个快捷键可以让 Claude 代拟回复，选中一段文字还能让它改短或改得更客气。它只在按住快捷键时收音、不截屏；要读取未选中的窗口文字时会先询问。音频不保存，但请求和整理后的文字会以文本形式保存。\n\n这项功能面向 Free、Pro、Max、Ultra 用户，Team 和 Enterprise 暂不可用，在终端和密码框里不工作。手机端新增实时口译测试版：两个人共用一部手机，Claude 在两种语言间朗读翻译，限 Pro 及以上套餐。语音模式现在也能接任务，例如边聊边让它做演示文稿。",
+          "trend": "AI 助手正从「打开一个聊天窗口」变成「在你正在用的任何应用里出现」。",
+          "detailTrend": "过去用 AI 写东西要先切到聊天窗口、写完再复制回去。quick write 把这一步省掉，Claude 变成系统级的输入法加写作助手。这把 AI 公司的竞争对象从别的聊天机器人扩大到输入法和操作系统自带的听写，也让「AI 能看到我屏幕上的什么」成为日常问题。",
+          "whyItMatters": "每天大量写邮件和消息的人，可以直接用说话代替打字；企业 IT 则要决定是否允许这类系统级 AI 输入工具。",
+          "whyRanked": "主流 AI 助手首次把听写和代写做成跨应用的系统级功能，并写明了收音和读屏的隐私规则。",
+          "detailWhyRanked": "本站看法：quick write 真正的意义是入口，而不是听写本身。谁占据了「光标所在之处」，谁就能在用户不打开聊天窗口时被使用。这意味着 AI 公司的竞争对象扩大到输入法。Anthropic 把隐私规则写得很具体（按住才听、读屏前先问、音频不存），这是对的；但 Team 和 Enterprise 暂不开放，说明它还没准备好进入受管控的办公电脑。",
+          "impact": "企业 IT 和安全团队需要更新终端软件策略：系统级 AI 输入工具可以读取哪些窗口、保存哪些文字。",
+          "readerUse": "个人用户可在设置里开启试用，先在不含敏感信息的邮件里测试整理口误和代拟回复的准确度。",
+          "nextCheck": "查看 Claude 帮助中心关于 quick write 的数据保存说明，并留意 Team 和 Enterprise 版本的开放时间与管理员控制项。",
+          "claimBoundary": "原文只说明功能、套餐和隐私规则，不能说明听写准确率或翻译质量；非英语语言仍是测试版。",
+          "provenance": "Claude Blog 官方文章说明了 quick write 的使用方式、套餐范围、读屏权限与音频保存规则，以及语言数量的变化。",
+          "sourceUrl": "https://claude.com/resources/articles/talk-instead-of-type",
+          "originalUrl": "https://claude.com/resources/articles/talk-instead-of-type",
+          "publishedAt": "2026-12-18T03:00:00+09:00",
+          "time": "12/18 JST",
+          "companies": [
+            "Anthropic"
+          ],
+          "tags": [
+            "Claude",
+            "语音输入",
+            "听写",
+            "实时翻译"
+          ],
+          "keyFacts": [
+            {
+              "value": "23 → 60 种",
+              "label": "听写支持的语言",
+              "note": "全部套餐可用，英语以外为测试版，Anthropic 公布"
+            },
+            {
+              "value": "15 → 50 种",
+              "label": "语音模式支持的语言",
+              "note": "实时口译也覆盖这 50 种语言"
+            },
+            {
+              "value": "3 个系统",
+              "label": "quick write 支持的桌面平台",
+              "note": "Mac、Windows、Linux；终端和密码框不可用"
+            },
+            {
+              "value": "Team / Enterprise 暂无",
+              "label": "quick write 未开放的套餐",
+              "note": "目前只对 Free、Pro、Max、Ultra 开放"
+            }
+          ],
+          "whoShouldCare": "大量写邮件和消息的知识工作者，以及负责终端软件准入的企业 IT 与安全人员。",
+          "topReason": "AI 助手进入任意应用的光标位置，入口之争从聊天窗口转到系统层。",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 4,
+            "narrativeStrength": 3,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 19,
+            "note": "官方原文写明功能、套餐和隐私规则；无质量数据。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 16
+          },
+          "followUpQuestions": [
+            "企业版上线时，管理员权限能否限制 quick write 读取特定应用？",
+            "非英语听写在第三方复测中的错误率有多高？"
+          ]
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "trustLevel": "来源层级：发布方公开原文，高可信（PyTorch Blog 发布事实可核对；效果仍待独立验证）",
+          "id": "pytorch-2-16-release-2026-12-17",
+          "category": "tool",
+          "label": "工具",
+          "source": "PyTorch Blog",
+          "sourceName": "PyTorch Blog",
+          "sourceId": "pytorch-blog",
+          "title": "PyTorch 2.16 发布：分布式训练首次可加密通信，苹果芯片上注意力计算提速约 2 倍",
+          "body": "PyTorch 基金会发布 2.16 版，来自 597 位贡献者的 3206 次提交，重点在分布式训练、推理部署和苹果、AMD、Intel 芯片支持。",
+          "summary": "分布式训练的握手流量首次可选 TLS 加密；苹果芯片的注意力计算改用原生 Metal 内核，混合专家模型训练省下大块显存。",
+          "detailBody": "PyTorch 2.16 的分布式部分有三项变化：新增 Mooncake 传输后端，方便在训练和推理引擎之间搬运权重；TCPStore 和 NCCL 的 TCP 连接可以选择 TLS 加密，此前分布式训练启动时的握手一直是明文；函数式集合通信接口转为稳定。官方特别提醒，加密只是额外工具，不等于安全保证，且不覆盖 RDMA 和 NVLink 流量。\n\n性能方面，苹果芯片上的注意力计算全部改由原生 Metal 内核执行，在 55 种 bf16 形状上，M5 Pro 比原先快 2.44 倍、M3 Ultra 快 2.07 倍。混合专家模型训练中，一个 64 卡、专家并行 64 的配置省掉了 6.17 GiB 的连续显存分配，过去它会让第一步就爆显存。新的 C++ FakeTensor 可选开启，官方称编译时间最多缩短 30%。",
+          "trend": "主流训练框架开始把「安全」写进分布式训练的默认工具箱，而不只是追求速度。",
+          "detailTrend": "过去分布式训练默认跑在可信的内网里，握手明文传输被视为可以接受。随着训练集群跨机房、跨云，甚至在 Agent 系统里频繁搬运权重，这个假设不再成立。2.16 把加密做成可选开关，同时继续把苹果、AMD、Intel 芯片拉到和 NVIDIA 接近的待遇，框架层的「去单一硬件依赖」在加速。",
+          "whyItMatters": "跨机房或在共享网络上训练模型的团队，现在可以给训练启动流量加密；用 Mac 做本地推理和微调的开发者会直接感到提速。",
+          "whyRanked": "全球最常用的训练框架之一的季度大版本，带来可核对的提速数字和首个分布式加密选项。",
+          "detailWhyRanked": "本站看法：这一版最值得注意的不是提速，而是官方第一次为分布式训练提供加密，同时用大号字提醒「这不够」。这意味着训练集群正被当作攻击面看待。团队若在公有云跨区训练，应把 TLS 开关列入上线检查；但 RDMA 流量仍是明文，真正敏感的权重搬运还得靠网络隔离。",
+          "impact": "MLOps 与平台团队需要评估：是否开启 TCPStore TLS，以及升级到 CUDA 13.5、ROCm 10.2 构建后的兼容性。",
+          "readerUse": "用 Mac 跑模型的开发者可升级后对比注意力层耗时；做混合专家训练的团队可复测显存占用是否下降。",
+          "nextCheck": "阅读 PyTorch 2.16 完整发行说明中的不兼容变更，并关注 12 月 18 日官方问答会对 TLS 配置的说明。",
+          "claimBoundary": "提速数字来自 PyTorch 团队在特定芯片和形状上的测试，不能直接代表实际模型的端到端收益；TLS 和多项新接口仍标为不稳定 API。",
+          "provenance": "PyTorch Blog 官方发布文列出了提交数、贡献者数、分布式加密与推理部署等功能变化，以及苹果芯片上的测速指标。",
+          "sourceUrl": "https://pytorch.org/blog/pytorch-2-16-release-blog/",
+          "originalUrl": "https://pytorch.org/blog/pytorch-2-16-release-blog/",
+          "publishedAt": "2026-12-18T02:45:00+09:00",
+          "time": "12/18 JST",
+          "companies": [
+            "PyTorch 基金会",
+            "Meta",
+            "Apple",
+            "AMD",
+            "Intel"
+          ],
+          "tags": [
+            "PyTorch",
+            "分布式训练",
+            "Apple Silicon",
+            "开源框架"
+          ],
+          "keyFacts": [
+            {
+              "value": "3,206 / 597",
+              "label": "2.15 以来的提交数 / 贡献者数",
+              "note": "PyTorch 官方发布文"
+            },
+            {
+              "value": "2.44x / 2.07x",
+              "label": "苹果芯片注意力计算提速",
+              "note": "M5 Pro / M3 Ultra，55 种 bf16 形状几何平均，对比 MPSGraph"
+            },
+            {
+              "value": "6.17 GiB",
+              "label": "混合专家训练省下的显存分配",
+              "note": "64 卡、专家并行 64 配置，原先第一步即爆显存"
+            },
+            {
+              "value": "最多 30%",
+              "label": "C++ FakeTensor 缩短的编译时间",
+              "note": "可选开启，官方称单个算子平均快 22 倍"
+            },
+            {
+              "value": "TLS 1.3",
+              "label": "分布式握手可选加密",
+              "note": "不覆盖 RDMA/NVLink 流量，官方称不构成安全保证"
+            }
+          ],
+          "whoShouldCare": "负责维护训练集群的 MLOps 工程师、在 Mac 上部署本地推理的开发者，以及做混合专家训练的模型团队。",
+          "topReason": "主流框架首次给分布式训练加密选项，并把苹果、AMD、Intel 支持再推一步。",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 3,
+            "narrativeStrength": 3,
+            "evidenceQuality": 4,
+            "readerUtility": 5,
+            "total": 19,
+            "note": "官方发布文给出测速条件；端到端收益待复测。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 3,
+            "evidenceQuality": 4,
+            "readerUtility": 5,
+            "total": 16
+          },
+          "followUpQuestions": [
+            "开启 TCPStore TLS 后，大规模集群启动耗时的复测数据如何？",
+            "苹果芯片上的注意力提速，在完整模型推理的 benchmark 中能保留多少？"
+          ]
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "trustLevel": "来源层级：发布方公开原文，高可信（Google Keyword AI 发布事实可核对；效果仍待独立验证）",
+          "id": "google-embeddinggemma-biomedicine-2026-12-17",
+          "category": "model",
+          "label": "模型",
+          "source": "Google Keyword AI",
+          "sourceName": "Google Keyword AI",
+          "sourceId": "google-keyword-ai",
+          "title": "Google 开源医疗专用嵌入模型 EmbeddingGemma for Biomedicine，可在医院内网甚至手机上离线检索病历和影像",
+          "body": "Google DeepMind 发布 EmbeddingGemma for Biomedicine，把医学影像、临床文本和单细胞基因数据放进同一个检索空间，模型小到可以在医院服务器或手机上运行。",
+          "summary": "官方称它在 33 项生物医学基准中 32 项超过对照模型；配合 MedGemma 2 检索前 5 条记录时，病历问答准确率达到 95.0%。",
+          "detailBody": "Google Keyword 博客介绍，这款模型基于 Gemma 4 架构：只处理文本时 2.7 亿参数，加上图像是 4.4 亿参数，统一权重包为 7.4 亿参数。上下文长度 8192 个 token，足以一次读入一整份放射科报告或四视角乳腺钼靶影像。只用文本约占 550 MB 内存，图文一起约 880 MB，压缩后的端侧版本小于 200 MB。\n\nGoogle 称它在放射、皮肤、眼科、病理、临床文本和转录组数据上，33 项基准中 32 项超过对照模型，在 27 项影像与文本任务中 26 项超过体积接近两倍的 MedSigLIP。在 Google 合成的长期病历问答测试中，MedGemma 2 只用它检索出的前 5 条记录就达到 95.0% 准确率，直接给出全部相关记录的上限是 97.4%。模型在 HAI-DEF 使用条款下发布于 Hugging Face 和 Kaggle。",
+          "trend": "医疗 AI 的重点正从「更大的云端模型」转向「能留在医院防火墙内的小模型」。",
+          "detailTrend": "医疗数据受严格的隐私规则限制，很多医院不能把病历和影像送上云。过去通用嵌入模型多用网页文本和日常照片训练，看不懂医学缩写和影像特征。这款模型把多种医疗数据压缩到一个可以离线运行的小模型里，让医院可以在本地搭检索系统，再交给本地的生成模型回答问题。",
+          "whyItMatters": "医院信息科和医疗 AI 创业公司可以在不把病历送出内网的前提下，搭建病例相似检索和指南问答。",
+          "whyRanked": "开放权重、端侧可运行，并给出可对照的检索增益数字，直接降低医疗机构自建检索的门槛。",
+          "detailWhyRanked": "本站看法：这条消息的价值在「小」和「本地」，而不是又一组基准分。95.0% 对 97.4% 的差距意味着检索已经不再是病历问答的主要瓶颈。但测试用的是 Google 合成的病历，真实医院的数据更脏、更不完整，医院在采购前应用自家脱敏数据重测，而不是直接引用这个数字。",
+          "impact": "医疗信息化团队可以把「检索模型能否在本地运行」列入选型条件，减少对云端 API 的依赖。",
+          "readerUse": "医院信息科团队可先用模型卡里的评测协议，在本院脱敏病历和影像上复测检索准确率，再决定是否接入问答流程。",
+          "nextCheck": "阅读 HAI-DEF 网站上的模型卡完整评测，并关注医院或学术团队在真实病历上的独立复测。",
+          "claimBoundary": "成绩均为 Google 自测，病历问答使用 Google 合成数据；原文明确演示仅供说明，模型不是经过审批的医疗产品。",
+          "provenance": "Google Keyword AI 博客文章介绍了模型的参数规模、内存占用、基准领先数量和配合 MedGemma 2 的问答准确率。",
+          "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+          "originalUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+          "publishedAt": "2026-12-18T02:00:00+09:00",
+          "time": "12/18 JST",
+          "companies": [
+            "Google"
+          ],
+          "tags": [
+            "医疗 AI",
+            "嵌入模型",
+            "开放权重",
+            "端侧部署"
+          ],
+          "keyFacts": [
+            {
+              "value": "95.0% vs 97.4%",
+              "label": "检索前 5 条 vs 给全部记录的问答准确率",
+              "note": "MedGemma 2 在 Google 合成病历问答基准上，Google 公布"
+            },
+            {
+              "value": "32 / 33",
+              "label": "超过对照模型的生物医学基准数",
+              "note": "模型卡主要基准，Google 自测"
+            },
+            {
+              "value": "2.7 亿 / 4.4 亿",
+              "label": "纯文本 / 图文版参数量",
+              "note": "统一权重包 7.4 亿参数，含音频编码器"
+            },
+            {
+              "value": "< 200 MB",
+              "label": "压缩后端侧版本大小",
+              "note": "经 LiteRT-LM；纯文本完整版约 550 MB 内存"
+            },
+            {
+              "value": "8,192 token",
+              "label": "上下文长度",
+              "note": "可一次嵌入完整放射科报告"
+            }
+          ],
+          "whoShouldCare": "医院信息科负责人、医疗 AI 创业团队，以及在内网部署检索系统的医学研究人员。",
+          "topReason": "开放、小体积的医疗嵌入模型，让病历检索可以留在医院内网。",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 4,
+            "narrativeStrength": 3,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 19,
+            "note": "官方原文给出参数、内存和基准；均为自测。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 16
+          },
+          "followUpQuestions": [
+            "在真实医院病历上，检索准确率与合成数据相比下降多少？",
+            "HAI-DEF 使用条款文件对商业医疗产品有哪些限制？"
+          ]
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "trustLevel": "来源层级：发布方公开原文，高可信（OpenAI News 发布事实可核对；效果仍待独立验证）",
+          "id": "openai-global-post-election-report-2026-12-17",
+          "category": "policy",
+          "label": "政策",
+          "source": "OpenAI News",
+          "sourceName": "OpenAI News",
+          "sourceId": "openai-news",
+          "title": "OpenAI 发布 2026 全球选举复盘：美国大选前一周 5900 万次政治对话触发中立防护，100 多万张敏感图片被改成卡通风格",
+          "body": "OpenAI 公布 2026 年全球选举期间的防护数据：用第三方数据回答投票问题、给政治对话加中立防护，并把可能误导选民的写实图片改成卡通风格。",
+          "summary": "这是 AI 公司第一次在大选后公布这么多量化数据；它同时说明本选举周期禁止在平台上投放政治广告。",
+          "detailBody": "OpenAI News 的复盘称，ChatGPT 在美国中期选举前后几个月里，用 Democracy Works 核实过的信息回答了 2000 多万个选民登记和投票流程问题；选举日前后约 1500 万个问题用美联社实时计票作答，覆盖美国和巴西。选举前一周，美国有 5900 多万次政治对话触发了保持中立的防护，全球同周超过 6.46 亿次。\n\n在防伪方面，用户要求生成选举舞弊等可能误导选民的写实图片时，系统会把图片改成卡通风格。中期选举前后两周有 100 多万张图片被这样处理，上线以来近 300 万张。OpenAI 还在图片和音频里加入了 Google DeepMind 的 SynthID 水印，并称在欧盟，ChatGPT 和 Codex 的部分文本输出已加隐形水印。",
+          "trend": "AI 公司的选举治理，从「拒绝回答」转向「改写输出」：用卡通化和水印降低伪造内容的可信度。",
+          "detailTrend": "早期做法是直接拒绝涉及选举的请求，代价是误伤正常的讽刺和评论。这次 OpenAI 选择保留表达但削弱欺骗性：图照样生成，只是不再像照片。配合跨公司的水印标准，治理重点从「不让生成」变成「让生成的东西容易被认出来」。",
+          "whyItMatters": "做内容平台、新闻核查和选举事务的团队，可以拿这些数字评估 AI 生成内容在选举期间的真实规模和防护方式。",
+          "whyRanked": "主流 AI 公司首次给出覆盖整个选举周期的防护量化数据，并公开了卡通化这种新做法。",
+          "detailWhyRanked": "本站看法：「卡通化」是这份报告里最值得借鉴的设计，它在拒绝和放行之间找到了第三条路。这意味着平台不必在拒绝和放行之间二选一。但 6.46 亿次「触发中立防护」这个数字更像是使用规模的证明，而不是效果证明：报告没有说这些回答里有多少仍然带有倾向。监管和研究者应要求公开抽样评测，而不是只看触发次数。",
+          "impact": "社交平台和内容审核团队可以参考卡通化与 SynthID、C2PA 水印组合，作为选举期间的推荐和分发信号。",
+          "readerUse": "新闻核查编辑和平台审核团队可用 OpenAI 公开的验证工具检查可疑图片和音频是否由 OpenAI 工具生成或修改。",
+          "nextCheck": "查找报告中引用的外部选举信息准确性研究原文，并留意是否有独立机构对 ChatGPT 政治中立性做抽样评测。",
+          "claimBoundary": "所有数字均为 OpenAI 自报，报告没有给出中立防护的误判率或拦截效果，也不能说明其他平台上的 AI 伪造内容规模。",
+          "provenance": "OpenAI News 的选举复盘披露了与 Democracy Works、美联社合作回答的问题数、政治对话中立防护触发次数和卡通化图片数量。",
+          "sourceUrl": "https://openai.com/index/global-post-election-report/",
+          "originalUrl": "https://openai.com/index/global-post-election-report/",
+          "publishedAt": "2026-12-18T02:00:00+09:00",
+          "time": "12/18 JST",
+          "companies": [
+            "OpenAI",
+            "Democracy Works",
+            "美联社"
+          ],
+          "tags": [
+            "选举安全",
+            "深度伪造",
+            "SynthID",
+            "政治中立"
+          ],
+          "keyFacts": [
+            {
+              "value": "5900 万+ / 6.46 亿+",
+              "label": "选举前一周触发中立防护的政治对话",
+              "note": "美国 / 全球，OpenAI 自报"
+            },
+            {
+              "value": "100 万+",
+              "label": "被改成卡通风格的敏感选举图片",
+              "note": "中期选举前后两周；上线以来近 300 万张"
+            },
+            {
+              "value": "2000 万+",
+              "label": "用核实信息回答的投票问题",
+              "note": "信息来自 Democracy Works，美国选举前后几个月"
+            },
+            {
+              "value": "约 1500 万",
+              "label": "用美联社实时计票回答的问题",
+              "note": "选举日前后，覆盖美国与巴西"
+            }
+          ],
+          "whoShouldCare": "负责选举信息服务的政策团队、正在处理可疑图片的新闻核查编辑，以及内容平台的信任与安全团队。",
+          "topReason": "首次公开整个选举周期的 AI 防护数据，并提出卡通化这一折中做法。",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 4,
+            "narrativeStrength": 4,
+            "evidenceQuality": 3,
+            "readerUtility": 4,
+            "total": 19,
+            "note": "官方复盘数字详细，但全部为自报，无效果评测。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 4,
+            "evidenceQuality": 3,
+            "readerUtility": 4,
+            "total": 15
+          },
+          "followUpQuestions": [
+            "卡通化防护的误判错误率有多高，是否影响正常的政治讽刺创作？",
+            "其他 AI 公司会否公布同口径的选举防护数据？"
+          ]
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "trustLevel": "来源层级：发布方公开原文，高可信（Mistral AI News 发布事实可核对；效果仍待独立验证）",
+          "id": "mistral-5-nano-flash-open-weights-2026-12-17",
+          "category": "model",
+          "label": "模型",
+          "source": "Mistral AI News",
+          "sourceName": "Mistral AI News",
+          "sourceId": "mistral-news",
+          "title": "Mistral 与 NVIDIA 合作发布开放权重模型 Mistral 5 Nano 与 Flash：Nano 单张 GPU 可跑，Flash 智能指数 40.4",
+          "body": "Mistral 发布 Mistral 5 预览版两款开放权重模型：950 亿参数的 Nano 可在单张 NVIDIA Hopper GPU 上运行，4220 亿参数的 Flash 在 Artificial Analysis 智能指数上得 40.4 分。",
+          "summary": "两款模型与 NVIDIA 联合预训练，当天开放下载和 API；Mistral 称 Flash 与 DeepSeek、GLM、Qwen 最新模型相当，但体积明显更小。",
+          "detailBody": "Mistral AI News 宣布 Mistral 5 系列预览版。Nano 总参数 950 亿、每次只激活 70 亿；Flash 总参数 4220 亿、激活 240 亿。两者都由 Mistral 与 NVIDIA Nemotron 团队联合预训练，再由 Mistral 做后训练。API 价格为每百万 token 输入 0.21 美元、输出 0.60 美元（Flash），Nano 是它的一半。\n\n在 Mistral 自建的真实编程测试里，200 个从未用于训练的内部代码合并请求，Flash 解决了 77%，十个月前的 Devstral 2 只有 6%，十周前的 Mistral Large 4 是 60%。许可证是修改版 MIT：多数人可以免费使用，但模型托管商和收入很高的大公司需另谈。Mistral 还称两款模型拒绝恶意网络攻击请求的比例在开放模型中最高，进攻性安全用途需通过实名审核申请。",
+          "trend": "开放权重模型的竞争，从「谁的分数最高」转向「同样的分数谁更小、更便宜、能自己部署」。",
+          "detailTrend": "过去一年最强的开放模型大多来自中国实验室，体积普遍超过一万亿参数，企业自建部署成本很高。Mistral 5 走的是另一条路：用 NVIDIA 的预训练资源把模型做小，主打单卡可跑和每美元的智能。它还把「美国以外、可本地运行」包装成主权 AI 的卖点，直接对准不愿依赖美国 API 的欧洲企业和政府。",
+          "whyItMatters": "需要把模型部署在自己机房或私有云里的企业，多了一个体积小、许可证相对宽松的欧洲选项。",
+          "whyRanked": "欧洲头部实验室与 NVIDIA 联合推出的开放权重模型，给出价格、许可证和第三方评测分数，直接改变开放模型的选型格局。",
+          "detailWhyRanked": "本站看法：Mistral 宣称「同等体重下最强」，但在它自己引用的 Artificial Analysis 图表上，Flash 的 40.4 分略低于 DeepSeek V4.1 Flash 的 40.6 分，比 Kimi K3.1 Pro 低 6 分多。它赢的是体积和成本，不是绝对能力。对要在自家机房部署的企业，这恰恰是更重要的指标；但「追平中国开放模型」的说法要打折看。",
+          "impact": "做私有化部署的团队可以把 Nano 列入单卡候选，按每美元效果而非排行榜名次重新比较开放模型。",
+          "readerUse": "平台团队可用自家真实任务对比 Mistral 5 Flash、DeepSeek V4.1 Flash 和 Kimi K3.1 Pro 的效果与推理成本，并让法务核对许可证的收入门槛。",
+          "nextCheck": "在 Artificial Analysis 官网核对 Mistral 5 两款模型的智能指数与成本，并查看 Hugging Face 上的许可证全文对「大公司」的具体定义。",
+          "claimBoundary": "编程、知识工作和前端测试多为 Mistral 内部基准；Surge AI 的胜率由 Mistral 转述；预览版性能可能在正式版中变化；这些数字不能证明它在你的任务上优于更大的模型。",
+          "provenance": "Mistral AI News 官方发布文公布了两款模型的参数、价格、许可证和内部编程测试结果，并引用 Artificial Analysis 智能指数和 Surge AI 盲评。",
+          "sourceUrl": "https://mistral.ai/news/mistral-5/",
+          "originalUrl": "https://mistral.ai/news/mistral-5/",
+          "publishedAt": "2026-12-17T21:00:00+09:00",
+          "time": "12/17 JST",
+          "companies": [
+            "Mistral AI",
+            "NVIDIA"
+          ],
+          "tags": [
+            "Mistral 5",
+            "开放权重",
+            "混合专家",
+            "主权 AI"
+          ],
+          "keyFacts": [
+            {
+              "value": "950 亿 / 4220 亿",
+              "label": "Nano / Flash 总参数",
+              "note": "每次激活 70 亿 / 240 亿，Nano 可在单张 Hopper GPU 运行"
+            },
+            {
+              "value": "40.4 vs 40.6",
+              "label": "Flash 与 DeepSeek 的智能指数",
+              "note": "Artificial Analysis Intelligence Index v5.0.2，Mistral 引用"
+            },
+            {
+              "value": "6% → 60% → 77%",
+              "label": "内部 200 个代码合并请求的解决率",
+              "note": "Devstral 2 → Mistral Large 4 → Mistral 5 Flash，Mistral 自测"
+            },
+            {
+              "value": "$0.21 / $0.60",
+              "label": "Flash 每百万 token 输入 / 输出价",
+              "note": "预览期价格；Nano 为 $0.105 / $0.30"
+            },
+            {
+              "value": "修改版 MIT",
+              "label": "许可证",
+              "note": "托管商和高收入大公司需另行授权"
+            }
+          ],
+          "whoShouldCare": "需要私有化部署大模型的企业架构师、欧洲主权 AI 项目负责人，以及比较开放模型成本的开发团队。",
+          "topReason": "欧洲实验室联手 NVIDIA，用更小的体积追近中国开放模型，并给出可核对的第三方指数。",
+          "selectionScore": {
+            "impact": 5,
+            "novelty": 4,
+            "narrativeStrength": 5,
+            "evidenceQuality": 4,
+            "readerUtility": 5,
+            "total": 23,
+            "note": "官方原文给出参数、价格、许可证并引用第三方指数；多项基准为内部。"
+          },
+          "editorScore": {
+            "impact": 5,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 5,
+            "total": 18
+          },
+          "followUpQuestions": [
+            "Artificial Analysis 官网的独立指数数据是否与 Mistral 图表一致？",
+            "许可证文件中「赚很多钱的大公司」的收入门槛具体是多少？"
+          ],
+          "deepSections": [
+            {
+              "label": "WHAT SHIPPED",
+              "navLabel": "发布",
+              "heading": "两款开放权重模型，小的那款一张 GPU 就能跑",
+              "sourceStatus": {
+                "tag": "一手｜Mistral AI News",
+                "note": "以下为发布方公开口径"
+              },
+              "body": [
+                "Mistral 5 Nano 总参数 950 亿，每次只调用其中 70 亿，可以在单张 NVIDIA Hopper GPU 上运行；Mistral 5 Flash 总参数 4220 亿，每次调用 240 亿。两款都是预览版，权重已放到 Hugging Face，也可以通过 Mistral API 和 OpenRouter 使用。",
+                "两款模型由 Mistral 和 NVIDIA Nemotron 团队联合预训练、Mistral 单独后训练。Mistral 称这只是这一系列的第一批，距离上一代 Mistral Large 4 只隔了十周。"
+              ],
+              "sourceLine": "出处：Mistral AI News「Mistral 5. Nano and Flash」开头两节（2026-12-17）"
+            },
+            {
+              "label": "SCOREBOARD",
+              "navLabel": "成绩",
+              "heading": "在第三方综合指数上，Flash 追平了但没有超过中国开放模型",
+              "sourceStatus": {
+                "tag": "一手｜Mistral 引用 Artificial Analysis",
+                "note": "图表由 Mistral 发布"
+              },
+              "body": [
+                "Mistral 引用的 Artificial Analysis 智能指数 v5.0.2 中，Flash 得 40.4 分、Nano 得 35.6 分，在开放权重模型里占前五中的两席。同一张图上，DeepSeek V4.1 Flash 得 40.6 分，Kimi K3.1 Pro 得 46.5 分。",
+                "Mistral 的论点是「按体重算」：Kimi K3.1 Pro 有 2.8 万亿参数，是 Flash 的 6 倍多。在第三方 Surge AI 的编程盲评中，Mistral 称 Flash 对 Kimi K3.1 的胜率为 68%，对 DeepSeek V4.1 Flash 为 64%，对 Claude Opus 5.5 只有 28%。"
+              ],
+              "note": {
+                "label": "本站判断（不是来源表述）",
+                "body": "「追平中国开放模型」在总分上并不成立，Flash 赢在体积和价格。选型时应把每美元效果作为主指标，而不是排行榜名次。"
+              },
+              "sourceLine": "出处：原文「Raising the bar, pound for pound」与「Code」两节"
+            },
+            {
+              "label": "REAL WORK",
+              "navLabel": "实战",
+              "heading": "Mistral 用自家代码库出题：一年内从 6% 涨到 77%",
+              "sourceStatus": {
+                "tag": "一手｜Mistral 内部测试",
+                "note": "题目未公开，无法外部复现"
+              },
+              "body": [
+                "Mistral 把自家代码库里 200 个已合并、且未用于训练的修改请求变成测试题。过去十二个月，解决率从 Devstral 2 的 6%，到 10 月 Mistral Large 4 的 60%，再到 Mistral 5 Flash 的 77%。",
+                "在另一套 301 个多轮任务的内部测试中（检查模型是否谎称跑了测试、是否忘记约束），Flash 比 Mistral Large 4 高 45 个百分点。Mistral 还称，编程模型能处理真实任务后，11 月内部代码提交量增长了 5 倍以上。"
+              ],
+              "sourceLine": "出处：原文「Accelerating Mistral with Mistral」一节"
+            },
+            {
+              "label": "TERMS",
+              "navLabel": "条款",
+              "heading": "价格很低，但许可证不是对所有人都免费",
+              "sourceStatus": {
+                "tag": "一手｜Mistral 价格与许可说明",
+                "note": "预览期价格可能调整"
+              },
+              "body": [
+                "预览期 Flash 每百万 token 输入 0.21 美元、缓存输入 0.025 美元、输出 0.60 美元；Nano 是 Flash 价格的一半。",
+                "许可证名为 Mistral Ecosystem Open-Weight 5，是修改版 MIT：原文说多数人可以免费使用，但模型托管商和「从中赚很多钱的大公司」除外；测试和跑分不受限。进攻性安全用途（红队、渗透测试）需通过实名审核的网络安全计划申请。"
+              ],
+              "sourceLine": "出处：原文「Start building with NemoChonk」与「Committed to a safer frontier」两节"
+            },
+            {
+              "label": "NOT CLAIMED",
+              "navLabel": "边界",
+              "heading": "来源没有主张什么",
+              "sourceStatus": {
+                "tag": "核验边界｜本站整理",
+                "note": "避免把预览版成绩读成定论"
+              },
+              "body": [
+                "原文没有说 Flash 在总分上超过 DeepSeek 或 Kimi，只说体积更小、成本更低；编程、前端、电子表格和 CAD 等多项测试是 Mistral 内部基准，题目未公开。",
+                "原文也没有给出「大公司」的收入门槛，没有公布训练数据和训练算力，预览版的成绩在正式版中可能变化。"
+              ],
+              "sourceLine": "出处：原文全文与本站边界整理"
+            }
+          ],
+          "figure": {
+            "type": "bars",
+            "heading": "Flash 与 DeepSeek 打平，离 Kimi 还差 6 分，但体积只有 Kimi 的约六分之一",
+            "caption": "Artificial Analysis 智能指数 v5.0.2，Mistral 发布文所引用的开放权重模型得分（越高越好）。",
+            "series": [
+              {
+                "label": "Mistral 5 Nano（950 亿参数）",
+                "value": 35.6,
+                "display": "35.6"
+              },
+              {
+                "label": "Mistral 5 Flash（4220 亿参数）",
+                "value": 40.4,
+                "display": "40.4",
+                "highlight": true
+              },
+              {
+                "label": "DeepSeek V4.1 Flash",
+                "value": 40.6,
+                "display": "40.6"
+              },
+              {
+                "label": "Kimi K3.1 Pro（2.8 万亿参数）",
+                "value": 46.5,
+                "display": "46.5"
+              }
+            ],
+            "note": {
+              "label": "这张图不能说明什么",
+              "body": "分数由 Mistral 从 Artificial Analysis 引用并制图，本站未在 Artificial Analysis 官网独立核对；综合指数不反映具体任务、推理成本和许可证差异。"
+            },
+            "figcaption": "来源：Mistral AI News「Mistral 5. Nano and Flash」（2026-12-17）"
+          }
+        }
+      ]
+    },
     {
       "id": "news-0930-2026-12-17",
       "date": "2026-12-17",

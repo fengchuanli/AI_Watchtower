@@ -1,3 +1,12 @@
+## 2026-12-18 09:30 JST｜09点半新闻情报更新（仅 RSS）
+
+- Sources：`collect-candidates --days 4` 读取 28/35 个 RSS（arXiv 多个分类 403、VentureBeat 429、Google Cloud Release Notes 404），列出 135 条未发布候选。X 打开后跳转登录页（登录失效），按规则未尝试登录，本期没有使用 X 线索。
+- 收录 6 条，均打开原文核对：★ Mistral 5 Nano 与 Flash（深读，含 Artificial Analysis 智能指数对比图）、Lutnick 称将要求受限芯片进入中国即停机（TechCrunch，听证会证词，规则未发布）、Claude quick write 与实时口译（Claude Blog）、★ PyTorch 2.16、★ EmbeddingGemma for Biomedicine、OpenAI 全球选举复盘。
+- 放弃：★ NVIDIA Nemotron 3.5 Decision 两篇微调教程（模型已在 12月16日 17点版收录）；★ NVIDIA Jetson、★ Google Cloud Agents CLI（教程类）；★ Meta 青少年标准（社交平台规则，AI 事实不足）；★ Gemini 4 科研（已收录）；The Verge 各条（浏览器未获站点许可，未读原文）；Grok 自杀建议诉讼、Mercor 安全事件、NVIDIA 董事会作证（单一媒体，细节不足）；OpenAI 智能音箱延期（"reportedly"）；AWS/OpenAI 客户案例、观点文章与播客（营销或例行内容）。
+- 网站可见变化：首页 TOP3、今日简报、深读、更多新闻、归档页新增 12月18日 09点半一期 6 条；Mistral 5 详情页有 5 节逐节拆解和智能指数对比图。
+- Verification：`validate-data`、`build-derived-data --check`、`validate-pages`、`check-top3-cues` 通过；`validate-site` 报 4 条首页断言，与运行前 HEAD 完全相同（含 Hero stats 一条，非本次新增）。
+- Commit note：【新闻更新】发布09点半AI新闻：6条开放模型与芯片管制信号。
+
 ## 2026-12-17 09:30 JST｜09点半新闻情报更新（仅 RSS）
 
 - Sources：`collect-candidates --days 4` 读取 29/35 个 RSS（arXiv 多个分类 403、VentureBeat 429、Google Cloud Release Notes 404），列出 113 条未发布候选。X 打开后跳转登录页（登录失效），按规则未尝试登录，本期没有使用 X 线索。
