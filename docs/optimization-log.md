@@ -12462,3 +12462,12 @@ Use this file to record every automated or manual optimization. New entries go a
 - Verification：回滚后 `node --check app.js`、`node scripts/validate-data.mjs`（6 条 / 133 来源）、JSON 解析与 `git diff --check` 通过；`node scripts/validate-site.mjs` 仍只复现首页阅读顺序、首屏统计、跨页导航与 feed metadata 的 4 项既有基线断言。
 - Publication readiness：blocked - 候选与来源核读结果已记录；下次运行将按四日窗口重新处理仍未归档的公开候选。
 - Commit note：【新闻更新】发布17点AI新闻：0条验证回滚的实时交互与Agent治理信号。
+
+## 2026-12-19 20:00 JST｜VisionHub 媒体简报阅读路径
+
+- Focus：完成本周期 Phase 2 Day 9。以归档中的 TechCrunch 听证会报道为代表，审阅媒体来源详情页：本站保留最小事实、中文判断与核验边界，但不承担采访、图表、文件细节或完整上下文的替代阅读。
+- Changed files：`news-detail.js`、`styles.css`、`docs/optimization-plan.md`、`docs/optimization-log.md`。
+- 网站可见变化：媒体来源的详情页标题下，现在把阅读路径拆成「先在本站」与「再回原文」两步；读者先拿走最小事实、中文解读和未证实边界，再用“打开媒体原文核对”回到完整报道。
+- Verification：`node --check app.js`、`node --check news-detail.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`（5 条 / 133 来源）、`node scripts/validate-pages.mjs`、归档媒体样本检查（729 条）与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告 4 项既有首页阅读顺序、首屏统计、跨页导航与 feed metadata 基线断言；本期未触及首页实现。
+- Sync：编辑前已执行 `git pull --ff-only origin main`，结果为 Already up to date；提交后将推送。
+- Commit：待提交。

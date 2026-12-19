@@ -573,7 +573,10 @@ function getMediaOriginalCallout(item) {
 
   const sourceName = getDetailSourceName(item);
 
-  return `媒体原文必读：本站先帮你判断意义和核验边界；金额、采访、图表、文件细节和上下文仍请回到 ${sourceName} 核对。`;
+  return {
+    siteValue: "先在本站看最小事实、中文解读与尚不能证明的部分；这三项用于判断这条信号值不值得继续花时间。",
+    originalNeed: `再回 ${sourceName} 核对完整事实、引述、采访、图表、文件细节和上下文。`,
+  };
 }
 
 // 详情页不加载 app.js，这里需要自己的一份；之前缺失导致所有媒体来源条目的详情页渲染失败。
@@ -596,13 +599,14 @@ function renderMediaOriginalCallout(item) {
   }
 
   return `
-    <aside class="media-original-callout" aria-label="媒体原文阅读提醒">
+    <aside class="media-original-callout" aria-label="媒体原文必读：本站简报与原文核对路径">
       <div>
-        <strong>完整事实请回原文</strong>
-        <p>${escapeHtml(callout)}</p>
+        <strong>媒体原文必读 · 完整事实请回原文</strong>
+        <p><b>先在本站：</b>${escapeHtml(callout.siteValue)}</p>
+        <p class="media-original-boundary"><b>再回原文：</b>${escapeHtml(callout.originalNeed)}</p>
       </div>
       ${isValidSourceUrl(originalUrl)
-        ? `<a class="media-original-link" href="${escapeHtml(originalUrl)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(`${sourceName}：打开完整事实原文（在新窗口打开）`)}">打开媒体原文 ↗</a>`
+        ? `<a class="media-original-link" href="${escapeHtml(originalUrl)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(`${sourceName}：打开媒体原文核对完整事实（在新窗口打开）`)}">打开媒体原文核对 ↗</a>`
         : ""}
     </aside>
   `;
