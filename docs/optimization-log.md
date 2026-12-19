@@ -12470,4 +12470,4 @@ Use this file to record every automated or manual optimization. New entries go a
 - 网站可见变化：媒体来源的详情页标题下，现在把阅读路径拆成「先在本站」与「再回原文」两步；读者先拿走最小事实、中文解读和未证实边界，再用“打开媒体原文核对”回到完整报道。
 - Verification：`node --check app.js`、`node --check news-detail.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`（5 条 / 133 来源）、`node scripts/validate-pages.mjs`、归档媒体样本检查（729 条）与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告 4 项既有首页阅读顺序、首屏统计、跨页导航与 feed metadata 基线断言；本期未触及首页实现。
 - Sync：编辑前已执行 `git pull --ff-only origin main`，结果为 Already up to date；提交后将推送。
-- Commit：待提交。
+- Commit：`7022bc7`（【VisionHub网站风格优化】明确媒体详情页原文核对路径）。
