@@ -1,3 +1,12 @@
+## 2026-12-19 09:30 JST｜09点半新闻情报更新（仅 RSS）
+
+- Sources：`collect-candidates --days 4` 读取 29/35 个 RSS（arXiv 多个分类 403、VentureBeat 429、Google Cloud Release Notes 404），列出 140 条未发布候选。X 打开后跳转登录页（登录失效），按规则未尝试登录，本期没有使用 X 线索。另从 Google 全站 RSS 找到 Gemini Helium 官方原文，从 Anthropic Newsroom 找到 Claude Conjectures 原文。
+- 收录 5 条，均打开官方原文核对：OpenAI Agent 研究人类监督研究（深读，含答对率对比图）、★ GPT-Live-1.2 全双工视频、Gemini Helium、Claude Conjectures 生物学猜想与 1 亿美元资助、★ GLM 5.4 上架 Amazon Bedrock。上一次 17点运行曾核读 GPT-Live-1.2、监督研究与 GLM 5.4，因校验失败回滚，本期已按校验规则重写。
+- 放弃：★ Nemotron 3.5 Transcribe 阿拉伯语、★ Qwen4 harness 适配器、★ Nemotron 3.5 Decision 微调、★ Jetson、★ Agents CLI（实验或教程类）；★ Meta 青少年标准（AI 关联不足）；★ Gemini 4 科研（已收录）；Thinking Machines 实时模型预览、FTC/DOJ 反向收购审查、Mercor 事件（媒体单一来源，未找到已登记的官方原文）；Ars Technica 页面浏览器未获站点许可，Gemini Helium 改用 Google 官方原文；Google 数学证明研究、Ai2 Olmo TPU、OpenAI/AWS 客户案例与观点文章（影响面较窄或营销）。
+- 网站可见变化：首页 TOP3、今日简报、深读、更多新闻、归档页新增 12月19日 09点半一期 5 条；OpenAI 监督研究详情页有 5 节逐节拆解和答对率对比图。
+- Verification：`validate-data`、`build-derived-data --check`、`validate-pages`、`check-top3-cues` 通过；`validate-site` 报 4 条首页断言，与运行前 HEAD 完全相同（含 Hero stats 一条，非本次新增）。
+- Commit note：【新闻更新】发布09点半AI新闻：5条Agent监督与实时语音信号。
+
 ## 2026-12-18 09:30 JST｜09点半新闻情报更新（仅 RSS）
 
 - Sources：`collect-candidates --days 4` 读取 28/35 个 RSS（arXiv 多个分类 403、VentureBeat 429、Google Cloud Release Notes 404），列出 135 条未发布候选。X 打开后跳转登录页（登录失效），按规则未尝试登录，本期没有使用 X 线索。
