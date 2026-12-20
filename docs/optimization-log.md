@@ -1,3 +1,13 @@
+## 2026-12-20 20:00 JST｜20点内容优化
+
+- Focus：完成当前 30 天计划 Day 10 的无 TOP3 阅读路径复核。原有空状态已经说明“本期重点暂未形成”，但 Hero、5 秒要点和今日简报入口仍会把读者带往空的排名区（5 秒入口甚至会显示“0 条重点”）。现统一改为清楚的“本期新闻流”动作，直接进入已有的紧凑新闻流。
+- Changed files：`app.js`、`index.html`、`scripts/check-top3-cues.mjs`、`scripts/validate-site.mjs`、`docs/homepage-edition-preflight.md`、`docs/optimization-plan.md`、`docs/optimization-log.md`。
+- 网站可见变化：首页在本期没有条目进入重点排序时，Hero、5 秒要点、今日简报和排名后的继续阅读按钮都会显示并直达“本期新闻流”；读者不会再看到或点击“0 条重点”，也不会把空排行误解为没有新闻。
+- Boundary：只调整无 TOP3 的导航文案和站内锚点，不推断排名为空的原因，不以任意条目补位，不改新闻事实、来源、来源角色、原文依赖、排序、趋势判断或归档内容。
+- Verification：`node --check app.js`、`node --check scripts/check-top3-cues.mjs`、`node --check scripts/validate-site.mjs`、`node scripts/check-top3-cues.mjs`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs`、`node scripts/validate-site.mjs` 与 `git diff --check` 通过。
+- Sync：编辑前 `git pull --ff-only origin main` 因 DNS 无法解析 `github.com` 失败；以当前本地 `main` 为基线完成本轮。
+- Commit：`4215d28`（【VisionHub网站风格优化】无TOP3时直达本期新闻流）。本日志收尾提交及推送状态见 Git 历史。
+
 ## 2026-12-19 09:30 JST｜09点半新闻情报更新（仅 RSS）
 
 - Sources：`collect-candidates --days 4` 读取 29/35 个 RSS（arXiv 多个分类 403、VentureBeat 429、Google Cloud Release Notes 404），列出 140 条未发布候选。X 打开后跳转登录页（登录失效），按规则未尝试登录，本期没有使用 X 线索。另从 Google 全站 RSS 找到 Gemini Helium 官方原文，从 Anthropic Newsroom 找到 Claude Conjectures 原文。
