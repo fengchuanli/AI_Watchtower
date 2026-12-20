@@ -12482,3 +12482,14 @@ Use this file to record every automated or manual optimization. New entries go a
 - Verification：`node --check app.js`、`node --check news-detail.js`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`（5 条 / 133 来源）、`node scripts/validate-pages.mjs`、归档媒体样本检查（729 条）与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只报告 4 项既有首页阅读顺序、首屏统计、跨页导航与 feed metadata 基线断言；本期未触及首页实现。
 - Sync：编辑前已执行 `git pull --ff-only origin main`，结果为 Already up to date；提交后将推送。
 - Commit：`7022bc7`（【VisionHub网站风格优化】明确媒体详情页原文核对路径）。
+## 2026-12-20 11:58 JST｜17点新闻情报更新（验证回滚）
+
+- Focus：编辑前完成 `git pull --ff-only origin main`；按近 4 天未发布窗口，从 26/35 个 RSS 源收集候选并核读 5 篇登记官方公开原文。候选为 Anthropic AI 研究防护、Google Cogentic 数学证明、NVIDIA Dynamo sidecar、PyTorch/vLLM/Hugging Face Xet 容器仓库，以及 AWS AgentCore 成本可见性。
+- Sources & boundary：候选仅来自 Anthropic Newsroom、Google Research Blog、NVIDIA Technical Blog、PyTorch Blog、AWS Machine Learning Blog 的公开原文；未使用社区讨论、媒体标题、教程、客户案例或营销材料补数。
+- Failure / rollback：`node scripts/validate-data.mjs` 发现归档中已存在三条同 URL 的候选来源，且当前/历史数据还存在既有排序、分类锚点、移动端文案、证据边界与派生索引不同步错误。按运行规则已恢复 `data/news.json`、`data/news-history.json`、`data/news-index.json`、`data/news-today.json` 与 `data/trends.json`；未保留未验证的新闻数据或派生文件。
+- Changed files：`docs/optimization-log.md`。
+- 网站可见变化：首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页和详情页本次无新增卡片；读者继续看到上一版已发布内容。
+- Archive mirror：blocked - 草稿镜像因验证失败已随数据回滚。archive-diff：blocked-archive-drift。
+- Derived data：blocked - 草稿阶段重建后仍被验证器报告与既有归档索引不同步；已随数据回滚。
+- Verification：草稿的 `node scripts/validate-data.mjs` 失败，原因已记录；回滚后 `node --check app.js`、JSON 解析、`git diff --check` 与 `node scripts/validate-data.mjs`（5 条 / 133 来源）通过。本轮未重新运行 `validate-site` 或 `validate-pages`。
+- Commit note：【新闻更新】发布17点AI新闻：0条验证回滚的研发治理与生产基础设施候选。
