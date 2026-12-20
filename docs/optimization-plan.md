@@ -37,7 +37,7 @@ Before content, source framing, detail-page copy, continuity, or visual-briefing
 - Day 7: ✅ Refine one compact source cue so publication facts, reported claims, and independently verified outcomes remain distinct.
 - Day 8: ✅ Review a source-concentrated edition; make the batch-level caveat useful without repeating every card's boundary.
 - Day 9: ✅ Review a media-backed card; preserve the original-article dependency while keeping the card's Chinese briefing useful on its own.
-- Day 10: Test the no-TOP3 state against the compact feed so it neither promises a ranking nor hides published signals.
+- Day 10: ✅ Test the no-TOP3 state against the compact feed so it neither promises a ranking nor hides published signals.
 - Day 11: Add a rendering or data guard for the TOP3 cue changed this phase.
 
 ## Phase 3: Detail Pages With A Clear Proof Path (Day 12-17)

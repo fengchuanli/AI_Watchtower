@@ -30,6 +30,7 @@ const top3Heading = document.querySelector("#top3Heading");
 const top3Summary = document.querySelector("#top3Summary");
 const top3FollowupTitle = document.querySelector("#top3FollowupTitle");
 const top3FollowupCopy = document.querySelector("#top3FollowupCopy");
+const top3FollowupLink = document.querySelector("#top3FollowupLink");
 const heroSignalCount = document.querySelector("#heroSignalCount");
 const heroSourceCount = document.querySelector("#heroSourceCount");
 const deepKicker = document.querySelector("#deepKicker");
@@ -349,8 +350,10 @@ function updateTodayKey(briefing, edition, topItemCount = 3) {
   todayKeyText.textContent = `${dateLabel}${headline}`;
 
   if (todayKeyLink) {
-    todayKeyLink.href = "#top3";
-    todayKeyLink.textContent = topItemCount > 2 ? "看今日 TOP3 →" : `看本期 ${topItemCount} 条重点 →`;
+    const isEmptyEdition = topItemCount === 0;
+    todayKeyLink.href = isEmptyEdition ? "#feed" : "#top3";
+    todayKeyLink.textContent = isEmptyEdition ? "看本期新闻流 →" : topItemCount > 2 ? "看今日 TOP3 →" : `看本期 ${topItemCount} 条重点 →`;
+    todayKeyLink.setAttribute("aria-label", isEmptyEdition ? "跳到本期新闻流" : todayKeyLink.textContent);
   }
 }
 
@@ -362,16 +365,17 @@ function updateTopBriefingPresentation(topItemCount) {
     top3Heading.textContent = isEmptyEdition ? "本期重点暂未形成" : isShortEdition ? `本期 ${topItemCount} 条重点` : "今日 TOP3";
   }
 
-  if (heroTop3Cta && isShortEdition) {
-    heroTop3Cta.textContent = `先看本期 ${topItemCount} 条重点`;
-    heroTop3Cta.setAttribute("aria-label", `查看已排序的本期 ${topItemCount} 条重点`);
+  if (heroTop3Cta) {
+    heroTop3Cta.href = isEmptyEdition ? "#feed" : "#top3";
+    heroTop3Cta.textContent = isEmptyEdition ? "看本期新闻流" : isShortEdition ? `先看本期 ${topItemCount} 条重点` : "先看今日 TOP3";
+    heroTop3Cta.setAttribute("aria-label", isEmptyEdition ? "跳到本期新闻流" : isShortEdition ? `查看已排序的本期 ${topItemCount} 条重点` : "查看今日 TOP3");
   }
 
-  if (briefingCta && isShortEdition) {
-    const shortEditionCta = `查看已排序的 ${topItemCount} 条重点 →`;
-    briefingCta.textContent = shortEditionCta;
-    briefingCta.setAttribute("aria-label", shortEditionCta);
-    briefingCta.href = "#top3";
+  if (briefingCta && (isEmptyEdition || isShortEdition)) {
+    const briefingAction = isEmptyEdition ? "查看本期新闻流 →" : `查看已排序的 ${topItemCount} 条重点 →`;
+    briefingCta.textContent = briefingAction;
+    briefingCta.setAttribute("aria-label", isEmptyEdition ? "跳到本期新闻流" : briefingAction);
+    briefingCta.href = isEmptyEdition ? "#feed" : "#top3";
   }
 
   if (top3Summary) {
@@ -392,6 +396,12 @@ function updateTopBriefingPresentation(topItemCount) {
       : isShortEdition
         ? "本期重点已读完；可进入全部 AI 新闻，只看标题快速补齐背景。"
         : "看完今天最重要的 3 条后，可以直接进入全部 AI 新闻，只看标题快速扫一遍。";
+  }
+
+  if (top3FollowupLink) {
+    top3FollowupLink.href = isEmptyEdition ? "#feed" : "./all-news.html";
+    top3FollowupLink.textContent = isEmptyEdition ? "查看本期新闻流 →" : "查看全部 AI 新闻 →";
+    top3FollowupLink.setAttribute("aria-label", isEmptyEdition ? "跳到本期新闻流" : "打开全部 AI 新闻题目列表");
   }
 
   if (topStories) {

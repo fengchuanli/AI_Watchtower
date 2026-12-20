@@ -107,7 +107,7 @@ At 390px and 768px, the five-second takeaway remains the one explicit action bef
 
 ## Day 10 No-Top3 State Rule
 
-When no item reaches the homepage ranking condition, do not leave a generic loading-style message or imitate a published briefing. Change the visible heading to `本期重点暂未形成` and state the data condition plainly: no currently published item met the homepage ranking condition. Add the boundary that this is not a claim that there is no news, no change, or no update; do not invent an absence reason or promote a filler item. Offer the existing more-news flow first and archive only as older background. `scripts/check-top3-cues.mjs` renders this branch and keeps its wording separate from the normal `今日 TOP3` presentation.
+When no item reaches the homepage ranking condition, do not leave a generic loading-style message or imitate a published briefing. Change the visible heading to `本期重点暂未形成` and state the data condition plainly: no currently published item met the homepage ranking condition. Add the boundary that this is not a claim that there is no news, no change, or no update; do not invent an absence reason or promote a filler item. The hero, five-second takeaway, Today Briefing CTA, and follow-up action must all point to the existing current-edition news flow (`#feed`) with wording that names the news flow, rather than promising a zero-item ranking. Offer archive only as older background. `scripts/check-top3-cues.mjs` renders this branch and keeps its wording separate from the normal `今日 TOP3` presentation.
 
 ## TOP3 卡片简洁规则（用户决定，2026-12-15）
 

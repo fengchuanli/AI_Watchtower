@@ -506,7 +506,7 @@ if (
 
 if (
   !/class="top3-followup"/.test(html) ||
-  !/href="\.\/all-news\.html"[^>]*aria-label="打开全部 AI 新闻题目列表"[^>]*>查看全部 AI 新闻 →<\/a>/.test(html) ||
+  !/id="top3FollowupLink"[^>]*href="\.\/all-news\.html"[^>]*aria-label="打开全部 AI 新闻题目列表"[^>]*>查看全部 AI 新闻 →<\/a>/.test(html) ||
   !/\.top3-followup/.test(styles)
 ) {
   errors.push("Homepage must place a prominent all-news entry directly after Today TOP3.");
@@ -573,6 +573,10 @@ if (
   !/\.top-stories\.is-empty-edition/.test(styles) ||
   !/本期重点暂未形成/.test(appJs) ||
   !/当前没有条目达到首页重点排序条件/.test(appJs) ||
+  !/看本期新闻流 →/.test(appJs) ||
+  !/heroTop3Cta\.href = isEmptyEdition \? "#feed" : "#top3"/.test(appJs) ||
+  !/briefingCta\.href = isEmptyEdition \? "#feed" : "#top3"/.test(appJs) ||
+  !/top3FollowupLink\.href = isEmptyEdition \? "#feed" : "\.\/all-news\.html"/.test(appJs) ||
   !/Day 10 No-Top3 State Rule/.test(homepageEditionPreflight) ||
   !/\.today-key-link\s*\{[\s\S]*display: inline-flex;[\s\S]*min-height: 44px;[\s\S]*align-items: center;/.test(styles)
 ) {

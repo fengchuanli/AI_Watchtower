@@ -10,12 +10,15 @@ export function checkTop3Cues(appJs) {
     style: { setProperty: () => {} },
   };
   const shortEditionNodes = {
-    "#heroTop3Cta": { textContent: "", setAttribute: () => {} },
+    "#heroTop3Cta": { textContent: "", href: "", setAttribute: () => {} },
     "#briefingCta": { textContent: "", href: "", setAttribute: () => {} },
     "#top3Heading": { textContent: "" },
     "#top3Summary": { textContent: "" },
     "#top3FollowupTitle": { textContent: "" },
     "#top3FollowupCopy": { textContent: "" },
+    "#top3FollowupLink": { textContent: "", href: "", setAttribute: () => {} },
+    "#todayKeyText": { textContent: "" },
+    "#todayKeyLink": { textContent: "", href: "", setAttribute: () => {} },
   };
   const context = {
     document: {
@@ -55,6 +58,15 @@ export function checkTop3Cues(appJs) {
   assert.match(target.innerHTML, /当前没有条目达到首页重点排序条件/);
   assert.match(target.innerHTML, /不代表没有新闻、没有变化，或网站停止更新/);
   assert.doesNotMatch(target.innerHTML, /今日 TOP3/);
+  assert.equal(shortEditionNodes["#heroTop3Cta"].textContent, "看本期新闻流");
+  assert.equal(shortEditionNodes["#heroTop3Cta"].href, "#feed");
+  assert.equal(shortEditionNodes["#briefingCta"].textContent, "查看本期新闻流 →");
+  assert.equal(shortEditionNodes["#briefingCta"].href, "#feed");
+  assert.equal(shortEditionNodes["#top3FollowupLink"].textContent, "查看本期新闻流 →");
+  assert.equal(shortEditionNodes["#top3FollowupLink"].href, "#feed");
+  context.updateTodayKey({ headline: "校验简报" }, { date: "2026-12-20" }, 0);
+  assert.equal(shortEditionNodes["#todayKeyLink"].textContent, "看本期新闻流 →");
+  assert.equal(shortEditionNodes["#todayKeyLink"].href, "#feed");
 
   context.updateTopStories([base]);
   assert.equal(shortEditionNodes["#top3Heading"].textContent, "本期 1 条重点");
