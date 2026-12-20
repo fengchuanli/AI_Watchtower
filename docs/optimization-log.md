@@ -12493,3 +12493,14 @@ Use this file to record every automated or manual optimization. New entries go a
 - Derived data：blocked - 草稿阶段重建后仍被验证器报告与既有归档索引不同步；已随数据回滚。
 - Verification：草稿的 `node scripts/validate-data.mjs` 失败，原因已记录；回滚后 `node --check app.js`、JSON 解析、`git diff --check` 与 `node scripts/validate-data.mjs`（5 条 / 133 来源）通过。本轮未重新运行 `validate-site` 或 `validate-pages`。
 - Commit note：【新闻更新】发布17点AI新闻：0条验证回滚的研发治理与生产基础设施候选。
+
+## 2026-12-20 22:58 JST｜08点新闻情报更新（安全持有）
+
+- Focus：编辑前已执行 `git pull --ff-only origin main`（Already up to date）；按 Collection window 先以授权网络运行 `node scripts/collect-candidates.mjs --days 4`，读取 26/35 个登记 RSS，得到 110 条未归档候选。
+- Candidate intake：本窗口没有晚于上轮且可独立成篇的官方发布。带星候选逐项决定：NVIDIA Nemotron Arabic ASR 提示语言实验、Qwen4 harness LoRA 适配器、Nemotron 3.5 Decision 微调、Jetson 开放模型部署均为单点实验或实施教程，缺少可作为本站独立事件简报的发布、评测或采用边界（`hold-proof-boundary-missing` / `reject-routine-marketing`）。未使用付费或登录墙正文、媒体标题、社区讨论、传闻或客户营销材料补数。
+- Changed files：`docs/optimization-log.md`。
+- 网站可见变化：首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页和详情页保持当前已发布内容；本轮不新增卡片。
+- Archive mirror：not-needed - `data/news.json`、`data/news-history.json` 与派生数据未改动。
+- Verification：`node --check app.js`、`node scripts/validate-data.mjs`（5 条 / 133 来源）、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-pages.mjs`、JSON 解析与 `git diff --check` 通过；`validate-site.mjs` 仅复现既有 4 项首页基线断言，不视为本轮数据失败。
+- Publication readiness：ready - 质量门槛导致本轮安全持有，下一轮继续按四天未发布窗口复核。
+- Commit note：【新闻更新】发布08点AI新闻：0条安全持有的技术候选。
