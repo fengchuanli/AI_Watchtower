@@ -12504,3 +12504,14 @@ Use this file to record every automated or manual optimization. New entries go a
 - Verification：`node --check app.js`、`node scripts/validate-data.mjs`（5 条 / 133 来源）、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-pages.mjs`、JSON 解析与 `git diff --check` 通过；`validate-site.mjs` 仅复现既有 4 项首页基线断言，不视为本轮数据失败。
 - Publication readiness：ready - 质量门槛导致本轮安全持有，下一轮继续按四天未发布窗口复核。
 - Commit note：【新闻更新】发布08点AI新闻：0条安全持有的技术候选。
+
+## 2026-12-21 17:00 JST｜新闻情报更新（安全持有）
+
+- Focus：编辑前已在授权网络下执行 `git pull --ff-only origin main`（Already up to date）；按 Collection window 先运行 `node scripts/collect-candidates.mjs --days 4`，读取 26/35 个登记 RSS，列出 93 条未归档候选。
+- Candidate intake：本轮没有可在不降低证据门槛下独立成篇的新增信号。带星候选逐项处理：Hugging Face 的 Arabic ASR 提示语言实验为单一模型提示对照，缺少独立评测与可迁移边界（`hold-proof-boundary-missing`）；Qwen4 harness LoRA 适配器是特定编码工作流的效率声明，尚无完整原始评测或实际部署证据（`hold-proof-boundary-missing`）；NVIDIA Nemotron 3.5 Decision 微调页属于框架教程，未宣布新的模型、政策或可核对的部署事件（`reject-routine-marketing`）。新近媒体条目、社区讨论与观点内容均未作为事实发布；未读取付费/登录墙正文，也未用传闻或重复稿补数。
+- Changed files：`docs/optimization-log.md`。
+- 网站可见变化：首页 TOP3、更多新闻流、全部 AI 新闻列表、归档页和详情页维持当前已发布内容；本轮没有新增卡片。
+- Archive mirror：not-needed - `data/news.json`、`data/news-history.json` 与派生数据未修改。
+- Verification：`node --check app.js`、`node scripts/validate-data.mjs`（5 条 / 133 来源）、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-pages.mjs`、JSON 解析与 `git diff --check` 通过；`node scripts/validate-site.mjs` 仅复现既有 4 项首页基线断言，不视为本轮数据失败。
+- Publication readiness：ready - 四天窗口仍会保留未归档候选；下一轮继续复核其是否获得原始发布、独立评测或部署证据。
+- Commit note：【新闻更新】发布17点AI新闻：0条安全持有的模型与开发工具候选。
