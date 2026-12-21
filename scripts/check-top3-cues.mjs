@@ -12,6 +12,7 @@ export function checkTop3Cues(appJs) {
   const shortEditionNodes = {
     "#heroTop3Cta": { textContent: "", href: "", setAttribute: () => {} },
     "#briefingCta": { textContent: "", href: "", setAttribute: () => {} },
+    "#briefingWatchPoints": { innerHTML: "" },
     "#top3Heading": { textContent: "" },
     "#top3Summary": { textContent: "" },
     "#top3FollowupTitle": { textContent: "" },
@@ -51,6 +52,21 @@ export function checkTop3Cues(appJs) {
   }
   const media = render({ ...base, sourceType: "reliable_media", sourceRole: "媒体背景", claimStatus: "reported", originalDependency: "must-read" });
   assert.doesNotMatch(media, /媒体原文必读|来源边界/);
+
+  // The normal three-item path first applies the edition briefing, then renders TOP3.
+  // Keep that reader-facing destination intact before testing the short/empty overrides.
+  context.updateTodayBriefing({
+    label: "今日简报",
+    headline: "校验用简报",
+    summary: "先看本期已排序的重点信号。",
+    cta: "进入 TOP3 深读 →",
+    destination: "top3",
+    watchPoints: [],
+  });
+  context.updateTopStories([base, { ...base, id: "cue-fixture-two" }, { ...base, id: "cue-fixture-three" }]);
+  assert.equal(shortEditionNodes["#top3Heading"].textContent, "今日 TOP3");
+  assert.equal(shortEditionNodes["#briefingCta"].textContent, "进入 TOP3 深读 →");
+  assert.equal(shortEditionNodes["#briefingCta"].href, "#top3");
 
   context.updateTopStories([]);
   assert.equal(shortEditionNodes["#top3Heading"].textContent, "本期重点暂未形成");

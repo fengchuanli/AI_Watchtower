@@ -6,9 +6,9 @@ This index is a short companion to `docs/optimization-log.md`. It helps daily op
 
 - Plan: `docs/optimization-plan.md`
 - Window: 2026-12-10 through 2027-01-08
-- Current phase: Phase 2, Make TOP3 Useful Before Details
-- Last indexed run: 2026-12-17 10:59 JST
-- Network status: `git pull --ff-only origin main` confirmed the local branch is current before this run.
+- Current phase: Phase 3, Detail Pages With A Clear Proof Path
+- Last indexed run: 2026-12-21 20:00 JST
+- Network status: `git pull --ff-only origin main` could not resolve `github.com`; local `main` remains the audited baseline.
 
 ## Current Cycle Day 7 Completion
 
@@ -47,10 +47,10 @@ This index is a short companion to `docs/optimization-log.md`. It helps daily op
 
 ## Current Cycle Day 11 Completion
 
-- Complete: The real TOP3 renderer now has an order guard for the reader-facing comparison path: audience, immediate use, why-now, the three source/evidence labels, unproven boundary, and next verification must all remain on the card face before expandable score details. A media fixture separately keeps its single original-source dependency unit before that disclosure.
-- Boundary: This changes no current article, score, rank, source URL, source role, status, or evidence conclusion. It only prevents the existing comparison cues from regressing into optional detail.
-- Guard: `node scripts/check-top3-cues.mjs` validates the order against the real renderer; the homepage preflight records the same order as an editorial rule.
-- Next useful task: Day 12 — audit one official-source detail page for opening rhythm: minimum fact before interpretation, without repeated claim labels.
+- Complete: The real renderer guard now runs the normal three-item sequence in its production order: edition-level Today Briefing first, then TOP3. It requires the CTA to keep both its `进入 TOP3 深读 →` wording and `#top3` destination before the short- and no-TOP3 branches test their explicit overrides.
+- Boundary: This changes no current article, score, rank, source URL, source role, status, or evidence conclusion. It prevents a later TOP3 rendering change from silently sending a normal three-item edition to the wrong reading path.
+- Guard: `node scripts/check-top3-cues.mjs` validates the actual renderer sequence; the same script retains the one-, two-, and zero-item branch checks.
+- Next useful task: Day 12 — audit one official-source detail page for the shortest path from minimum fact to practical reader use.
 
 ## Current Cycle Day 10 Completion
 
