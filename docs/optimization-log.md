@@ -12524,3 +12524,12 @@ Use this file to record every automated or manual optimization. New entries go a
 - Verification：`node --check app.js`、`node scripts/validate-data.mjs`（5 条 / 133 来源）、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-pages.mjs`、JSON 解析与 `git diff --check` 通过；`node scripts/validate-site.mjs` 仅复现既有 4 项首页基线断言，不视为本轮数据失败。
 - Publication readiness：ready - 四天窗口仍会保留未归档候选；下一轮继续复核其是否获得原始发布、独立评测或部署证据。
 - Commit note：【新闻更新】发布17点AI新闻：0条安全持有的模型与开发工具候选。
+## 2026-12-21 11:07 JST｜20点内容优化
+
+- Focus：完成当前 30 天计划 Day 11。为首页正常三条重点版补充真实渲染顺序守卫：先加载本期「今日简报」，再渲染 TOP3 后，CTA 仍必须保留「进入 TOP3 深读 →」及 `#top3` 去向；一条、两条和无 TOP3 的明确分支覆盖继续保留。
+- Changed files：`scripts/check-top3-cues.mjs`、`docs/optimization-plan.md`、`docs/optimization-decision-index.md`、`docs/optimization-log.md`。
+- 网站可见变化：无，属于规则/校验/计划更新。
+- Boundary：未改新闻事实、来源、来源角色、原文依赖、排序、趋势判断、归档或读者可见文案；守卫只防止后续渲染改动把正常三条重点版误导到错误阅读路径。
+- Verification：`node --check app.js`、`node --check scripts/check-top3-cues.mjs`、`node --check scripts/validate-site.mjs`、`node scripts/check-top3-cues.mjs`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍报告 4 条既有首页基线断言（首屏路径、Hero 统计、跨页导航、feed metadata），本轮未改动或掩盖它们。
+- Sync：编辑前 `git pull --ff-only origin main` 因 DNS 无法解析 `github.com` 失败；以当前本地 `main` 为基线完成本轮。
+- Commit：`f99ae1c`（【VisionHub网站风格优化】守护首页TOP3简报去向）。
