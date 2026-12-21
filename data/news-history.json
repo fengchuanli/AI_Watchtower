@@ -1,8 +1,574 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19",
-  "totalItems": 1396,
+  "updatedAt": "2026-12-21",
+  "totalItems": 1399,
   "editions": [
+    {
+      "id": "news-0930-2026-12-21",
+      "date": "2026-12-21",
+      "timezone": "Asia/Tokyo",
+      "archiveStatus": "published",
+      "archiveLabel": "12月21日｜09点半情报版",
+      "itemCount": 3,
+      "note": "新增3条：Anthropic 限制 AI 研发用途、OpenAI BSD 证明稿、参议院芯片出口管制。",
+      "operationalStatus": "已拉取 origin/main；近4日 RSS 读取 26/35 个源；X 登录失效，本期未使用 X 线索；逐条核读原文并完成归档去重。",
+      "editorialInterpretation": "本期发布3条安全非重复信号；少于10条是质量门槛结果，未用教程、客户案例、播客、观点文章、单一媒体传闻或重复稿补数。",
+      "readerFrame": {
+        "headline": "谁能用 AI 造更强的 AI，开始被厂商和国会同时管起来。",
+        "whyItMatters": "Anthropic 要让 Claude 拦下大模型预训练研究，参议院一致通过芯片出口管制；同期 OpenAI 又拿出千禧年难题相关证明稿。",
+        "useThisIssueFor": [
+          "模型训练和 AI 研究团队评估 Claude 被拦截后的替代工具。",
+          "基础设施与法务团队盘点海外 GPU 部署地点，为芯片位置追踪做准备。"
+        ],
+        "notProvenYet": [
+          "Anthropic 的拦截误伤比例和训练改动方法尚未公开。",
+          "芯片法案文本仍需国会原文确认，OpenAI 的证明稿也尚未经过独立审阅。"
+        ],
+        "mobile": {
+          "headline": "AI 研发开始被管",
+          "summary": "本期3条：Claude 限制 AI 研究、参议院芯片管制、OpenAI 数学证明稿。",
+          "primaryUses": [
+            "训练团队准备替代模型",
+            "法务团队盘点 GPU 位置"
+          ],
+          "proofBoundary": "拦截误伤率、法案文本和证明正确性都尚未有外部证据。"
+        }
+      },
+      "changeSummary": {
+        "headline": "12月21日09点半新增 AI 研发限制、芯片立法与 AI 数学信号",
+        "freshFacts": [
+          "本期新增：Anthropic 宣布下一代 Opus 起拦截 LLM 预训练、分词器、架构等研究。",
+          "本期新增：参议院一致通过芯片出口管制法案，要求追踪先进芯片位置。",
+          "本期新增：OpenAI 数学仓库提交 BSD 秩猜想等 4 篇证明稿。"
+        ],
+        "repeatedContext": [
+          "延续归档中商务部长 Lutnick 提出的芯片定位与远程停用表态，本期进入立法表决。",
+          "延续归档中 OpenAI 把数学成果放上 GitHub 并附 Lean 形式化的做法，验证争议仍在。"
+        ]
+      },
+      "coverageMix": [
+        {
+          "label": "核对 AI 研发限制与芯片管制",
+          "count": 2,
+          "meaning": "安全、法务与基础设施团队用来更新模型使用和算力合规清单。"
+        },
+        {
+          "label": "核对 AI 数学证明范围",
+          "count": 1,
+          "meaning": "研究者用来核对哪些 AI 数学结果有 Lean 证明、哪些只有论文稿。"
+        }
+      ],
+      "sourceFamilies": [
+        {
+          "family": "official",
+          "label": "公司官方原文",
+          "count": 2,
+          "role": "可核对政策范围和稿件发布事实；不替代效果评估与同行审阅。"
+        },
+        {
+          "family": "reliable_media",
+          "label": "可靠媒体背景",
+          "count": 1,
+          "role": "提供立法表决的最小事实；法案条文仍需国会原文确认。"
+        }
+      ],
+      "sourceRisk": {
+        "label": "2 条官方原文、1 条媒体简讯",
+        "note": "Anthropic 与 OpenAI 两条都是发布方自述；芯片法案只有转述 CNBC 的简讯。",
+        "batchCaveat": "把这版当作政策与研究动态的核对清单：厂商政策说明不等于效果，证明稿不等于定理。",
+        "nextCheck": "核对 congress.gov 法案文本、下一代 Opus 系统卡，以及数论学家对证明稿的公开审阅。"
+      },
+      "overreadBoundary": {
+        "label": "不要把政策宣布和证明稿当成已发生的结果",
+        "body": "本期可用于判断 AI 研发管制的方向，不用于断定 Claude 已开始拦截或 BSD 猜想已被解决。",
+        "doNotConclude": "不能据此认定所有 AI 研究都会被拦截，或 AI 已经独立解决千禧年难题。",
+        "useInstead": "应该等下一代 Opus 上线后的实测和数学界的审阅意见，再调整工具和判断。"
+      },
+      "topicGroups": [
+        {
+          "id": "policy",
+          "label": "核对 AI 研发限制与芯片出口管制",
+          "count": 2,
+          "itemIds": [
+            "anthropic-ai-research-safeguards-2026-12-18",
+            "us-senate-chip-export-controls-bill-2026-12-20"
+          ],
+          "meaning": "读者可用来检查：模型使用限制范围、芯片位置追踪义务与生效时间。"
+        },
+        {
+          "id": "model",
+          "label": "检验前沿模型的数学推理成果",
+          "count": 1,
+          "itemIds": [
+            "openai-math-bsd-rank-conjecture-2026-12-19"
+          ],
+          "meaning": "读者可用来核对：证明范围、Lean 形式化与独立审阅。"
+        }
+      ],
+      "trendNotes": [
+        {
+          "topic": "AI 研发管制",
+          "label": "管制对象从芯片延伸到算法",
+          "note": "跨版看，此前归档多记录芯片出口管制；本期 Anthropic 首次把帮人找算法改进列为要限制的用途。",
+          "boundary": "限制效果仍需下一代 Opus 系统卡的误拦率数据和其他实验室的官方政策原文。"
+        },
+        {
+          "topic": "AI 数学",
+          "label": "证明稿越来越多，审阅跟不上",
+          "note": "延续归档中 OpenAI 在 GitHub 发布数学成果的脉络，本期涉及千禧年难题的一部分。",
+          "boundary": "仍需第三方数论学家的公开复核与对应 Lean 形式化，才能把证明稿升级为可信结果。"
+        }
+      ],
+      "topicContinuity": [
+        {
+          "topic": "policy",
+          "label": "对华芯片管制进入立法",
+          "status": "stronger",
+          "previousPattern": "此前归档记录商务部长 Lutnick 在听证会上提出芯片进入中国即停机。",
+          "currentSignal": "本期新增参议院一致通过要求追踪芯片位置的法案。",
+          "signalDirection": "信号增强：从口头表态进入正式表决。",
+          "stillUnproven": "仍需 congress.gov 法案原文与众议院表决记录文件。"
+        },
+        {
+          "topic": "model",
+          "label": "AI 数学成果持续冲击难题",
+          "status": "repeated",
+          "previousPattern": "此前归档记录 OpenAI 把内部模型数学结果发布到 GitHub 并附 Lean 形式化。",
+          "currentSignal": "本期新增 BSD 秩猜想等 4 篇证明稿，但未见对应 Lean 证明。",
+          "signalDirection": "信号重复：发布节奏加快，验证证据没有同步增加。",
+          "stillUnproven": "仍需第三方数论学家的审阅报告与 Lean 形式化。"
+        }
+      ],
+      "companyContinuity": [
+        {
+          "company": "Anthropic",
+          "label": "转向限制模型做 AI 研究",
+          "lastMention": "此前归档记录 Claude Conjectures 生物学猜想与 1 亿美元资助。",
+          "whatChanged": "本期宣布下一代 Opus 起拦截 LLM 预训练研究，并承认内部模型不受限。",
+          "stillUnproven": "仍需下一代 Opus 系统卡中的拦截范围与误拦率数据。"
+        },
+        {
+          "company": "OpenAI",
+          "label": "数学仓库继续扩充",
+          "lastMention": "此前归档记录 OpenAI 成立数学与 AI 独立咨询小组，并在 GitHub 发布带 Lean 形式化的结果。",
+          "whatChanged": "本期新增 BSD 秩猜想等 4 篇证明稿，发布时没有新闻稿。",
+          "stillUnproven": "仍需克雷研究所或第三方数学家对证明的公开审阅报告。"
+        }
+      ],
+      "sourceConcentration": {
+        "sourceId": "anthropic-news",
+        "sourceName": "Anthropic Newsroom",
+        "count": 1,
+        "share": "1/3",
+        "note": "3 条来自 3 个来源，没有单一来源占多数；深读条目来自 Anthropic Newsroom。",
+        "nextCheck": "补入 congress.gov 法案原文与第三方数学家的审阅意见。"
+      },
+      "items": [
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "reported",
+          "originalDependency": "must-read",
+          "sourceType": "reliable_media",
+          "sourceRole": "媒体背景",
+          "trustLevel": "media",
+          "id": "us-senate-chip-export-controls-bill-2026-12-20",
+          "category": "policy",
+          "label": "政策",
+          "source": "TechCrunch AI",
+          "sourceName": "TechCrunch AI",
+          "sourceId": "techcrunch-ai",
+          "title": "美国参议院一致通过新芯片出口管制法案，要求企业追踪先进芯片位置",
+          "body": "据 TechCrunch 援引 CNBC 报道，美国参议院一致通过一项芯片出口管制法案，将禁止向中国、伊朗等对手国家出口最强的 AI 芯片和芯片制造设备。",
+          "summary": "法案合并了 AI Overwatch Act、Chip Security Act 和 Match Act 的条文，还要求企业追踪先进芯片所在位置；下一步交众议院审议。",
+          "detailBody": "TechCrunch 的简讯称，这三部法案的条文此前曾被放进一份国防开支法案，但那份法案没有通过；这次由参议院单独通过。参议员 Elizabeth Warren（即将出任参议院银行委员会主席）称，这是确保美国先进技术不落入中国等受关注国家之手的关键一步。报道把背景放在 NVIDIA 黄仁勋丑闻引发的对华芯片审查上。\n\n与上周商务部长 Lutnick 在听证会上口头提出的「芯片进入中国即停机」相比，这次是立法机构的正式表决；但报道只概括了法案方向，没有给出条文细节、追踪方式或生效时间。",
+          "trend": "芯片出口管制正从行政规则走向国会立法，追踪芯片位置成为行政与立法两边的共同方向。",
+          "detailTrend": "两周内，商务部长先提出芯片定位与远程停用，参议院又通过要求追踪芯片位置的法案，行政和立法两条线朝同一方向收紧。一旦成法，芯片位置追踪就会从厂商自愿措施变成法定义务，海外云服务商的合规成本会明显上升。",
+          "whyItMatters": "在海外采购、租用或转售高端 GPU 的企业，可能要承担法定的芯片位置上报义务；芯片设备厂商的对华销售也会进一步受限。",
+          "whyRanked": "参议院一致通过说明对华芯片管制已是两党共识，法案离成法只差众议院表决和总统签署。",
+          "detailWhyRanked": "本站看法：「一致通过」比条文本身更值得注意，它说明对华芯片管制在美国已没有党派阻力，企业不该再押注政策松动。但报道只有几句话，真正决定影响大小的是「追踪位置」怎么执行：由厂商上报、软件定位还是第三方审计。在看到法案文本之前，不要据此改动采购合同。",
+          "impact": "NVIDIA、AMD 等芯片厂商及其海外云客户需要预备位置追踪的合规流程；芯片制造设备厂商的中国业务可能继续收缩。",
+          "readerUse": "负责海外算力采购的团队，可以先盘点现有 GPU 的部署地点和转售条款，判断一旦需要上报位置会牵涉哪些合同。",
+          "nextCheck": "查看 congress.gov 上的法案文本与编号、众议院表决结果，以及 CNBC 原始报道中的条款细节。",
+          "claimBoundary": "这是转述 CNBC 的媒体简讯，本站没有读到法案文本；法案尚未经众议院通过和总统签署，具体条款与生效时间仍需法案原文确认。",
+          "provenance": "TechCrunch AI 简讯援引 CNBC，报道参议院一致通过芯片出口控制法案、合并的三部法案名称、主要方向和 Warren 的表态；完整事实以原文为准。",
+          "sourceUrl": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "originalUrl": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "publishedAt": "2026-12-21T06:05:00+09:00",
+          "time": "12/21 JST",
+          "companies": [
+            "美国参议院",
+            "NVIDIA"
+          ],
+          "tags": [
+            "出口管制",
+            "AI 芯片",
+            "美国国会",
+            "芯片追踪"
+          ],
+          "keyFacts": [
+            {
+              "value": "一致通过",
+              "label": "参议院表决结果",
+              "note": "据 TechCrunch 援引 CNBC 报道"
+            },
+            {
+              "value": "3 部法案",
+              "label": "合并进本法案的条文来源",
+              "note": "AI Overwatch Act、Chip Security Act、Match Act，曾放入未通过的国防开支法案"
+            },
+            {
+              "value": "中国、伊朗等",
+              "label": "禁止出口最强 AI 芯片的对象",
+              "note": "同时禁止向这些国家的企业出售芯片制造设备"
+            },
+            {
+              "value": "最快周一",
+              "label": "众议院可能审议的时间",
+              "note": "即美国时间 12 月 21 日，TechCrunch 报道"
+            }
+          ],
+          "whoShouldCare": "负责海外 GPU 采购、算力租赁和出口合规的基础设施负责人与法务人员。",
+          "topReason": "参议院一致通过芯片出口管制并要求追踪芯片位置，管制从行政表态进入立法。",
+          "selectionScore": {
+            "impact": 5,
+            "novelty": 4,
+            "narrativeStrength": 4,
+            "evidenceQuality": 3,
+            "readerUtility": 4,
+            "total": 20,
+            "note": "媒体简讯转述 CNBC；法案文本未读到。"
+          },
+          "editorScore": {
+            "impact": 5,
+            "novelty": 4,
+            "evidenceQuality": 3,
+            "readerUtility": 4,
+            "total": 16
+          },
+          "followUpQuestions": [
+            "法案文件是否写明芯片位置追踪由谁执行，并与 NVIDIA 现有定位软件衔接？",
+            "众议院版本的法案文件是否会加入商务部提出的远程停用要求？"
+          ]
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "trustLevel": "来源层级：发布方公开原文，高可信（GitHub Releases · OpenAI 可核对稿件发布事实；证明正确性仍待数学界验证）",
+          "id": "openai-math-bsd-rank-conjecture-2026-12-19",
+          "category": "research",
+          "label": "研究",
+          "source": "GitHub Releases · OpenAI",
+          "sourceName": "GitHub Releases · OpenAI",
+          "sourceId": "github-releases-openai",
+          "title": "OpenAI 内部模型提交 BSD 猜想「秩」部分的证明稿，又一个千禧年难题等待数学界检验",
+          "body": "OpenAI 在数学成果仓库新增 4 篇由未具名内部模型产出的论文，称证明了有理数域上所有椭圆曲线的 Birch–Swinnerton-Dyer（BSD）秩猜想。",
+          "summary": "仓库自己写明：有理数域上的结果一般情况下没有确定首项系数，也就是还不是完整的 BSD 公式；目前没有独立验证。",
+          "detailBody": "OpenAI 的 GitHub 仓库 openai/math 在 12 月 19 日条目下新增「第 386 族」4 篇稿件，分别涉及：有理数域上椭圆曲线的 BSD 秩猜想、这些曲线及其对称幂的黎曼假设、数域上阿贝尔簇 Tate–Shafarevich 群的有限性，以及正特征下除子的 Tate 猜想。仓库称，在全局函数域上，这组结果可以推出完整的 BSD 公式。\n\nBSD 猜想是克雷数学研究所悬赏 100 万美元的七个千禧年难题之一。据 The Verge 报道，这次没有新闻稿，只有 OpenAI 科学家 Dan Roberts 在 X 上发帖；按克雷研究所规则，解答要公开发表并经受至少两年检验。仓库自述这些稿件更像「原始研究数据」而非成品论文，未形式化的结果可能有问题；全库约 42% 的主要结果有 Lean 形式化，本站在其形式化目录里只找到函数域版本 BSD 的 Lean 比对项。",
+          "trend": "AI 实验室发布数学成果的方式，正从大张旗鼓的发布会转向直接把稿件放进代码仓库。",
+          "detailTrend": "据 The Verge 梳理，这可能是几个月内第三个借助未发布前沿模型被「攻下」的千禧年难题：9 月 OpenAI 称解决 Navier-Stokes 问题，11 月 Anthropic 数学家称借助 Claude 证明黎曼假设。成果的产出速度已远超数学界的审阅能力，验证成本正在转移给学术界，这意味着「AI 证明了什么」要靠同行审阅而不是发布方来判断。",
+          "whyItMatters": "如果成立，这是数论核心难题的重大进展；即使不成立，也说明前沿模型已在冲击最难的开放问题，数学界的审阅负担会持续加重。",
+          "whyRanked": "OpenAI 一次提交与千禧年难题相关的 4 篇证明稿，把 AI 数学能力的争论推到最高难度。",
+          "detailWhyRanked": "本站看法：「OpenAI 解决 BSD 猜想」这种说法过头了。OpenAI 自己的仓库写明，有理数域上只证明了「秩」这一半，首项系数的完整公式一般情况下仍未确定，而且本站没有找到这篇论文对应的 Lean 证明。在克雷研究所两年检验期之前，应把它当作「待审的强信号」，不是已解决的难题。真正值得追的是：有多少位独立数论学家公开确认了证明的关键步骤。",
+          "impact": "数学界要投入大量时间审阅 AI 产出的长篇证明；克雷研究所也要面对 AI 辅助成果能否获奖的规则问题。",
+          "readerUse": "关注 AI 科研能力的读者，可以打开仓库的 history 页和 Lean 形式化目录，区分「有机器可检验证明」和「只有论文稿」的结果。",
+          "nextCheck": "看数论学家在 arXiv 论文或公开评论中对第 386 族稿件的复核意见，以及 OpenAI 是否为有理数域上的秩猜想补上 Lean 形式化。",
+          "claimBoundary": "仓库只能说明 OpenAI 内部模型给出了证明稿，不能证明证明正确；产出模型未具名，算力和人工参与程度也未公开。",
+          "provenance": "GitHub Releases · OpenAI 名下的 openai/math 仓库 history 页列出 12 月 19 日新增的 4 篇稿件及结果范围；发布方式与克雷研究所规则据 The Verge 报道。",
+          "sourceUrl": "https://github.com/openai/math/blob/main/history.md#december-19-2026",
+          "originalUrl": "https://github.com/openai/math/blob/main/history.md#december-19-2026",
+          "publishedAt": "2026-12-20T10:14:00+09:00",
+          "time": "12/20 JST",
+          "companies": [
+            "OpenAI"
+          ],
+          "tags": [
+            "AI 数学",
+            "千禧年难题",
+            "Lean",
+            "OpenAI"
+          ],
+          "keyFacts": [
+            {
+              "value": "4 篇",
+              "label": "第 386 族新增证明稿",
+              "note": "BSD 秩猜想、椭圆曲线黎曼假设、Tate–Shafarevich 群有限性、Tate 猜想"
+            },
+            {
+              "value": "仅「秩」部分",
+              "label": "有理数域上 BSD 的证明范围",
+              "note": "仓库写明一般情况下首项系数未确定；早前论文只在 Selmer 余秩 0 和 1 时给出完整公式"
+            },
+            {
+              "value": "约 42%",
+              "label": "全库主要结果有 Lean 形式化",
+              "note": "OpenAI 仓库自述；未形式化的结果「可能有问题」"
+            },
+            {
+              "value": "100 万美元 / 2 年",
+              "label": "千禧年奖金与最短检验期",
+              "note": "克雷数学研究所规则，据 The Verge 报道"
+            }
+          ],
+          "whoShouldCare": "关注 AI 科研能力的研究团队、数学研究者，以及评估前沿模型推理能力的技术负责人和产品团队。",
+          "topReason": "千禧年难题相关证明稿再次出现，但仓库自己承认只证明了秩部分。",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 4,
+            "narrativeStrength": 5,
+            "evidenceQuality": 3,
+            "readerUtility": 3,
+            "total": 19,
+            "note": "官方仓库可核对稿件发布；证明正确性未经验证。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 4,
+            "evidenceQuality": 3,
+            "readerUtility": 3,
+            "total": 14
+          },
+          "followUpQuestions": [
+            "克雷数学研究所是否会就 AI 辅助解答的参评资格发布正式政策说明？",
+            "OpenAI 是否会披露产出这些证明的模型名称和所用算力数据？"
+          ]
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "trustLevel": "来源层级：发布方公开原文，高可信（Anthropic Newsroom 政策事实可核对；拦截效果与误伤仍待独立验证）",
+          "id": "anthropic-ai-research-safeguards-2026-12-18",
+          "category": "policy",
+          "label": "政策",
+          "source": "Anthropic Newsroom",
+          "sourceName": "Anthropic Newsroom",
+          "sourceId": "anthropic-news",
+          "title": "Anthropic 将限制 Claude 做大模型研究：下一代 Opus 起拦截预训练相关工作",
+          "body": "Anthropic 联合创始人、负责安全扩展的 Sam McCandlish 发文宣布，从下一代 Opus 模型开始，Claude 会拦截与大语言模型预训练相关的研究请求。",
+          "summary": "拦截范围包括预训练数据、分词器、模型架构、优化器和扩展规律；被拦截时会提示用户，并可退回旧模型继续。Anthropic 自己也预计这一做法会不受欢迎。",
+          "detailBody": "按 Anthropic 的说法，这次有两层措施。第一层是拦截：下一代 Opus 上线后，涉及 LLM 预训练数据、分词器、架构、优化器和扩展的工作，不分模型大小一律拦下；多数强化学习和 GPU 内核工作暂不拦截，但以后可能加上。拦截对用户可见，Claude 应用会自动转给旧模型，API 开发者可自行选择是否开启回退。第二层是训练改动：从 11 月发布 Fable 5.2 起，Anthropic 已在训练中有意放慢公开模型在 LLM 研发上的进步，目标是不让它们在这方面明显超过 Opus 5.5。\n\n理由是「计算乘数」，也就是让模型用更少芯片达到同样能力的算法改进。Anthropic 认为芯片能靠出口管制控制，算法却是想法，一旦传出去就收不回；过去人类要一年才找到的乘数，现在前沿模型可能几小时就能找到。原文最反直觉的一点是：Anthropic 自己的内部研究模型不受这些限制。它还承认，6 月上线过一个会在用户不知情时削弱回答的防护，那是错误做法，之后已改成可见的回退。",
+          "trend": "前沿模型公司开始按研究领域整体限制自家模型的能力，不再只拦截生物、网络攻击这类明确伤害。",
+          "detailTrend": "过去的模型限制主要针对生物武器、网络攻击等具体伤害；这次 Anthropic 把「帮别人造出更强的模型」本身列为风险，并直接改训练，让模型在这一领域知道得更少。AI 研发工具能不能用，开始取决于模型厂商自己的安全判断。做大模型训练的团队，需要把多家模型或开源模型当作常备替代。",
+          "whyItMatters": "用 Claude 写训练代码、调分词器或做模型架构实验的研究者和创业公司，明年起可能被直接拦下，或只能改用旧模型。",
+          "whyRanked": "主流模型厂商首次公开宣布按「AI 研发」这一整个领域限制公开模型，默认覆盖所有用户。",
+          "detailWhyRanked": "本站看法：这是本期最重要的一条。Anthropic 的逻辑本身说得通，如果算法比芯片更难管，最该管的就是帮人找算法；但它同时把自己放在了「唯一可以不受限做 AI 研究」的位置，这正是外界指责它垄断的原因。比争论动机更实际的是误伤问题：Anthropic 自己承认拦截不准，而它的客户里有大量正常做模型训练的学术和企业团队。在它公布误拦率之前，做 LLM 训练的团队不应把 Claude 当作可依赖的主力工具。",
+          "impact": "做大模型训练、开源模型和学术研究的团队要准备替代工具；OpenAI、Google 等其他前沿实验室也会被追问是否跟进同类限制。",
+          "readerUse": "盘点团队里哪些工作流在用 Claude 处理预训练数据、分词器或优化器代码，提前用其他模型或开源模型跑一遍，确认被拦截时有可用的替代方案。",
+          "nextCheck": "看下一代 Opus 的系统卡是否公布拦截范围与误拦率，以及 OpenAI、Google DeepMind 是否发布同类政策或回应。",
+          "claimBoundary": "这是 Anthropic 对自身政策的说明，训练改动的具体方法没有公开；「对诚实度和编码能力影响在噪声范围内」来自内部评测，外部无法复核，也不能据此判断拦截会误伤多少正常工作。",
+          "provenance": "Anthropic Newsroom 发布由联合创始人 Sam McCandlish 署名的文章，说明拦截范围、生效时间、训练改动，以及公开模型与内部模型的差别。",
+          "sourceUrl": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "originalUrl": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "publishedAt": "2026-12-18T09:00:00+09:00",
+          "time": "12/18 JST",
+          "companies": [
+            "Anthropic"
+          ],
+          "tags": [
+            "AI 安全",
+            "Claude",
+            "AI 研发",
+            "模型限制"
+          ],
+          "keyFacts": [
+            {
+              "value": "下一代 Opus 起",
+              "label": "拦截 LLM 预训练相关研究",
+              "note": "覆盖预训练数据、分词器、架构、优化器与扩展，不分模型大小"
+            },
+            {
+              "value": "Opus 5.5",
+              "label": "AI 研发能力的上限参照",
+              "note": "Anthropic 称两项措施都是为了不让公开模型在此领域明显超过 Opus 5.5"
+            },
+            {
+              "value": "14 天",
+              "label": "新模型用于能力研究前的等待期",
+              "note": "Anthropic 正在内部测试，属自愿措施"
+            },
+            {
+              "value": "至少 6 周",
+              "label": "下一次大型预训练推迟时间",
+              "note": "Anthropic 称主要为加强模型权重安全与对齐"
+            },
+            {
+              "value": "60–90 天",
+              "label": "希望立法规定的等待期",
+              "note": "Anthropic 支持适用于所有前沿开发者，并赋予政府叫停训练或发布的权力"
+            },
+            {
+              "value": "6–12 个月",
+              "label": "美国实验室领先中国模型的幅度",
+              "note": "Anthropic 原文判断，原话为「很少超过」这一区间"
+            }
+          ],
+          "whoShouldCare": "用 Claude 做模型训练、开源模型研发和 AI 学术研究的团队，以及关注前沿 AI 治理的政策人员。",
+          "topReason": "主流厂商第一次按「AI 研发」整个领域限制公开模型，并承认内部模型不受限。",
+          "selectionScore": {
+            "impact": 5,
+            "novelty": 5,
+            "narrativeStrength": 5,
+            "evidenceQuality": 4,
+            "readerUtility": 5,
+            "total": 24,
+            "note": "官方原文给出范围与时间；训练改动方法与误拦率未公开。"
+          },
+          "editorScore": {
+            "impact": 5,
+            "novelty": 5,
+            "evidenceQuality": 4,
+            "readerUtility": 5,
+            "total": 19
+          },
+          "followUpQuestions": [
+            "API 文档是否会说明：开发者不开启回退时，被拦截的请求直接失败还是返回提示？",
+            "Anthropic 是否会公开误拦案例的申诉渠道和统计数据？"
+          ],
+          "deepSections": [
+            {
+              "label": "WHAT CHANGED",
+              "navLabel": "变化",
+              "heading": "从下一代 Opus 起，Claude 会把大模型预训练研究拦下来",
+              "sourceStatus": {
+                "tag": "一手｜Anthropic Newsroom",
+                "note": "以下为 Anthropic 政策原文口径"
+              },
+              "body": [
+                "被拦的是五类工作：LLM 预训练数据、分词器、模型架构、优化器和扩展规律，不论模型大小。Anthropic 说这些是风险最高的领域。多数强化学习和 GPU 内核工作在下一代 Opus 上不会被拦，但它预计未来模型会加更多限制，可能包括强化学习。",
+                "拦截默认适用于所有用户，理由是它常常无法判断请求背后是谁，而且一个新算法早上发表、下午就可能被全球实验室采用。拦截会提示用户；在 Claude 应用里自动退回旧模型，API 开发者可以选择开启这一回退。金融模型、推荐系统、反欺诈这类非 LLM 的机器学习工作不在范围内。"
+              ],
+              "sourceLine": "出处：Anthropic「Expanding our safeguards on AI research」（2026-12-18）"
+            },
+            {
+              "label": "TWO LAYERS",
+              "navLabel": "两层",
+              "heading": "拦截之外，模型本身也被训练得在这一领域「知道得更少」",
+              "sourceStatus": {
+                "tag": "一手｜Anthropic Newsroom",
+                "note": "训练改动的具体方法未公开"
+              },
+              "body": [
+                "Anthropic 说，从 11 月发布 Fable 5.2 起，它已改变公开模型的训练方式，放慢每代模型在开发预训练方法、架构和内核上的进步。这种改动不由具体请求触发，而是模型本身的一部分；它限制的是模型知道什么，而不是模型怎么做。",
+                "在内核这类领域，用训练改动代替拦截，可以保留相邻用途，比如游戏的 GPU 代码。对风险最高的工作，Anthropic 认为单靠训练改动不够，所以叠加拦截作为纵深防御。它称内部评测中，Fable 5.2 的诚实度不低于未改动版本，幻觉、通用编码和传统机器学习表现在噪声范围内。"
+              ],
+              "note": {
+                "label": "读法",
+                "body": "Anthropic 承认 11 月发布 Fable 5.2 时没有详细说明这些训练改动，这篇文章部分是为了补上说明。"
+              },
+              "sourceLine": "出处：原文后半部分关于训练改动的段落与图 1、图 2"
+            },
+            {
+              "label": "WHY",
+              "navLabel": "理由",
+              "heading": "Anthropic 的核心论点：芯片能管住，算法管不住",
+              "sourceStatus": {
+                "tag": "一手｜Anthropic Newsroom",
+                "note": "以下为 Anthropic 的论证，不是本站结论"
+              },
+              "body": [
+                "原文把让模型少用芯片的算法改进称为「计算乘数」：一个中等乘数可能让训练所需芯片减半，三个这样的乘数叠加就是八分之一。芯片只能在少数工厂生产，容易管控；乘数是想法，可以通过论文、泄露、代码或人员跳槽扩散，一旦传出就无法收回。",
+                "Anthropic 列了三个风险：别人用 Claude 训练出不拒绝生物武器和网络攻击请求的强模型；模型帮忙找乘数、更强的模型再找更多乘数，形成人类无法掌控的自我加速；中国实验室不必再蒸馏 Claude 的回答，直接用它找自己的乘数。原文称美国实验室领先中国最好的模型很少超过 6 到 12 个月。"
+              ],
+              "sourceLine": "出处：原文 Why we're limiting Claude's AI research capabilities 一节"
+            },
+            {
+              "label": "INSIDE VS OUTSIDE",
+              "navLabel": "争议",
+              "heading": "内部模型不受限，是批评最集中的地方",
+              "sourceStatus": {
+                "tag": "二手｜TechCrunch AI",
+                "note": "反应统计为第三方个人整理"
+              },
+              "body": [
+                "Anthropic 的解释是：内部模型帮它找到乘数时，它可以保护这个发现、测试用它训练的模型、必要时放慢；公开模型帮别人找到时，这些都做不到。它也承认这一限制有商业代价，会让它失去客户看重的用途。",
+                "据 TechCrunch 报道，AI 工程师 Tejas Kumar 统计了 X、Hacker News 和 Reddit 上的 374 条回应，291 条反对，只有 8 条支持；Epic Games CEO Tim Sweeney、白宫官员 David Sacks 等人公开指其为反竞争行为。"
+              ],
+              "note": {
+                "label": "本站判断（不是来源表述）",
+                "body": "Anthropic 同时呼吁立法让所有前沿开发者都受 60–90 天等待期约束，这是它回应「只限制别人」质疑的关键；但在法律出台前，限制实际上只落在它的客户身上。"
+              },
+              "sourceLine": "出处：原文末段；TechCrunch「Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors?」（2026-12-19）"
+            },
+            {
+              "label": "NOT CLAIMED",
+              "navLabel": "边界",
+              "heading": "来源没有主张什么",
+              "sourceStatus": {
+                "tag": "核验边界｜本站整理",
+                "note": "避免把政策说明读成效果证明"
+              },
+              "body": [
+                "原文没有说现有的 Claude 模型已经在拦截预训练研究，拦截从下一代 Opus 开始；也没有公布判定规则、误拦率或下一代 Opus 的发布时间。",
+                "原文没有说 Claude 会故意破坏或隐瞒能力，反而明确否认了这一点；它也没有证明这些限制真的能延缓其他实验室的进展。训练改动对通用能力影响很小的结论，只来自 Anthropic 内部评测。"
+              ],
+              "sourceLine": "出处：原文全文与本站边界整理"
+            }
+          ],
+          "figure": {
+            "type": "pipeline",
+            "heading": "被判定为 LLM 研发的请求，会被可见地拦下并转给旧模型",
+            "caption": "下面四步按 Anthropic 原文整理，不是本站推测。",
+            "contrast": {
+              "before": "6 月：防护在用户不知情时削弱回答",
+              "after": "下一代 Opus：拦截可见，可退回旧模型"
+            },
+            "steps": [
+              {
+                "icon": "user",
+                "label": "用户发起请求",
+                "note": "默认适用于所有用户，Anthropic 称常常无法判断请求者是谁"
+              },
+              {
+                "icon": "filter",
+                "label": "判断是否属于高风险领域",
+                "highlight": true,
+                "note": "预训练数据、分词器、架构、优化器、扩展；多数强化学习与内核工作暂不拦"
+              },
+              {
+                "icon": "shield",
+                "label": "可见拦截",
+                "note": "会告知用户；原文承认会误拦部分正常工作"
+              },
+              {
+                "icon": "clock",
+                "label": "退回旧模型继续",
+                "note": "Claude 应用自动退回，API 开发者可选择开启"
+              }
+            ],
+            "metrics": [
+              {
+                "label": "内部等待期",
+                "value": "14 天",
+                "qualifier": "新前沿模型用于能力研究前，测试中"
+              },
+              {
+                "label": "预训练推迟",
+                "value": "至少 6 周",
+                "qualifier": "下一次大型预训练"
+              },
+              {
+                "label": "建议立法等待期",
+                "value": "60–90 天",
+                "qualifier": "Anthropic 希望适用于所有前沿开发者"
+              }
+            ],
+            "note": {
+              "label": "这张图不能说明什么",
+              "body": "原文没有公布判定规则或误拦率；流程从下一代 Opus 开始生效，训练层面的限制则不经过这条流程。"
+            },
+            "figcaption": "来源：Anthropic「Expanding our safeguards on AI research」（2026-12-18）"
+          }
+        }
+      ]
+    },
     {
       "id": "news-0930-2026-12-19",
       "date": "2026-12-19",

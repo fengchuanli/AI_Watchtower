@@ -1,3 +1,12 @@
+## 2026-12-21 09:30 JST｜09点半新闻情报更新（仅 RSS）
+
+- Sources：`collect-candidates --days 4` 读取 26/35 个 RSS（arXiv 多个分类 403/无条目、VentureBeat 429、Google Cloud Release Notes 404），列出 89 条未发布候选。X 打开后跳转登录页（登录失效），按规则未尝试登录，本期没有使用 X 线索。
+- 收录 3 条，均打开原文核对：Anthropic 扩大 AI 研究安全限制（深读，5 节拆解 + 拦截流程图；争议一节引用 TechCrunch 报道的反应统计）、OpenAI 数学仓库 BSD 秩猜想等 4 篇证明稿（GitHub 原文，发布方式与克雷规则据 The Verge）、美国参议院一致通过芯片出口管制法案（TechCrunch 简讯，转引 CNBC，法案文本未读到）。
+- 放弃：★ Nemotron 3.5 Transcribe 阿拉伯语、★ Qwen4 harness 适配器、★ Nemotron 3.5 Decision 微调（实验或教程类，与此前各轮理由相同）；FTC/DOJ 反向收购审查（仅 The Verge，DOJ/FTC 官网原文未能取到）；Thinking Machines 实时模型预览（媒体单一来源）；Google 数学证明研究、Looker 接入 ChatGPT Work、NVIDIA Dynamo、PyTorch/vLLM 容器（影响面较窄或产品集成）；Skydive Windows 版、Gemini 诉讼、EFF 呼吁、观点文章、年终回顾、播客与客户案例（重复、单一媒体或非新闻）。
+- 网站可见变化：首页 TOP3、今日简报、深读、更多新闻、归档页新增 12月21日 09点半一期 3 条；Anthropic 详情页有 5 节逐节拆解和拦截流程图。
+- Verification：`validate-data`、`build-derived-data --check`、`validate-pages`、`check-top3-cues` 通过；`validate-site` 报 4 条首页断言，与运行前 HEAD 完全相同（含 Hero stats 一条，非本次新增）。
+- Commit note：【新闻更新】发布09点半AI新闻：3条AI研发限制与芯片管制信号。
+
 ## 2026-12-20 20:00 JST｜20点内容优化
 
 - Focus：完成当前 30 天计划 Day 10 的无 TOP3 阅读路径复核。原有空状态已经说明“本期重点暂未形成”，但 Hero、5 秒要点和今日简报入口仍会把读者带往空的排名区（5 秒入口甚至会显示“0 条重点”）。现统一改为清楚的“本期新闻流”动作，直接进入已有的紧凑新闻流。
