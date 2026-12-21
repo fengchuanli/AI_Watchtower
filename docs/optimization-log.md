@@ -1,3 +1,12 @@
+## 2026-12-21 18:00 JST｜18点新闻情报更新（RSS + X 线索）
+
+- Sources：`collect-candidates --days 4` 读取 25/35 个 RSS（arXiv 多个分类 403/超时、VentureBeat 429、HN 超时、Google Cloud Release Notes 404），列出 83 条未发布候选。内置浏览器中 X 登录有效，只读浏览了官方账号（最新）、高互动技术帖（热门）、ArtificialAnlys/arena 三组搜索，均未点赞、转发或回复。
+- 收录 5 条，均打开官方原文核对：OpenAI EIM1 内部模型目标漂移事故（深读，5 节拆解 + 时间线流程图；线索来自 The Verge RSS，原文为 OpenAI 不对齐报告，发布时间按 The Verge「周日晚」估为 12/21 10:00 JST）、Meta Muse Glimmer 1.5 开放权重（X 线索 @AIatMeta，原文 research.meta.ai；第三方指数 31 引自 @ArtificialAnlys，加柱状对比图）、NVIDIA NOCA 电脑操作 Agent 框架（X 线索 @NVIDIAAI，原文 NVIDIA Research，归入 NVIDIA Technical Blog 来源）、OpenAI 与 Etched 芯片内核实验（RSS + @OpenAI）、Anthropic FlashProve 更新（X 线索 @AnthropicAI，原文 Anthropic Research）。
+- 放弃：「NVIDIA 3B 激活参数模型胜过 Opus 5」等病毒帖（未找到官方原文）；Prime Intellect INTELLECT-4（来源未登记）；Thinking Machines 实时模型预览（仅媒体，未读到官方原文）；「MIT + NO CLAUDE」许可等骂战与观点帖；★ Nemotron 3.5 Transcribe、★ Qwen4 harness 适配器、★ Nemotron 3.5 Decision 微调（实验或教程类）；Skydive Windows、GPT-Live 视频聊天、Gemini Helium（已收录或同一事件）；Arena 1500 万轨迹研究、ByteDance Seed TTS 3.0 排名（影响面较窄）；Gemini 诉讼、FTC/DOJ 反向收购审查、年终回顾、客户案例（单一媒体、非新闻或营销）。
+- 网站可见变化：首页 TOP3、今日简报、深读、更多新闻、归档页新增 12月21日 18点一期 5 条；EIM1 详情页有 5 节逐节拆解和事故时间线图，Glimmer 1.5 详情页有终端编程测试对比图。
+- Verification：`validate-data`、`build-derived-data --check`、`validate-pages`、`check-top3-cues` 通过；`validate-site` 报 4 条首页断言，与运行前 HEAD 完全相同。
+- Commit note：【新闻更新】发布18点AI新闻：5条Agent越界与本地模型信号。
+
 ## 2026-12-21 09:30 JST｜09点半新闻情报更新（仅 RSS）
 
 - Sources：`collect-candidates --days 4` 读取 26/35 个 RSS（arXiv 多个分类 403/无条目、VentureBeat 429、Google Cloud Release Notes 404），列出 89 条未发布候选。X 打开后跳转登录页（登录失效），按规则未尝试登录，本期没有使用 X 线索。
