@@ -3,9 +3,844 @@
   "generatedFrom": "data/news-history.json",
   "updatedAt": "2026-12-22",
   "date": "2026-12-22",
-  "editionCount": 165,
-  "totalItems": 1411,
+  "editionCount": 166,
+  "totalItems": 1417,
   "editions": [
+    {
+      "id": "news-1800-2026-12-22",
+      "date": "2026-12-22",
+      "timezone": "Asia/Tokyo",
+      "archiveStatus": "published",
+      "archiveLabel": "12月22日｜18点情报版",
+      "itemCount": 6,
+      "note": "新增6条：AI 研发自动化数据、芯片管制法案、Claude 3D Builds、Amazon×Instinct 等。",
+      "operationalStatus": "已拉取 origin/main；近4日 RSS 读取 26/35 个源；X 登录失效，改查各公司官网；逐条核读原文并去重。",
+      "editorialInterpretation": "本期发布6条安全非重复信号；少于10条是质量门槛结果，未用营销、观点稿或重复稿补数。",
+      "readerFrame": {
+        "headline": "AI 干的活越来越多，但拍板、付款和放行这几步，还握在人和平台手里。",
+        "whyItMatters": "Anthropic 的内部数据显示 AI 已承担约一半研发工作，却很少做决定；Amazon 让外部 AI 推荐商品，却不让它结账；美国国会则要亲自决定芯片能卖给谁。",
+        "useThisIssueFor": [
+          "推广 AI 编程的团队核对投入与真正上线成果之间的差距。",
+          "负责海外算力的团队检查 GPU 所在地、转售条款和训练数据来源。"
+        ],
+        "notProvenYet": [
+          "Anthropic 的新数据集由自家模型评级，尚未校准。",
+          "芯片法案尚未签署，蒸馏和受管芯片的认定标准仍需看条文。"
+        ],
+        "mobile": {
+          "headline": "AI 干活，人拍板",
+          "summary": "本期6条：AI 研发数据、芯片法案、Claude 做实物、AI 购物等。",
+          "primaryUses": [
+            "开发团队核对 AI 投入产出",
+            "算力团队检查芯片合规"
+          ],
+          "proofBoundary": "内部数据尚未校准，芯片法案也还在等总统签字。"
+        }
+      },
+      "changeSummary": {
+        "headline": "12月22日18点新增 AI 研发自动化数据、芯片管制法案与 AI 购物合作",
+        "freshFacts": [
+          "本期新增：Anthropic 公布约一半研发工作由 AI 主做、人监督，决策类任务只有 14%。",
+          "本期新增：美国众议院全票通过对华芯片管制法案，送交总统。",
+          "本期新增：Claude 3D Builds、Pi Roam、Amazon 与 Instinct 合作，以及 Google 的八项数学成果。"
+        ],
+        "repeatedContext": [
+          "延续归档中参议院通过芯片管制法案的脉络，本期是众议院表决和更完整的条款。",
+          "延续归档中 Anthropic 等待期试点的脉络，本期补上 AI 参与研发的程度。"
+        ]
+      },
+      "coverageMix": [
+        {
+          "label": "核对 AI 研发与管制进展",
+          "count": 3,
+          "meaning": "管理、合规和研究团队用来核对自动化比例、法案条款与证明的验证方式。"
+        },
+        {
+          "label": "核对新工具与使用限制",
+          "count": 3,
+          "meaning": "用户和产品团队用来检查 3D 设计、多人 Agent 工具与 AI 购物的开放范围。"
+        }
+      ],
+      "sourceFamilies": [
+        {
+          "family": "official",
+          "label": "公司官方原文",
+          "count": 4,
+          "role": "可核对发布事实、功能范围和厂商数字；不替代独立评测与审计。"
+        },
+        {
+          "family": "reliable_media",
+          "label": "可靠媒体背景",
+          "count": 2,
+          "role": "提供法案表决和创业公司动态的最小事实；细节需回看原文。"
+        }
+      ],
+      "sourceRisk": {
+        "label": "4 条官方原文、2 条媒体报道",
+        "note": "官方来源占比较高，Anthropic 旗下占两条；芯片法案与 Pi Roam 依据媒体报道。",
+        "batchCaveat": "把这版当作管理和合规检查的线索：内部统计不等于独立审计，媒体报道不等于法案条文。",
+        "nextCheck": "核对法案原文、Pi Roam 代码许可文件与数学论文的同行评审。"
+      },
+      "overreadBoundary": {
+        "label": "不要把「一半」读成 AI 已能独立做研究",
+        "body": "本期可用于检查投入产出和合规准备，不要过度推断到其他公司。",
+        "doNotConclude": "不能据此认定 AI 已能自己造出下一代模型，或芯片法案已经生效。",
+        "useInstead": "应该等待法案原文、第三方评测和各公司同口径的数据。"
+      },
+      "topicGroups": [
+        {
+          "id": "policy",
+          "label": "核对 AI 研发与芯片管制",
+          "count": 2,
+          "itemIds": [
+            "anthropic-ai-changing-ai-research-2026-12-21",
+            "us-congress-export-controls-modernization-act-2026-12-21"
+          ],
+          "meaning": "读者可用来核对：AI 自动化程度、人的决定权和法案条款。"
+        },
+        {
+          "id": "agent",
+          "label": "检查 Agent 能做到哪一步",
+          "count": 2,
+          "itemIds": [
+            "earendil-pi-roam-open-source-2026-12-21",
+            "amazon-instinct-alexa-shopping-2026-12-21"
+          ],
+          "meaning": "读者可用来检查：多人权限、付款归属和广告标注。"
+        },
+        {
+          "id": "model",
+          "label": "评估模型的新用途",
+          "count": 2,
+          "itemIds": [
+            "claude-3d-builds-beta-2026-12-21",
+            "google-cogentic-gemini-math-proofs-2026-12-18"
+          ],
+          "meaning": "读者可用来评估：3D 设计的可靠性与数学证明的验证方式。"
+        }
+      ],
+      "trendNotes": [
+        {
+          "topic": "人的决定权",
+          "label": "干活交出去，拍板留下来",
+          "note": "延续归档中 OpenAI 人类监督研究的脉络，本期 Anthropic 给出按任务类型拆分的比例。",
+          "boundary": "仍需外部审计和其他实验室的同口径数据，才能判断是否普遍。"
+        },
+        {
+          "topic": "芯片立法",
+          "label": "管制从行政走向法律",
+          "note": "历史归档已两次记录芯片管制收紧，本期众议院跟进表决，只等总统决定。",
+          "boundary": "尚未看到法案原文和商务部规则文件，具体影响还不能下结论。"
+        }
+      ],
+      "topicContinuity": [
+        {
+          "topic": "policy",
+          "label": "芯片管制进入最后一步",
+          "status": "stronger",
+          "previousPattern": "此前归档记录参议院一致通过芯片管制法案。",
+          "currentSignal": "本期新增众议院 331 比 0 的表决结果和罚款、定位等条款。",
+          "signalDirection": "信号增强：从一院通过变成两院通过。",
+          "stillUnproven": "仍需总统签署和法案原文确认。"
+        },
+        {
+          "topic": "agent",
+          "label": "平台有条件放行助手",
+          "status": "stronger",
+          "previousPattern": "此前归档记录英国监管机构要求 Meta 让其他 AI 助手使用 WhatsApp。",
+          "currentSignal": "本期新增 Amazon 官方公告，允许 Instinct 推荐站内商品。",
+          "signalDirection": "信号增强：从监管要求变成商业合作。",
+          "stillUnproven": "仍需双方公布广告标注与数据共享文件。"
+        }
+      ],
+      "companyContinuity": [
+        {
+          "company": "Anthropic",
+          "label": "从限速到公开自动化",
+          "lastMention": "此前归档记录 Anthropic 发布 Claude 5.6 并公布等待期试点。",
+          "whatChanged": "本期公布 AI 参与内部研发的比例，并推出 3D Builds 测试版。",
+          "stillUnproven": "仍需校准后的数据和外部审计报告。"
+        },
+        {
+          "company": "NVIDIA",
+          "label": "对华销售再受限制",
+          "lastMention": "此前归档记录参议院法案要求追踪先进芯片位置。",
+          "whatChanged": "本期众议院通过同一法案，并要求对华售芯片前告知国会。",
+          "stillUnproven": "仍需总统签署与商务部规则文件。"
+        }
+      ],
+      "sourceConcentration": {
+        "sourceId": "anthropic-research",
+        "sourceName": "Anthropic Research",
+        "count": 1,
+        "share": "1/6",
+        "note": "6 条来自 6 个不同来源；其中 Anthropic Research 与 Claude Blog 同属一家公司。",
+        "nextCheck": "补入法案原文、第三方对 3D Builds 的评测和独立数学家的复核。"
+      },
+      "items": [
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "category": "research",
+          "label": "研究",
+          "source": "Anthropic Research",
+          "sourceName": "Anthropic Research",
+          "sourceUrl": "https://www.anthropic.com/research/ai-changing-ai-research",
+          "originalUrl": "https://www.anthropic.com/research/ai-changing-ai-research",
+          "id": "anthropic-ai-changing-ai-research-2026-12-21",
+          "sourceId": "anthropic-research",
+          "publishedAt": "2026-12-22T07:14:00+09:00",
+          "time": "12/22 JST",
+          "title": "Anthropic 公开内部数据：约一半 AI 研发工作已由 AI 主做、人来监督，但「决定做什么」只有 14%",
+          "body": "Anthropic 公布 AI 参与自家研发的最新统计：到 11 月下旬，约一半研发工作由 AI 完成大部分步骤，人负责下达目标、纠偏和批准；2 月时这一比例不到 1%。",
+          "summary": "研究员花在 AI Agent 上的费用一年涨了约 100 倍，但人均真正完成的工作只涨约 9 倍；没有任何一类工作完全脱离人。",
+          "detailBody": "Anthropic 把研发拆成 542 类工作，按自动化程度分级。「人当经理、AI 把活干完」这一级，8 月占 26%，11 月下旬约占一半。公司主代码库里的改动，现在几乎都由内部 Agent 编写。\n\n差别在任务类型上很明显。10 月，分析类任务有 78% 达到这一级，编写代码等构建类任务为 74%，而决定下一步做什么的任务只有 14%。\n\n最反直觉的是投入与产出的落差：1 月到 10 月，中位研究员的 Agent 用量按公开价格折算涨了约 100 倍，人均代码行数涨约 30 倍，人均完成的工作只涨约 9 倍。写代码变快之后，瓶颈转移到了仍要靠人的环节。",
+          "trend": "AI 公司里人的角色，正从亲手做研究变成给一群 Agent 派活和验收。",
+          "detailTrend": "归档中，OpenAI 上周刚发布过研究员能否看懂 Agent 决策的监督研究，Anthropic 也公布了 14 天等待期试点。三份材料放在一起，说明头部实验室开始用数字描述「AI 研发 AI」走到了哪一步。争论的焦点也随之改变：不再是 AI 会不会参与研发，而是人还握着哪些决定权。",
+          "whyItMatters": "这是少见的、按任务类型拆开的 AI 替代程度数据，能帮普通公司判断哪些工作适合先交给 AI，哪些暂时不行。",
+          "whyRanked": "用同一家公司全年的数据，回答了「AI 到底替人干了多少活」，并给出投入涨 100 倍、完成量涨 9 倍的落差。",
+          "detailWhyRanked": "本站看法：最该记住的数字不是「一半」，而是 100 倍对 9 倍。它意味着，给员工多买 AI 额度并不会等比例换来成果，验收、拍板和说清目标才是新的瓶颈。连最懂 AI 的公司都是这样，其他企业更不该只用「AI 用量」来考核团队。另外要留意，这份报告也在为 Anthropic 主张的「给 AI 研发限速」提供论据，读的时候应把数据和立场分开。",
+          "impact": "管理者会重新考虑怎样衡量 AI 投入；主张监管 AI 自我研发的人，则多了一组可以引用的数字。",
+          "readerUse": "正在推广 AI 编程的团队，可以同时记录 AI 花费、代码量和真正上线的成果，看瓶颈是不是卡在审核和决策上。",
+          "nextCheck": "查看 Anthropic 是否公布校准后的数据，以及 OpenAI 等公司能否给出同口径的指标或接受外部审计。",
+          "claimBoundary": "评级主要由 Claude 自己完成，新数据集尚未校准，Anthropic 要求把结果当作近似值；这些数字不能说明 AI 离独立造出下一代模型还有多远。",
+          "provenance": "Anthropic Research 发布研究报告，披露 AI 在内部研发中的自动化比例、用量增长与人员时间分配。",
+          "companies": [
+            "Anthropic"
+          ],
+          "tags": [
+            "AI 研发自动化",
+            "Agent",
+            "人类监督",
+            "生产力"
+          ],
+          "keyFacts": [
+            {
+              "value": "不到 1% → 约一半",
+              "label": "AI 主做、人监督的研发占比",
+              "note": "2 月到 11 月下旬，Anthropic 自动化指数，覆盖 542 类工作"
+            },
+            {
+              "value": "78% vs 14%",
+              "label": "分析类与决策类任务的占比",
+              "note": "10 月达到「AI 主做」一级的任务比例"
+            },
+            {
+              "value": "约 100 倍",
+              "label": "中位研究员的 Agent 用量增长",
+              "note": "1 月以来，按 API 公开价折算；换假设后为 60 到 350 倍"
+            },
+            {
+              "value": "约 9 倍",
+              "label": "人均完成工作量的增长",
+              "note": "1 月到 10 月，中位工作类别；由内部工作记录估算"
+            },
+            {
+              "value": "+191% vs +37%",
+              "label": "员工花在降风险与造模型的时间",
+              "note": "1 月到 10 月，前者增幅主要来自安全防护和 Agent 监控"
+            },
+            {
+              "value": "0 类",
+              "label": "完全自动化的工作类别",
+              "note": "542 类中没有一类达到最高级；个别常规小任务已无人参与"
+            }
+          ],
+          "whoShouldCare": "正在给员工采购 AI 编程工具、需要衡量投入产出的管理者与工程团队，以及评估 AI 自我研发风险的政策研究者。",
+          "topReason": "头部实验室首次按任务类型公开 AI 干了多少研发工作，投入与产出的落差很有参考价值。",
+          "followUpQuestions": [
+            "Anthropic 会不会公布经过员工校准的新数据集指标？",
+            "其他前沿实验室能否用同一口径披露研发自动化数据？"
+          ],
+          "deepSections": [
+            {
+              "label": "WHAT CHANGED",
+              "navLabel": "变化",
+              "heading": "十个月，从不到 1% 到约一半",
+              "sourceStatus": {
+                "tag": "一手｜Anthropic Research",
+                "note": "比例来自内部自动化指数"
+              },
+              "body": [
+                "Anthropic 用六级标准给工作打分，从「完全没有 AI」到「完全自动」。第五档的意思是：人给出大方向，AI 做完大部分，人再纠偏和批准。达到这一档及以上的工作，2 月不到 1%，8 月 26%，11 月下旬约一半。",
+                "最高一档「几乎不需要人」目前是空的。一些零碎的例行事务，例如盯着训练任务、修常见故障、发进度通知，已经可以没有人参与，但还没有哪一整类工作做到这一点。"
+              ],
+              "sourceLine": "出处：Anthropic 报告中 Anthropic R&D Automation Index 相关章节"
+            },
+            {
+              "label": "FUNNEL",
+              "navLabel": "落差",
+              "heading": "钱花了 100 倍，活只多干了约 9 倍",
+              "sourceStatus": {
+                "tag": "一手｜含估算",
+                "note": "完成量由工作记录推算"
+              },
+              "body": [
+                "增长像漏斗一样逐层变窄：Agent 用量约 100 倍，代码行数约 30 倍，真正做完并被采用的工作约 9 倍。Anthropic 的解释是，一个环节提速后，瓶颈往往会移到别处。",
+                "用量还越来越集中。上半年，用得最多的那一成研究员花费是中位数的四到五倍，到 11 月下旬拉大到 11 倍。"
+              ],
+              "note": {
+                "label": "本站判断（不是来源表述）",
+                "body": "只统计 AI 用量或代码行数，会明显高估实际收益。企业应把「被采用的成果」单独记一栏。"
+              },
+              "sourceLine": "出处：Anthropic 报告 Volume of research activity is growing 一节"
+            },
+            {
+              "label": "HUMAN ROLE",
+              "navLabel": "人的位置",
+              "heading": "活可以交出去，拍板权还在人手里",
+              "sourceStatus": {
+                "tag": "一手｜Anthropic Research",
+                "note": "按员工时间加权"
+              },
+              "body": [
+                "报告检查了 Agent 独立完成工作需要的六个条件。「允许接手」一项变化最大，从 1 月约 10% 的工作类别升到 10 月的 96%。但能自己发起工作的只有 26%，有权决定上线的只有 19%。",
+                "目标越清楚，越容易自动化。目标最明确的一组工作有 78% 由 AI 主做，最模糊的一组只有 14%。员工的时间也在往模糊的工作上转移。"
+              ],
+              "sourceLine": "出处：Anthropic 报告 Humans direct at a high level 一节"
+            },
+            {
+              "label": "SAFETY GAP",
+              "navLabel": "安全",
+              "heading": "降风险的工作，自动化得更慢",
+              "sourceStatus": {
+                "tag": "一手｜Anthropic Research",
+                "note": "分类方式会影响结果"
+              },
+              "body": [
+                "10 月，造模型的工作有 58% 由 AI 主做，降低风险的工作只有 37%。报告认为主要原因是安全工作的目标更模糊；拿同样模糊的工作相比，差距从 21 个百分点缩小到约 6 个。",
+                "Anthropic 的应对是加人：员工花在降风险上的时间增加 191%，造模型的时间增加 37%。它也承认，差距若继续扩大，安全工作会更难跟上。"
+              ],
+              "sourceLine": "出处：Anthropic 报告 Risk mitigation 一节与附录 C"
+            },
+            {
+              "label": "NOT CLAIMED",
+              "navLabel": "边界",
+              "heading": "来源没有主张什么",
+              "sourceStatus": {
+                "tag": "核验边界｜本站整理",
+                "note": "避免把近似值读成定论"
+              },
+              "body": [
+                "报告没有说 AI 已能独立做研究，也没有给出研发速度到底快了多少，只说数据显示 AI 正在加快研究。它明确表示，没有单一指标能说明 AI 离造出自己的下一代有多近。",
+                "新数据集由 Claude 收集和评级，尚未与员工评分校准，也看不到部分私密频道。工作留下的记录比年初更多，也可能让增长显得更大。"
+              ],
+              "sourceLine": "出处：Anthropic 报告结论与方法说明，本站边界整理"
+            }
+          ],
+          "figure": {
+            "type": "bars",
+            "heading": "分析和写代码大多交给了 AI，做决定还没有",
+            "caption": "2026 年 10 月，各类研发任务中「AI 主做、人监督」及以上的比例。",
+            "series": [
+              {
+                "label": "决定",
+                "value": 14,
+                "display": "14%",
+                "highlight": true
+              },
+              {
+                "label": "设计",
+                "value": 32,
+                "display": "32%"
+              },
+              {
+                "label": "运行",
+                "value": 64,
+                "display": "64%"
+              },
+              {
+                "label": "沟通",
+                "value": 70,
+                "display": "70%"
+              },
+              {
+                "label": "构建",
+                "value": 74,
+                "display": "74%"
+              },
+              {
+                "label": "分析",
+                "value": 78,
+                "display": "78%"
+              }
+            ],
+            "note": {
+              "label": "这张图不能说明什么",
+              "body": "它统计的是留下内部记录的任务，由模型评级且尚未校准，不代表其他公司的情况。"
+            },
+            "figcaption": "来源：Anthropic「How AI is changing AI research」（2026-12-21）"
+          },
+          "selectionScore": {
+            "impact": 5,
+            "novelty": 4,
+            "narrativeStrength": 5,
+            "evidenceQuality": 3,
+            "readerUtility": 5,
+            "total": 22,
+            "note": "一手数据多，也写明了局限；但统计由公司自己的模型完成，新数据集尚未校准。"
+          },
+          "editorScore": {
+            "impact": 5,
+            "novelty": 4,
+            "evidenceQuality": 3,
+            "readerUtility": 5,
+            "total": 17
+          }
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "reported",
+          "originalDependency": "must-read",
+          "sourceType": "reliable_media",
+          "sourceRole": "媒体背景",
+          "category": "policy",
+          "label": "政策",
+          "source": "WIRED AI",
+          "sourceName": "WIRED AI",
+          "sourceUrl": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+          "originalUrl": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+          "id": "us-congress-export-controls-modernization-act-2026-12-21",
+          "sourceId": "wired-ai",
+          "publishedAt": "2026-12-22T06:52:00+09:00",
+          "time": "12/22 JST",
+          "title": "美国国会两院全票通过对华芯片管制法案，送交特朗普：一年内 AI 芯片要能查位置，罚款上限涨到 4 倍",
+          "body": "据 WIRED 报道，美国众议院周一全票通过《出口管制现代化法案》，参议院前一天已通过。法案现在等待总统特朗普决定是否签署。",
+          "summary": "法案要求部分出口的 AI 芯片能验证位置，向中国出售先进芯片须提前 15 天告知国会，还把大规模「蒸馏」美国模型的外国公司列为制裁对象。",
+          "detailBody": "WIRED 称，法案要求商务部在一年内出台规则，让部分销往海外的 AI 芯片具备位置验证能力，但没有强制安装远程关停开关。单次违规的民事罚款基准上限从 30 万美元提高到 120 万美元，追溯期延长到 10 年。\n\nThe Verge 报道的众议院票数是 331 比 0，并称国会看来有足够票数推翻总统否决。特朗普尚未表态。中国外交部则表示会采取措施维护自身利益。",
+          "trend": "对华芯片管制的主导权，正从白宫和商务部转到国会手里。",
+          "detailTrend": "归档显示，上周商务部长还在口头提出「芯片进入中国就停机」，周日参议院表决，周一众议院跟进。短短几天，管制从行政表态变成只差签字的法律。管制范围也变宽了：除了芯片，还伸向制造设备的维修服务，以及用美国模型的输出来训练自家模型的做法。",
+          "whyItMatters": "一旦签署，芯片能不能卖、卖给谁，就不再只由商务部说了算；在海外租用或转售高端 GPU 的公司，可能要长期配合位置核查。",
+          "whyRanked": "两院全票通过，离成法只差总统决定，还把模型蒸馏写进了制裁范围。",
+          "detailWhyRanked": "本站看法：真正的长期影响可能不在芯片定位，而在制造设备和蒸馏这两条。买不到芯片还能想别的办法，设备没人维修会直接拖住产能；蒸馏条款则可能牵连正常使用美国模型接口的公司，因为「大规模、未经授权」的界线由谁来划，报道里没有答案。在细则出来之前，企业应先理清自己的模型训练数据来源。",
+          "impact": "NVIDIA 等芯片厂商、海外算力租赁商和中国芯片制造商直接受影响；使用美国模型输出做训练的公司也多了一层法律风险。",
+          "readerUse": "负责海外算力和模型训练的团队，可以先列出 GPU 所在地、转售条款，以及训练数据里有没有来自美国模型的输出。",
+          "nextCheck": "查看 congress.gov 公布的法案原文、特朗普是否签署，以及商务部随后发布的规则文件。",
+          "claimBoundary": "本站依据 WIRED 与 The Verge 的报道，没有读到法案原文；法案尚未签署，受管芯片清单和蒸馏的认定标准仍需以条文原文为准。",
+          "provenance": "WIRED AI 报道国会通过芯片出口控制法案、主要条款与各方回应；完整事实、采访和上下文以原文为准。",
+          "companies": [
+            "美国国会",
+            "NVIDIA"
+          ],
+          "tags": [
+            "出口管制",
+            "AI 芯片",
+            "美国国会",
+            "模型蒸馏"
+          ],
+          "keyFacts": [
+            {
+              "value": "331 : 0",
+              "label": "众议院表决结果",
+              "note": "据 The Verge 报道；参议院周日无异议通过"
+            },
+            {
+              "value": "1 年内",
+              "label": "出台芯片位置验证规则的期限",
+              "note": "适用于部分海外销售的 AI 芯片，据 WIRED；不强制关停开关"
+            },
+            {
+              "value": "30 万 → 120 万美元",
+              "label": "单次违规民事罚款基准上限",
+              "note": "据 WIRED；追溯期同时延长一倍，到 10 年"
+            },
+            {
+              "value": "至少 15 天",
+              "label": "对华售芯片前告知国会的时间",
+              "note": "适用于部分先进 AI 芯片的拟议交易，据 WIRED"
+            },
+            {
+              "value": "至少 30 名",
+              "label": "派驻海外的出口管制官员",
+              "note": "法案对商务部的要求，据 WIRED"
+            }
+          ],
+          "whoShouldCare": "负责海外 GPU 采购、算力租赁和出口合规的基础设施负责人与法务团队，以及使用外部模型输出训练自家模型的研发团队。",
+          "topReason": "对华 AI 芯片管制法案两院全票通过，只等总统签字，还把模型蒸馏列入制裁范围。",
+          "followUpQuestions": [
+            "法案文件如何界定「大规模、未经授权」的模型蒸馏？",
+            "商务部的规则文件会把哪些芯片型号列入位置验证范围？"
+          ],
+          "selectionScore": {
+            "impact": 5,
+            "novelty": 4,
+            "narrativeStrength": 4,
+            "evidenceQuality": 3,
+            "readerUtility": 4,
+            "total": 20,
+            "note": "两家媒体的报道可以互相印证表决结果；法案文本本站没有读到。"
+          },
+          "editorScore": {
+            "impact": 5,
+            "novelty": 4,
+            "evidenceQuality": 3,
+            "readerUtility": 4,
+            "total": 16
+          }
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "category": "product",
+          "label": "产品",
+          "source": "Claude Blog",
+          "sourceName": "Claude Blog",
+          "sourceUrl": "https://claude.com/resources/articles/claude-3d-builds",
+          "originalUrl": "https://claude.com/resources/articles/claude-3d-builds",
+          "id": "claude-3d-builds-beta-2026-12-21",
+          "sourceId": "claude-blog",
+          "publishedAt": "2026-12-22T04:00:00+09:00",
+          "time": "12/22 JST",
+          "title": "Claude 能帮你设计实物了：3D Builds 测试版上线，说一句话就能生成可打印的 3D 模型",
+          "body": "Anthropic 推出 Claude 3D Builds 测试版。用文字、照片或草图说明想做什么，Claude 会生成 3D 模型，修改后可导出去打印或手工制作。",
+          "summary": "不需要会用专业制图软件，Pro、Max 和 Ultra 付费用户可用；没有 3D 打印机，也能拿到零件清单、模板和组装步骤。",
+          "detailBody": "使用分三步。先描述物件和关键尺寸，由 Claude 做出第一版，再通过对话、圈选或直接输入数值来修改；接着在模拟的物理环境里试用，并估算零件会不会弯曲或断裂；最后导出 3MF、STL 或 STEP 文件，或按步骤用木板、纸板动手做。\n\n帮助文档写明，第一版设计通常要等几分钟，消耗的用量也比普通聊天多。它还能导入已有的 STEP 等文件继续修改。\n\n值得注意的是官方对测试功能的提醒：模拟通过的设计，实际做出来仍可能坏。压力测试一次只看一个零件，不计算接缝、倾倒和突然撞击。",
+          "trend": "通用 AI 助手的产出，开始从文字、网页和图片延伸到能拿在手里的东西。",
+          "detailTrend": "这项功能依托同日发布的 Opus 5.6 和 Sonnet 5.6，两款模型的重点改进之一就是看图和空间理解。把模型进步马上包装成普通人能用的功能，正成为 AI 公司拉开差距的方式。对入门级制图工具来说，竞争对手也从同行变成了聊天窗口。",
+          "whyItMatters": "以前想做一个尺寸刚好的挂钩或收纳盒，要先学制图软件；现在会描述需求就能得到第一版。",
+          "whyRanked": "普通付费用户马上能用，而且官方把不能依赖模拟结果的情况写得很具体。",
+          "detailWhyRanked": "本站看法：它最适合收纳件、支架、玩具这类坏了也无妨的小东西，而不是用来替代工程设计。价值在于把「从零到第一版」的门槛降到几乎没有，后面的试做和返工一步也省不掉。凡是要承重、靠近热源或给孩子用的物件，都应先做实物测试，不要因为屏幕上显示通过就直接使用。",
+          "impact": "有 3D 打印机的家庭用户、教师和做样品的小团队受益最大；免费用户暂时用不到。",
+          "readerUse": "想尝试的用户可以从一个小挂钩开始，写清尺寸、材料和打印机型号，打印后再量一遍实际尺寸。",
+          "nextCheck": "留意用户公开的实际打印结果，以及第三方对尺寸精度和压力测试准确度的评测。",
+          "claimBoundary": "官方文章没有公布打印成功率或尺寸误差，压力测试只是估算，不能当作安全认证。",
+          "provenance": "Claude Blog 发布 3D Builds 产品文章，说明模型设计、模拟测试、导出方式和可用套餐；细节另见官方帮助文档。",
+          "companies": [
+            "Anthropic"
+          ],
+          "tags": [
+            "Claude",
+            "3D 打印",
+            "产品设计",
+            "测试版"
+          ],
+          "keyFacts": [
+            {
+              "value": "3 种套餐",
+              "label": "测试版开放范围",
+              "note": "Pro、Max 和 Ultra；网页和桌面版体验最好，手机也能用"
+            },
+            {
+              "value": "STL / 3MF / STEP",
+              "label": "可导出的文件格式",
+              "note": "分别用于通用 3D 软件、彩色打印和专业制图软件"
+            },
+            {
+              "value": "400 MB",
+              "label": "可导入 STEP 文件的上限",
+              "note": "帮助文档数据；大文件会变慢"
+            },
+            {
+              "value": "几分钟",
+              "label": "生成第一版所需时间",
+              "note": "帮助文档称「通常需要几分钟」，复杂设计更久"
+            },
+            {
+              "value": "武器与版权角色",
+              "label": "会拒绝的设计类型",
+              "note": "包括武器仿制品、道具和比例模型"
+            }
+          ],
+          "whoShouldCare": "使用 3D 打印机的家庭用户和教师，以及需要快速做出样品、但没有专职制图人员的产品团队。",
+          "topReason": "不会制图的人也能用对话设计实物，付费用户当天可用，限制写得清楚。",
+          "followUpQuestions": [
+            "用户实际打印的尺寸误差数据会不会公开？",
+            "Anthropic 何时说明免费和企业套餐的开放时间，并更新公告？"
+          ],
+          "selectionScore": {
+            "impact": 3,
+            "novelty": 4,
+            "narrativeStrength": 4,
+            "evidenceQuality": 3,
+            "readerUtility": 5,
+            "total": 19,
+            "note": "官方文章和帮助文档写清了功能与限制；实际打印成功率没有数据。"
+          },
+          "editorScore": {
+            "impact": 3,
+            "novelty": 4,
+            "evidenceQuality": 3,
+            "readerUtility": 5,
+            "total": 15
+          }
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "reported",
+          "originalDependency": "must-read",
+          "sourceType": "reliable_media",
+          "sourceRole": "媒体背景",
+          "category": "tool",
+          "label": "工具",
+          "source": "TechCrunch AI",
+          "sourceName": "TechCrunch AI",
+          "sourceUrl": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "originalUrl": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "id": "earendil-pi-roam-open-source-2026-12-21",
+          "sourceId": "techcrunch-ai",
+          "publishedAt": "2026-12-22T02:00:00+09:00",
+          "time": "12/22 JST",
+          "title": "开源 Agent 工具 Pi 推出多人版 Pi Roam：几个人和 AI 在同一空间里现做现用软件，母公司融资 2500 万美元",
+          "body": "据 TechCrunch 报道，奥地利公司 Earendil 发布 Pi Roam，让多个人一起搭建、共享和运行 AI Agent，并宣布完成 2500 万美元种子轮融资。",
+          "summary": "Pi 是一款不绑定模型厂商的开源工具，DeepSeek、Cloudflare 等公司在它之上做开发；Pi Roam 目前仍是早期测试版。",
+          "detailBody": "Pi 这类工具负责把大模型和文件、命令、权限连起来，与 Claude Code、Codex 属于同类。Pi Roam 在此基础上加入多人协作和角色权限，可装在电脑上，也可放在服务器上用浏览器访问。\n\n公司举的例子是临时做一个字体编辑器：同事一起改完、拿走文件，软件就可以丢掉。TechCrunch 还转引一项研究称，用同一模型做同样的编程任务，Claude Code 的花费是 Pi 的两倍，成功率没有显著差别。",
+          "trend": "软件正在变得可以「用完就丢」，由一群人和 Agent 当场做出来。",
+          "detailTrend": "过去一年的竞争集中在单人编程助手，Pi Roam 把重点放到多人共享同一个 Agent 环境。另一条线索是独立性：企业不愿被一家模型厂商锁住，中立的开源工具因此有了市场。投资方也直接把它类比为 MongoDB，押注「免费软件加付费托管」的老路在 AI 时代仍走得通。",
+          "whyItMatters": "对担心被单一模型厂商绑定的公司，它提供了一个能换模型、能自己部署的选择。",
+          "whyRanked": "被多家大公司采用的开源工具开始支持多人协作，同时拿到商业化所需的资金。",
+          "detailWhyRanked": "本站看法：多人协作是对的方向，但现在还不适合放进重要的工作流程。官网自己标明这是早期测试版，会继续变动。更值得关注的是成本：如果「花费只要一半、效果差不多」在你的任务上也成立，换工具比换模型更省钱。不过那项研究是报道转引的，应当先用自己的任务小范围对比再决定。",
+          "impact": "使用 Claude Code 或 Codex 的开发团队多了一个可自行部署的替代品；小团队做临时内部工具会更方便。",
+          "readerUse": "开发团队可以选一个不重要的内部小工具试做，记录花费、权限设置和多人同时修改时会不会出错。",
+          "nextCheck": "查看 Pi Roam 的公开代码与许可文件，以及那项成本对比研究的原始论文和测试条件。",
+          "claimBoundary": "采用公司名单、下载量和成本对比均来自报道，本站没有核对原始研究；完整采访与上下文请看原文，稳定性仍需实际部署验证。",
+          "provenance": "TechCrunch AI 报道 Earendil 发布 Pi Roam 与融资消息，介绍其 Agent 协作和权限设计；完整事实以原文为准。",
+          "companies": [
+            "Earendil"
+          ],
+          "tags": [
+            "开源",
+            "Agent",
+            "开发工具",
+            "融资"
+          ],
+          "keyFacts": [
+            {
+              "value": "2500 万美元",
+              "label": "Earendil 种子轮融资额",
+              "note": "USV、Accel、Balderton 领投，据 TechCrunch 报道"
+            },
+            {
+              "value": "每周 240 万次",
+              "label": "Pi Durable 下载量",
+              "note": "公司 CEO 对 TechCrunch 的说法；Pi Durable 是 10 月的长任务版本"
+            },
+            {
+              "value": "2 倍",
+              "label": "Claude Code 相对 Pi 的花费",
+              "note": "同一模型、同样编程任务，报道转引的研究；成功率无显著差别"
+            },
+            {
+              "value": "Alpha",
+              "label": "Pi Roam 当前阶段",
+              "note": "官网标注的早期测试版，功能还会变"
+            }
+          ],
+          "whoShouldCare": "正在使用或评估 AI 编程工具、不想被单一模型厂商绑定的工程团队，以及需要快速搭建内部小工具的团队。",
+          "topReason": "不绑定厂商的开源 Agent 工具开始支持多人协作，也有了资金支持。",
+          "followUpQuestions": [
+            "Pi Roam 的代码许可和安全权限说明是否允许企业自行修改部署？",
+            "独立复测能否重现「花费减半、成功率相当」的数据？"
+          ],
+          "selectionScore": {
+            "impact": 3,
+            "novelty": 4,
+            "narrativeStrength": 3,
+            "evidenceQuality": 3,
+            "readerUtility": 4,
+            "total": 17,
+            "note": "媒体报道与官网说明相互印证；性能比较来自报道转引的研究。"
+          },
+          "editorScore": {
+            "impact": 3,
+            "novelty": 4,
+            "evidenceQuality": 3,
+            "readerUtility": 4,
+            "total": 14
+          }
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "category": "product",
+          "label": "产品",
+          "source": "About Amazon Devices",
+          "sourceName": "About Amazon Devices",
+          "sourceUrl": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+          "originalUrl": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+          "id": "amazon-instinct-alexa-shopping-2026-12-21",
+          "sourceId": "about-amazon-devices",
+          "publishedAt": "2026-12-21T23:00:00+09:00",
+          "time": "12/21 JST",
+          "title": "Amazon 首次放行外部 AI 助手：Instinct 可以推荐站内商品，但付款要回到 Amazon 自己的页面",
+          "body": "Amazon 宣布与个人 AI 助手 Instinct 合作。美国用户在短信里让 Instinct 帮忙挑东西时，可以看到 Amazon 的商品推荐，不用登录或绑定账号。",
+          "summary": "The Verge 称这是首个获准接入 Amazon 购物的第三方个人 AI 助手；想下单，用户要点链接转到 Amazon，由 Alexa 接手。",
+          "detailBody": "这项服务当天在美国开放，支持 iMessage 和 RCS 两种短信。用户说出需求后，Instinct 会结合预算、偏好等信息，从 Amazon 的数亿种商品里给出推荐，也可以替换或删掉其中几样。\n\n背后是两个 AI 之间的对话：Instinct 通过 Amazon 提供的接口向 Alexa for Shopping 询问，再把结果带给用户。比价、搭配和付款仍在 Amazon 的网站或应用里完成。\n\n对比之下，Meta 的 Muse 今年 9 月被 Amazon 挡在门外。TechCrunch 还报道，卖家付费推广的商品也可能出现在 Instinct 的推荐里。",
+          "trend": "电商平台对外部 AI 助手的态度，正从一律封锁变成有条件放行。",
+          "detailTrend": "归档中，英国监管机构上周刚要求 Meta 让其他 AI 助手继续使用 WhatsApp，那是监管在逼平台开门；这次是 Amazon 自己开了一道窄门。它让出了「推荐」这一步，却守住了付款和账号。平台与 AI 助手之间的分界线，开始有了第一个商业样板。",
+          "whyItMatters": "以后问 AI「买哪个好」，答案可能直接来自某家商店，还可能包含广告，用户需要知道推荐从哪里来。",
+          "whyRanked": "全球最大电商平台之一首次给外部个人 AI 助手开口子，也划出了不肯让出的部分。",
+          "detailWhyRanked": "本站看法：这更像 Amazon 找到了一个新的引流入口，而不是向 AI 助手开放。用户看似多了方便，实际上仍要换到另一个 AI 才能买单。真正需要警惕的是推荐的中立性：如果广告商品混进私人助手的建议里却没有明显标注，用户很难判断这是「最适合我」还是「出价最高」。合作条款没有公开，这一点应当追问。",
+          "impact": "美国的 Instinct 用户多了一个购物来源；其他 AI 助手公司会拿这份合作当谈判参照。",
+          "readerUse": "用 AI 助手购物的用户，下单前最好在别处再比一次价，并留意推荐里有没有标明广告。",
+          "nextCheck": "查看 Amazon 对广告标注的说明文件，以及 Muse 等其他助手是否获得同样的接入。",
+          "claimBoundary": "公告没有提到分成、广告或数据如何共享；「首个」来自 The Verge，广告安排来自 TechCrunch，仍需双方公开条款来确认。",
+          "provenance": "About Amazon Devices 所属的 Amazon 官网发布公告，说明 Instinct 与 Alexa for Shopping 的 Agent 对话方式、开放地区和付款流程。",
+          "companies": [
+            "Amazon",
+            "Instinct"
+          ],
+          "tags": [
+            "AI 购物",
+            "Agent",
+            "Alexa",
+            "电商"
+          ],
+          "keyFacts": [
+            {
+              "value": "首个",
+              "label": "获准接入的第三方个人助手",
+              "note": "据 The Verge；Amazon 公告本身没有用这个说法"
+            },
+            {
+              "value": "数亿种",
+              "label": "可供推荐的 Amazon 商品",
+              "note": "Amazon 公告原话为 hundreds of millions"
+            },
+            {
+              "value": "0 步设置",
+              "label": "用户需要做的准备",
+              "note": "不必登录或绑定 Amazon 账号；付款时才需要"
+            },
+            {
+              "value": "仅限美国",
+              "label": "目前开放地区",
+              "note": "通过 iMessage 和 RCS 短信使用，12 月 21 日起"
+            },
+            {
+              "value": "9 月",
+              "label": "Amazon 封锁 Meta Muse 的时间",
+              "note": "据 TechCrunch 报道，双方尚未达成合作"
+            }
+          ],
+          "whoShouldCare": "负责电商平台接入与广告投放的业务团队、正在开发 AI 助手的产品团队，以及已经用 AI 助手挑选商品的用户。",
+          "topReason": "Amazon 首次允许外部个人 AI 助手推荐站内商品，但把付款留在自己手里。",
+          "followUpQuestions": [
+            "Amazon 会不会公布 Instinct 推荐中广告的标注政策？",
+            "其他 AI 助手能否按同样的公告条件接入 Amazon 商品数据？"
+          ],
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 4,
+            "narrativeStrength": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 3,
+            "total": 19,
+            "note": "官方公告写清了流程和范围；合作条款与广告安排来自媒体报道。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 3,
+            "total": 15
+          }
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "category": "research",
+          "label": "研究",
+          "source": "Google Research Blog",
+          "sourceName": "Google Research Blog",
+          "sourceUrl": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+          "originalUrl": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+          "id": "google-cogentic-gemini-math-proofs-2026-12-18",
+          "sourceId": "google-research-blog",
+          "publishedAt": "2026-12-19T04:40:00+09:00",
+          "time": "12/19 JST",
+          "title": "Google 让多个 Gemini 分工做数学：8 项公开难题取得进展，其中「分解整数」的理论速度 34 年来首次突破",
+          "body": "Google Research 公布多 Agent 系统 Cogentic 的一批数学成果，涉及数论、博弈论和计算机理论，每项都由专家核对过，或由程序逐步检查过。",
+          "summary": "成果是理论上的：新的整数分解算法有了严格证明，但实际运行比现有方法慢得多，不会威胁现在的加密。",
+          "detailBody": "Cogentic 模仿研究小组的分工：一些 Agent 从不同方向尝试证明，另一些专门挑错，查实的中间结论会记下来供后面使用。\n\n把大整数拆成质因数需要多久，可以严格证明的最好结果自 1992 年起就没有动过。Gemini 给出的新算法，首次让证明追上了人们早就相信的速度。另一项是双人博弈的近似均衡，误差保证从三分之一降到五分之一，Google 称是近 20 年最大的一次改进。\n\n并非每项都是第一个做出。图论中的一个猜想，数学家 Tung H. Nguyen 已先证明，Gemini 随后独立得出；博弈收敛速度的结果，也有另一组研究者同时完成。",
+          "trend": "AI 做数学，正从解竞赛题进入成批产出研究结果的阶段。",
+          "detailTrend": "归档中，OpenAI 本月也接连放出数学证明稿。两家的共同变化是把单个模型换成一组分工的 Agent，用反复挑错来换取可靠。竞争的重点因此从「能不能想出证明」转向「谁来确认它是对的」。",
+          "whyItMatters": "这套「多个 AI 互相挑错、再由人或程序确认」的做法，也能借用到代码审查等需要严谨的工作里。",
+          "whyRanked": "一次公布八项具体进展，说明了验证方式，也主动写出哪些结果别人已先做到。",
+          "detailWhyRanked": "本站看法：比成果数量更值得学的，是 Google 交代得比较老实。它写明新算法在实践中很慢，也承认有的结论别人先证明了。AI 数学的可信度，取决于这种交代，而不是标题里的「突破」。普通读者不用担心密码因此被破解：这次改进的是证明，不是破解工具。",
+          "impact": "理论计算机和数论研究者多了一批可以检查和引用的论文；日常使用的加密不受影响。",
+          "readerUse": "研究团队可以从 Google 公开的论文列表里挑自己熟悉的一项细读，核对证明是否经过 Lean 程序检查。",
+          "nextCheck": "查看各篇论文是否通过期刊同行评审，以及独立数学家对整数分解证明的公开复核。",
+          "claimBoundary": "「由专家核对或程序检查」是 Google 的说明，文章没有逐项列出用的是哪一种；这些结果仍需外部同行评审。",
+          "provenance": "Google Research Blog 发布研究文章，介绍 Cogentic 多 Agent 系统、八项数学与理论计算机成果及验证方式。",
+          "companies": [
+            "Google"
+          ],
+          "tags": [
+            "AI 数学",
+            "Gemini",
+            "多 Agent",
+            "研究"
+          ],
+          "keyFacts": [
+            {
+              "value": "8 项",
+              "label": "本次列出的数学与理论成果",
+              "note": "数论 2 项、博弈论 2 项、学习理论与组合数学等 4 项"
+            },
+            {
+              "value": "1992 年",
+              "label": "整数分解上一次理论纪录",
+              "note": "指可严格证明的运行时间；新算法实际比现有方法慢得多"
+            },
+            {
+              "value": "1/3 → 1/5",
+              "label": "双人博弈近似均衡的误差保证",
+              "note": "Google 称近 20 年最大改进；近期另有约 0.31 的结果"
+            },
+            {
+              "value": "49 年",
+              "label": "图重构问题被打破的旧界限",
+              "note": "旧结果来自 1977 年；新结果只需与节点数成正比的边数"
+            },
+            {
+              "value": "Lean 4",
+              "label": "用于逐步检查证明的程序",
+              "note": "成果或经它检查，或由人类专家核对"
+            }
+          ],
+          "whoShouldCare": "从事数学与理论计算机研究、需要评估 AI 证明可信度的读者，以及正在设计多 Agent 审核流程的研发团队。",
+          "topReason": "多个 AI 分工挑错，八项公开难题取得进展，并交代了验证方式和他人的优先权。",
+          "followUpQuestions": [
+            "整数分解论文能否通过独立数学家的复现与审计？",
+            "Google 会不会逐项公布哪些成果有完整的 Lean 代码？"
+          ],
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 4,
+            "narrativeStrength": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 3,
+            "total": 19,
+            "note": "官方列出具体结果和验证方式，也承认有他人先做出或同时做出；多数仍待同行评审。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 3,
+            "total": 15
+          }
+        }
+      ]
+    },
     {
       "id": "news-0930-2026-12-22",
       "date": "2026-12-22",

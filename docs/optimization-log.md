@@ -1,3 +1,13 @@
+## 2026-12-22 18:00 JST｜18点新闻情报更新（RSS + 官网，无 X）
+
+- Sources：`collect-candidates --days 4` 读取 26/35 个 RSS（arXiv 多个分类 403/超时、VentureBeat 429、Google Cloud Release Notes 404），列出 79 条未发布候选。内置浏览器打开 X 后跳转登录页（登录失效），按规则未尝试登录，本期没有使用 X 线索；改为查看 Anthropic、Claude、Meta 研究博客等官网列表页（xAI 403、ai.meta.com 400 未能读取；Mistral、Google DeepMind、Ai2、Cursor、Cohere 等页面未解析出日期，未能据此排查新内容）。
+- 收录 6 条，均打开原文核对：Anthropic 内部 AI 研发自动化数据（深读，5 节拆解 + 任务类型柱状图；官网发现）、美国国会两院通过芯片管制法案（WIRED，票数与否决判断引自 The Verge；参议院表决昨日已收录，本期是众议院通过与新条款）、Claude 3D Builds 测试版（官网发现，限制细节引自帮助文档）、Pi Roam（TechCrunch，阶段状态引自 pi.dev）、Amazon 与 Instinct 合作（Amazon 官方公告，「首个」引自 The Verge、广告安排引自 TechCrunch）、Google Cogentic 数学成果（此前因影响面较窄放弃，本期按「未发布且 4 天内即可收录」重新评估）。
+- 发布时间说明：Anthropic 研究页只有日期，按页面数据的创建时间记为 12/22 07:14 JST；3D Builds 随 Claude 5.6 同日发布，记为 04:00 JST；Amazon 公告按 The Verge 首报时间记为 12/21 23:00 JST。
+- 放弃：★ AWS 上线 Claude 5.6（同一事件已收录）；★ EFAv5、★ macOS 本地 AI 教程（云厂商基础设施与教程）；★ Hebbia（客户案例）；★ GPT-6.3 Astra for Developers（视频，模型已收录）；GPT-Ada 物理与游戏开发（已并入早间 Voyager 条目）；Claude 宪章 v2 与对齐方法说明（官方称不带来日常行为的重大变化，且本期 Anthropic 已有两条）；困惑度限速讨论（TechCrunch 分析稿，非新事件）；Muse Video 2（12/16，超出 4 天）；commontraces（来源未登记）；离职、诉讼、观点、年终盘点与客户案例。
+- 网站可见变化：首页 TOP3、今日简报、深读、更多新闻、归档页新增 12月22日 18点一期 6 条；Anthropic 详情页有 5 节逐节拆解和柱状图。
+- Verification：`validate-data`、`build-derived-data --check`、`validate-pages`、`check-top3-cues` 通过；`validate-site` 报 4 条首页断言，与运行前相同。
+- Commit note：【新闻更新】发布18点AI新闻：6条AI研发与芯片管制信号。
+
 ## 2026-12-22 09:30 JST｜09点半新闻情报更新（仅 RSS）
 
 - Sources：`collect-candidates --days 4` 读取 30/35 个 RSS（arxiv-cv、arxiv-se 403，VentureBeat 429，Google Cloud Release Notes 404，arxiv-ma 无条目），列出 86 条未发布候选。内置浏览器打开 X 后跳转登录页（登录失效），按规则未尝试登录，本期没有使用 X 线索。
