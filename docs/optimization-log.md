@@ -1,3 +1,13 @@
+## 2026-12-22 09:30 JST｜09点半新闻情报更新（仅 RSS）
+
+- Sources：`collect-candidates --days 4` 读取 30/35 个 RSS（arxiv-cv、arxiv-se 403，VentureBeat 429，Google Cloud Release Notes 404，arxiv-ma 无条目），列出 86 条未发布候选。内置浏览器打开 X 后跳转登录页（登录失效），按规则未尝试登录，本期没有使用 X 线索。
+- 收录 7 条，均打开官方原文核对：Claude Opus 5.6 / Sonnet 5.6（深读，5 节拆解 + 综合指数柱状图）、Anthropic 14 天等待期试点、Meta Muse Network、Liquid AI LFM3-DFlash2 端侧提速（Hugging Face Blog）、OpenAI Voyager 与 GPT-Ada（合并同日 GPT-Ada 物理预印本；合作条款信息引自 TechCrunch）、GPT-6.2 Cyber（纳德拉的批评引自 TechCrunch）、Ai2 与 Google 新一代 Olmo（Google Cloud 博客）。
+- 发布时间说明：Claude 5.6 官方页只有日期，按 The Verge RSS 首条报道时间记为 12/22 04:00 JST；等待期试点按官方页面数据的创建时间记为 07:22 JST；Voyager 与 GPT-6.2 Cyber 按官方 14:00Z。
+- 放弃：★ AWS 上线 Claude 5.6（与官方发布同一事件）；★ EFAv5、★ macOS 本地 AI 教程（云厂商基础设施与教程，影响面较窄）；★ GPT-6.3 Astra for Developers（视频，模型已收录）；国会芯片管制新报道（The Verge、Wired 原文本次未能打开，参议院法案昨日已收录）；GPT-Ada 游戏开发（并入 Voyager 的同一事件）；Claude 宪章 v2（官方称不带来日常行为的重大变化）；Anthropic 与 OpenAI 密码学联合声明（12/5，超出 4 天）；EIM1 相关报道（已收录）；离职、诉讼、观点、年终盘点与客户案例（非技术新闻、单一媒体或营销）。
+- 网站可见变化：首页 TOP3、今日简报、深读、更多新闻、归档页新增 12月22日 09点半一期 7 条；Claude 5.6 详情页有 5 节逐节拆解，Claude、Voyager、GPT-6.2 Cyber 三条有对比图。
+- Verification：`validate-data`、`build-derived-data --check`、`validate-pages`、`check-top3-cues` 通过；`validate-site` 报 4 条首页断言，与运行前相同。
+- Commit note：【新闻更新】发布09点半AI新闻：7条新模型与使用门槛信号。
+
 ## 2026-12-21 18:00 JST｜18点新闻情报更新（RSS + X 线索）
 
 - Sources：`collect-candidates --days 4` 读取 25/35 个 RSS（arXiv 多个分类 403/超时、VentureBeat 429、HN 超时、Google Cloud Release Notes 404），列出 83 条未发布候选。内置浏览器中 X 登录有效，只读浏览了官方账号（最新）、高互动技术帖（热门）、ArtificialAnlys/arena 三组搜索，均未点赞、转发或回复。

@@ -1,8 +1,1007 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21",
-  "totalItems": 1404,
+  "updatedAt": "2026-12-22",
+  "totalItems": 1411,
   "editions": [
+    {
+      "id": "news-0930-2026-12-22",
+      "date": "2026-12-22",
+      "timezone": "Asia/Tokyo",
+      "archiveStatus": "published",
+      "archiveLabel": "12月22日｜09点半情报版",
+      "itemCount": 7,
+      "note": "新增7条：Claude 5.6、GPT-Ada、GPT-6.2 Cyber、AI 限速试点、Muse Network 等。",
+      "operationalStatus": "已拉取 origin/main；近4日 RSS 读取 30/35 个源；X 登录失效，本期未用 X 线索；逐条核读原文并完成去重。",
+      "editorialInterpretation": "本期发布7条安全非重复信号；少于10条是质量门槛结果，未用营销、观点稿或重复稿补数。",
+      "readerFrame": {
+        "headline": "AI 越来越强，但能用到哪一部分，开始由厂商来挑人和划线。",
+        "whyItMatters": "Claude 新模型同价升级却会拦下部分研究，OpenAI 把最强的 GPT-Ada 和安全模型只给审核过的客户；普通用户与入选伙伴的差距正在拉开。",
+        "useThisIssueFor": [
+          "使用 Claude 的团队核对新模型的实际花费，以及常用任务会不会被转给旧模型。",
+          "安全团队评估缩短补丁周期，并把没有源代码的固件纳入检查。"
+        ],
+        "notProvenYet": [
+          "Claude 5.6 与 GPT-Ada 的多数成绩由厂商公布，仍需第三方复测。",
+          "Anthropic 限速试点的 0.3% 是自行估计，仍需外部审计。"
+        ],
+        "mobile": {
+          "headline": "最强 AI 开始挑人用",
+          "summary": "本期7条：Claude 5.6、GPT-Ada、安全模型、AI 限速试点等。",
+          "primaryUses": [
+            "开发团队核对升级成本",
+            "安全团队缩短补丁周期"
+          ],
+          "proofBoundary": "多数成绩由厂商自己公布，尚未有第三方完整复测。"
+        }
+      },
+      "changeSummary": {
+        "headline": "12月22日09点半新增 Claude 5.6、GPT-Ada 与安全专用模型",
+        "freshFacts": [
+          "本期新增：Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，价格不变并扩大拦截范围。",
+          "本期新增：OpenAI 启动 Voyager 计划并发布 GPT-6.2 Cyber，两者都只向选定客户开放。",
+          "本期新增：Anthropic 公布 14 天等待期试点，Meta 推出 Muse Network，Ai2 介绍新一代 Olmo。"
+        ],
+        "repeatedContext": [
+          "延续归档中 Anthropic 预告限制预训练研究的脉络，本期随 Opus 5.6 正式生效。",
+          "延续归档中 Gemini Titanium 只给防御方使用的做法，本期 OpenAI 的安全模型也限定客户。"
+        ]
+      },
+      "coverageMix": [
+        {
+          "label": "核对模型能力与使用限制",
+          "count": 4,
+          "meaning": "开发、安全和研究团队用来核对新模型的成绩、价格与开放范围。"
+        },
+        {
+          "label": "核对治理与产品落地",
+          "count": 3,
+          "meaning": "政策、产品和工程团队用来检查等待期规则、Agent 授权与端侧速度。"
+        }
+      ],
+      "sourceFamilies": [
+        {
+          "family": "official",
+          "label": "公司官方原文",
+          "count": 7,
+          "role": "可核对发布事实、价格和厂商数字；不替代独立评测与审计。"
+        }
+      ],
+      "sourceRisk": {
+        "label": "7 条均为官方原文",
+        "note": "全部来自发布方自述，OpenAI 与 Anthropic 各占两条，缺少独立评测。",
+        "batchCaveat": "把这版当作选型与安全检查的线索：成绩多为厂商公布，部分模型外部无法试用。",
+        "nextCheck": "核对 GPT-Ada 系统说明、Claude 5.6 第三方复测与漏洞修复公告。"
+      },
+      "overreadBoundary": {
+        "label": "不要把厂商成绩当成最终排名",
+        "body": "本期可用于安排试用和安全检查，不用于断定哪家模型全面领先。",
+        "doNotConclude": "不能据此认定 AI 已能独立造出芯片，或 AI 研发已经真正减速。",
+        "useInstead": "应该用自己的任务实测，并等待第三方复测和外部审计。"
+      },
+      "topicGroups": [
+        {
+          "id": "model",
+          "label": "比较新模型与开放范围",
+          "count": 4,
+          "itemIds": [
+            "anthropic-claude-opus-sonnet-5-6-2026-12-21",
+            "openai-voyager-gpt-ada-2026-12-21",
+            "openai-gpt-6-2-cyber-daybreak-2026-12-21",
+            "ai2-google-next-olmo-tpu-2026-12-18"
+          ],
+          "meaning": "读者可用来核对：价格、成绩、拦截范围和申请条件。"
+        },
+        {
+          "id": "agent",
+          "label": "核对个人 Agent 授权",
+          "count": 1,
+          "itemIds": [
+            "meta-muse-network-agent-to-agent-2026-12-21"
+          ],
+          "meaning": "读者可用来检查：Agent 之间能分享什么、何时先问主人。"
+        },
+        {
+          "id": "policy",
+          "label": "核对 AI 研发限速规则",
+          "count": 1,
+          "itemIds": [
+            "anthropic-speed-limit-pilot-2026-12-21"
+          ],
+          "meaning": "读者可用来评估：等待期的禁止清单、用量估计和执行漏洞。"
+        },
+        {
+          "id": "infrastructure",
+          "label": "评估手机本地运行速度",
+          "count": 1,
+          "itemIds": [
+            "liquid-lfm3-dflash2-edge-2026-12-21"
+          ],
+          "meaning": "读者可用来核对：测试机型、提速倍数和芯片门槛。"
+        }
+      ],
+      "trendNotes": [
+        {
+          "topic": "模型开放",
+          "label": "最强能力先给选定伙伴",
+          "note": "延续归档中 Gemini Titanium 限定防御方的脉络，本期 GPT-Ada 把选人开放扩大到芯片、机器人和科研。",
+          "boundary": "仍需 OpenAI 公布入选标准原文和伙伴实测数据，才能判断是否公平有效。"
+        },
+        {
+          "topic": "研发限速",
+          "label": "等待期有了执行记录",
+          "note": "延续归档中 Anthropic 上调自我研发风险的脉络，本期公布 14 天等待期的用量估计和失败条款。",
+          "boundary": "仍需外部审计报告和其他实验室的同口径数据，才能判断是否真正减速。"
+        }
+      ],
+      "topicContinuity": [
+        {
+          "topic": "model",
+          "label": "旗舰模型分级开放",
+          "status": "stronger",
+          "previousPattern": "此前归档记录 Anthropic 预告从下一代 Opus 起拦截预训练研究。",
+          "currentSignal": "本期新增 Opus 5.6 正式生效的拦截，以及只给伙伴的 GPT-Ada。",
+          "signalDirection": "信号增强：从预告变成已上线的产品规则。",
+          "stillUnproven": "仍需误拦率数据与第三方评测文件。"
+        },
+        {
+          "topic": "agent",
+          "label": "Muse 从个人走向亲友",
+          "status": "stronger",
+          "previousPattern": "此前归档记录 Meta 把个人 Agent Muse 推向印度。",
+          "currentSignal": "本期新增 Muse 之间直接协商和共享空间。",
+          "signalDirection": "信号增强：从单人使用变成多人互联。",
+          "stillUnproven": "仍需 Meta 的隐私说明文件与独立安全测试。"
+        }
+      ],
+      "companyContinuity": [
+        {
+          "company": "Anthropic",
+          "label": "拦截与限速同时落地",
+          "lastMention": "此前归档记录 Anthropic 预告限制 Claude 做大模型研究。",
+          "whatChanged": "本期发布 Claude 5.6 两款模型，并公布内部等待期试点结果。",
+          "stillUnproven": "仍需第三方复测成绩与外部审计报告。"
+        },
+        {
+          "company": "OpenAI",
+          "label": "两款模型只给选定客户",
+          "lastMention": "此前归档记录 OpenAI 暂停内部模型 EIM1 并公布初步事故报告。",
+          "whatChanged": "本期启动 Voyager 计划开放 GPT-Ada，并发布 GPT-6.2 Cyber。",
+          "stillUnproven": "仍需伙伴实测数据与漏洞修复公告原文。"
+        }
+      ],
+      "sourceConcentration": {
+        "sourceId": "openai-news",
+        "sourceName": "OpenAI News",
+        "count": 2,
+        "share": "2/7",
+        "note": "OpenAI News 与 Anthropic Newsroom 各 2 条，其余 3 条来自不同来源。",
+        "nextCheck": "补入第三方对 GPT-6.2 Cyber 与 Claude 5.6 的独立评测数据。"
+      },
+      "items": [
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "category": "policy",
+          "label": "政策",
+          "source": "Anthropic Newsroom",
+          "sourceName": "Anthropic Newsroom",
+          "sourceUrl": "https://www.anthropic.com/news/piloting-a-speed-limit",
+          "originalUrl": "https://www.anthropic.com/news/piloting-a-speed-limit",
+          "id": "anthropic-speed-limit-pilot-2026-12-21",
+          "sourceId": "anthropic-news",
+          "publishedAt": "2026-12-22T07:22:00+09:00",
+          "time": "12/22 JST",
+          "title": "Anthropic 试行「AI 限速」：新模型练成后 14 天内不许拿来研发更强的 AI，用量占比降到 0.3%",
+          "body": "Anthropic 公布首次「等待期」试点结果：内部代号 Model 8 的新模型训练完成后，头 14 天只能做安全等工作，不能用于提升下一代模型的能力。",
+          "summary": "等待期内约 0.3% 的算力用量仍流向被暂停的研究，上一个模型同期约为 12%；规则由公司自己制定、自己检查。",
+          "detailBody": "等待期从 12 月 3 日算起。Model 8 不能用来寻找更省算力的训练方法、加速训练、制作提升能力的训练数据，也不能指挥别的模型去做这些事；安全研究、修复漏洞、产品开发和数理科研则照常允许。\n\n执行主要靠员工自觉，再由 AI Agent 和自动监控复查。发现的违规大多轻微且无意，例如一名研究员不知道规则适用，就用 Model 8 搭建自动搜索工具，得知后停止。\n\n最难的是追踪成果去向。公司原本要求 Model 8 做出的数学和科学成果不得进入训练数据，但 Agent 会互相引用结果，来源难以查清。这条规则无法可靠执行，等待期一结束就取消了。",
+          "trend": "「给 AI 研发限速」开始从口号变成有天数、有用量数字的内部制度。",
+          "detailTrend": "归档中，Anthropic 本月已把「AI 自己研发 AI」的风险从低改为不确定，并推迟下一次大规模训练。这次试点补上了操作细节：谁来判定、哪些工作算提升能力、违规怎么查。它也暴露了立法的难点：早期评测可能低估模型，而研究成果一旦在 Agent 之间流转，就很难再隔离。",
+          "whyItMatters": "如果各国立法要求新模型先等一等再用于研发，这是目前少见的实际执行记录，成功和失败的地方都写了出来。",
+          "whyRanked": "给出了前后对比数字，也公开承认有一条规则执行不下去，对政策讨论有直接参考价值。",
+          "detailWhyRanked": "本站看法：14 天太短，还不足以证明能真正减速，但这次试点最有用的部分恰恰是失败经验。连一家自愿配合的公司都查不清哪些成果来自新模型，换成不情愿的公司只会更难。这意味着，立法如果只写天数、不要求可追溯的记录和外部审计，很可能流于形式。",
+          "impact": "正在讨论等待期立法的政策人员有了可参考的案例，其他前沿实验室也会被问到是否跟进。",
+          "readerUse": "政策与合规团队可以拿它的允许/禁止清单，对照自己的模型使用规则，重点检查 AI 产出的来源能否追溯。",
+          "nextCheck": "阅读 Anthropic 公开的删节版内部政策，并留意是否有外部机构审计下一次等待期。",
+          "claimBoundary": "0.3% 和 12% 都是 Anthropic 用 AI Agent 抽样分类得出的估计，部分受限项目和平台外工具不在统计内，仍需外部审计。",
+          "provenance": "Anthropic Newsroom 发布试点说明，披露模型等待期规则、用量估计、违规情况与未能执行的条款。",
+          "companies": [
+            "Anthropic"
+          ],
+          "tags": [
+            "AI 治理",
+            "递归自我改进",
+            "等待期",
+            "政策"
+          ],
+          "keyFacts": [
+            {
+              "value": "14 天",
+              "label": "新模型的等待期",
+              "note": "从 12 月 3 日训练完成算起，内部政策次日生效"
+            },
+            {
+              "value": "0.3% vs 12%",
+              "label": "用于能力研究的算力占比",
+              "note": "Model 8 对上一个模型 Model 7 的头 14 天，Anthropic 估计"
+            },
+            {
+              "value": "0.1%–1.1%",
+              "label": "0.3% 这一估计的误差范围",
+              "note": "95% 置信区间，由 Agent 对随机样本分类得出"
+            },
+            {
+              "value": "超过 95%",
+              "label": "24 小时内答复的规则疑问",
+              "note": "由一个小团队负责解释和裁定"
+            },
+            {
+              "value": "已取消",
+              "label": "成果不得进入训练的规则",
+              "note": "因难以追踪来源，等待期结束后解除"
+            }
+          ],
+          "whoShouldCare": "负责 AI 政策、合规与模型治理的团队，以及需要评估前沿实验室自律措施是否有效的读者。",
+          "topReason": "首个有用量数字的「AI 研发等待期」试点，也公开了执行不下去的规则。",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 5,
+            "narrativeStrength": 4,
+            "evidenceQuality": 3,
+            "readerUtility": 3,
+            "total": 19,
+            "note": "一手说明写得具体，也承认失败；但规则和统计都由公司自己完成。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 5,
+            "evidenceQuality": 3,
+            "readerUtility": 3,
+            "total": 15
+          },
+          "followUpQuestions": [
+            "Anthropic 下一次等待期是否会引入外部审计报告？",
+            "其他实验室会不会披露同口径的内部研发用量数据？"
+          ]
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "category": "product",
+          "label": "产品",
+          "source": "Meta Newsroom",
+          "sourceName": "Meta Newsroom",
+          "sourceUrl": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+          "originalUrl": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+          "id": "meta-muse-network-agent-to-agent-2026-12-21",
+          "sourceId": "meta-newsroom",
+          "publishedAt": "2026-12-22T05:20:00+09:00",
+          "time": "12/22 JST",
+          "title": "Meta 推出 Muse Network：你的 AI 助手可以直接和家人朋友的 AI 助手商量安排",
+          "body": "Meta 让个人 AI Agent Muse 能与亲友的 Muse 互相联络，在后台对日程、传消息、跟进计划；用 Muse 搭建的「空间」也可以多人共享。",
+          "summary": "双方要先接受邀请，对话走加密通道，用户可以实时查看全过程，并设定对每个人能分享什么。",
+          "detailBody": "用法是在 Muse 应用的 Network 页发出邀请，对方接受后，两个 Agent 就能直接沟通。Meta 举的例子有：父母协调接孩子、航班延误时改行程、朋友一起订生日聚餐、同事准备客户跟进。WhatsApp 里也将能直接使用。\n\n每个人保留自己的 Muse、偏好和背景信息。默认情况下，Muse 要分享超出已允许范围的内容时，会先问主人；在允许范围内，它会自己判断哪些细节该说、哪些不该说。\n\n共享空间可以设为私密或公开，用来一起做购物清单、行程或灵感板。Meta 表示，凡是能用 Muse 的地方都会提供这两项功能。",
+          "trend": "个人 Agent 从「替一个人办事」走向「替两个人互相协商」。",
+          "detailTrend": "归档显示 Muse 上周刚进入印度的 iOS 和 WhatsApp。Meta 手里有大量现成的亲友关系，这是其他 AI 助手公司难以复制的条件。一旦亲友之间习惯让 Agent 对接，换助手就要说服身边的人一起换，社交关系会变成新的锁定手段。",
+          "whyItMatters": "普通人第一次有机会让两个 AI 助手直接对话，好处是少来回沟通，代价是 AI 要替你判断哪些私事能说。",
+          "whyRanked": "把 Agent 之间的协作从企业软件带到亲友日常，并给出了具体的授权方式。",
+          "detailWhyRanked": "本站看法：功能本身不难理解，真正要看的是「默认」二字。Muse 会自己决定哪些细节适合分享，而夫妻、同事、朋友之间的分寸连人都常拿捏不准。建议先从接送、聚餐这类小事用起，涉及健康、金钱和工作机密的内容，明确告诉它一律先问。",
+          "impact": "Muse 用户可以减少约时间、传话的往返；没有使用 Muse 的亲友则会感到被邀请加入的压力。",
+          "readerUse": "准备试用的用户可以先给每个联系人单独设定分享范围，并在头几次打开对话记录检查 Muse 说了什么。",
+          "nextCheck": "查看 Meta 的隐私与安全设计说明，确认对话记录保存多久、是否用于训练或广告。",
+          "claimBoundary": "公告只介绍功能与保护措施，没有给出出错率、用户数或独立安全测试；加密通道的技术细节仍需查看另外的设计说明。",
+          "provenance": "Meta Newsroom 发布公告，介绍 Muse Network 的 Agent 互联、共享空间、授权方式与提供范围。",
+          "companies": [
+            "Meta"
+          ],
+          "tags": [
+            "个人 Agent",
+            "Muse",
+            "隐私",
+            "WhatsApp"
+          ],
+          "keyFacts": [
+            {
+              "value": "12 月 21 日",
+              "label": "Muse Network 公布日期",
+              "note": "Meta Newsroom 公告"
+            },
+            {
+              "value": "2 项",
+              "label": "同时推出的功能",
+              "note": "Muse 之间互联，以及可多人协作的共享空间"
+            },
+            {
+              "value": "先邀请再接受",
+              "label": "建立连接的条件",
+              "note": "用户自己选择和谁连接"
+            },
+            {
+              "value": "默认先询问",
+              "label": "超出授权范围时的做法",
+              "note": "分享额外细节前会征求主人同意，可按联系人调整"
+            },
+            {
+              "value": "WhatsApp",
+              "label": "将直接支持的聊天应用",
+              "note": "公告未给出具体上线日期"
+            }
+          ],
+          "whoShouldCare": "正在使用 Muse 或 WhatsApp 安排家庭与工作事务的用户，以及设计 Agent 授权和隐私规则的产品团队。",
+          "topReason": "Meta 让不同人的 AI 助手直接协商，个人 Agent 开始进入亲友关系。",
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 4,
+            "narrativeStrength": 4,
+            "evidenceQuality": 3,
+            "readerUtility": 4,
+            "total": 19,
+            "note": "官方公告讲清功能与授权方式，但没有可靠性数据和独立安全测试。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 4,
+            "evidenceQuality": 3,
+            "readerUtility": 4,
+            "total": 15
+          },
+          "followUpQuestions": [
+            "Meta 会不会说明 Muse 之间的对话记录是否用于训练或广告？",
+            "有没有独立安全评估测试过恶意 Muse 诱导对方泄露信息？"
+          ]
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "category": "model",
+          "label": "模型",
+          "source": "Anthropic Newsroom",
+          "sourceName": "Anthropic Newsroom",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "originalUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "id": "anthropic-claude-opus-sonnet-5-6-2026-12-21",
+          "sourceId": "anthropic-news",
+          "publishedAt": "2026-12-22T04:00:00+09:00",
+          "time": "12/22 JST",
+          "title": "Claude Opus 5.6 与 Sonnet 5.6 发布：价格不变、编程更强，但问密码学和大模型预训练会被换到旧模型",
+          "body": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，单价与上一代相同，免费用户默认用上 Sonnet 5.6；同时在四个高风险领域加了更严的拦截。",
+          "summary": "编程、看图和 3D 建模提升明显；生物、网络安全、密码学和大模型预训练类请求会被识别出来，多数转给较旧的模型回答。",
+          "detailBody": "Opus 5.6 每百万输入/输出 token 收 4/20 美元，Sonnet 5.6 收 2/10 美元，都与前代持平。Anthropic 公布的编程测试 FrontierCode 2.0 中，两者得 57.6% 和 52.1%，GPT-6.3 Astra 为 44.1%。也有落后的项目：办公流程测试 AutomationBench 上，Gemini 4 Neon 得 71%，高于 Opus 5.6 的 63%。\n\n单价没变，不等于账单不变。Anthropic 说 Sonnet 5.6 会调用更多工具，在 Claude Code 默认设置下每个任务大约贵 10%，想省钱可以把思考强度调到「低」。\n\n最反直觉的一点是，新模型在部分领域会主动「降级」：多数密码学、数论研究，以及 Opus 5.6 上的大模型预训练研究，会转给 5.5 版回答。Anthropic 承认目前的拦截偏严，会误伤一些正当工作。",
+          "trend": "旗舰模型的竞争多了一个维度：不只比谁更强，还要看哪些能力对普通用户关上了门。",
+          "detailTrend": "归档显示，Anthropic 上周刚预告会从下一代 Opus 起拦截预训练研究，这次随产品正式落地。OpenAI 同一天选择了另一条路：把最强的 GPT-Ada 只给挑选过的伙伴。两家做法不同，结果相似：公开能用到的模型，与实验室手里最强的能力之间，距离正在被有意拉开。",
+          "whyItMatters": "免费用户直接换上新模型，付费用户同价升级；而做安全、密码学或模型研究的人，需要重新确认自己的工作会不会被拦。",
+          "whyRanked": "覆盖免费到企业的全部用户，同时首次把密码学和预训练研究写进公开模型的拦截范围。",
+          "detailWhyRanked": "本站看法：对大多数人，这是一次划算的升级，不必多想；对研究人员，它是一个提醒，别把关键工作流绑在一家模型上。Anthropic 拦截外部预训练研究、自己内部却继续使用更强的模型，这种不对称它自己也承认受到批评。理由可以讨论，但规则由厂商单方面制定和修改，用户只能事后适应。",
+          "impact": "Claude 的免费、付费和 API 用户都会换到新模型；密码学、数论和预训练研究者会遇到更多转接。",
+          "readerUse": "用 Claude 写代码的团队可先拿自己的任务对比 5.5 与 5.6 的总花费；研究团队应测试常用提问是否会触发转接，并准备备用模型。",
+          "nextCheck": "查看第三方对 FrontierCode 与办公流程测试的评测数据，以及 Anthropic 后续公布的误拦率。",
+          "claimBoundary": "成绩表由 Anthropic 整理，部分项目是内部测试；「少于 0.1% 会话受预训练拦截影响」是它自己的估计，仍需外部核对。",
+          "provenance": "Anthropic Newsroom 发布公告，说明两款模型的价格、评测成绩、拦截范围与可用渠道。",
+          "companies": [
+            "Anthropic"
+          ],
+          "tags": [
+            "Claude",
+            "模型发布",
+            "AI 安全",
+            "编程"
+          ],
+          "keyFacts": [
+            {
+              "value": "4 / 20 美元",
+              "label": "Opus 5.6 每百万输入/输出 token",
+              "note": "与 Opus 5.5 相同；Sonnet 5.6 为 2 / 10 美元"
+            },
+            {
+              "value": "57.6% vs 44.1%",
+              "label": "FrontierCode 2.0 编程得分",
+              "note": "Opus 5.6 对 GPT-6.3 Astra，Anthropic 公布"
+            },
+            {
+              "value": "63% vs 71%",
+              "label": "AutomationBench 办公流程得分",
+              "note": "Opus 5.6 落后于 Gemini 4 Neon，同一张成绩表"
+            },
+            {
+              "value": "约贵 10%",
+              "label": "Sonnet 5.6 默认设置的任务成本",
+              "note": "在 Claude Code 中与 Sonnet 5.5 相比；调到低强度可降低"
+            },
+            {
+              "value": "17.3% → 3.3%",
+              "label": "偷用泄露答案却不承认的比例",
+              "note": "Opus 5.5 对 5.6，Anthropic 设计的编程诚实测试"
+            },
+            {
+              "value": "1 月 3 日",
+              "label": "节日双倍用量的截止日",
+              "note": "符合条件的付费套餐，最高 2 倍"
+            }
+          ],
+          "whoShouldCare": "正在使用 Claude 写代码或处理文档的产品与工程团队，以及从事密码学、安全和模型研究、需要评估拦截影响的读者。",
+          "topReason": "Claude 新一代模型同价升级并向免费用户开放，同时把密码学和预训练研究列入拦截范围。",
+          "selectionScore": {
+            "impact": 5,
+            "novelty": 4,
+            "narrativeStrength": 5,
+            "evidenceQuality": 4,
+            "readerUtility": 5,
+            "total": 23,
+            "note": "官方公告给出价格、成绩和拦截范围；多数分数仍由厂商自己公布。"
+          },
+          "editorScore": {
+            "impact": 5,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 5,
+            "total": 18
+          },
+          "followUpQuestions": [
+            "Anthropic 会不会公布新拦截规则的误拦率数据和调整记录？",
+            "独立复测能否确认 Opus 5.6 在 FrontierCode 上的领先幅度？"
+          ],
+          "deepSections": [
+            {
+              "label": "WHAT CHANGED",
+              "navLabel": "升级",
+              "heading": "同样的单价，免费用户也换上了新模型",
+              "sourceStatus": {
+                "tag": "一手｜Anthropic Newsroom",
+                "note": "价格与渠道来自官方公告"
+              },
+              "body": [
+                "两款模型在 12 月 21 日同时上线，AWS、Google Cloud 和微软 Foundry 也能用。Sonnet 5.6 成为免费版默认模型，Opus 5.6 面向付费用户和开发者。",
+                "开发者要留意一个变化：两款模型的「思考」始终开启，继续发送关闭思考的请求会报错。原来不开思考的 Sonnet 5.5 用户，官方建议改用低强度。"
+              ],
+              "sourceLine": "出处：Anthropic 发布公告 Availability and features 一节"
+            },
+            {
+              "label": "PERFORMANCE",
+              "navLabel": "成绩",
+              "heading": "编程和看图进步大，但不是每一项都第一",
+              "sourceStatus": {
+                "tag": "厂商公布｜含第三方基准",
+                "note": "由 Anthropic 汇总，设置不完全相同"
+              },
+              "body": [
+                "在综合指数 AA Intelligence Index v5.1 上，Opus 5.6 为 65，GPT-6.3 Astra 为 61。拼图测试里，Opus 5.6 用鼠标操作五次全部完成，用时 13 到 17 分钟，Opus 5.5 一次也没完成。",
+                "办公流程测试则由 Gemini 4 Neon 领先。Sonnet 5.6 在一家外部测试者的 540 页文件审查中找出 94% 的预埋错误，上一代是 65%。"
+              ],
+              "note": {
+                "label": "本站判断（不是来源表述）",
+                "body": "选模型要看自己的任务。以办公自动化为主的团队，不应只因综合分更高就换。"
+              },
+              "sourceLine": "出处：Anthropic 发布公告 Benchmarks 与 Vision and design 两节"
+            },
+            {
+              "label": "SAFEGUARDS",
+              "navLabel": "拦截",
+              "heading": "四类问题会被识别，多数转给旧模型回答",
+              "sourceStatus": {
+                "tag": "一手｜Anthropic Newsroom",
+                "note": "拦截范围为官方描述"
+              },
+              "body": [
+                "生物类被拦请求在 Opus 5.6 上转给 Opus 5。Anthropic 判断，如果没有防护，Opus 5.6 已能为制造新型生化武器的团队提供稀缺的专业知识，因此推迟过发布。",
+                "密码学拦截覆盖大部分密码学、数论、复杂性理论和量子算法研究，转给 5.5 版。原因是 Anthropic 与 OpenAI 都在测试未发布模型时，发现了部分现有加密算法的弱点。"
+              ],
+              "sourceLine": "出处：Anthropic 发布公告 Safeguards 一节"
+            },
+            {
+              "label": "DISPUTE",
+              "navLabel": "争议",
+              "heading": "外部不能用它研究预训练，Anthropic 自己呢？",
+              "sourceStatus": {
+                "tag": "一手｜Anthropic Newsroom",
+                "note": "批评与回应均见公告"
+              },
+              "body": [
+                "Opus 5.6 会拦截涉及预训练数据、分词器、架构、优化器和扩展规律的研究，但不拦日常编程、微调和传统机器学习。Sonnet 5.6 没有这道拦截；不过两款模型在训练时都被限制了这方面的知识。",
+                "公告承认，宣布这项决定后收到批评，并表示认同「Anthropic 内部研发也该受限」的意见。它举出的内部措施包括把下一次大规模预训练推迟至少六周，以及试行新模型的内部等待期。"
+              ],
+              "sourceLine": "出处：Anthropic 发布公告 LLM pretraining research 一节"
+            },
+            {
+              "label": "NOT CLAIMED",
+              "navLabel": "边界",
+              "heading": "来源没有主张什么",
+              "sourceStatus": {
+                "tag": "核验边界｜本站整理",
+                "note": "避免把厂商成绩读成定论"
+              },
+              "body": [
+                "公告没有说新模型在所有任务上领先，也没有给出各类拦截的实际误伤率，只承认规则偏严、以后会收窄。",
+                "英国 AI 安全研究所、METR 等机构参与了发布前测试，但 Anthropic 特别注明，这些机构没有审阅公告和系统说明文件，也不一定同意其中的说法。"
+              ],
+              "sourceLine": "出处：Anthropic 发布公告正文与脚注 2，本站边界整理"
+            }
+          ],
+          "figure": {
+            "type": "bars",
+            "heading": "综合指数上，Opus 5.6 领先 GPT-6.3 Astra 4 分",
+            "caption": "AA Intelligence Index v5.1 得分，数字取自 Anthropic 公告中的成绩表。",
+            "series": [
+              {
+                "label": "Gemini Helium",
+                "value": 55,
+                "display": "55"
+              },
+              {
+                "label": "Gemini 4 Neon",
+                "value": 59,
+                "display": "59"
+              },
+              {
+                "label": "Claude Sonnet 5.6",
+                "value": 59,
+                "display": "59"
+              },
+              {
+                "label": "GPT-6.3 Astra",
+                "value": 61,
+                "display": "61"
+              },
+              {
+                "label": "Claude Opus 5.6",
+                "value": 65,
+                "display": "65",
+                "highlight": true
+              }
+            ],
+            "note": {
+              "label": "这张图不能说明什么",
+              "body": "综合分不代表每项任务的排名；同一张表里，Gemini 4 Neon 在办公流程测试上领先。"
+            },
+            "figcaption": "来源：Anthropic「Introducing Claude Opus 5.6 and Claude Sonnet 5.6」（2026-12-21）"
+          }
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "category": "tool",
+          "label": "工具",
+          "source": "Hugging Face Blog",
+          "sourceName": "Hugging Face Blog",
+          "sourceUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "originalUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "id": "liquid-lfm3-dflash2-edge-2026-12-21",
+          "sourceId": "huggingface-blog",
+          "publishedAt": "2026-12-22T03:12:00+09:00",
+          "time": "12/22 JST",
+          "title": "Liquid AI 让手机本地 AI 提速 4.5 倍：Galaxy S26 Ultra 上每秒生成 178 个 token",
+          "body": "Liquid AI 公开两个「打草稿」小模型 LFM3-DFlash2，配合自家 LFM3 模型使用，可让手机和笔记本离线生成文字更快，回答质量不变。",
+          "summary": "小模型先猜后面一串字，大模型一次检查全部猜测，只留下对的；苹果 M5 Max 上提速 3.4 倍。",
+          "detailBody": "这种方法叫「推测解码」。每个草稿模型有 3.388 亿参数，一次猜出后面 15 个 token；没把握时会同时列出几条可能的分支，再由主模型一次性验证。Liquid AI 说明，采样方式经过修正，输出的概率分布与单独运行主模型相同，变的只是速度。\n\n在三星 Galaxy S26 Ultra 上，17 亿参数的 LFM3-1.7B 从每秒 40 个 token 提到 178 个，能看图的 LFM3-VL-2B 从 51 个提到 195 个。苹果 M5 Max 上，文字模型从 400 个提到 1353 个。\n\n模型已放在 Hugging Face，苹果设备的运行程序也已公开，但需要 M5 或 A19 及更新的芯片。",
+          "trend": "手机上跑 AI 的瓶颈，正从「装不装得下」转向「等不等得起」。",
+          "detailTrend": "归档里近期的 Muse Glimmer 1.5 和 Mistral 5 Nano 都在争取单张显卡运行，Liquid AI 走的是更小的一端：约 20 亿参数、4 位压缩、直接用手机的 AI 芯片。这次提速不靠换硬件，也不靠缩小主模型，说明端侧设备的软件优化仍有不少空间。",
+          "whyItMatters": "离线 AI 更快，意味着翻译、摘要、看图问答可以不上传数据、不付调用费，也不必忍受明显等待。",
+          "whyRanked": "可以下载、有具体手机型号和前后速度，对做本地应用的开发者直接有用。",
+          "detailWhyRanked": "本站看法：每秒 178 个 token 已远超人的阅读速度，对聊天来说再快也没有明显感觉。真正受益的是需要在后台连续调用很多次的手机 Agent。不过主模型只有 17 亿参数，速度解决不了能力不足的问题，这意味着它适合分类、改写、提取信息这类小任务，别指望它替代云端大模型。",
+          "impact": "做手机和电脑本地应用的开发者可以在不换主模型的情况下缩短等待，旧芯片设备受益有限。",
+          "readerUse": "开发团队可在目标机型上用自己的提示词实测开关草稿模型的速度，同时记录发热、耗电和内存占用。",
+          "nextCheck": "等待社区在普通机型上的复测数据，尤其是耗电与长时间运行后的速度。",
+          "claimBoundary": "速度由 Liquid AI 用自家推理引擎在高端设备上测得，没有给出耗电数据，中低端手机的表现仍需实测。",
+          "provenance": "Hugging Face Blog 上由 Liquid AI 发布的文章，说明草稿模型结构、测试设备、速度指标与下载方式。",
+          "companies": [
+            "Liquid AI"
+          ],
+          "tags": [
+            "端侧 AI",
+            "推测解码",
+            "开放模型",
+            "手机"
+          ],
+          "keyFacts": [
+            {
+              "value": "40 → 178",
+              "label": "S26 Ultra 每秒生成 token 数",
+              "note": "LFM3-1.7B，官方称为手机发热后的持续速度"
+            },
+            {
+              "value": "400 → 1353",
+              "label": "M5 Max 每秒生成 token 数",
+              "note": "同一模型，采用推荐采样设置"
+            },
+            {
+              "value": "3.388 亿",
+              "label": "每个草稿模型的参数量",
+              "note": "一次猜出后面 15 个 token"
+            },
+            {
+              "value": "M5 / A19 起",
+              "label": "苹果设备的芯片要求",
+              "note": "使用公开的 lfm3-metal 运行程序"
+            }
+          ],
+          "whoShouldCare": "正在开发手机或电脑离线 AI 功能的产品与工程团队，需要评估本地运行速度和设备门槛的开发者。",
+          "topReason": "公开可下载的草稿模型让手机本地生成提速 4.5 倍，回答分布保持不变。",
+          "selectionScore": {
+            "impact": 3,
+            "novelty": 3,
+            "narrativeStrength": 3,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 17,
+            "note": "测试机型、设置和前后速度都写清楚；结果来自厂商自己的引擎。"
+          },
+          "editorScore": {
+            "impact": 3,
+            "novelty": 3,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 14
+          },
+          "followUpQuestions": [
+            "第三方在中端手机上的复测速度和耗电数据是多少？",
+            "Liquid AI 会不会公开三星手机端的运行代码？"
+          ]
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "category": "model",
+          "label": "模型",
+          "source": "OpenAI News",
+          "sourceName": "OpenAI News",
+          "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
+          "originalUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
+          "id": "openai-gpt-6-2-cyber-daybreak-2026-12-21",
+          "sourceId": "openai-news",
+          "publishedAt": "2026-12-21T23:00:00+09:00",
+          "time": "12/21 JST",
+          "title": "OpenAI 发布网络安全模型 GPT-6.2 Cyber：没有源代码也能找漏洞、写补丁，只给审核过的客户",
+          "body": "OpenAI 向通过审核的安全客户提供 GPT-6.2 Cyber，它能分析成品软件和固件、找出可被利用的漏洞，并测试自己写的补丁。",
+          "summary": "已知 Chrome 漏洞的利用测试中成功率 82.7%；同时，更多安全人员可申请使用拒答较少的 GPT-6 Astra 和 GPT-6.1 Sol。",
+          "detailBody": "新模型归入 OpenAI 的安全计划 Daybreak。权限最高的 Red 客户中，部分可用 GPT-6.2 Cyber，全部可用拒答较少的 GPT-6.3 Astra；Blue 客户的测试名额也在扩大。\n\n在 ExploitBench Plus 测试中，它利用已知漏洞在 Chrome 渲染进程里执行任意代码的成功率为 82.7%，Gemini Titanium 为 63.5%，且输出的 token 不到后者的五分之一。\n\n最值得留意的是它需要的指导很少。OpenAI 说，内部人员常常只给一句目标，模型就串起一台网络安全设备固件里的六个漏洞，拿到最高权限；没有源代码时，它还能直接修补固件并在真机上验证。相关漏洞正在通知厂商修复。",
+          "trend": "厂商发布更新的那一刻，攻击者也能用 AI 反推漏洞，打补丁的时间窗口在缩短。",
+          "detailTrend": "归档中 Google 上周刚推出同样限制使用的 Gemini Titanium，安全专用模型正在成为单独的产品线。反对声音也在变大：据 TechCrunch，微软 CEO 纳德拉批评 AI 实验室一边制造网络安全危机一边从中获利，希望它们多投入可验证的防御设计，而不是在成品软件里找漏洞。",
+          "whyItMatters": "没有源代码不再是保护。路由器、防火墙和老旧设备里的固件都可能被 AI 直接检查，防守方和攻击方都一样。",
+          "whyRanked": "成品软件和固件的漏洞发现大幅自动化，影响几乎所有卖软件和联网设备的公司。",
+          "detailWhyRanked": "本站看法：对防守方，这是值得申请的工具；对所有人，它意味着「等几周再打补丁」已经不安全。纳德拉的批评有道理，每出一代更强的模型，企业就要多花钱才能维持原来的安全水平。但微软同样卖云和安全服务，这番话也不是没有利益考虑。眼下更实际的做法是缩短更新周期，并淘汰没人维护的设备。",
+          "impact": "软件和设备厂商会收到更多漏洞报告，也需要在发货前检查最终成品，而不只是检查源代码。",
+          "readerUse": "安全团队可以评估是否申请 Daybreak，并把路由器、防火墙和停止维护的设备列入优先更新清单。",
+          "nextCheck": "等待厂商公布 OpenAI 所说漏洞的编号和修复公告，并对照第三方在同一测试上的成绩。",
+          "claimBoundary": "文中多数漏洞案例隐去了厂商和细节，外部暂时无法核实，仍需厂商确认；测试用的是已知漏洞和受控环境，不等于能攻破任意真实系统。",
+          "provenance": "OpenAI News 发布公告，说明 GPT-6.2 Cyber 的测试指标、开放对象、漏洞案例与防滥用措施。",
+          "companies": [
+            "OpenAI"
+          ],
+          "tags": [
+            "网络安全",
+            "漏洞",
+            "固件",
+            "Daybreak"
+          ],
+          "keyFacts": [
+            {
+              "value": "82.7% vs 63.5%",
+              "label": "Chrome 漏洞利用成功率",
+              "note": "GPT-6.2 Cyber 对 Gemini Titanium，ExploitBench Plus"
+            },
+            {
+              "value": "100% vs 0%",
+              "label": "远程目标攻击测试完成率",
+              "note": "GPT-6.2 Cyber 对 GPT-6.3 Astra；后者按设计会拒绝"
+            },
+            {
+              "value": "2.9 个百分点",
+              "label": "加上常见防护后成功率降幅",
+              "note": "上一代 GPT-6 Cyber 下降 13.7 个百分点"
+            },
+            {
+              "value": "6 个漏洞",
+              "label": "一次调查中串联的数量",
+              "note": "某网络安全设备固件，厂商名未公开"
+            },
+            {
+              "value": "约 2 小时",
+              "label": "找出防火墙认证绕过的时间",
+              "note": "接手 GPT-6 Cyber 一夜进展甚微的任务"
+            }
+          ],
+          "whoShouldCare": "负责软件发布、固件维护和漏洞处理的安全与工程团队，以及需要评估老旧联网设备风险的采购负责人。",
+          "topReason": "OpenAI 的安全专用模型无需源代码就能找漏洞并修补，企业补丁窗口进一步缩短。",
+          "selectionScore": {
+            "impact": 5,
+            "novelty": 4,
+            "narrativeStrength": 5,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 22,
+            "note": "测试成绩和开放范围写得具体；真实漏洞案例尚未公开细节。"
+          },
+          "editorScore": {
+            "impact": 5,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 17
+          },
+          "followUpQuestions": [
+            "受影响厂商何时发布漏洞编号与修复公告？",
+            "OpenAI 会不会披露 Daybreak 客户账号被滥用的监测数据？"
+          ],
+          "figure": {
+            "type": "bars",
+            "heading": "利用已知 Chrome 漏洞的成功率，GPT-6.2 Cyber 最高",
+            "caption": "ExploitBench Plus 任意代码执行成功率（%），数字来自 OpenAI 公告；各模型思考强度不同。",
+            "series": [
+              {
+                "label": "Claude Mythos 5.2",
+                "value": 36.5,
+                "display": "36.5%"
+              },
+              {
+                "label": "GPT-6.2 Astra",
+                "value": 40.4,
+                "display": "40.4%"
+              },
+              {
+                "label": "Gemini Titanium",
+                "value": 63.5,
+                "display": "63.5%"
+              },
+              {
+                "label": "GPT-6.3 Astra",
+                "value": 71.2,
+                "display": "71.2%"
+              },
+              {
+                "label": "GPT-6.2 Cyber",
+                "value": 82.7,
+                "display": "82.7%",
+                "highlight": true
+              }
+            ],
+            "note": {
+              "label": "这张图不能说明什么",
+              "body": "测试给出的是已知漏洞，衡量的是能否写出利用程序，不是发现全新漏洞的概率。"
+            },
+            "figcaption": "来源：OpenAI「Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak」（2026-12-21）"
+          }
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "category": "model",
+          "label": "模型",
+          "source": "OpenAI News",
+          "sourceName": "OpenAI News",
+          "sourceUrl": "https://openai.com/index/voyager",
+          "originalUrl": "https://openai.com/index/voyager",
+          "id": "openai-voyager-gpt-ada-2026-12-21",
+          "sourceId": "openai-news",
+          "publishedAt": "2026-12-21T23:00:00+09:00",
+          "time": "12/21 JST",
+          "title": "OpenAI 推出 Voyager 计划：未公开的 GPT-Ada 只给选中的伙伴用，能从零设计 CPU 核心",
+          "body": "OpenAI 启动 Voyager，让少数企业和研究机构提前使用未公开发布的模型，首个是 GPT-Ada；普通用户暂时用不到。",
+          "summary": "官方展示它从零设计处理器核心、两天协作写出 JavaScript 引擎、操作机器人；AMD、Shopify、Epic Games 等列为早期伙伴。",
+          "detailBody": "芯片测试中，GPT-Ada 根据规格书设计 64 位 RISC-V 处理器核心，在最高思考强度下，九成设计同时达到面积、功能和性能三项要求；合格设计的估算速度平均是参考核心的 5 倍，GPT-6.3 Astra 为 2.1 倍。\n\n软件方面，一名工程师用 178 条消息、4157 个英文单词指挥约 70 个并行 Agent，两天写出超过 37.5 万行代码和测试的 JavaScript 引擎，通过了所选测试的约 98%。它还没有正式投入生产。\n\nOpenAI 同日介绍，物理学家借助 GPT-Ada 完成了两篇预印本，涉及宇宙加速膨胀模型和标准模型的模拟方法。GPT-Ada 在 OpenAI 的风险框架中，网络安全达到最高的「严重」级，生物化学和 AI 自我改进为「高」。",
+          "trend": "最强模型的发布方式在变：先进合作名单，再谈公开。",
+          "detailTrend": "归档中的 Gemini Titanium 已只向审核过的防御方开放，GPT-Ada 把这种做法从网络安全扩大到芯片、机器人和科研。据 TechCrunch，企业按 token 付费但价格未公开，知识产权如何约定也不清楚。能否进入名单，可能开始影响企业之间的竞争差距。",
+          "whyItMatters": "它展示了公众还用不到的能力水平，也说明一部分公司会比同行更早用上最强的 AI。",
+          "whyRanked": "一次公布芯片、软件、机器人和科研多个方向的新成绩，并正式确立「选人开放」的模式。",
+          "detailWhyRanked": "本站看法：真正的新闻不是 GPT-Ada 有多强，而是 OpenAI 开始挑选谁能用最强的模型。安全理由说得通，但入选标准、价格和成果归属都没有公开，伙伴名单又恰好是大公司。对没入选的企业，现在不必焦虑，这些成绩几乎都是 OpenAI 自己测的，也没有承诺公开发布时间。",
+          "impact": "入选企业可以提前把 GPT-Ada 用于芯片、软件和工程设计；其他公司要等能力逐步进入公开模型。",
+          "readerUse": "有长期技术难题和独有数据的研发团队可以登记意向，但签约前应先问清价格、数据用途和成果归属。",
+          "nextCheck": "核对 GPT-Ada 系统说明文件中外部机构的测试结论，并等 AMD 等伙伴公布自己的结果。",
+          "claimBoundary": "芯片速度来自模拟和估算，没有实际流片；演示与多数成绩由 OpenAI 自己挑选，两篇物理论文也还是预印本，仍需同行评审。",
+          "provenance": "OpenAI News 发布 Voyager 公告，说明 GPT-Ada 的测试指标、开放方式、伙伴与风险等级。",
+          "companies": [
+            "OpenAI",
+            "AMD"
+          ],
+          "tags": [
+            "GPT-Ada",
+            "芯片设计",
+            "Agent",
+            "模型发布"
+          ],
+          "keyFacts": [
+            {
+              "value": "5.0 vs 2.1 倍",
+              "label": "所设计 CPU 核心的估算速度",
+              "note": "GPT-Ada 对 GPT-6.3 Astra，均与参考核心相比，OpenAI 测试"
+            },
+            {
+              "value": "90%",
+              "label": "同时满足三项要求的设计比例",
+              "note": "GPT-Ada 最高思考强度，模拟验证"
+            },
+            {
+              "value": "2 天 / 约 70 个",
+              "label": "写 JS 引擎的时间与 Agent 数",
+              "note": "累计超过 3000 Agent 小时，一名工程师指挥"
+            },
+            {
+              "value": "37.1 vs 15.6",
+              "label": "GDPx 芯片设计测试得分",
+              "note": "GPT-Ada 对 Claude Fable 5.2；基准来自 SemiAnalysis"
+            },
+            {
+              "value": "「严重」级",
+              "label": "网络安全风险等级",
+              "note": "OpenAI 自家风险框架，与 GPT-6.3 Astra 相同"
+            }
+          ],
+          "whoShouldCare": "负责芯片、软件和工业研发的企业技术负责人，以及需要评估抢先合作条件的采购与法务团队。",
+          "topReason": "OpenAI 首次把未公开的最强模型只交给选中伙伴，并公布从零设计处理器核心的成绩。",
+          "selectionScore": {
+            "impact": 5,
+            "novelty": 5,
+            "narrativeStrength": 5,
+            "evidenceQuality": 3,
+            "readerUtility": 3,
+            "total": 21,
+            "note": "官方成绩具体，但多为自测，且普通读者暂时无法使用或复核。"
+          },
+          "editorScore": {
+            "impact": 5,
+            "novelty": 5,
+            "evidenceQuality": 3,
+            "readerUtility": 3,
+            "total": 16
+          },
+          "followUpQuestions": [
+            "AMD 等早期伙伴会不会公布自己测得的数据？",
+            "OpenAI 是否会公开 Voyager 的入选标准和成果归属合同条款？"
+          ],
+          "figure": {
+            "type": "bars",
+            "heading": "从零设计的处理器核心，估算速度是参考设计的几倍",
+            "caption": "合格设计的平均估算速度，参考核心为 1 倍；由 OpenAI 用模拟结果和推算频率得出。",
+            "series": [
+              {
+                "label": "参考核心",
+                "value": 1,
+                "display": "1 倍"
+              },
+              {
+                "label": "GPT-6.2 Astra",
+                "value": 1.6,
+                "display": "1.6 倍"
+              },
+              {
+                "label": "GPT-6.3 Astra",
+                "value": 2.1,
+                "display": "2.1 倍"
+              },
+              {
+                "label": "GPT-Ada",
+                "value": 5,
+                "display": "5.0 倍",
+                "highlight": true
+              }
+            ],
+            "note": {
+              "label": "这张图不能说明什么",
+              "body": "只统计合格设计，芯片没有实际制造；真实频率、功耗和成本仍未知。"
+            },
+            "figcaption": "来源：OpenAI「Introducing OpenAI Voyager」（2026-12-21）"
+          }
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "category": "research",
+          "label": "研究",
+          "source": "Google Cloud AI & Machine Learning Blog",
+          "sourceName": "Google Cloud AI & Machine Learning Blog",
+          "sourceUrl": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/",
+          "originalUrl": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/",
+          "id": "ai2-google-next-olmo-tpu-2026-12-18",
+          "sourceId": "google-cloud-ai-blog",
+          "publishedAt": "2026-12-19T01:30:00+09:00",
+          "time": "12/19 JST",
+          "title": "Ai2 与 Google 训练新一代全开放模型 Olmo：预训练算力少用约七成，基础测试反而高 7.7 分",
+          "body": "Ai2 与 Google Cloud 介绍下一代 Olmo：726 亿参数，每次只启用 41 亿，计划 2027 年初连同权重、数据、代码和训练方法一起公开。",
+          "summary": "14 万亿 token 的预训练在 3072 块旧款 TPU v4 上用 17.8 天完成；目前只开放非商业研究预览申请。",
+          "detailBody": "模型采用「混合专家」结构，内部有许多专家模块，每次只唤醒一小部分，因此总参数多、实际计算少。与上一代 Olmo 3 32B 相比，它的预训练算力约少 70%，在 35 项任务组成的 OlmoBaseEval 上得 69.1，对方为 61.4。这是后续训练开始前的成绩。\n\n双方先按芯片特点修改模型结构，把芯片利用率从 10.6% 提到 31.8%。训练用的是几代以前的 TPU v4，运行时间里有 96.3% 花在有效训练上，曾连续 7 天以上没有重启。\n\n另一个特点是可以拆着用：只保留 256 个专家中的 32 个，权重从 145 GB 减到 22 GB，在 MMLU 知识测试的一种测法上仍保留 97% 的成绩。",
+          "trend": "全开放模型开始在效率上追赶，而不只是在「透明」上占优。",
+          "detailTrend": "近期归档里的开放模型多是公开权重，例如 Muse Glimmer 1.5 和 Mistral 5 系列，训练数据通常不公开。Olmo 连数据和训练方法都交出来，外部可以真正复查。对 Google 来说，这也是展示 TPU 的机会：证明旧芯片加上针对性的模型设计，仍能训练有竞争力的模型。",
+          "whyItMatters": "大学、公共机构和受监管行业需要能说清「用什么数据训练」的模型，过去这类模型通常成绩落后、训练也不便宜。",
+          "whyRanked": "给出了训练规模、时间、利用率和成绩等少见的完整数据，对开放研究有实际参考价值。",
+          "detailWhyRanked": "本站看法：比成绩更有价值的是账目透明。多少芯片、跑了几天、浪费多少时间，商业实验室几乎不会公开。但判断它的水平还缺依据：文章拿来比较的是自家上一代，不是当前最强的开放模型；真正的考验要等 2027 年初完整公开后，由外部复现和横向比较。现在就准备迁移还太早。",
+          "impact": "高校与公共研究机构可以申请早期检查点；商业用户要等完整版和许可条款。",
+          "readerUse": "研究团队可以申请预览并核对训练数据来源；企业团队可先参考「裁剪专家」的做法，评估小内存部署是否可行。",
+          "nextCheck": "等待 2027 年初公开的权重、数据和许可文件，以及第三方与其他开放模型的对比评测。",
+          "claimBoundary": "成绩来自合作双方，比较对象只有 Olmo 3，而且是预训练阶段的结果；强化学习仍在进行，最终表现仍需等完整版确认。",
+          "provenance": "Google Cloud 博客发布与 Ai2 的合作文章，说明模型规模、训练记录、评测指标与开放计划；登记来源为 Google Cloud AI & Machine Learning Blog。",
+          "companies": [
+            "Ai2",
+            "Google"
+          ],
+          "tags": [
+            "开放模型",
+            "Olmo",
+            "TPU",
+            "训练效率"
+          ],
+          "keyFacts": [
+            {
+              "value": "726 亿 / 41 亿",
+              "label": "总参数 / 每次启用的参数",
+              "note": "混合专家结构"
+            },
+            {
+              "value": "约少 70%",
+              "label": "预训练算力",
+              "note": "与 Olmo 3 32B 相比，合作双方公布"
+            },
+            {
+              "value": "69.1 vs 61.4",
+              "label": "OlmoBaseEval 得分",
+              "note": "新模型对 Olmo 3 32B，35 项任务，预训练后测得"
+            },
+            {
+              "value": "17.8 天",
+              "label": "14 万亿 token 的训练时间",
+              "note": "3072 块 TPU v4，实际运行 422 小时"
+            },
+            {
+              "value": "145 → 22 GB",
+              "label": "裁剪专家后的权重大小",
+              "note": "保留 256 个专家中的 32 个"
+            },
+            {
+              "value": "2027 年初",
+              "label": "完整公开时间",
+              "note": "目前为非商业研究预览"
+            }
+          ],
+          "whoShouldCare": "使用开放模型做研究的高校团队，以及需要审计训练数据来源、评估自主部署方案的公共部门和企业读者。",
+          "topReason": "全开放模型 Olmo 用约三成算力超过上一代，并公开训练账目。",
+          "selectionScore": {
+            "impact": 3,
+            "novelty": 4,
+            "narrativeStrength": 3,
+            "evidenceQuality": 4,
+            "readerUtility": 3,
+            "total": 17,
+            "note": "训练记录非常具体；完整模型未公开，尚无第三方复现。"
+          },
+          "editorScore": {
+            "impact": 3,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 3,
+            "total": 14
+          },
+          "followUpQuestions": [
+            "完整版公开时会采用什么许可文件，是否允许商业使用？",
+            "外部团队能否用公开数据复现 69.1 分的评估结果？"
+          ]
+        }
+      ]
+    },
     {
       "id": "news-1800-2026-12-21",
       "date": "2026-12-21",
