@@ -7,6 +7,7 @@
 - 网站可见变化：首页 TOP3、今日简报、深读、更多新闻、归档页新增 12月22日 09点半一期 7 条；Claude 5.6 详情页有 5 节逐节拆解，Claude、Voyager、GPT-6.2 Cyber 三条有对比图。
 - Verification：`validate-data`、`build-derived-data --check`、`validate-pages`、`check-top3-cues` 通过；`validate-site` 报 4 条首页断言，与运行前相同。
 - Commit note：【新闻更新】发布09点半AI新闻：7条新模型与使用门槛信号。
+- 部署：首次推送 aa366fe 构建成功，但 GitHub Pages 创建部署时返回 500（GitHub 服务器错误），网站未更新；补记本条并再次推送以触发重新部署。
 
 ## 2026-12-21 18:00 JST｜18点新闻情报更新（RSS + X 线索）
 
