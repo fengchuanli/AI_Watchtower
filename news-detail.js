@@ -618,7 +618,8 @@ function getDetailFactArticle(item) {
 
 function getQuickSummary(item) {
   return [
-    // 顶部导语已经显示 summary，下文另有「接下来要看哪里」，这里不再重复这两项。
+    // 顶部导语已经显示 summary；速览优先让读者完成「事实 → 相关性 → 行动」判断。
+    // 趋势、证据边界与下一步核验各自留在后面的专属区块，避免把公告扩写成替代阅读。
     {
       label: "发生了什么",
       body: item.body,
@@ -628,8 +629,8 @@ function getQuickSummary(item) {
       body: getDetailWhyItMatters(item),
     },
     {
-      label: "可能走向哪里",
-      body: item.trend,
+      label: "现在可以怎么用",
+      body: item.readerUse,
     },
   ];
 }
@@ -1473,7 +1474,7 @@ function renderDetail(item, data) {
     <section class="quick-summary" id="quick-summary" aria-label="速览">
       <div>
         <p class="eyebrow">30 秒速览</p>
-        <h2>不看全文也能带走的三句话</h2>
+        <h2>三句话判断要不要继续读</h2>
       </div>
       <ol>
         ${renderQuickSummary(quickSummary)}

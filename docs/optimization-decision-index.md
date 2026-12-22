@@ -7,8 +7,14 @@ This index is a short companion to `docs/optimization-log.md`. It helps daily op
 - Plan: `docs/optimization-plan.md`
 - Window: 2026-12-10 through 2027-01-08
 - Current phase: Phase 3, Detail Pages With A Clear Proof Path
-- Last indexed run: 2026-12-21 20:00 JST
+- Last indexed run: 2026-12-22 20:00 JST
 - Network status: `git pull --ff-only origin main` could not resolve `github.com`; local `main` remains the audited baseline.
+
+## Current Cycle Day 12 Completion
+
+- Complete: Official-source detail pages now make their first 30-second decision path `发生了什么 → 为什么和你有关 → 现在可以怎么用`. The third line uses the existing item-specific `readerUse` field, so a reader can move from the minimum source-backed fact to a concrete checklist or comparison before choosing whether to continue.
+- Boundary: This is a renderer-only reading-order change. It does not modify source facts, headlines, source links, claim status, original dependency, trend interpretation, evidence boundaries, rankings, or next checks. Trend meaning, proof boundaries, and original-source verification remain in their dedicated sections.
+- Next useful task: Day 13 — audit one media-backed detail page for source-substitution risk and original-source reminder placement.
 
 ## Current Cycle Day 7 Completion
 
