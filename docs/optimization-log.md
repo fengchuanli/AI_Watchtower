@@ -12561,5 +12561,6 @@ Use this file to record every automated or manual optimization. New entries go a
 - 网站可见变化：打开任一新闻详情页后，「30 秒速览」现在写作「三句话判断要不要继续读」；第三句显示该条新闻已有的「现在可以怎么用」，趋势、证据边界、下一步核验与原文入口仍各在原有专属区块，方便读者先决定是否继续深读。
 - Boundary：仅改变详情页速览的阅读顺序和标题；未改任何新闻事实、来源、原文链接、来源角色、声明状态、原文依赖、趋势判断、证据边界、排序或下一步核验。
 - Verification：`node --check news-detail.js`、`node --check app.js`、`node scripts/validate-data.mjs`（7 条 / 133 来源）、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-pages.mjs` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍报告 4 条既有首页基线断言（首屏顺序、Hero 统计、跨页导航、feed metadata），本轮未修改或掩盖它们。
-- Sync：编辑前 `git pull --ff-only origin main` 因 DNS 无法解析 `github.com` 失败；以当前本地 `main` 为基线完成本轮，并将在提交后尝试推送。
-- Commit：`c0680e3`（【VisionHub网站风格优化】详情页速览直达读者用法）。
+- Sync：编辑前 `git pull --ff-only origin main` 因 DNS 无法解析 `github.com` 失败；以当前本地 `main` 为基线完成本轮。
+- Commits：`c0680e3`（【VisionHub网站风格优化】详情页速览直达读者用法）、`20cc533`（【VisionHub网站风格优化】记录详情页速览阅读路径）。
+- Push：blocked-dns；`git push origin main` 同样无法解析 `github.com`，本地相对 `origin/main` 为 `0 behind / 2 ahead`，待网络恢复后先 `git pull --ff-only origin main` 再推送。
