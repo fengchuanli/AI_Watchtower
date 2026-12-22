@@ -12553,3 +12553,13 @@ Use this file to record every automated or manual optimization. New entries go a
 - Verification：`node --check app.js`、`node --check scripts/check-top3-cues.mjs`、`node --check scripts/validate-site.mjs`、`node scripts/check-top3-cues.mjs`、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-data.mjs`、`node scripts/validate-pages.mjs` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍报告 4 条既有首页基线断言（首屏路径、Hero 统计、跨页导航、feed metadata），本轮未改动或掩盖它们。
 - Sync：编辑前 `git pull --ff-only origin main` 因 DNS 无法解析 `github.com` 失败；以当前本地 `main` 为基线完成本轮。
 - Commit：`f99ae1c`（【VisionHub网站风格优化】守护首页TOP3简报去向）。
+
+## 2026-12-22 11:06 JST｜20点内容优化
+
+- Focus：完成当前 30 天计划 Day 12。审阅官方来源详情页的首个阅读决策区，将 30 秒速览从「事实、相关性、趋势」调整为「发生了什么、为什么和你有关、现在可以怎么用」；读者能在进入长文前，从最小来源事实直接抵达已有的具体使用建议。
+- Changed files：`news-detail.js`、`docs/optimization-plan.md`、`docs/optimization-decision-index.md`、`docs/optimization-log.md`。
+- 网站可见变化：打开任一新闻详情页后，「30 秒速览」现在写作「三句话判断要不要继续读」；第三句显示该条新闻已有的「现在可以怎么用」，趋势、证据边界、下一步核验与原文入口仍各在原有专属区块，方便读者先决定是否继续深读。
+- Boundary：仅改变详情页速览的阅读顺序和标题；未改任何新闻事实、来源、原文链接、来源角色、声明状态、原文依赖、趋势判断、证据边界、排序或下一步核验。
+- Verification：`node --check news-detail.js`、`node --check app.js`、`node scripts/validate-data.mjs`（7 条 / 133 来源）、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-pages.mjs` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍报告 4 条既有首页基线断言（首屏顺序、Hero 统计、跨页导航、feed metadata），本轮未修改或掩盖它们。
+- Sync：编辑前 `git pull --ff-only origin main` 因 DNS 无法解析 `github.com` 失败；以当前本地 `main` 为基线完成本轮，并将在提交后尝试推送。
+- Commit：`c0680e3`（【VisionHub网站风格优化】详情页速览直达读者用法）。
