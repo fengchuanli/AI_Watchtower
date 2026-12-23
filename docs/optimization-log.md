@@ -1,3 +1,14 @@
+## 2026-12-23 09:30 JST｜09点半新闻情报更新（RSS + 官网，无 X）
+
+- Sources：`collect-candidates --days 4` 读取 32/35 个 RSS（VentureBeat 429、arxiv-cr 无条目、Google Cloud Release Notes 404），列出 75 条未发布候选。内置浏览器打开 X 后跳转登录页（登录失效），按规则未尝试登录，本期没有使用 X 线索；另查看了 Anthropic 新闻与研究列表页。
+- 收录 6 条，均打开原文核对：OpenAI 安全论证进展（深读，5 节拆解 + 审批耗时柱状图，同时读了 IM2 涂黑版审批文件）、Google DeepMind 安全监督 Agent（核对了技术论文）、Anthropic OSS Scanner 两个月成绩（线索来自 WIRED，改用 Anthropic 官方原文）、Mistral Discovery、ChatGPT 金融版更新、Grammarly 和解（The Verge，单一媒体，已标注）。
+- 数据核对说明：DeepMind 博客称第三方测试中攻击比「只用原有防护」少近 3 倍；论文数字为 0.999% 降到 0.445%，约 2.2 倍，2.9 倍对应的是「完全不设防」。正文采用论文口径并写明差异。
+- 发布时间说明：DeepMind 按页面数据记为 12/21 23:00 JST（RSS 晚一天）；OSS Scanner 官方页只有日期，按 WIRED 首发时间记为 12/23 03:00 JST；其余按 RSS 时间。
+- 放弃：Google 删除「AI 减少网站点击」博客（曾起草；原文已删、没有流量数字，证据分只有 2，未达 3 分下限，没有为过关提高评分）；★ AWS 上线 Claude 5.6（同一事件已收录）；★ EFAv5、★ AgentCore 迁移工具（云厂商基础设施与教程）；★ Hebbia（客户案例）；数学家要求 OpenAI 公开讲解成果（BSD 事件已收录，本篇偏评论）；Devin 上架 iOS、Muse 互通新报道、OpenAI 加拿大办公室（影响面较窄或已收录）；印度机构投诉 WhatsApp、离职、观点、年终盘点与客户案例。
+- 网站可见变化：首页 TOP3、今日简报、深读、更多新闻、归档页新增 12月23日 09点半一期 6 条；安全论证详情页有 5 节逐节拆解，安全论证、DeepMind、OSS Scanner 三条有柱状图；「读者应该怎么用这份简报」改用纯文字写入，不再显示成 [object Object]（此前几期数据写成了对象，页面只支持文字）。
+- Verification：`validate-data`、`build-derived-data --check`、`validate-pages`、`check-top3-cues` 通过；`validate-site` 报 4 条首页断言，与运行前相同。
+- Commit note：【新闻更新】发布09点半AI新闻：6条主题。
+
 ## 2026-12-22 18:00 JST｜18点新闻情报更新（RSS + 官网，无 X）
 
 - Sources：`collect-candidates --days 4` 读取 26/35 个 RSS（arXiv 多个分类 403/超时、VentureBeat 429、Google Cloud Release Notes 404），列出 79 条未发布候选。内置浏览器打开 X 后跳转登录页（登录失效），按规则未尝试登录，本期没有使用 X 线索；改为查看 Anthropic、Claude、Meta 研究博客等官网列表页（xAI 403、ai.meta.com 400 未能读取；Mistral、Google DeepMind、Ai2、Cursor、Cohere 等页面未解析出日期，未能据此排查新内容）。
