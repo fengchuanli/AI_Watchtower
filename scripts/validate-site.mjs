@@ -818,14 +818,14 @@ if (
   !/renderMediaOriginalCallout\(item\)/.test(detailJs) ||
   !/media-original-callout/.test(styles) ||
   !/media-original-link/.test(styles) ||
-  !/完整事实请回原文/.test(detailJs) ||
+  !/完整事实入口/.test(detailJs) ||
   !/打开媒体原文/.test(detailJs) ||
   !/媒体原文必读/.test(detailJs) ||
-  !/class="incident-hero simplified-detail-hero"[\s\S]*renderMediaOriginalCallout\(item\)[\s\S]*renderKeyFacts\(item\)[\s\S]*id="quick-summary"/.test(
+  !/renderKeyFacts\(item\)[\s\S]*id="quick-summary"[\s\S]*renderMediaOriginalCallout\(item\)[\s\S]*incident-jump-intro/.test(
     detailJs,
   ) ||
-  !/这条是媒体背景/.test(detailJs) ||
-  !/完整事实、引述、采访、图表、数据与上下文仍归/.test(detailJs) ||
+  !/媒体报道｜本站保留最小事实和中文判断/.test(detailJs) ||
+  !/完整事实、引述、采访、图表、文件细节和上下文/.test(detailJs) ||
   !/事件简述/.test(detailJs) ||
   !/这件事怎么理解/.test(detailJs) ||
   !/可能带来的变化/.test(detailJs) ||

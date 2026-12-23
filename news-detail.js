@@ -560,7 +560,7 @@ function getDetailSourceReminder(item) {
   const sourceName = getDetailSourceName(item);
 
   if (isMediaSourcedItem(item)) {
-    return `这条是媒体背景：AI Watchtower 只保留最小事实并提供中文解读，完整事实、引述、采访、图表、数据与上下文仍归 ${sourceName} 原文。`;
+    return `媒体报道｜本站保留最小事实和中文判断；完整事实仍以 ${sourceName} 原文为准。`;
   }
 
   return "本站只做中文解读，完整事实、方法、数据和上下文请查看原文。";
@@ -601,7 +601,7 @@ function renderMediaOriginalCallout(item) {
   return `
     <aside class="media-original-callout" aria-label="媒体原文必读：本站简报与原文核对路径">
       <div>
-        <strong>媒体原文必读 · 完整事实请回原文</strong>
+        <strong>完整事实入口 · 媒体原文必读</strong>
         <p><b>先在本站：</b>${escapeHtml(callout.siteValue)}</p>
         <p class="media-original-boundary"><b>再回原文：</b>${escapeHtml(callout.originalNeed)}</p>
       </div>
@@ -1467,8 +1467,6 @@ function renderDetail(item, data) {
         </a>`
       : ""}
 
-    ${renderMediaOriginalCallout(item)}
-
     ${renderKeyFacts(item)}
 
     <section class="quick-summary" id="quick-summary" aria-label="速览">
@@ -1480,6 +1478,8 @@ function renderDetail(item, data) {
         ${renderQuickSummary(quickSummary)}
       </ol>
     </section>
+
+    ${renderMediaOriginalCallout(item)}
 
 
     <div class="incident-jump-intro" aria-label="按目的跳读说明">

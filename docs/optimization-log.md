@@ -12585,3 +12585,12 @@ Use this file to record every automated or manual optimization. New entries go a
 - Sync：编辑前 `git pull --ff-only origin main` 因 DNS 无法解析 `github.com` 失败；以当前本地 `main` 为基线完成本轮。
 - Commits：`c0680e3`（【VisionHub网站风格优化】详情页速览直达读者用法）、`20cc533`（【VisionHub网站风格优化】记录详情页速览阅读路径）。
 - Push：blocked-dns；`git push origin main` 同样无法解析 `github.com`，本地相对 `origin/main` 为 `0 behind / 2 ahead`，待网络恢复后先 `git pull --ff-only origin main` 再推送。
+
+## 2026-12-23 11:00 JST｜VisionHub 媒体详情页原文入口
+
+- Focus：完成当前 30 天计划 Day 13。审阅媒体来源详情页的替代阅读风险，把冗长的页首来源说明缩为一条媒体属性提示，并将「完整事实入口」移到 30 秒速览之后、跳读导航之前；读者先拿到最小事实和本站判断，再决定是否回原文查完整材料。
+- Changed files：`news-detail.js`、`scripts/validate-site.mjs`、`docs/optimization-plan.md`、`docs/optimization-decision-index.md`、`docs/optimization-log.md`。
+- 网站可见变化：打开媒体来源的新闻详情页后，标题下先看到简短「媒体报道」边界；读完「三句话判断要不要继续读」后，可立即看到「完整事实入口」，用“打开媒体原文核对”回查采访、图表、文件细节、原始措辞与上下文。
+- Boundary：未改新闻事实、标题、来源链接、来源角色、声明状态、原文依赖、排序、趋势判断、核验边界或下一步核验；本站仍只提供中文简报，不替代媒体报道。
+- Verification：`node --check app.js`、`node --check news-detail.js`、`node --check scripts/validate-site.mjs`、`node scripts/validate-data.mjs`（6 条 / 133 来源）、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-pages.mjs` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只输出 4 条既有首页基线断言（首屏顺序、Hero 统计、跨页导航、feed metadata），本轮未改动或掩盖它们。
+- Sync：编辑前 `git pull --ff-only origin main` 因 DNS 无法解析 `github.com` 失败；以当前本地 `main` 为基线完成本轮。

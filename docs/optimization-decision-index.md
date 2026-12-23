@@ -7,8 +7,15 @@ This index is a short companion to `docs/optimization-log.md`. It helps daily op
 - Plan: `docs/optimization-plan.md`
 - Window: 2026-12-10 through 2027-01-08
 - Current phase: Phase 3, Detail Pages With A Clear Proof Path
-- Last indexed run: 2026-12-22 20:00 JST
+- Last indexed run: 2026-12-23 11:00 JST
 - Network status: `git pull --ff-only origin main` could not resolve `github.com`; local `main` remains the audited baseline.
+
+## Current Cycle Day 13 Completion
+
+- Complete: Media-backed detail pages now use a two-step original-source path: the header briefly marks the item as media reporting, then the `完整事实入口` appears immediately after the 30-second briefing. It tells readers to take the minimum fact and Chinese judgment first, and sends interviews, figures, charts, file detail, wording, and full context back to the original article.
+- Boundary: This renderer and order change does not modify an item's headline, source fact, source URL, source role, claim status, original dependency, ranking, claim boundary, interpretation, or next verification path.
+- Guard: `scripts/validate-site.mjs` checks the compact header cue plus the `key facts → 30-second briefing → original-fact entry → jump navigation` order.
+- Next useful task: Day 14 — improve one mobile anchor, summary, or reading exit so a reader can choose a section without scanning long prose.
 
 ## Current Cycle Day 12 Completion
 
@@ -36,13 +43,6 @@ This index is a short companion to `docs/optimization-log.md`. It helps daily op
 - Boundary: This is a navigation and mobile-reading cue only. It does not change any item’s source fact, source role, claim status, original URL, ranking, interpretation, evidence boundary, or next-check content.
 - Guard: `scripts/validate-site.mjs` requires the cue, its phone-scroll instruction, and the existing horizontally scrollable anchor-row styling; `docs/detail-page-review-guide.md` records the review rule.
 - Next useful task: Day 15 — review end-of-article rhythm so reader impact, next check, and original source do not restate the same conclusion.
-
-## Current Cycle Day 13 Completion
-
-- Complete: Media-backed detail pages now place a single `完整事实请回原文` reminder immediately after the article header, before the key facts and 30-second briefing. The reminder keeps its short source-boundary explanation and gives readers one 44px `打开媒体原文` action; on phones the action becomes full width.
-- Boundary: This is a renderer and layout change only. It does not alter any media item's headline, minimum fact, original URL, source role, claim status, claim boundary, ranking, or next verification path; the site remains a Chinese briefing rather than a substitute for the reported article.
-- Guard: `scripts/validate-site.mjs` now requires the reminder's header-before-briefing placement, its direct action, and the responsive style hook.
-- Next useful task: Day 14 — improve one mobile detail-page anchor or summary cue so readers can choose a section without scanning long prose.
 
 ## Current Cycle Day 12 Completion
 
