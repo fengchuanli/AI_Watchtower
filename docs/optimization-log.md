@@ -1,3 +1,13 @@
+## 2026-12-23 18:00 JST｜18点新闻情报更新（RSS + X 线索）
+
+- Sources：`collect-candidates --days 4` 读取 26/35 个 RSS（arXiv 7 个分类无条目、VentureBeat 429、Google Cloud Release Notes 404），列出 70 条未发布候选。X：一次成功，没有跳转登录页；只读浏览了官方账号（最新）、高互动技术帖（热门）、ArtificialAnlys/arena，以及 @MistralAI、@claudeai 近两日帖子，未点赞、转发或回复。
+- 收录 4 条，均打开原文核对：Ben Safdi 用 Claude 设计暗物质探测器（X 线索 @AnthropicAI，原文 Anthropic Research；深读，5 节拆解 + 代码行数柱状图）、Claude 保存网站登录（X 线索 @claudeai，原文 Claude 更新日志与帮助文档）、印度组织投诉 WhatsApp 的 AI 接入规则（TechCrunch，单一媒体，已标注）、Mistral Voxtral 3.1（X 线索 @MistralAI，原文 Mistral 发布说明；加每小时价格柱状图）。
+- 发布时间说明：探测器文章官方页只有日期，按 @AnthropicAI 发帖时间记为 12/23 02:54 JST；Voxtral 3.1 按 @MistralAI 发帖时间记为 12/22 05:28 JST；保存登录功能的更新日志标注为 12/18，@claudeai 于 12/23 01:10 JST 才正式宣布，按后者记录。
+- 放弃：★ AWS 上线 Claude 5.6（同一事件已收录）；★ EFAv5、★ AgentCore 迁移工具（云厂商基础设施与教程）；★ Hebbia（客户案例）；GPT-Ada 游戏开发（沿用此前判断，并入 Voyager 同一事件）；Zyphra ZONOS3-Small、Artificial Analysis 开放权重差距与 Claude 5.6 拒答率、Arena 的 Kimi K3.2 Flash 排名（来源未登记）；Cloudflare 删除「不训练大模型」表述（线索为 HN 帖，现页面没有说明原因，无法证实用途变化）；Anthropic 矮行星候选（12/8，超出 4 天）；Google Shopping 主题发现、Claude 项目互发消息、Mistral Vibe Max 套餐（影响面较窄）；压缩模型等病毒帖、观点、年终盘点与客户案例。
+- 网站可见变化：首页 TOP3、今日简报、深读、更多新闻、归档页新增 12月23日 18点一期 4 条；探测器详情页有 5 节逐节拆解，探测器与 Voxtral 两条有柱状图。
+- Verification：`validate-data`、`build-derived-data --check`、`validate-pages`、`check-top3-cues` 通过；`validate-site` 报 4 条首页断言，与运行前相同。
+- Commit note：【新闻更新】发布18点AI新闻：4条主题。
+
 ## 2026-12-23 09:30 JST｜09点半新闻情报更新（RSS + 官网，无 X）
 
 - Sources：`collect-candidates --days 4` 读取 32/35 个 RSS（VentureBeat 429、arxiv-cr 无条目、Google Cloud Release Notes 404），列出 75 条未发布候选。内置浏览器打开 X 后跳转登录页（登录失效），按规则未尝试登录，本期没有使用 X 线索；另查看了 Anthropic 新闻与研究列表页。
