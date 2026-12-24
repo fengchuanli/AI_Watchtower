@@ -44,7 +44,7 @@ Before content, source framing, detail-page copy, continuity, or visual-briefing
 
 - Day 12: ✅ Audit one official-source detail page for the shortest path from minimum fact to practical reader use.
 - Day 13: ✅ Audit one media-backed detail page for source-substitution risk and original-source reminder placement.
-- Day 14: Improve one mobile anchor, summary, or reading exit so a reader can choose a section without scanning long prose.
+- Day 14: ✅ Improve one mobile anchor, summary, or reading exit so a reader can choose a section without scanning long prose.
 - Day 15: Tighten one dense paragraph only when it separates source support, editorial interpretation, and the next check more clearly.
 - Day 16: Review end-of-article rhythm so reader impact, next check, and original source do not restate the same conclusion.
 - Day 17: Record the human-review gap for the detail-page readability choice made this phase.

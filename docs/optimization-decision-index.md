@@ -7,8 +7,15 @@ This index is a short companion to `docs/optimization-log.md`. It helps daily op
 - Plan: `docs/optimization-plan.md`
 - Window: 2026-12-10 through 2027-01-08
 - Current phase: Phase 3, Detail Pages With A Clear Proof Path
-- Last indexed run: 2026-12-23 11:00 JST
-- Network status: `git pull --ff-only origin main` could not resolve `github.com`; local `main` remains the audited baseline.
+- Last indexed run: 2026-12-24 10:57 JST
+- Network status: `git pull --ff-only origin main` completed with `Already up to date`.
+
+## Current Cycle Day 14 Completion
+
+- Complete: On phones, the compact `按目的跳读` row now stays at the top while the reader moves through the detail article. Readers can switch directly among the quick summary, source explanation, proof boundary, next check, and sources instead of scrolling back through long prose.
+- Boundary: This is a mobile navigation and focus-treatment change only. It does not alter any item's source fact, source role, claim status, original URL, ranking, interpretation, evidence boundary, or next-check content.
+- Guard: `scripts/validate-site.mjs` requires the phone-only sticky position, horizontal scroll behavior, and visible keyboard focus treatment.
+- Next useful task: Day 15 — tighten one dense paragraph only when it separates source support, editorial interpretation, and the next check more clearly.
 
 ## Current Cycle Day 13 Completion
 

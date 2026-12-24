@@ -3208,10 +3208,15 @@ h3 {
   }
 
   .incident-jump-nav {
+    position: sticky;
+    top: 8px;
+    z-index: 12;
     flex-wrap: nowrap;
     gap: 8px;
     margin-inline: -4px;
     padding: 8px;
+    border: 1px solid var(--border-strong);
+    box-shadow: 0 10px 24px rgb(20 32 58 / 12%);
     overflow-x: auto;
     scrollbar-width: thin;
     scroll-snap-type: x proximity;
@@ -3223,6 +3228,11 @@ h3 {
     padding: 8px 10px;
     white-space: nowrap;
     scroll-snap-align: start;
+  }
+
+  .incident-jump-nav a:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
   }
 
   /* Phone reading should keep the article's short blocks visibly separate. */

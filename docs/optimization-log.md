@@ -12616,3 +12616,13 @@ Use this file to record every automated or manual optimization. New entries go a
 - Sync：编辑前 `git pull --ff-only origin main` 因 DNS 无法解析 `github.com` 失败；以当前本地 `main` 为基线完成本轮。
 - Commit：`7b3fe51`（【VisionHub网站风格优化】调整媒体详情页原文入口）。
 - Push：blocked-dns；`git push origin main` 无法解析 `github.com`，本地相对 `origin/main` 为 `0 behind / 2 ahead`，网络恢复后先 `git pull --ff-only origin main` 再推送。
+
+## 2026-12-24 10:57 JST｜VisionHub 手机详情页跳读常驻
+
+- Focus：完成当前 30 天计划 Day 14。审阅手机详情页的长文阅读路径，将现有「按目的跳读」目录在 620px 以下固定在阅读区顶部；读者继续阅读时可直接跳到速览、来源说明、核验边界、下一步或来源列表。
+- Changed files：`news-detail.js`、`styles.css`、`scripts/validate-site.mjs`、`docs/optimization-plan.md`、`docs/optimization-decision-index.md`、`docs/optimization-log.md`。
+- 网站可见变化：打开任一新闻详情页并用手机向下阅读时，「按目的跳读」横向目录会留在顶部；无需回滚长段文字，即可选择想核对的区块，键盘焦点也有清晰描边。
+- Boundary：只改手机端阅读导航、提示文案和焦点可见性；未改新闻事实、来源、原文链接、来源角色、声明状态、原文依赖、排序、趋势判断、核验边界或下一步核验。
+- Verification：`node --check app.js`、`node --check news-detail.js`、`node --check scripts/validate-site.mjs`、`node scripts/validate-data.mjs`（6 条 / 133 来源）、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-pages.mjs` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只输出 4 条既有首页基线断言（首屏顺序、Hero 统计、跨页导航、feed metadata），本轮未改动或掩盖它们。
+- Sync：编辑前已在授权网络下执行 `git pull --ff-only origin main`，结果为 `Already up to date`。
+- Commit：pending。

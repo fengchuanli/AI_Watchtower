@@ -806,7 +806,7 @@ if (
   !/incident-jump-nav/.test(detailJs) ||
   !/incident-jump-intro/.test(detailJs) ||
   !/按目的跳读/.test(detailJs) ||
-  !/手机可横向滑动查看全部/.test(detailJs) ||
+  !/目录会留在顶部供你跳转/.test(detailJs) ||
   !/detail-reading-exit/.test(detailJs) ||
   !/读到这里，下一步只选一个/.test(detailJs) ||
   !/不重复结论，也不把本站当作原文替代/.test(detailJs) ||
@@ -865,11 +865,12 @@ if (
   errors.push("News detail pages must preserve readable primary-prose spacing and type rhythm on phones.");
 }
 if (
-  !/@media \(max-width: 620px\)\s*\{[\s\S]*?\.incident-jump-nav\s*\{[^}]*flex-wrap:\s*nowrap;[^}]*overflow-x:\s*auto;[^}]*scroll-snap-type:\s*x proximity;/s.test(styles) ||
+  !/@media \(max-width: 620px\)\s*\{[\s\S]*?\.incident-jump-nav\s*\{[^}]*position:\s*sticky;[^}]*top:\s*8px;[^}]*z-index:\s*12;[^}]*flex-wrap:\s*nowrap;[^}]*overflow-x:\s*auto;[^}]*scroll-snap-type:\s*x proximity;/s.test(styles) ||
   !/\.incident-jump-nav a\s*\{[^}]*flex:\s*0 0 auto;[^}]*white-space:\s*nowrap;[^}]*scroll-snap-align:\s*start;/s.test(styles) ||
+  !/\.incident-jump-nav a:focus-visible\s*\{[^}]*outline:\s*3px solid var\(--accent\);/.test(styles) ||
   !/\.incident-jump-intro\s*\{[^}]*display:\s*flex;[\s\S]*?\.incident-jump-intro small\s*\{[^}]*color:\s*var\(--fg-muted\);/s.test(styles)
 ) {
-  errors.push("News detail mobile jump navigation must explain its reading purpose and stay horizontally scrollable without adding a tall pre-article block.");
+  errors.push("News detail mobile jump navigation must stay visible, keyboard-clear, and horizontally scrollable without adding a tall pre-article block.");
 }
 if (
   !/\.detail-reading-exit\s*\{[^}]*grid-template-columns:\s*minmax\(0, 1fr\) auto;[^}]*border-left:\s*4px solid var\(--cyan\);/s.test(styles) ||

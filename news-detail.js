@@ -1484,9 +1484,9 @@ function renderDetail(item, data) {
 
     <div class="incident-jump-intro" aria-label="按目的跳读说明">
       <span>按目的跳读</span>
-      <small>先选你要核对的内容；手机可横向滑动查看全部。</small>
+      <small>不用从头扫到尾；手机读到正文时，目录会留在顶部供你跳转。</small>
     </div>
-    <nav class="incident-jump-nav" aria-label="本页目录">
+    <nav class="incident-jump-nav" aria-label="按阅读目的跳读目录">
       ${navItems.map(([href, index, label]) => `<a href="${href}"><i>${index}</i>${escapeHtml(label)}</a>`).join("")}
     </nav>
 
