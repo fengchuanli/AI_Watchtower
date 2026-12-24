@@ -12625,4 +12625,4 @@ Use this file to record every automated or manual optimization. New entries go a
 - Boundary：只改手机端阅读导航、提示文案和焦点可见性；未改新闻事实、来源、原文链接、来源角色、声明状态、原文依赖、排序、趋势判断、核验边界或下一步核验。
 - Verification：`node --check app.js`、`node --check news-detail.js`、`node --check scripts/validate-site.mjs`、`node scripts/validate-data.mjs`（6 条 / 133 来源）、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-pages.mjs` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只输出 4 条既有首页基线断言（首屏顺序、Hero 统计、跨页导航、feed metadata），本轮未改动或掩盖它们。
 - Sync：编辑前已在授权网络下执行 `git pull --ff-only origin main`，结果为 `Already up to date`。
-- Commit：pending。
+- Commit：`79ac6ed`（【VisionHub网站风格优化】固定手机详情页跳读目录）。
