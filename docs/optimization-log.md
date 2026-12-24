@@ -1,3 +1,13 @@
+## 2026-12-24 09:30 JST｜09点半新闻情报更新（RSS + X 线索）
+
+- Sources：`collect-candidates --days 4` 读取 27/35 个 RSS（arXiv 6 个分类无条目、VentureBeat 429、Google Cloud Release Notes 404），列出 81 条未发布候选。X：一次成功，没有跳转登录页；只读浏览了官方账号（最新）、高互动技术帖（热门）、ArtificialAnlys/arena/METR/Epoch，以及 @sama 与 Z.ai、Kimi 近日帖子，未点赞、转发或回复。
+- 收录 6 条，均打开原文核对：METR 对 Anthropic 的两份评估（The Verge 报道，数字取自 METR 原报告；深读，6 节拆解 + 拦截率柱状图）、奥特曼联邦 AI 机构提案（TechCrunch，另核对 @sama 原帖）、Cloudflare AI 攻击案例（TechCrunch，另读 Cloudflare 博客）、Claude Opus 5.6 拒答数学题（The Verge，另核对 Anthropic 公告与 crypto-notes 仓库）、David Jordan 量子拓扑数学库（X 线索 @AnthropicAI，原文 Anthropic Research）、Google 分子结构解析（Google Research，另核对 arXiv 2612.28288 摘要与正文；加正确率柱状图）。
+- 发布时间说明：数学库官方页只有日期，按 @AnthropicAI 发帖时间记为 12/24 06:17 JST；分子结构与媒体报道按 RSS 时间。METR 报告本身于美国时间 12/22 发布，本条按 The Verge 报道时间记录。
+- 放弃：GLM-5.4 开放权重（重要，但 Z.ai 与其 Hugging Face 页面未登记为来源）；Kimi K3.2 Flash 与 Arena、Artificial Analysis、Epoch 的排名（来源未登记）；OpenAI Agents API 三个预制 Agent（没有找到带日期的官方说明页）；GPT-Ada 动画（并入 Voyager 同一事件）；★ AWS 上线 Claude 5.6（同一事件已收录）；★ AgentCore 迁移工具（云厂商教程）；★ Hebbia（客户案例）；中国稀土反制（Ars 转述路透匿名消息，尚未发生）；Claude 手机小组件、Mistral Max 套餐（影响面较窄）；病毒帖、观点、年终盘点与营销。
+- 网站可见变化：首页 TOP3、今日简报、深读、更多新闻、归档页新增 12月24日 09点半一期 6 条；METR 详情页有 6 节逐节拆解，METR 与分子结构两条有柱状图。
+- Verification：`validate-data`、`build-derived-data --check`、`validate-pages`、`check-top3-cues` 通过；`validate-site` 报 4 条首页断言，与运行前相同。
+- Commit note：【新闻更新】发布09点半AI新闻：6条主题。
+
 ## 2026-12-23 18:00 JST｜18点新闻情报更新（RSS + X 线索）
 
 - Sources：`collect-candidates --days 4` 读取 26/35 个 RSS（arXiv 7 个分类无条目、VentureBeat 429、Google Cloud Release Notes 404），列出 70 条未发布候选。X：一次成功，没有跳转登录页；只读浏览了官方账号（最新）、高互动技术帖（热门）、ArtificialAnlys/arena，以及 @MistralAI、@claudeai 近两日帖子，未点赞、转发或回复。
