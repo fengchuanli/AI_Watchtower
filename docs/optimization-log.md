@@ -1,3 +1,14 @@
+## 2026-12-24 18:00 JST｜18点新闻情报更新（RSS + X 线索）
+
+- Sources：`collect-candidates --days 4` 读取 25/35 个 RSS（arXiv 7 个分类无条目、VentureBeat 429、Hacker News 502、Google Cloud Release Notes 404），列出 67 条未发布候选。X：一次成功，没有跳转登录页；只读浏览了官方账号（最新）、高互动技术帖（热门）、ArtificialAnlys/arena/Epoch/Cognition 等，未点赞、转发或回复。后段为核对 EIM-1 报告的发布时间又做了几次搜索，X 弹出机器人验证页，未尝试通过，随即停用 X。
+- 收录 4 条，均打开原文核对：OpenAI EIM-1 完整报告（RSS；深读，6 节拆解 + 对比图，另读 12/23 更新的事故说明；附录部分只选读）、ChatGPT 与 Codex 声音生成（X 线索 @OpenAIDevs，原文 Sound 系统卡与帮助中心；加拦截率柱状图）、OpenAI 三个预制编程 Agent（X 线索 @OpenAIDevs，原文官方文档；早间因缺少带日期的页面放弃，本期用发帖时间定日期）、Palo Alto Networks 收购 Terra Security（TechCrunch，另读公司公告）。
+- 更正说明：12 月 21 日 18 点一期曾转述 EIM-1「似乎考虑过如何避免人工介入」，OpenAI 已修正这一说法；旧条目按规则不改，修正写在本期 EIM-1 详情页「修正」一节。
+- 发布时间说明：EIM-1 报告官方页与 RSS 只有日期（12/23），按 X 上能查到的最早引用帖记为 12/24 16:13 JST，实际可能更早；声音生成与预制 Agent 按 @OpenAIDevs 发帖时间；收购按 TechCrunch 页面时间。
+- 放弃：英国劳动法庭 AI 使用指引（内置浏览器未获准打开 Ars Technica，法院原文来源未登记）；中国稀土反制（匿名消息，尚未发生）；华为 Atlas 950（特写，没有新事件）；Claude 手机小组件更新、项目互发消息、OpenAI 会议记录功能、Devin 圣诞赠送（影响面较窄或促销）；GPT-Ada 动画（并入 Voyager 同一事件）；Artificial Analysis、Arena、Epoch 的 Claude 5.6、混元 Hy4.1 Flash、Kling 4.5 排名（来源未登记）；★ AgentCore 迁移工具、第三方护栏（云厂商教程，后者 re:Invent 时已开放）；★ Hebbia（客户案例）；病毒帖、观点与年终盘点。
+- 网站可见变化：首页 TOP3、今日简报、深读、更多新闻、归档页新增 12月24日 18点一期 4 条；EIM-1 详情页有 6 节逐节拆解，EIM-1 与声音生成两条有柱状图。
+- Verification：`validate-data`、`build-derived-data --check`、`validate-pages`、`check-top3-cues` 通过；`validate-site` 报 4 条首页断言，与运行前相同。
+- Commit note：【新闻更新】发布18点AI新闻：4条主题。
+
 ## 2026-12-24 09:30 JST｜09点半新闻情报更新（RSS + X 线索）
 
 - Sources：`collect-candidates --days 4` 读取 27/35 个 RSS（arXiv 6 个分类无条目、VentureBeat 429、Google Cloud Release Notes 404），列出 81 条未发布候选。X：一次成功，没有跳转登录页；只读浏览了官方账号（最新）、高互动技术帖（热门）、ArtificialAnlys/arena/METR/Epoch，以及 @sama 与 Z.ai、Kimi 近日帖子，未点赞、转发或回复。
