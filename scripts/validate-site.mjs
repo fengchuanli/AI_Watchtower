@@ -831,6 +831,9 @@ if (
   !/可能带来的变化/.test(detailJs) ||
   !/接下来要看哪里/.test(detailJs) ||
   !/来源与核验边界/.test(detailJs) ||
+  !/class="detail-evidence-separation"/.test(detailJs) ||
+  !/来源事实在这里；本站判断看前文的标注；要继续跟进，再跳到「接下来要看哪里」。/.test(detailJs) ||
+  !/\.detail-evidence-separation\s*\{[^}]*display:\s*flex;[^}]*gap:\s*10px;/s.test(styles) ||
   !/查看原文/.test(detailJs) ||
   !/sourceReminder/.test(detailJs)
 ) {

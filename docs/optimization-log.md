@@ -12647,3 +12647,12 @@ Use this file to record every automated or manual optimization. New entries go a
 - Verification：`node --check app.js`、`node --check news-detail.js`、`node --check scripts/validate-site.mjs`、`node scripts/validate-data.mjs`（6 条 / 133 来源）、`node scripts/build-derived-data.mjs --check`、`node scripts/validate-pages.mjs` 与 `git diff --check` 通过。`node scripts/validate-site.mjs` 仍只输出 4 条既有首页基线断言（首屏顺序、Hero 统计、跨页导航、feed metadata），本轮未改动或掩盖它们。
 - Sync：编辑前已在授权网络下执行 `git pull --ff-only origin main`，结果为 `Already up to date`。
 - Commit：`79ac6ed`（【VisionHub网站风格优化】固定手机详情页跳读目录）。
+## 2026-12-25 11:01 JST｜VisionHub 详情页证据分读
+
+- Focus：完成当前 30 天计划 Day 15。详情页的「来源与核验边界」原本紧接来源支持、本站判断与下一步核验等长段说明，手机读者容易把三种信息混成同一结论。本轮把该过渡压缩为一条「分开读」提示：来源事实留在本节，本站判断回看前文已标注的段落，下一步只进入具体核对项。
+- Changed files：`news-detail.js`、`styles.css`、`scripts/validate-site.mjs`、`docs/optimization-plan.md`、`docs/optimization-log.md`。
+- 网站可见变化：打开任一新闻详情页，在「这条来源能证明到哪一步」标题下现在可见「分开读」提示；读者能立即区分来源事实、本站判断和下一步核验的位置，手机端以两行紧凑显示。
+- Boundary：这是已标明的编辑阅读引导，不改新闻事实、来源、原文链接、来源角色、声明状态、原文依赖、排序、趋势判断、证据边界或下一步核验内容。
+- Verification：`node --check news-detail.js`、`node scripts/validate-data.mjs`（3 条 / 133 来源）、`node scripts/build-derived-data.mjs --check` 与 `node scripts/validate-pages.mjs` 通过。`node scripts/validate-site.mjs` 仍只输出 4 条既有首页基线断言（首屏顺序、Hero 统计、跨页导航、feed metadata），本轮未改动或掩盖它们；`git diff --check` 已在修正日志末尾空行后重跑。
+- Sync：编辑前 `git pull --ff-only origin main` 因 DNS 无法解析 `github.com` 失败；将以当前本地 `main` 为基线提交，并在提交后尝试推送。
+- Commit：待本轮校验完成。

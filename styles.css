@@ -2278,6 +2278,26 @@ h3 {
   line-height: 1.85;
 }
 
+.detail-evidence-separation {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  margin: 18px 0 0;
+  padding: 11px 13px;
+  color: var(--fg-secondary);
+  background: var(--bg-raised);
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.detail-evidence-separation strong {
+  flex: 0 0 auto;
+  color: var(--cyan);
+  font-size: 12px;
+}
+
 .source-button {
   width: fit-content;
   margin-top: 16px;
@@ -3175,6 +3195,12 @@ h3 {
 
   .incident-jump-intro small {
     display: inline;
+  }
+
+  .detail-evidence-separation {
+    display: grid;
+    gap: 4px;
+    align-items: start;
   }
 
   .top-story {

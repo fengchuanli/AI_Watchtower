@@ -1505,7 +1505,8 @@ function renderDetail(item, data) {
         <section class="detail-block incident-block source-verification-block detail-secondary-context" id="incident-source">
           <span>04 · 来源与核验边界</span>
           <h2>这条来源能证明到哪一步</h2>
-          ${renderSourceStatus("核验边界｜本页最关键的一节", "先确认哪些还只是「报道了」，不是「证实了」。")}
+          ${renderSourceStatus("核验边界｜本页最关键的一节", "这里先看来源支持的范围；本站判断已在前文标明，行动只看下一节的具体核对项。")}
+          <p class="detail-evidence-separation"><strong>分开读</strong><span>来源事实在这里；本站判断看前文的标注；要继续跟进，再跳到「接下来要看哪里」。</span></p>
           <div class="detail-boundary-grid">
             <article class="boundary-can">
               <span>来源能支持</span>
