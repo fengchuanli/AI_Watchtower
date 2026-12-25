@@ -1,3 +1,13 @@
+## 2026-12-25 09:30 JST｜09点半新闻情报更新（仅 RSS，X 需要登录）
+
+- Sources：`collect-candidates --days 4` 读取 26/35 个 RSS（arXiv 7 个分类无条目、VentureBeat 429、Google Cloud Release Notes 404），列出 78 条未发布候选。X：首次打开跳转登录页，按规则重试 2 次后仍停在登录页，未点登录、未输入凭据，本期没有使用 X 线索，需要用户重新登录。
+- 收录 3 条，均打开原文核对：Entrepreneur 诉 Meta 案内部对话（The Verge；深读，6 节拆解 + 调查对比图，另读法院案卷第 232 号动议正文）、英国劳动法庭 AI 使用指引（Ars Technica，另读 judiciary.uk 指引原文；昨晚因内置浏览器未获准打开 Ars 而放弃，本期用命令行读取公开页面）、Things 支持 MCP（TechCrunch，另读 Cultured Code 官方博客）。
+- 发布时间说明：三条均按 RSS 时间换算为 +09:00。Meta 案动议于美国时间 12/23 提交，本条按 The Verge 报道时间记录；动议是原告单方陈述，正文与图注均已写明。
+- 放弃：微软 CEO 批评 AI 实验室（主要观点已写入 12/22 GPT-6.2 Cyber 条目）；GPT-Ada 物理预印本与游戏开发（已并入 Voyager 条目）；TechCrunch 的 Anthropic 内部 Agent 报道、The Verge 与 TechCrunch 的 EIM-1 报道（同一事件已收录）；黄仁勋称 NVIDIA 要做前沿模型公司（线索来自未登记的二手网站，只有播客原话）；中国稀土反制（匿名消息，尚未发生）；SpaceX 轨道数据中心（特写，FCC 批准在 11 月）；开源 AI 游说（Semafor 未登记）；Rabbit R1 OS3、Google Shopping 主题发现（影响面较窄）；Alpha School 调查（作者为长期批评者，偏评论）；★ AgentCore 迁移工具（云厂商教程）；其余为客户案例、观点与年终盘点。
+- 网站可见变化：首页 TOP3、今日简报、深读、归档页新增 12月25日 09点半一期 3 条；Meta 案详情页有 6 节逐节拆解和一张柱状图。
+- Verification：`validate-data`、`build-derived-data --check`、`validate-pages`、`check-top3-cues` 通过；`validate-site` 报 4 条首页断言，与运行前相同。
+- Commit note：【新闻更新】发布09点半AI新闻：3条主题。
+
 ## 2026-12-24 18:00 JST｜18点新闻情报更新（RSS + X 线索）
 
 - Sources：`collect-candidates --days 4` 读取 25/35 个 RSS（arXiv 7 个分类无条目、VentureBeat 429、Hacker News 502、Google Cloud Release Notes 404），列出 67 条未发布候选。X：一次成功，没有跳转登录页；只读浏览了官方账号（最新）、高互动技术帖（热门）、ArtificialAnlys/arena/Epoch/Cognition 等，未点赞、转发或回复。后段为核对 EIM-1 报告的发布时间又做了几次搜索，X 弹出机器人验证页，未尝试通过，随即停用 X。
