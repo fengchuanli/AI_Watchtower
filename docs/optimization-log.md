@@ -12654,5 +12654,5 @@ Use this file to record every automated or manual optimization. New entries go a
 - 网站可见变化：打开任一新闻详情页，在「这条来源能证明到哪一步」标题下现在可见「分开读」提示；读者能立即区分来源事实、本站判断和下一步核验的位置，手机端以两行紧凑显示。
 - Boundary：这是已标明的编辑阅读引导，不改新闻事实、来源、原文链接、来源角色、声明状态、原文依赖、排序、趋势判断、证据边界或下一步核验内容。
 - Verification：`node --check news-detail.js`、`node scripts/validate-data.mjs`（3 条 / 133 来源）、`node scripts/build-derived-data.mjs --check` 与 `node scripts/validate-pages.mjs` 通过。`node scripts/validate-site.mjs` 仍只输出 4 条既有首页基线断言（首屏顺序、Hero 统计、跨页导航、feed metadata），本轮未改动或掩盖它们；`git diff --check` 已在修正日志末尾空行后重跑。
-- Sync：编辑前 `git pull --ff-only origin main` 因 DNS 无法解析 `github.com` 失败；将以当前本地 `main` 为基线提交，并在提交后尝试推送。
+- Sync：编辑前 `git pull --ff-only origin main` 因 DNS 无法解析 `github.com` 失败；提交后 `git push origin main` 同样无法解析 `github.com`，当前本地相对 `origin/main` 为 `0 behind / 2 ahead`，待网络恢复后先拉取再推送。
 - Commit：`2efc73e`（【VisionHub网站风格优化】分清详情页证据与核对路径）。
