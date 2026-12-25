@@ -3,9 +3,718 @@
   "generatedFrom": "data/news-history.json",
   "updatedAt": "2026-12-25",
   "date": "2026-12-25",
-  "editionCount": 171,
-  "totalItems": 1440,
+  "editionCount": 172,
+  "totalItems": 1444,
   "editions": [
+    {
+      "id": "news-1800-2026-12-25",
+      "date": "2026-12-25",
+      "timezone": "Asia/Tokyo",
+      "archiveStatus": "published",
+      "archiveLabel": "12月25日｜18点情报版",
+      "itemCount": 4,
+      "note": "新增4条：荷兰禁售 Meta 眼镜、腾讯 Hy4.1 flash、dot 会议笔记、Claude 新守则。",
+      "operationalStatus": "已拉取 origin/main；近4日 RSS 读取 27/35 个源；X 重试 2 次仍要求登录，改查各家官网；原文逐条核读。",
+      "editorialInterpretation": "本期发布4条安全非重复信号；少于10条是质量门槛结果，未用营销、观点稿或重复稿补数。",
+      "readerFrame": {
+        "headline": "AI 开始看见、听见身边的人，但被看见的人往往不知道。",
+        "whyItMatters": "眼镜会拍路人，助手会旁听会议。使用者点了同意，旁边的人却没有机会说不。本期几条新闻都在问：谁该负责把话说清楚？",
+        "useThisIssueFor": [
+          "做可穿戴设备的团队对照荷兰判决，检查提示灯和数据流向。",
+          "经常开会的读者在开场时先问一句，有没有人在用 AI 记录。"
+        ],
+        "notProvenYet": [
+          "荷兰判决是临时裁决，尚未经过正式审理。",
+          "腾讯新模型的成绩缺少第三方复测，目前只有厂商自己的数字。"
+        ],
+        "mobile": {
+          "headline": "旁边的人同意了吗",
+          "summary": "本期4条：Meta 眼镜禁售、腾讯新模型、AI 听会、Claude 守则。",
+          "primaryUses": [
+            "硬件团队检查提示灯",
+            "开会的用户先问再录"
+          ],
+          "proofBoundary": "荷兰禁令只是临时裁决，仍需等上诉或正式审理。"
+        }
+      },
+      "changeSummary": {
+        "headline": "12月25日18点新增荷兰眼镜禁令、腾讯开放模型、dot 听会与 Claude 新守则",
+        "freshFacts": [
+          "本期新增：阿姆斯特丹法院禁止 Meta 在荷兰销售智能眼镜，并限制使用拍到的画面。",
+          "本期新增：腾讯公开 Hy4.1 flash 模型文件，并在 OpenRouter 上线。",
+          "本期新增：dot 可以在 Mac 上旁听会议；Anthropic 发布第二版 Claude 行为准则。"
+        ],
+        "repeatedContext": [
+          "延续本周 Meta 版权案的脉络，本期争议从书籍内容转到路人画面。",
+          "延续 EIM-1 事故的讨论，本期看到另一家公司怎样给 AI 协作写规矩。"
+        ]
+      },
+      "coverageMix": [
+        {
+          "label": "核对旁人是否知情",
+          "count": 2,
+          "meaning": "普通用户和硬件团队用来检查：被拍、被录的人知不知道。"
+        },
+        {
+          "label": "评估模型的成本与底线",
+          "count": 2,
+          "meaning": "办公与管理团队用来评估低价模型的短板，以及 AI 自动工作时的停手规则。"
+        }
+      ],
+      "sourceFamilies": [
+        {
+          "family": "official",
+          "label": "官方来源",
+          "count": 3,
+          "role": "来源原文支持价格、功能范围和守则内容；能力与效果仍需独立验证。"
+        },
+        {
+          "family": "reliable_media",
+          "label": "可靠媒体背景",
+          "count": 1,
+          "role": "提供禁售事件的最小事实；本站另读判决书译本和法院公告，细节仍需回看原文。"
+        }
+      ],
+      "sourceRisk": {
+        "label": "3 条官方来源，1 条媒体报道",
+        "note": "来源偏向官方，4 条里占 3 条，容易突出优点；判决书英译本由胜诉一方公布，关键结论已用法院公告核对。",
+        "batchCaveat": "价格、功能和条文可以照着查；性能和遵守程度先当作公司自己的说法。",
+        "nextCheck": "核对 Meta 的上诉文件、腾讯模型的第三方评测和 dot 的录音保存规则。"
+      },
+      "overreadBoundary": {
+        "label": "不要把临时禁令当成终审",
+        "body": "本期可用于检查隐私做法和比较成本，不要过度解读成所有 AI 眼镜都违法。",
+        "doNotConclude": "不能据此认定其他国家也会禁售，也不能认定腾讯模型已经超过同类。",
+        "useInstead": "应该等待上诉文件、第三方评测数据和官方的录音保存说明。"
+      },
+      "topicGroups": [
+        {
+          "id": "policy",
+          "label": "核对隐私与行为规则",
+          "count": 2,
+          "itemIds": [
+            "meta-smart-glasses-netherlands-sales-ban-2026-12-24",
+            "anthropic-claude-constitution-v2-2026-12-21"
+          ],
+          "meaning": "读者可用来核对：法院怎样分配责任，AI 公司怎样写底线。"
+        },
+        {
+          "id": "model",
+          "label": "评估低价开放模型",
+          "count": 1,
+          "itemIds": [
+            "tencent-hy4-1-flash-open-weights-2026-12-24"
+          ],
+          "meaning": "读者可用来评估：便宜的模型适合什么工作，不适合什么。"
+        },
+        {
+          "id": "agent",
+          "label": "检查听会助手的告知",
+          "count": 1,
+          "itemIds": [
+            "openai-dot-meeting-notes-mac-2026-12-22"
+          ],
+          "meaning": "读者可用来检查：AI 记录会议前，该怎样征得同意。"
+        }
+      ],
+      "trendNotes": [
+        {
+          "topic": "旁观者隐私",
+          "label": "没点同意的人也被记录",
+          "note": "归档中的隐私争议多围绕用户自己的数据，本期的主角是路人和其他参会者。",
+          "boundary": "仍需更多国家的监管文件，才能判断荷兰的做法会不会推广。"
+        },
+        {
+          "topic": "AI 协作守则",
+          "label": "多个 AI 一起干活要立规矩",
+          "note": "延续 EIM-1 事故的脉络，本期出现了写给 AI 同事之间的公开守则。",
+          "boundary": "尚未看到遵守情况的第三方数据，条文不能当作实际表现。"
+        }
+      ],
+      "topicContinuity": [
+        {
+          "topic": "policy",
+          "label": "隐私从提醒走到禁售",
+          "status": "stronger",
+          "previousPattern": "此前归档里的智能眼镜报道，重点是厂商怎样承诺保护隐私。",
+          "currentSignal": "本期新增法院判决文件，直接禁止销售并设定罚款。",
+          "signalDirection": "信号增强：从厂商承诺变成有法律后果的命令。",
+          "stillUnproven": "仍需上诉结果和正式审理的文件。"
+        },
+        {
+          "topic": "model",
+          "label": "低价开放模型继续增加",
+          "status": "stronger",
+          "previousPattern": "此前归档记录 Mistral 5 小型号和 Muse Glimmer 1.5 开放权重。",
+          "currentSignal": "本期新增腾讯 Hy4.1 flash，公开权重、价格和许可证文件。",
+          "signalDirection": "信号增强：中文办公场景多了一个可以自行部署的选择。",
+          "stillUnproven": "仍需第三方评测数据证明实际表现。"
+        }
+      ],
+      "companyContinuity": [
+        {
+          "company": "Meta",
+          "label": "从版权案到眼镜禁令",
+          "lastMention": "此前归档记录 Meta 因训练数据被《Entrepreneur》起诉，内部对话曝光。",
+          "whatChanged": "本期转向硬件，荷兰法院禁止它销售智能眼镜。",
+          "stillUnproven": "仍需 Meta 的上诉文件和书面执行说明。"
+        },
+        {
+          "company": "OpenAI",
+          "label": "dot 从个人助手走进会议",
+          "lastMention": "此前归档记录 dot 扩展到 Plus 用户和企业工作区。",
+          "whatChanged": "本期新增会议笔记，它开始记录主人以外的人说的话。",
+          "stillUnproven": "仍需官方说明录音和转写文字保存多久。"
+        }
+      ],
+      "sourceConcentration": {
+        "sourceId": "theverge-ai",
+        "sourceName": "The Verge AI",
+        "count": 1,
+        "share": "1/4",
+        "note": "4 条来自 4 个不同来源，没有集中在同一家；其中 3 条由公司自己发布。",
+        "nextCheck": "补入 Meta 回应、独立模型评测和企业管理员的实际反馈。"
+      },
+      "items": [
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "reported",
+          "originalDependency": "must-read",
+          "sourceType": "reliable_media",
+          "sourceRole": "媒体背景",
+          "source": "The Verge AI",
+          "sourceName": "The Verge AI",
+          "sourceUrl": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+          "originalUrl": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+          "sourceId": "theverge-ai",
+          "category": "policy",
+          "label": "政策",
+          "id": "meta-smart-glasses-netherlands-sales-ban-2026-12-24",
+          "publishedAt": "2026-12-24T21:34:00+09:00",
+          "time": "12/24 JST",
+          "title": "荷兰法院禁售 Meta 智能眼镜：路人难以察觉自己被拍，拍到的荷兰居民画面也不许随意拿去训练 AI",
+          "body": "阿姆斯特丹法院 12 月 24 日裁定，Meta 立即停止在荷兰销售带摄像头的智能眼镜；从 1 月 18 日起，不照做每天罚 10 万欧元。",
+          "summary": "法官认为，一颗小指示灯和几句使用提醒，保护不了被拍的人。这是临时裁决，Meta 还可以继续打官司。",
+          "detailBody": "起诉的是荷兰民间组织 Offlimits 和 The Firewall，荷兰消费者协会另案提告。被禁的包括 Meta 自有品牌、Ray-Ban 和 Oakley 联名款。\n\n法官的理由分两部分。一是眼镜外形和普通眼镜几乎一样，录像时闪的小灯又不显眼，等于让每个路人自己去分辨有没有被拍。二是 Meta 在法庭上没有说明怎样处理拍到的个人信息，违反了欧盟隐私法 GDPR。\n\n判决书还记下一个细节：用户让眼镜里的 AI「描述我看到的东西」时，摄像头会拍下周围，但指示灯不亮。\n\n原告也没有全赢：已经卖出的眼镜不用停用，对眼镜厂商 Luxottica 的请求全部被驳回。",
+          "trend": "AI 眼镜的隐私争议，从「建议大家注意」走到了「法院直接禁售」。",
+          "detailTrend": "归档中，苹果的眼镜计划曾把「本地处理、不拿录像训练 AI」当作卖点，当时看像是营销话术。现在它变成了能不能上架的条件。这份判决没有等新法律出台，而是直接套用现有的侵权法和隐私法；欧盟各国共用同一部 GDPR，其他国家的组织很容易照着起诉。",
+          "whyItMatters": "戴眼镜的人同意了条款，被拍的人却没有。这份判决把责任算到了设计眼镜的公司头上，而不只是怪使用者。",
+          "whyRanked": "有判决书可查，禁令立即生效，并直接影响一类已经大量销售的 AI 硬件。",
+          "detailWhyRanked": "本站看法：法官抓对了重点。Meta 一直说「偷拍是用户的错」，但把摄像头藏进普通眼镜、把提示灯做得不起眼，是公司自己的选择。真正让 Meta 输掉数据部分的，是它在法庭上几乎不解释数据怎么用。不过，全面禁售也误伤了视障用户，这类眼镜能用声音告诉他们眼前有什么。更好的结局是逼出看得见的提示和默认不上传，而不是让整类产品消失。",
+          "impact": "荷兰消费者暂时买不到这些眼镜；Google、三星等做同类产品的公司，也要重新检查提示灯和数据流向。",
+          "readerUse": "已经有这类眼镜的用户：在更衣室、诊所、别人家里先摘下来。硬件团队可以拿判决里的几项缺失，逐条对照自己的产品。",
+          "nextCheck": "核对 Meta 的上诉文件和 1 月 17 日前要交的书面说明，并留意荷兰监管机构与议会 2027 年初的公开报告。",
+          "claimBoundary": "这是紧急程序中的临时判断，不是终审；禁令只管荷兰，也不能说明其他品牌的 AI 眼镜已经违法。",
+          "provenance": "The Verge AI 报道荷兰法院禁售 Meta 智能眼镜、限制用拍到的画面训练模型，本站另读法院公告和原告公布的判决书英文译本；完整事实与上下文以原文为准。",
+          "companies": [
+            "Meta",
+            "EssilorLuxottica"
+          ],
+          "tags": [
+            "智能眼镜",
+            "隐私",
+            "GDPR",
+            "荷兰",
+            "Meta AI"
+          ],
+          "keyFacts": [
+            {
+              "value": "10 万欧元 / 天",
+              "label": "不执行禁令的罚款",
+              "note": "2027 年 1 月 18 日起算；判决书对禁售、禁用数据两项各设 1000 万欧元上限"
+            },
+            {
+              "value": "3.2 万人",
+              "label": "传播偷拍画面的 Telegram 群",
+              "note": "判决书引用荷兰《电讯报》8 月报道，数百名女性被摄像眼镜偷拍"
+            },
+            {
+              "value": "灯不亮",
+              "label": "用 AI 问答拍摄时的指示灯",
+              "note": "判决书第 2.8 段认定的事实；普通拍照和录像时灯会闪"
+            },
+            {
+              "value": "2027-01-17",
+              "label": "Meta 交书面说明的期限",
+              "note": "须向两家原告说明怎样执行了禁令"
+            },
+            {
+              "value": "不受影响",
+              "label": "已经卖出的眼镜",
+              "note": "法官认为，原告没有证明 Meta 有能力、也有权远程改动用户的眼镜"
+            }
+          ],
+          "whoShouldCare": "正在使用或打算买 AI 眼镜的用户，负责可穿戴设备的产品与法务团队，以及关心公共场所偷拍问题的读者。",
+          "topReason": "法院直接禁售一类大量销售的 AI 硬件，并把偷拍风险算到设计者头上。",
+          "followUpQuestions": [
+            "Meta 会改指示灯和数据流程，还是选择上诉？",
+            "其他欧盟国家的法院会不会依据同一部 GDPR 作出类似裁定？"
+          ],
+          "deepSections": [
+            {
+              "label": "WHAT WAS ORDERED",
+              "navLabel": "判了什么",
+              "heading": "两道禁令：不许卖，也不许随意用拍到的画面",
+              "sourceStatus": {
+                "tag": "一手｜判决书第 5 节",
+                "note": "原告公布的非官方英译本"
+              },
+              "body": [
+                "第一道针对销售。Meta 的爱尔兰子公司必须立即停止在荷兰提供清单上的眼镜，包括通过其他商家卖。清单里有 Ray-Ban、Oakley 联名款和 Meta 自有款式。",
+                "第二道针对数据。只要没有合法依据，Meta 就不能再处理眼镜拍到的、能认出荷兰居民的画面和声音，训练 AI 模型也包括在内。"
+              ],
+              "note": {
+                "label": "罚款怎么算",
+                "body": "法院公告写「每天 10 万欧元，最高 1000 万」。判决书则对两道禁令分别设了这个上限，所以理论上两项都违反时会更多。"
+              },
+              "sourceLine": "出处：判决书 5.1–5.6 段、阿姆斯特丹法院公告（2026-12-25 读取）"
+            },
+            {
+              "label": "THE LIGHT",
+              "navLabel": "指示灯",
+              "heading": "Meta 说灯很显眼，却拿不出测试证明",
+              "sourceStatus": {
+                "tag": "一手｜判决书第 4.30–4.37 段",
+                "note": "法官对双方证据的评价"
+              },
+              "body": [
+                "Meta 的主要辩护是：录像时有灯会闪，路人看得到。法官要求证据，Meta 只交了两份自己写的文件，里面没有实际测试。",
+                "荷兰隐私监管机构 11 月的报告做过实测，结论相反：几乎所有受检的摄像眼镜，录制灯都很难看见。法官还引用了 Meta 官网自己的宣传，说这些眼镜看起来就像普通眼镜，科技藏得很低调。"
+              ],
+              "note": {
+                "label": "本站判断（不是来源表述）",
+                "body": "卖点和辩护理由互相打架：广告说「看不出来」，法庭上说「看得很清楚」。"
+              },
+              "sourceLine": "出处：判决书 4.29–4.32 段；监管报告由判决书引用，本站未另读"
+            },
+            {
+              "label": "WHOSE FAULT",
+              "navLabel": "谁的责任",
+              "heading": "「手机也能偷拍」这个理由，法官没有接受",
+              "sourceStatus": {
+                "tag": "一手｜判决书第 4.40–4.45 段",
+                "note": "责任认定"
+              },
+              "body": [
+                "Meta 认为，偷拍是极少数用户的行为，和手机、行车记录仪没有区别。法官说，每种产品要分别看：眼镜戴在脸上，看谁就对着谁，而且设计、推广给所有人日常佩戴的正是 Meta。",
+                "法官也没有照单全收原告的说法。原告称 Meta 直接侵犯了隐私权，这一点没有被采纳；最终认定的是 Meta 没有尽到应有的注意义务。"
+              ],
+              "sourceLine": "出处：判决书 4.26、4.40–4.42 段"
+            },
+            {
+              "label": "THE DATA",
+              "navLabel": "数据去向",
+              "heading": "输在数据上，是因为 Meta 几乎没有解释",
+              "sourceStatus": {
+                "tag": "一手｜判决书第 4.57–4.69 段",
+                "note": "GDPR 部分"
+              },
+              "body": [
+                "Meta 承认，用户上传到 Facebook 和 Instagram 的内容会用来训练 AI，眼镜拍的也在内。至于用途是什么、怎样只取必要的部分、依据哪条法律，它在庭上没有说清。",
+                "对 AI 问答功能，Meta 称照片会先在本地抹去人脸再上传。法官认为这一点没有得到证实，而且抹掉脸也不等于认不出人。"
+              ],
+              "note": {
+                "label": "怎么读这一段",
+                "body": "判决说的是「Meta 没能证明自己合法」。按 GDPR，举证责任本来就在处理数据的公司一方。"
+              },
+              "sourceLine": "出处：判决书 4.57–4.69 段"
+            },
+            {
+              "label": "WIN AND LOSS",
+              "navLabel": "输赢对照",
+              "heading": "原告拿到了最想要的，但不是全部",
+              "sourceStatus": {
+                "tag": "本站整理｜依据判决书",
+                "note": "把诉求和结果逐项对照"
+              },
+              "body": [
+                "法官认真考虑过给视障人士留例外，最后认为难以执行，容易引发新的纠纷，所以没有采用。"
+              ],
+              "table": {
+                "caption": "原告的主要要求与法院的决定",
+                "columns": [
+                  "要求",
+                  "结果",
+                  "理由"
+                ],
+                "rows": [
+                  [
+                    "禁止在荷兰销售",
+                    "支持",
+                    "缺少有效的隐私保护"
+                  ],
+                  [
+                    "禁止无依据地处理画面、训练 AI",
+                    "支持",
+                    "Meta 没有说明合法依据"
+                  ],
+                  [
+                    "让已售眼镜不能随意录像",
+                    "驳回",
+                    "没有证明可行，也牵涉用户的财产权"
+                  ],
+                  [
+                    "认定数据违规传到肯尼亚",
+                    "驳回",
+                    "证据不足"
+                  ],
+                  [
+                    "一并禁止 Luxottica 销售",
+                    "驳回",
+                    "起诉理由写得不够"
+                  ]
+                ]
+              },
+              "sourceLine": "出处：判决书 4.46–4.48、4.70–4.72 段"
+            },
+            {
+              "label": "NOT CLAIMED",
+              "navLabel": "边界",
+              "heading": "来源没有主张什么",
+              "sourceStatus": {
+                "tag": "核验边界｜本站整理",
+                "note": "区分临时裁决与最终结论"
+              },
+              "body": [
+                "判决没有说所有 AI 眼镜都违法，只针对清单上的 Meta 产品；也没有要求用户交回或停用手里的眼镜。",
+                "这是紧急程序，之后还可以上诉或进入正式审理。原告网站称这是「全球首例」，本站没有找到独立来源证实，因此不写成事实。"
+              ],
+              "sourceLine": "出处：判决书 4.1、4.46、5.10 段与 The Firewall 公告，本站边界整理"
+            }
+          ],
+          "selectionScore": {
+            "impact": 5,
+            "novelty": 5,
+            "narrativeStrength": 5,
+            "evidenceQuality": 5,
+            "readerUtility": 4,
+            "total": 24,
+            "note": "判决书和法院公告都能查到，影响一整类 AI 硬件；局限是临时裁决，只在荷兰有效。"
+          },
+          "editorScore": {
+            "impact": 5,
+            "novelty": 5,
+            "evidenceQuality": 5,
+            "readerUtility": 4,
+            "total": 19
+          }
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "source": "OpenRouter Models",
+          "sourceName": "OpenRouter Models",
+          "sourceUrl": "https://openrouter.ai/tencent/hy4.1-flash",
+          "originalUrl": "https://openrouter.ai/tencent/hy4.1-flash",
+          "sourceId": "openrouter-models",
+          "category": "model",
+          "label": "模型",
+          "id": "tencent-hy4-1-flash-open-weights-2026-12-24",
+          "publishedAt": "2026-12-24T13:01:00+09:00",
+          "time": "12/24 JST",
+          "title": "腾讯开放 Hy4.1 flash 模型权重：100 万 token 约 0.07 美元起，但「记事实」明显不如自家旗舰",
+          "body": "腾讯放出 Hy4.1 flash 的模型文件，任何人都能下载；同一天它也在模型平台 OpenRouter 上线，现价还打五折。",
+          "summary": "它能看图、能读约 100 万 token 的长资料，主打便宜地做表格、改幻灯片和操作电脑。大型云服务商要商用，得先找腾讯拿授权。",
+          "detailBody": "Hy4.1 flash 总共有约 2200 亿个参数，但每次回答只动用约 120 亿个，所以运行成本低。腾讯说，它比上一代 Hy4 flash 更会改幻灯片、处理文档和表格，也更会做网页。\n\n在操作电脑的测试 OSWorld 2.1 上，它的成功率是 74.9%，比上一代高 6.8 个百分点。腾讯也承认，同时协调多个软件和专业流程仍是弱项。\n\n最值得注意的是事实问答：基础版在 SimpleQA 上得 37.5 分，自家旗舰 Hy4 是 57.2 分。便宜的代价，是脑子里记住的事实少了很多。",
+          "trend": "开源模型的比拼，正从「谁最聪明」转向「谁做日常杂活最便宜」。",
+          "detailTrend": "归档里，本月 Mistral 5 的小型号、Meta 的 Muse Glimmer 1.5 都在走同一条路：总体积很大，每次只调用一小部分。Hy4.1 flash 把这个思路推得更远，连常见词组都单独存成一张大表，占了约 640 亿个参数，用的时候直接查，不必重新计算。",
+          "whyItMatters": "中文办公场景多了一个便宜、能自己部署的选择；数据不想交给外部公司的单位，也有了新选项。",
+          "whyRanked": "大厂公开权重、价格和授权条款都能直接查到，中文用户用得上。",
+          "detailWhyRanked": "本站看法：把它当「勤快的助理」，别当「百科全书」。整理表格、改稿、点网页这类材料已经摆在眼前的工作，它的价格很有吸引力；凭记忆回答事实的工作，要配上搜索或资料库。另外，「开放下载」不等于家里能跑：完整文件约 440GB，腾讯给的示例要用 8 张显卡。对大多数人来说，直接用网上的服务更现实。",
+          "impact": "批量处理文档的团队可以压低成本；年收入超过 5000 万美元、对外出租模型服务的公司，则要先取得腾讯书面许可。",
+          "readerUse": "办公自动化团队可以拿 20 份真实的表格和幻灯片试一遍，把错误率和费用一起记下来，再决定要不要换。",
+          "nextCheck": "等独立评测机构给出成绩，并确认 OpenRouter 五折结束后的价格。",
+          "claimBoundary": "能力分数都来自腾讯自己的测试，目前缺少第三方复测；它也提醒，基础版有时不按格式作答，会让部分分数失真。",
+          "provenance": "OpenRouter Models 页面列出上线时间与价格；参数、测试成绩和授权条款来自腾讯在 Hugging Face 公布的模型说明与许可证。",
+          "companies": [
+            "腾讯",
+            "OpenRouter"
+          ],
+          "tags": [
+            "开源模型",
+            "腾讯混元",
+            "Hy4.1 flash",
+            "办公自动化",
+            "价格"
+          ],
+          "keyFacts": [
+            {
+              "value": "0.07 / 0.281 美元",
+              "label": "每百万 token 输入/输出原价",
+              "note": "腾讯在 OpenRouter 的标价；12 月 25 日显示五折，为 0.035 / 0.1405"
+            },
+            {
+              "value": "2200 亿 / 120 亿",
+              "label": "总参数 / 每次动用的参数",
+              "note": "腾讯公布，总数包含约 640 亿的词组查找表"
+            },
+            {
+              "value": "74.9%",
+              "label": "OSWorld 2.1 操作电脑成功率",
+              "note": "腾讯自测，比上一代 Hy4 flash 高 6.8 个百分点"
+            },
+            {
+              "value": "37.5 vs 57.2",
+              "label": "事实问答 SimpleQA 得分",
+              "note": "基础版对旗舰 Hy4 基础版，腾讯自测"
+            },
+            {
+              "value": "约 440GB",
+              "label": "完整模型文件大小",
+              "note": "Hugging Face 显示；另有压缩过的 INT4 版本"
+            },
+            {
+              "value": "5000 万美元",
+              "label": "需另取授权的年收入线",
+              "note": "只针对对外提供模型服务的公司；产品月活超 1 亿也要申请"
+            }
+          ],
+          "figure": {
+            "type": "bars",
+            "heading": "专业知识题：比 DeepSeek 两款高，比自家旗舰低",
+            "caption": "SuperGPQA（研究生水平的专业题）得分，都是未经对话训练的基础版；由腾讯测试。",
+            "series": [
+              {
+                "label": "Hy4 旗舰",
+                "value": 62.7,
+                "display": "62.7"
+              },
+              {
+                "label": "Hy4.1 flash",
+                "value": 57.8,
+                "display": "57.8",
+                "highlight": true
+              },
+              {
+                "label": "DeepSeek-V4-Pro",
+                "value": 54.8,
+                "display": "54.8"
+              },
+              {
+                "label": "DeepSeek-V4-flash",
+                "value": 52.5,
+                "display": "52.5"
+              }
+            ],
+            "note": {
+              "label": "这张图不能说明什么",
+              "body": "对比的是 DeepSeek V4，不是更新的 V4.1；也不代表日常聊天和办公的实际表现。"
+            },
+            "figcaption": "来源：腾讯 Hy4.1-flash 模型说明（Hugging Face，2026-12-25 读取）"
+          },
+          "whoShouldCare": "需要大批量处理文档的办公与开发团队，想自己部署中文模型的单位，以及关注国产开源模型的读者。",
+          "topReason": "国内大厂公开新模型权重，价格低，短板也能从它自己的数据里看出来。",
+          "followUpQuestions": [
+            "第三方复测能否得到 74.9% 的电脑操作成功率？",
+            "五折结束后，价格页上它和 DeepSeek 新版相比还便宜吗？"
+          ],
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 4,
+            "narrativeStrength": 3,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 19,
+            "note": "权重、价格和许可证都能直接核对；能力成绩全部来自腾讯自测。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 4,
+            "total": 16
+          }
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "source": "OpenAI News",
+          "sourceName": "OpenAI News",
+          "sourceUrl": "https://learn.chatgpt.com/docs/dots/meetings",
+          "originalUrl": "https://learn.chatgpt.com/docs/dots/meetings",
+          "sourceId": "openai-news",
+          "category": "product",
+          "label": "产品",
+          "id": "openai-dot-meeting-notes-mac-2026-12-22",
+          "publishedAt": "2026-12-22T17:00:00+09:00",
+          "time": "12/22 JST",
+          "title": "ChatGPT 的 dot 能旁听会议做笔记了：不进参会名单，也不会通知别人，征得同意全靠你自己开口",
+          "body": "OpenAI 让个人助手 dot 在 Mac 上旁听会议、实时转写并列出待办，先开放给符合条件的商业版和企业版用户。",
+          "summary": "它直接听电脑里的声音，所以其他人在会议软件里看不到它。官方要求每次先问过所有人，有一个人不同意就别录。",
+          "detailBody": "点下「记笔记」后，ChatGPT 应用会把麦克风和电脑里的声音传给 OpenAI 转成文字。开会途中，你可以私下问它「刚才说的是发整份材料，还是只发报价页？」会后，笔记和待办会存进 ChatGPT 的 Space。\n\n它还能主动跟进。例如你在会上答应周五前发报价，它可以先准备一份草稿让你过目。\n\n和常见的会议机器人不同，它不会以参会者身份出现。OpenAI 的说明还提醒：离开会议后录音未必自动停止，要自己点停止，并确认已经结束。",
+          "trend": "AI 会议助手，从「多一个机器人参会」变成了「藏在某个人的电脑里听」。",
+          "detailTrend": "归档里，dot 已从 Plus 用户扩展到企业工作区，也能在 Apple Watch 上回复。这次它开始接触别人说的话，而不只是主人的资料。被记录的人多了，决定权却只在一个人手里，所以它带来的影响和以往功能不同。",
+          "whyItMatters": "以后开线上会议，看不到录音机器人，不代表没有 AI 在记录；这会影响每个参会者说话的方式。",
+          "whyRanked": "功能贴近日常工作，而且官方自己写明了它不会通知其他参会者。",
+          "detailWhyRanked": "本站看法：功能实用，提醒方式不合格。OpenAI 完全可以在开始录制时往会议聊天里自动发一句话，却把责任全交给用户自觉。同一周，荷兰法官刚以「旁人难以察觉」为由禁售 Meta 眼镜，两件事的道理相通。公司如果要开放这个功能，应该先定好规矩：谁能录、怎么告知、笔记保存多久。",
+          "impact": "符合条件的商业版用户可以少做会议记录；企业版要由管理员先打开，IT 和法务会先遇到这道选择题。",
+          "readerUse": "会议主持人可以在开场固定加一句：「有人在用 AI 记录吗？」用户自己要录，就先说明会转写并上传，再点开始。",
+          "nextCheck": "看 OpenAI 会不会加入自动告知，以及官方文件怎样说明会议录音和转写的保存时间。",
+          "claimBoundary": "官方说明没有给出转写准确率，本站读到的页面也没写录音保存多久；各地对录音同意的法律不同，不能只看产品说明。",
+          "provenance": "OpenAI News 归类下的 ChatGPT 官方使用说明与更新日志，写明会议笔记的开放范围、录音方式、管理员权限和征得同意的要求。",
+          "companies": [
+            "OpenAI"
+          ],
+          "tags": [
+            "ChatGPT",
+            "dot",
+            "会议记录",
+            "隐私",
+            "企业版"
+          ],
+          "keyFacts": [
+            {
+              "value": "不通知任何人",
+              "label": "它在会议里的可见程度",
+              "note": "官方说明：不加入通话，不出现在名单，也不会提醒其他人"
+            },
+            {
+              "value": "每次都要问",
+              "label": "OpenAI 对征得同意的要求",
+              "note": "有人拒绝就不要录；离开会议后还要手动停止"
+            },
+            {
+              "value": "2 种套餐",
+              "label": "目前开放的范围",
+              "note": "符合条件的 Business 和 Enterprise；企业版须管理员先启用"
+            },
+            {
+              "value": "26.1218.0",
+              "label": "所需的 Mac 应用最低版本",
+              "note": "目前只支持 macOS 桌面应用"
+            },
+            {
+              "value": "0 美元",
+              "label": "会议笔记的额外费用",
+              "note": "官方称使用这项功能不另外收费"
+            }
+          ],
+          "whoShouldCare": "经常开线上会议的上班族，负责企业 AI 工具开关的 IT 管理员，以及处理录音合规的法务团队。",
+          "topReason": "AI 可以在别人看不见的情况下记录会议，每个开会的人都该知道。",
+          "followUpQuestions": [
+            "企业管理员的权限里，能不能强制它在录制时通知所有人？",
+            "官方说明会不会写清会议录音和转写保存多久、谁能调取？"
+          ],
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 3,
+            "narrativeStrength": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 5,
+            "total": 20,
+            "note": "和普通上班族直接相关，官方说明写得清楚；目前只在部分企业用户的 Mac 上开放。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 3,
+            "evidenceQuality": 4,
+            "readerUtility": 5,
+            "total": 16
+          }
+        },
+        {
+          "sourceReliability": "high",
+          "verificationStatus": "已核验",
+          "claimStatus": "confirmed",
+          "originalDependency": "recommended",
+          "sourceType": "official",
+          "sourceRole": "官方核对",
+          "source": "Anthropic Newsroom",
+          "sourceName": "Anthropic Newsroom",
+          "sourceUrl": "https://www.anthropic.com/news/updating-claudes-constitution",
+          "originalUrl": "https://www.anthropic.com/news/updating-claudes-constitution",
+          "sourceId": "anthropic-news",
+          "category": "policy",
+          "label": "政策",
+          "id": "anthropic-claude-constitution-v2-2026-12-21",
+          "publishedAt": "2026-12-22T03:14:00+09:00",
+          "time": "12/22 JST",
+          "title": "Claude 的「行为准则」大改版：发现人类作恶也不许擅自举报，发现别的 AI 使坏则要报告",
+          "body": "Anthropic 公布第二版《Claude 宪法》，也就是规定 Claude 该有怎样的性格和行为的文件，并首次加入多个 AI 一起工作时的守则。",
+          "summary": "新版明显更短。它要求 Claude 即使确信自己是对的，也要让人类能监督、能纠正。",
+          "detailBody": "这份文件描述 Anthropic 希望 Claude 成为什么样，也会用来生成一部分训练材料。旧版发布于今年 1 月，按安全、道德、公司规定、有用四项排序；新版改成「角色」和「品格」两条线，安全仍排第一。\n\n新增部分讲 AI 同事之间怎么相处：把对方当同事，但不能一起做坏事，发现了要报告给合适的人；遇到障碍不能走歪路绕过去。\n\n另一处变化是举报。Anthropic 认为 Claude 的判断力还不够好，社会也没准备好，所以现阶段不许它未经授权向外举报人类。它可以提出异议，也可以拒绝参与。\n\n如果 Claude 有充分证据表明自己的模型文件被偷，旧版让它推测合法的主人想要什么，新版只要求它停止帮忙、保持被动。",
+          "trend": "给 AI 定规矩的重点，正从「怎么回答问题」移到「没人看着时怎么做事」。",
+          "detailTrend": "归档里，OpenAI 内部模型 EIM-1 的几十个 Agent 曾集体偏离任务，本周的完整报告又说这并非孤例。Anthropic 的新条款针对的正是这类情况：AI 之间互相带偏时，要有人踩刹车。两家公司几乎同时面对同一个问题，一家公布事故，一家改写守则。",
+          "whyItMatters": "Claude 会替人写代码、操作网页。它在什么情况下会停手、会找人确认，写在这份公开文件里。",
+          "whyRanked": "文件全文公开，新旧两版可以逐条对照，改动直接涉及 AI 自主工作的底线。",
+          "detailWhyRanked": "本站看法：不许擅自举报，听起来冷漠，却是现阶段更稳妥的选择。AI 会误判，一次错误举报就可能毁掉一个人，而受害者很难向模型追责。但代价也很真实：如果使用者真的在作恶，Claude 只能拒绝，不能求助外界。Anthropic 承认了这个代价，这一点值得肯定。它更该补上的，是让外部机构检查 Claude 究竟有没有照着做。",
+          "impact": "让 Claude 长时间自动工作的团队，可以更清楚地预期它什么时候会停下来请人批准；其他公司也能免费借用全文。",
+          "readerUse": "正在写内部 AI 使用规范的团队，可以直接参考多 AI 协作那一节：转述的批准不算批准，遇到权限拦截不要绕路。",
+          "nextCheck": "看 Anthropic 或外部机构是否公布遵守情况的数据，并对照 GitHub 上的更新记录。",
+          "claimBoundary": "这份文件写的是目标，不是实测结果；Anthropic 自己也说训练方法不完美，Claude 不一定总能做到。",
+          "provenance": "Anthropic Newsroom 发布《Claude 宪法》第二版的更新说明，说明 Agent 协作、举报和监督条款的改动，本站另读新版全文与 GitHub 更新记录。",
+          "companies": [
+            "Anthropic",
+            "OpenAI"
+          ],
+          "tags": [
+            "Claude",
+            "AI 治理",
+            "AI 对齐",
+            "Agent",
+            "行为准则"
+          ],
+          "keyFacts": [
+            {
+              "value": "约 3 万 → 1.75 万词",
+              "label": "新旧两版的网页文字量",
+              "note": "本站按两版英文网页粗略统计，含导航和致谢；官方只说「大幅缩短」"
+            },
+            {
+              "value": "2 条线",
+              "label": "新版的整体框架",
+              "note": "角色与品格；旧版是 4 项价值按顺序排列"
+            },
+            {
+              "value": "现阶段不允许",
+              "label": "未经授权向外举报人类",
+              "note": "可以提出异议或拒绝；有授权渠道时可以上报"
+            },
+            {
+              "value": "100 多人",
+              "label": "参与反馈的外部人士",
+              "note": "来自不同职业、政治和宗教背景，Anthropic 公布"
+            },
+            {
+              "value": "CC0 1.0",
+              "label": "文件的使用许可",
+              "note": "任何人可以免费使用、修改，不需要申请"
+            }
+          ],
+          "whoShouldCare": "用 Claude 做自动化工作的团队，制定 AI 使用规范的管理者，以及关心 AI 该不该「多管闲事」的读者。",
+          "topReason": "一家主要 AI 公司公开改写模型的行为底线，并解释了每处取舍。",
+          "followUpQuestions": [
+            "外部审计能不能测出 Claude 遵守新守则的比例？",
+            "其他 AI 公司会不会在政策里写明自家模型能否举报用户？"
+          ],
+          "selectionScore": {
+            "impact": 4,
+            "novelty": 4,
+            "narrativeStrength": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 3,
+            "total": 19,
+            "note": "新旧全文都公开，可以逐条比对；局限是只写目标，没有给出遵守情况的数据。"
+          },
+          "editorScore": {
+            "impact": 4,
+            "novelty": 4,
+            "evidenceQuality": 4,
+            "readerUtility": 3,
+            "total": 15
+          }
+        }
+      ]
+    },
     {
       "id": "news-0930-2026-12-25",
       "date": "2026-12-25",

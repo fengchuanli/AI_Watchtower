@@ -1,3 +1,14 @@
+## 2026-12-25 18:00 JST｜18点新闻情报更新（RSS + 官网直查，X 需要登录）
+
+- Sources：`collect-candidates --days 4` 读取 27/35 个 RSS（arXiv 6 个分类无条目、VentureBeat 429、Google Cloud Release Notes 404），列出 74 条未发布候选。X：首次打开跳转登录页，按规则重试 2 次后仍停在登录页，未点登录、未输入凭据，本期没有使用 X 线索，需要用户重新登录。因缺少 X，另外直查 Anthropic、OpenAI、Mistral、DeepSeek、Meta 官网，Hugging Face 各大厂新模型和 The Verge 全站 RSS。
+- 收录 4 条，均打开原文核对：荷兰法院禁售 Meta 智能眼镜（The Verge；深读，6 节拆解，另读阿姆斯特丹法院公告和原告公布的判决书英译本全文）、腾讯 Hy4.1 flash 开放权重（OpenRouter 页面 + Hugging Face 模型说明与许可证；附柱状图）、ChatGPT dot 会议笔记（OpenAI 官方使用说明与更新日志）、Claude 宪法第二版（Anthropic Newsroom，另读新版全文与 GitHub 更新记录）。
+- 发布时间说明：禁售案按 The Verge RSS 时间；Hy4.1 flash 按 OpenRouter 上线时间；Claude 宪法官网只标日期，按 GitHub 提交时间；dot 会议笔记官网只写 12 月 22 日，按美国太平洋时间当日零点换算，不是精确时刻。
+- 来源说明：腾讯不在 `sources.json`，本条以已登记的 OpenRouter Models 为入口，正文写明参数和成绩来自腾讯自己的模型说明。The Verge 文中把罚款误排为「€100,00」，本站按判决书写 10 万欧元；法院公告只写 1000 万欧元上限，判决书对两项禁令分别设上限，页面已注明。
+- 放弃：OpenAI「Animating worlds」（GPT-Ada 能力展示，Voyager 计划已收录）；Claude 项目互发消息、Claude 5.6 结构化输出与数据保留变化（小更新或已收录发布的细节）；Devin 上架 iOS、Rabbit R1 OS3、Violet Phone（影响面较窄）；芯片短缺预测与中国稀土反制（匿名消息与分析师预测）；TechCrunch 评 EIM-1（观点稿，事件已收录）；黄仁勋称做前沿模型公司（二手网站，来源未登记）；★ AgentCore 迁移工具（云厂商教程）；其余为客户案例、观点与年终盘点。
+- 网站可见变化：首页 TOP3、今日简报、深读、归档页新增 12月25日 18点一期 4 条；禁售案详情页有 6 节逐节拆解和诉求对照表，Hy4.1 flash 详情页有一张柱状图。
+- Verification：`validate-data`、`build-derived-data --check`、`validate-pages`、`check-top3-cues` 通过；`validate-site` 报 4 条首页断言，与运行前相同。
+- Commit note：【新闻更新】发布18点AI新闻：4条主题。
+
 ## 2026-12-25 09:30 JST｜09点半新闻情报更新（仅 RSS，X 需要登录）
 
 - Sources：`collect-candidates --days 4` 读取 26/35 个 RSS（arXiv 7 个分类无条目、VentureBeat 429、Google Cloud Release Notes 404），列出 78 条未发布候选。X：首次打开跳转登录页，按规则重试 2 次后仍停在登录页，未点登录、未输入凭据，本期没有使用 X 线索，需要用户重新登录。
