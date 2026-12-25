@@ -12655,4 +12655,4 @@ Use this file to record every automated or manual optimization. New entries go a
 - Boundary：这是已标明的编辑阅读引导，不改新闻事实、来源、原文链接、来源角色、声明状态、原文依赖、排序、趋势判断、证据边界或下一步核验内容。
 - Verification：`node --check news-detail.js`、`node scripts/validate-data.mjs`（3 条 / 133 来源）、`node scripts/build-derived-data.mjs --check` 与 `node scripts/validate-pages.mjs` 通过。`node scripts/validate-site.mjs` 仍只输出 4 条既有首页基线断言（首屏顺序、Hero 统计、跨页导航、feed metadata），本轮未改动或掩盖它们；`git diff --check` 已在修正日志末尾空行后重跑。
 - Sync：编辑前 `git pull --ff-only origin main` 因 DNS 无法解析 `github.com` 失败；将以当前本地 `main` 为基线提交，并在提交后尝试推送。
-- Commit：待本轮校验完成。
+- Commit：`2efc73e`（【VisionHub网站风格优化】分清详情页证据与核对路径）。
