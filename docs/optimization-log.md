@@ -1,3 +1,14 @@
+## 2026-12-26 09:30 JST｜09点半新闻情报更新（RSS + 官网直查，X 需要登录）
+
+- Sources：`collect-candidates --days 4` 读取 26/35 个 RSS（arXiv 7 个分类无条目、VentureBeat 429、Hacker News 502、Google Cloud Release Notes 404），列出 44 条未发布候选。X：首次打开跳转登录页，按规则重试 2 次后仍停在登录页，未点登录、未输入凭据，本期没有使用 X 线索，需要用户重新登录。因缺少 X，另外直查各家官网与更新日志、OpenRouter 模型列表、Hugging Face 论文与模型榜、Hacker News 高分帖。
+- 收录 3 条，均打开原文核对：Kimi K3.2 Flash 上架 OpenRouter（另读 Kimi 官方博客、接口文档与 Artificial Analysis 评测页；附输出量柱状图）、RSIBench 自我改进测试（arXiv 2612.41450 全文网页版；深读，6 节拆解 + 提升幅度柱状图，附录只选读）、论文混入随机数据（Ars Technica，另读 Blacklight 公告、Elton 方法说明与 Baker 研究所声明）。
+- 发布时间说明：Kimi K3.2 Flash 官方博客日期为 12 月 22 日，本条按 OpenRouter 上架时间记录；论文按 arXiv 提交时间；Ars 按 RSS 时间。
+- 来源说明：月之暗面与 Artificial Analysis 不在 `sources.json`，本条以已登记的 OpenRouter Models 为入口，正文写明数据出处。随机数据一条没有点名仅受指控、尚未回应的学者。
+- 放弃：Codex 一度拒绝作曲（只有用户反馈，没有找到 OpenAI 的正式说明，且用户称已恢复）；DeepSeek 搜索接口支持图片、Neutrino-2、Ling-3.3-flash（来源未登记）；五角大楼网络战略（AI 只占一句）；Cognition 对比 Neon 与 Opus、TypeSafe Jev 1.16（超出 4 天）；Claude 项目互发消息、Devin 上架 iOS、Rabbit R1 OS3、Friend 涨价、Google Shopping 主题发现（影响面较窄）；Opus 5.6 误改数据等病毒帖；★ AgentCore 迁移工具（云厂商教程）；其余为客户案例、观点与年终盘点。
+- 网站可见变化：首页 TOP3、今日简报、深读、归档页新增 12月26日 09点半一期 3 条；RSIBench 详情页有 6 节逐节拆解、成绩表和柱状图，Kimi 详情页有一张柱状图。
+- Verification：`validate-data`、`build-derived-data --check`、`validate-pages`、`check-top3-cues` 通过；`validate-site` 报 4 条首页断言，与运行前相同。
+- Commit note：【新闻更新】发布09点半AI新闻：3条主题。
+
 ## 2026-12-25 18:00 JST｜18点新闻情报更新（RSS + 官网直查，X 需要登录）
 
 - Sources：`collect-candidates --days 4` 读取 27/35 个 RSS（arXiv 6 个分类无条目、VentureBeat 429、Google Cloud Release Notes 404），列出 74 条未发布候选。X：首次打开跳转登录页，按规则重试 2 次后仍停在登录页，未点登录、未输入凭据，本期没有使用 X 线索，需要用户重新登录。因缺少 X，另外直查 Anthropic、OpenAI、Mistral、DeepSeek、Meta 官网，Hugging Face 各大厂新模型和 The Verge 全站 RSS。
